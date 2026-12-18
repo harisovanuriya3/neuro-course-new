@@ -1,3 +1,4 @@
+import LecturerVideo from "../components/LecturerVideo";
 import Link from "next/link";
 import DocumentLanguage from "../components/DocumentLanguage";
 import { interfaceText, htmlLanguage } from "../lib/interface";
@@ -158,6 +159,7 @@ export default async function HomePage({
           <Link href={`/resources?lang=${lang}`} style={{padding:"14px 22px",minWidth:220,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#eaf7fb",color:"#005b96",border:"1px solid #8fc2d7",fontWeight:800,textDecoration:"none"}}>{lang === "RU" ? "Медиатека" : lang === "KZ" ? "Медиатека" : "Media library"}</Link>
         </nav>
 
+        <LecturerVideo language={lang} full />
         {/* 25 modules */}
         <div
           style={{

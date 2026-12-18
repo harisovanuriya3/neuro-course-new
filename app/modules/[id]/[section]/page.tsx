@@ -1,3 +1,4 @@
+import LecturerVideo from "../../../../components/LecturerVideo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -248,6 +249,7 @@ export default async function SectionPage({
               <Link href={`/modules/2/interactive?lang=${lang}`} style={{color:"#075783",fontWeight:700}}>{lang==="RU"?"Лабораторная работа: запись ЭЭГ":lang==="EN"?"Laboratory: EEG recording":"Зертханалық жұмыс: ЭЭГ тіркеу"}</Link>
             </nav>
           )}
+          {section === "theory" && <LecturerVideo language={lang} />}
           <div id="module1-page-content">
           {moduleNumber === 1 && section === "virtual-patient" ? (
             <VirtualPatient language={lang} />
