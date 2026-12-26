@@ -143,3 +143,7 @@
 .m21Bars li { display: grid; grid-template-columns: minmax(5.25rem,1.2fr) minmax(2.1rem,2fr) 2.5rem; align-items: center; gap: .45rem; font-variant-numeric: tabular-nums; }
 .m21Track { display: block; height: .7rem; background: #dce9ed; border-radius: 4px; overflow: hidden; }
 .m21Track span { display: block; height: 100%; background: #157985; }
+
+.caseVideo video.m21WideVideo { width: min(100%, 630px); }
+.m21AudioLanguage { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.m21AudioLanguage select { max-width: 100%; }

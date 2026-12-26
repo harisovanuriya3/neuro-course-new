@@ -1,0 +1,46 @@
+"use client";
+
+import { useState } from "react";
+import type { Language } from "../content/course";
+import styles from "./UnifiedVirtualPatient.module.css";
+
+const copy = {
+ RU: {title:"Видеоразбор", narration:"Озвучка и субтитры · Три языка", audio:"Язык видео", transcript:"Краткий разбор без видео", failed:"Не удалось воспроизвести видео. Краткий разбор доступен ниже.", caption:"Русские субтитры"},
+ EN: {title:"Video review", narration:"Narration and captions · Three languages", audio:"Video language", transcript:"Read the summary without video", failed:"The video could not be played. The summary is available below.", caption:"English subtitles"},
+ KZ: {title:"Бейнеталдау", narration:"Дыбыстау және субтитрлер · Үш тіл", audio:"Бейне тілі", transcript:"Қысқаша талдауды бейнесіз оқу", failed:"Бейне ойнатылмады. Төменде қысқаша талдауды оқуға болады.", caption:"Қазақша субтитрлер"},
+} as const;
+
+const files: Record<string,string> = {
+ "flavor-without-aroma-r1": "m21-flavor-review",
+ "vestibular-caloric-conversion-published": "m21-vestibular-review",
+};
+
+const languageName = { RU:"Русский", EN:"English", KZ:"Қазақша" } as const;
+
+export default function M21SupplementalVideo({ caseId, language, title, summary }: {caseId:string; language:Language; title:string; summary:string}) {
+ const [audioLanguage,setAudioLanguage] = useState<Language>(language);
+ const [failed,setFailed] = useState(false);
+ const name=files[caseId];
+ if (!name) return null;
+ const c=copy[language];
+ const label=c.title+": "+title;
+ const code=audioLanguage==="KZ"?"kk":audioLanguage.toLowerCase();
+ const path="/media/patients/"+name+"-"+code;
+ return <section data-testid="vp-case-video" aria-label={label} className={styles.caseVideo}>
+   <h4>{label}</h4><p>{c.narration}</p>
+   <label className={styles.m21AudioLanguage}>{c.audio}
+     <select value={audioLanguage} onChange={event=>{
+       const next=event.currentTarget.value;
+       if (next==="RU"||next==="EN"||next==="KZ") {setFailed(false);setAudioLanguage(next);}
+     }}>
+       {(["RU","EN","KZ"] as const).map(lang=><option key={lang} value={lang}>{languageName[lang]}</option>)}
+     </select>
+   </label>
+   <video key={code} className={styles.m21WideVideo} aria-label={label} controls playsInline preload="none" width={960} height={540} onError={()=>setFailed(true)}>
+     <source src={path+".mp4"} type="video/mp4" onError={()=>setFailed(true)} />
+     <track kind="captions" srcLang={code} label={copy[audioLanguage].caption} src={path+".vtt"} default />
+   </video>
+   {failed&&<p role="status">{c.failed}</p>}
+   <details><summary>{c.transcript}</summary><p>{summary}</p></details>
+ </section>;
+}

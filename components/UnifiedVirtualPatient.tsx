@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Language } from "../content/course";
 import { defaultVirtualPatientId, getVirtualPatientScenario, listVirtualPatientCases } from "../content/virtual-patients";
 import AuditoryCaseVideo from "./AuditoryCaseVideo";
+import M21SupplementalVideo from "./M21SupplementalVideo";
 import { M21PatientVisual } from "./M21PatientVisual";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatientVisual from "./VirtualPatientVisual";
@@ -244,6 +245,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
           </div>
           <p>{scenario.mechanismSummary}</p>
           {moduleId === 21 && caseId === "published-auditory-dissociation" && <AuditoryCaseVideo key={language} language={language} />}
+          {moduleId === 21 && caseId !== "published-auditory-dissociation" && <M21SupplementalVideo key={language} caseId={caseId} language={language} title={scenario.title} summary={scenario.mechanismSummary} />}
           {evidence && <section data-testid="vp-provenance" aria-label={pc.section}>
             <h4>{pc.section}</h4>
             {evidence.kind === "published-case" && <>
