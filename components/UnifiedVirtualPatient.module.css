@@ -80,3 +80,19 @@
 .stageNav button b{min-width:0;font:inherit;font-weight:inherit;overflow-wrap:break-word}
 .stageNav button i{font-style:normal;font-size:.85rem;justify-self:end}
 .stageHelp{margin:-7px 0 16px;color:#60798a;font-size:.84rem}
+
+.caseVideo {
+  margin-block: 1.25rem;
+  padding: 1rem;
+  border: 1px solid #d6e3eb;
+  border-radius: 12px;
+  background: #f8fcff;
+}
+.caseVideo video {
+  display: block;
+  width: min(100%, 310px);
+  height: auto;
+  margin-block: 0.75rem;
+  background: #132523;
+  border-radius: 8px;
+}
