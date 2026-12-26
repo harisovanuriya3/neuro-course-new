@@ -1,3 +1,4 @@
+import { fillSituationalCases } from "./course-foundation/case-gap-revisions";
 import { repairExplainedRoutes } from "./course-foundation/repair-explained-routes";
 import { addExplainedRevision,hasExplainedRevision } from "./course-foundation/explained-m1-m2";
 import { applyVisualExplainedRevision } from "./course-foundation/module-twenty-explained-revision";
@@ -188,6 +189,7 @@ export function getLessonBeforeR14(moduleId: number, section: Section, language:
 
 export function getLesson(moduleId: number, section: Section, language: Language) {
   const original = getLessonBeforeR14(moduleId, section, language);
+  if(section==="cases"&&original?.kind==="cases")return fillSituationalCases(original,moduleId,language);
   if(section==="tests"&&original?.kind==="tests"){
     const active=hasExplainedRevision(moduleId)
       ? addExplainedRevision(original,language,moduleId)

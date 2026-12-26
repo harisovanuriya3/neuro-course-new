@@ -1,5 +1,7 @@
 import { modules, type Language } from "./course";
 import { pontineCase, pontineCaseId } from "./virtual-patient-pontine";
+import { visualCase, visualCaseId } from "./virtual-patient-visual-r2";
+import { autonomicCase, autonomicCaseId } from "./virtual-patient-autonomic-r2";
 import { topics } from "./course-foundation/topics";
 
 type Localized = Record<Language, string>;
@@ -494,14 +496,25 @@ function subjectMentor(language: Language, stage: number, observation: string, c
 
 export const defaultVirtualPatientId = "original";
 
+const supplementalPatientCases: Record<number, { id:string; scenario:(language:Language)=>VirtualPatientScenario }[]> = {
+  10: [{ id:pontineCaseId, scenario:pontineCase }],
+  20: [{ id:visualCaseId, scenario:visualCase }],
+  22: [{ id:autonomicCaseId, scenario:autonomicCase }],
+};
+
 export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string}[] {
   if (!seeds.some(item=>item.moduleId===moduleId)) return [];
   const titles = {RU:"Исходный случай",KZ:"Бастапқы жағдай",EN:"Original case"};
-  return [{id:defaultVirtualPatientId,title:titles[language]}, ...(moduleId===10 ? [{id:pontineCaseId,title:pontineCase(language).title}] : [])];
+  const additions = (supplementalPatientCases[moduleId] ?? []).map(entry => ({
+    id:entry.id, title:entry.scenario(language).title,
+  }));
+  return [{id:defaultVirtualPatientId,title:titles[language]}, ...additions];
 }
 
 export function getVirtualPatientScenario(moduleId: number, language: Language, caseId = defaultVirtualPatientId): VirtualPatientScenario | null {
-  if (caseId !== defaultVirtualPatientId) return moduleId === 10 && caseId === pontineCaseId ? pontineCase(language) : null;
+  if (caseId !== defaultVirtualPatientId) {
+    return (supplementalPatientCases[moduleId] ?? []).find(entry => entry.id === caseId)?.scenario(language) ?? null;
+  }
   const seed = seeds.find((item) => item.moduleId === moduleId);
   if (!seed) return null;
   const authoredDecisions = caseDecisions[moduleId];

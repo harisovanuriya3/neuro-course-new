@@ -14,7 +14,7 @@ const sections = read("content/sections.ts");
 const foundation = read("content/course-foundation/index.ts");
 const assessment = read("content/course-foundation/assessment.ts");
 const patients = read("content/virtual-patients.ts");
-const exam = read("components/ExamCenter.tsx") + read("lib/examVersion.ts");
+const exam = read("components/ExamCenter.tsx") + read("lib/examVersion.ts") + read("lib/examResult.ts");
 const examBank = read("content/exam-bank.ts");
 const moduleOnePractice = ["ru", "en", "kz"].map(language => [
   language.toUpperCase(),
@@ -56,9 +56,35 @@ patientDecisionIds.length === 25 && new Set(patientDecisionIds).size === 25
 patients.includes("authoredDecisions.length !== 6")
   ? pass("virtual patients enforce six stages")
   : fail("virtual patients do not enforce six stages");
-patients.includes("decisions: [string, string, string]")
-  ? pass("every virtual-patient stage requires three choices")
-  : fail("virtual-patient choice cardinality is not enforced");
+const {load}=require("./check-tests.cjs");
+const {getVirtualPatientScenario,listVirtualPatientCases}=load("content/virtual-patients.ts");
+let patientStages=0, leakChecks=0;
+const cases=Array.from({length:25},(_,i)=>i+1).flatMap(id=>listVirtualPatientCases(id,"RU").map(c=>[id,c.id]));
+const expectedCases=Array.from({length:25},(_,i)=>[i+1,"original"]);
+expectedCases.push([10,"crossed-signs-r1"],[20,"missing-corner-r2"],[22,"sweat-reflex-r2"]);
+const caseKey=([id,caseId])=>id+"/"+caseId;
+if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
+    !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
+  fail("expected exactly 25 original cases and the three separately authored cases");
+}
+for(const [id,caseId] of cases)for(const language of ["RU","EN","KZ"]){
+  const scenario=getVirtualPatientScenario(id,language,caseId);
+  const reference=getVirtualPatientScenario(id,"RU",caseId);
+  if(!listVirtualPatientCases(id,language).some(c=>c.id===caseId)) fail("missing listed case: "+id+"/"+language+"/"+caseId);
+  if(JSON.stringify(scenario?.stages.map(s=>[s.id,s.correctOption,s.options.map(o=>o.id)]))!==JSON.stringify(reference?.stages.map(s=>[s.id,s.correctOption,s.options.map(o=>o.id)]))) fail("localized case changed decision identity: "+id+"/"+language+"/"+caseId);
+  if(scenario?.stages.length!==6){fail("6 stages missing: "+id+"/"+language);continue;}
+  for(const stage of scenario.stages){
+    patientStages++;
+    if(stage.options.length!==3||new Set(stage.options.map(o=>o.text)).size!==3||!stage.options[stage.correctOption])fail("invalid stage decisions: "+id+"/"+language+"/"+stage.id);
+    if(id>1){
+      leakChecks++;
+      if(stage.options.some(option=>stage.task.includes(option.text)))fail("stage prompt repeats keyed alternatives: "+id+"/"+language+"/"+stage.id);
+    }
+  }
+}
+patientStages===expectedCases.length*18&&leakChecks===(expectedCases.length-1)*18
+  ? pass(`${patientStages} localized stages have three choices; ${leakChecks} active unified patient prompts do not repeat the options`)
+  : fail("wrong localized patient-stage count");
 
 const examSignals = [
   ["shuffled(q.options)", "Exam Center shuffles answer positions"],
