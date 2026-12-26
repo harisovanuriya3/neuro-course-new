@@ -8,6 +8,13 @@ import { m8Case, m8CaseId } from "./virtual-patient-m8-r2";
 import { m9Case, m9CaseId } from "./virtual-patient-m9-r2";
 import { visualCase, visualCaseId } from "./virtual-patient-visual-r2";
 import { autonomicCase, autonomicCaseId } from "./virtual-patient-autonomic-r2";
+import { m6Simulation, m6SimulationId } from "./virtual-patient-m6-simulation";
+import { m13Recorded, m13RecordedId } from "./virtual-patient-m13-recorded";
+import { m14Simulation, m14SimulationId } from "./virtual-patient-m14-simulation";
+import { m21Recorded, m21RecordedId } from "./virtual-patient-m21-recorded";
+import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
+import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
+import { withSimulationReferences } from "./virtual-patient-simulation-references";
 import { topics } from "./course-foundation/topics";
 
 type Localized = Record<Language, string>;
@@ -28,6 +35,11 @@ export type VirtualPatientStage = {
   correctOption: number;
 };
 
+export type VirtualPatientCitation = { title:string; href:string };
+export type VirtualPatientProvenance =
+  | { kind:"published-case"; citations:VirtualPatientCitation[]; documented:string[]; adaptationNote:string }
+  | { kind:"simulation"; citations:VirtualPatientCitation[]; documented:[]; adaptationNote:string };
+
 export type VirtualPatientScenario = {
   id: string;
   moduleId: number;
@@ -38,6 +50,7 @@ export type VirtualPatientScenario = {
   comparisonLink?: { href: string; title: string };
   opening: string;
   syntheticNote: string;
+  provenance?: VirtualPatientProvenance;
   stages: VirtualPatientStage[];
   mechanismSummary: string;
 };
@@ -512,20 +525,28 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   10: [{ id:pontineCaseId, scenario:pontineCase }],
   20: [{ id:visualCaseId, scenario:visualCase }],
   22: [{ id:autonomicCaseId, scenario:autonomicCase }],
+  6: [{ id:m6SimulationId, scenario:m6Simulation }],
+  13: [{ id:m13RecordedId, scenario:m13Recorded }],
+  14: [{ id:m14SimulationId, scenario:m14Simulation }],
+  21: [{ id:m21RecordedId, scenario:m21Recorded }],
+  23: [{ id:m23SimulationId, scenario:m23Simulation }],
+  24: [{ id:m24RecordedId, scenario:m24Recorded }],
 };
 
-export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string}[] {
+export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string; origin?: VirtualPatientProvenance["kind"]}[] {
   if (!seeds.some(item=>item.moduleId===moduleId)) return [];
   const titles = {RU:"Исходный случай",KZ:"Бастапқы жағдай",EN:"Original case"};
-  const additions = (supplementalPatientCases[moduleId] ?? []).map(entry => ({
-    id:entry.id, title:entry.scenario(language).title,
-  }));
+  const additions = (supplementalPatientCases[moduleId] ?? []).map(entry => {
+    const scenario=entry.scenario(language);
+    return { id:entry.id, title:scenario.title, ...(scenario.provenance ? {origin:scenario.provenance.kind} : {}) };
+  });
   return [{id:defaultVirtualPatientId,title:titles[language]}, ...additions];
 }
 
 export function getVirtualPatientScenario(moduleId: number, language: Language, caseId = defaultVirtualPatientId): VirtualPatientScenario | null {
   if (caseId !== defaultVirtualPatientId) {
-    return (supplementalPatientCases[moduleId] ?? []).find(entry => entry.id === caseId)?.scenario(language) ?? null;
+    const scenario=(supplementalPatientCases[moduleId] ?? []).find(entry => entry.id === caseId)?.scenario(language);
+    return scenario ? withSimulationReferences(scenario,language) : null;
   }
   const seed = seeds.find((item) => item.moduleId === moduleId);
   if (!seed) return null;

@@ -25,6 +25,12 @@ const decisionCopy = {
 
 import { emptyUnifiedPatient as emptyState, restoreUnifiedPatient, commitUnifiedStage, retryUnifiedStage, type UnifiedPatientState as StoredState } from "../lib/unifiedPatientState";
 
+const provenanceCopy = {
+  RU: { published:"По опубликованному клиническому случаю", simulation:"Учебная симуляция", pending:"Источники откроются после прохождения случая.", section:"Научная основа и происхождение данных", documented:"Что описано в статье", adaptation:"Что добавлено для обучения", sources:"Источники" },
+  EN: { published:"Based on a published clinical case", simulation:"Teaching simulation", pending:"Sources unlock after you complete the case.", section:"Scientific basis and provenance", documented:"Findings documented in the article", adaptation:"What was added for teaching", sources:"Sources" },
+  KZ: { published:"Жарияланған клиникалық жағдай негізінде", simulation:"Оқу симуляциясы", pending:"Жағдайды аяқтағаннан кейін дереккөздер ашылады.", section:"Ғылыми негізі және деректердің шығу тегі", documented:"Мақалада сипатталған деректер", adaptation:"Оқу үшін қосылған бөліктер", sources:"Дереккөздер" },
+} as const;
+
 type Props = { moduleId: number; language: Language };
 export default function UnifiedVirtualPatient({ moduleId, language }: Props) {
   // Reset the picker on module change, not language change.
@@ -66,7 +72,7 @@ function PatientCasePicker({ moduleId, language }: Props) {
           const url=new URL(window.location.href);
           url.searchParams.set("case",item.id);
           if(url.href!==window.location.href)window.history.replaceState(null,"",url);
-        }}>{item.title}</button>)}
+        }}>{item.title}<small style={{display:"block"}}>{item.origin==="published-case" ? provenanceCopy[language].published : provenanceCopy[language].simulation}</small></button>)}
       </div><p>{scope}</p>
     </fieldset>}
     {caseId && <PatientAttempt key={caseId} moduleId={moduleId} language={language} caseId={caseId} />}
@@ -115,6 +121,8 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
 
   if (!scenario) return null;
   const c = interfaceCopy[language];
+  const evidence = scenario.provenance;
+  const pc = provenanceCopy[language];
   const stage = scenario.stages[state.current];
   const selected = state.selected[state.current];
   const selectedOption = selected === null ? null : stage.options[selected];
@@ -179,7 +187,12 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
 
   return <article className={styles.patient} data-testid="unified-virtual-patient" data-module-id={moduleId} data-case-id={caseId} lang={language === "KZ" ? "kk" : language.toLowerCase()}>
     <header className={styles.header}>
-      <div><h1>{scenario.title}</h1><p>{scenario.syntheticNote}</p></div>
+      <div>
+        <h1>{scenario.title}</h1>
+        <strong data-testid="vp-origin" data-origin={evidence?.kind ?? "simulation"}>{evidence?.kind === "published-case" ? pc.published : pc.simulation}</strong>
+        <p>{scenario.syntheticNote}</p>
+        {evidence && !allStagesCompleted && <p>{pc.pending}</p>}
+      </div>
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
@@ -227,6 +240,17 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
             <p style={{margin:0}}><strong>{d.next}:</strong> {decisionAdvice}</p>
           </div>
           <p>{scenario.mechanismSummary}</p>
+          {evidence && <section data-testid="vp-provenance" aria-label={pc.section}>
+            <h4>{pc.section}</h4>
+            {evidence.kind === "published-case" && <>
+              <h5>{pc.documented}</h5>
+              <ul>{evidence.documented.map(item => <li key={item}>{item}</li>)}</ul>
+            </>}
+            <h5>{pc.adaptation}</h5>
+            <p>{evidence.adaptationNote}</p>
+            <h5>{pc.sources}</h5>
+            <ul>{evidence.citations.map(source => <li key={source.href}><a href={source.href} target="_blank" rel="noopener noreferrer">{source.title}</a></li>)}</ul>
+          </section>}
           {scenario.comparisonLink && <p><Link href={scenario.comparisonLink.href}>{scenario.comparisonLink.title}</Link></p>}
           <ol className={styles.reviewList}>
             {scenario.stages.map((reviewStage, index) => {
