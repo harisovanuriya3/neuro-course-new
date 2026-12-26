@@ -1,4 +1,4 @@
-import { addExplainedM1M2 } from "./course-foundation/explained-m1-m2";
+import { addExplainedRevision,hasExplainedRevision } from "./course-foundation/explained-m1-m2";
 import { applyVisualExplainedRevision } from "./course-foundation/module-twenty-explained-revision";
 import { applyR14InjuryRecoveryGlossary } from "./author-review/module-25-glossary-r14";
 import { applyR14SleepGlossary } from "./author-review/module-24-glossary-r14";
@@ -187,7 +187,7 @@ export function getLessonBeforeR14(moduleId: number, section: Section, language:
 
 export function getLesson(moduleId: number, section: Section, language: Language) {
   const original = getLessonBeforeR14(moduleId, section, language);
-  if((moduleId===1||moduleId===2||moduleId===3||moduleId===6||moduleId===7||moduleId===8)&&section==="tests"&&original?.kind==="tests")return addExplainedM1M2(original,language,moduleId);
+  if(section==="tests"&&original?.kind==="tests"&&hasExplainedRevision(moduleId))return addExplainedRevision(original,language,moduleId);
   if(moduleId===20&&section==="tests"&&original?.kind==="tests")return applyVisualExplainedRevision(original,language);
   switch(moduleId) {
     case 19: {

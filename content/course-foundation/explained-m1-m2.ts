@@ -1,3 +1,6 @@
+import { m9m10Items } from "./explained-m9-m10";
+import { m11m12Items } from "./explained-m11-m12";
+import { m13m15Items } from "./explained-m13-m15";
 import { m7, m8 } from "./explained-m7-m8";
 import { m3, m6 } from "./explained-m3-m6";
 // Original scenario questions, not copies of the entry quiz. One item counts once across languages.
@@ -60,8 +63,14 @@ const m2:Item[]=[
  reason:["Звук и кожное ощущение сами могут вызывать ЭЭГ-ответ. Сходство при имитации ограничивает вывод о конкретном компоненте, но не доказывает отсутствие прямого эффекта в других компонентах.","Sound and scalp sensation can themselves evoke EEG responses. Similarity under sham limits interpretation of that component but does not rule out direct effects elsewhere.","Дыбыс пен бас терісіндегі сезім өздігінен ЭЭГ жауабын туғыза алады. Имитациядағы ұқсастық осы компонент туралы қорытындыны шектейді, бірақ басқа компоненттерде тікелей әсер болмағанын дәлелдемейді."]},
 ];
 
-export function addExplainedM1M2(legacy:BranchingTest,language:Language,moduleId:1|2|3|6|7|8):BranchingTest{
- const rows={1:m1,2:m2,3:m3,6:m6,7:m7,8:m8}[moduleId];
+const explainedRows={1:m1,2:m2,3:m3,6:m6,7:m7,8:m8,...m9m10Items,...m11m12Items,...m13m15Items} satisfies Record<number,Item[]>;
+type ExplainedModuleId=keyof typeof explainedRows;
+export function hasExplainedRevision(moduleId:number): moduleId is ExplainedModuleId {
+ return Object.prototype.hasOwnProperty.call(explainedRows,moduleId);
+}
+
+export function addExplainedRevision(legacy:BranchingTest,language:Language,moduleId:ExplainedModuleId):BranchingTest{
+ const rows=explainedRows[moduleId];
  const i=language==="RU"?0:language==="EN"?1:2;
  const ids=rows.map(x=>"explained:"+moduleId+":"+x.key+":r1");
  const nodes:BranchingTest["nodes"]={...legacy.nodes};
