@@ -35,25 +35,37 @@ function PatientCasePicker({ moduleId, language }: Props) {
   const [selectedCase, setSelectedCase] = useState<string | null>(null);
   const key = `neuro-course:patient-case-picker:${moduleId}:v1`;
   useEffect(() => {
-    if (cases.length<2) return;
-    setSelectedCase(previous => {
-      if (previous && cases.some(item=>item.id===previous)) return previous;
+    if(cases.length<2)return;
+    const refresh=()=>{
+      const valid=(id:string|null)=>cases.some(item=>item.id===id);
+      const linked=new URLSearchParams(window.location.search).get("case");
+      if(valid(linked)){
+        setSelectedCase(linked);
+        try { if(linked) localStorage.setItem(key,linked); } catch { /* Local storage is optional. */ }
+        return;
+      }
       try {
         const stored=localStorage.getItem(key);
-        if (cases.some(item=>item.id===stored)) return stored;
-      } catch {}
-      return defaultVirtualPatientId;
-    });
-  }, [key, cases]);
+        if(valid(stored)){setSelectedCase(stored);return;}
+      } catch { /* Local storage is optional. */ }
+      setSelectedCase(defaultVirtualPatientId);
+    };
+    refresh();
+    window.addEventListener("popstate",refresh);
+    return ()=>window.removeEventListener("popstate",refresh);
+  },[key,cases]);
   const title={RU:"Выберите учебный случай",EN:"Choose a teaching case",KZ:"Оқу жағдайын таңдаңыз"}[language];
-  const scope={RU:"Ответы и последний результат каждого случая сохраняются отдельно в этом браузере. Дополнительный случай не меняет оценку основного.",EN:"Each case retains separate answers and its last result in this browser. The extra case does not change the main case score.",KZ:"Әр жағдайдың жауаптары мен соңғы нәтижесі осы браузерде бөлек сақталады. Қосымша жағдай негізгі жағдайдың бағасын өзгертпейді."}[language];
+  const scope={RU:"Ответы и последний результат каждого случая сохраняются отдельно в этом браузере. Дополнительные случаи не меняют оценку основного.",EN:"Each case retains separate answers and its last result in this browser. Extra cases do not change the main case score.",KZ:"Әр жағдайдың жауаптары мен соңғы нәтижесі осы браузерде бөлек сақталады. Қосымша жағдайлар негізгі жағдайдың бағасын өзгертпейді."}[language];
   const caseId=cases.length<2 ? defaultVirtualPatientId : selectedCase;
   return <>
     {cases.length>1 && <fieldset data-testid="vp-case-picker" style={{margin:"0 0 16px",padding:14,borderRadius:12,border:"1px solid #c3d9e6",minWidth:0}}>
       <legend>{title}</legend><div style={{display:"flex",gap:12,flexWrap:"wrap"}}>
         {cases.map(item=><button key={item.id} type="button" data-case-id={item.id} aria-pressed={selectedCase===item.id} disabled={selectedCase===null} onClick={()=>{
-          try { localStorage.setItem(key,item.id); } catch {}
           setSelectedCase(item.id);
+          try { localStorage.setItem(key,item.id); } catch { /* Local storage is optional. */ }
+          const url=new URL(window.location.href);
+          url.searchParams.set("case",item.id);
+          if(url.href!==window.location.href)window.history.replaceState(null,"",url);
         }}>{item.title}</button>)}
       </div><p>{scope}</p>
     </fieldset>}

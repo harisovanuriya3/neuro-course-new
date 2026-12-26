@@ -1,5 +1,11 @@
 import { modules, type Language } from "./course";
 import { pontineCase, pontineCaseId } from "./virtual-patient-pontine";
+import { m3Case, m3CaseId } from "./virtual-patient-m3-r2";
+import { m4Case, m4CaseId } from "./virtual-patient-m4-r2";
+import { m5Case, m5CaseId } from "./virtual-patient-m5-r2";
+import { m7Case, m7CaseId } from "./virtual-patient-m7-r2";
+import { m8Case, m8CaseId } from "./virtual-patient-m8-r2";
+import { m9Case, m9CaseId } from "./virtual-patient-m9-r2";
 import { visualCase, visualCaseId } from "./virtual-patient-visual-r2";
 import { autonomicCase, autonomicCaseId } from "./virtual-patient-autonomic-r2";
 import { topics } from "./course-foundation/topics";
@@ -497,6 +503,12 @@ function subjectMentor(language: Language, stage: number, observation: string, c
 export const defaultVirtualPatientId = "original";
 
 const supplementalPatientCases: Record<number, { id:string; scenario:(language:Language)=>VirtualPatientScenario }[]> = {
+  3: [{ id:m3CaseId, scenario:m3Case }],
+  4: [{ id:m4CaseId, scenario:m4Case }],
+  5: [{ id:m5CaseId, scenario:m5Case }],
+  7: [{ id:m7CaseId, scenario:m7Case }],
+  8: [{ id:m8CaseId, scenario:m8Case }],
+  9: [{ id:m9CaseId, scenario:m9Case }],
   10: [{ id:pontineCaseId, scenario:pontineCase }],
   20: [{ id:visualCaseId, scenario:visualCase }],
   22: [{ id:autonomicCaseId, scenario:autonomicCase }],
