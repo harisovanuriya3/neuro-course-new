@@ -44,4 +44,24 @@ export const batchPatientMedia: Record<string,Media> = {
   EN:{label:"Rotation removed, deviation remains",note:"Simulated angles. Positive means clockwise and negative means counterclockwise.",rows:["Cursor rotation +30°, hand direction −30°, cursor hits the target","Rotation removed and cursor hidden: hand direction −12° despite aiming straight"]},
   KZ:{label:"Бұрылу өшірілді, ауытқу сақталды",note:"Оқу бұрыштары. Оң мән сағат тілімен, теріс мән сағат тіліне қарсы бұрылуды білдіреді.",rows:["Меңзер +30°, қол −30°, меңзер нысанаға жетеді","Бұрылу өшіріліп, меңзер жасырылғанда: тура көздесе де, қол −12° ауытқиды"]},
  }},
+ "quantal-output-or-response":{moduleId:5,stageId:"vp-5-quantal-output-or-response-quanta",file:"m05-quantal-review",kind:"sequence",copy:{
+  RU:{label:"Размер одного ответа и число квантов",note:"Учебные числа. Оценка 3 → 1 относится к этому набору условий и не определяет молекулярную причину.",rows:["Миниатюрный ответ: 0,4 мВ в обеих сериях","Вызванный средний ответ: 1,2 → 0,4 мВ с учётом нулевых проб","Учебная оценка числа квантов: 3 → 1 на стимул"]},
+  EN:{label:"Quantum size versus number released",note:"Simulated values. The 3 to 1 estimate applies to these conditions and does not identify the molecular cause.",rows:["Miniature response: 0.4 mV in both series","Mean evoked response: 1.2 to 0.4 mV, including failures","Illustrative quantal content: 3 to 1 per stimulus"]},
+  KZ:{label:"Бір кванттың жауабы және квант саны",note:"Оқу мәндері. 3-тен 1-ге бағалау осы шарттарға қатысты және молекулалық себепті көрсетпейді.",rows:["Миниатюралық жауап: екі серияда 0,4 мВ","Орташа шақырылған жауап: нөлдік сынамаларды қосқанда 1,2-ден 0,4 мВ-қа","Оқу бағасы: бір стимулға 3-тен 1 квантқа азаю"]},
+ }},
+ "vmfrontal-knowledge-action-published":{moduleId:16,stageId:"vp-16-vmfrontal-knowledge-action-published-outcomes",file:"m16-knowledge-action-review",kind:"sequence",copy:{
+  RU:{label:"Выбрать в жизни и назвать варианты в задании",note:"Наблюдения одного участника не позволяют выделить один механизм или распространить вывод на всех пациентов.",rows:["Повседневные обязанности выполнять стало труднее","В структурированной задаче участник мог назвать варианты и последствия"]},
+  EN:{label:"Making daily choices versus naming options",note:"Observations in one participant do not establish a single mechanism or generalize to all patients.",rows:["Everyday responsibilities became more difficult","In structured testing the participant identified options and consequences"]},
+  KZ:{label:"Күнделікті таңдау және тапсырмада нұсқаларды атау",note:"Бір қатысушының деректері бір ғана тетікті анықтауға немесе қорытындыны барлық пациентке қолдануға жеткіліксіз.",rows:["Күнделікті міндеттерді орындау қиындады","Құрылымдалған тапсырмада нұсқалар мен салдарларды атады"]},
+ }},
+ "touch-temperature-published-r1":{moduleId:19,stageId:"vp-19-touch-temperature-published-r1-dissociation",file:"m19-touch-temperature-review",kind:"sequence",copy:{
+  RU:{label:"Боль усилилась не для каждого вида стимула",note:"Это сопоставление измерений опубликованного случая, а не диагностический критерий.",rows:["Лёгкое проведение кисточкой вызвало боль слева","Распознавание тепла и прохлады слева было снижено"]},
+  EN:{label:"Not every kind of stimulus felt stronger",note:"A comparison of test findings from the published case, not a diagnostic criterion.",rows:["Light brushing elicited left-sided pain","Warm and cool detection was reduced on the left"]},
+  KZ:{label:"Әрбір тітіркендіргіштің әсері күшейген жоқ",note:"Бұл жарияланған жағдайдағы сынама нәтижелерін салыстыру, диагностикалық өлшем емес.",rows:["Қылқаламмен жеңіл сипау сол жақта ауырсыну туғызды","Сол жақта жылылық пен салқындықты сезу төмендеді"]},
+ }},
+ "paired-cue-interference-r19":{moduleId:23,stageId:"vp-23-paired-cue-interference-r19-intrusions",file:"m23-memory-interference-review",kind:"sequence",copy:{
+  RU:{label:"Как общая подсказка влияет на извлечение",note:"Числа учебные. Подмены из второго списка согласуются с конкуренцией при извлечении, но не доказывают стирание воспоминания.",rows:["Общая подсказка: 5/10 верных; 3/10 подмены из второго списка","Разные подсказки: 8/10 верных"]},
+  EN:{label:"A shared cue changes recall",note:"Simulated values. List 2 intrusions fit retrieval competition; they do not demonstrate memory erasure.",rows:["Shared cue: 5/10 correct; 3/10 intrusions from List 2","Different cues: 8/10 correct"]},
+  KZ:{label:"Ортақ белгі еске түсіруге қалай әсер етеді?",note:"Оқу мәндері. Екінші тізімнің жауаптары еске түсірудегі бәсекеге сәйкес келеді, бірақ естеліктің өшкенін дәлелдемейді.",rows:["Ортақ белгі: 5/10 дұрыс, 3/10 жауап екінші тізімнен","Бөлек белгілер: 8/10 дұрыс"]},
+ }},
 };

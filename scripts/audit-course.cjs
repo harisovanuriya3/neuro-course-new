@@ -65,6 +65,7 @@ expectedCases.push([3,"two-water-compartments-r2"],[4,"cool-segment-conduction-r
 expectedCases.push([6,"feedforward-time-window"],[13,"cerebellar-network-published"],[14,"parallel-sensory-routes-simulation"],[21,"published-auditory-dissociation"],[21,"flavor-without-aroma-r1"],[21,"vestibular-caloric-conversion-published"],[23,"remember-to-press-simulation-r1"],[24,"daytime-tone-published-r1"]);
 expectedCases.push([11,"reaching-without-hand-vision"],[15,"evaporation-bottleneck-batch"],[17,"fear-two-inputs-published-r1"],[20,"blindsight-route-published"]);
 expectedCases.push([2,"wrist-emg-motion-check"],[12,"caudate-hemichorea-published"],[18,"face-identity-published-r1"],[25,"cursor-aftereffect-batch"]);
+expectedCases.push([5,"quantal-output-or-response"],[16,"vmfrontal-knowledge-action-published"],[19,"touch-temperature-published-r1"],[23,"paired-cue-interference-r19"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
@@ -113,7 +114,7 @@ const {batchPatientMedia}=load("content/virtual-patient-batch-media.ts");
 for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
   for (const [language,code] of [["RU","ru"],["EN","en"],["KZ","kk"]]) {
     const data=getVirtualPatientScenario(asset.moduleId,language,caseId);
-    const expectedKind=[12,17,18,20].includes(asset.moduleId) ? "published-case" : "simulation";
+    const expectedKind=[12,16,17,18,19,20].includes(asset.moduleId) ? "published-case" : "simulation";
     if (!data?.stages.some(s=>s.id===asset.stageId) || data?.provenance?.kind!==expectedKind ||
          !(data?.provenance?.citations.length>0) ||
          data?.stages.some(step=>["response","feedback"].some(field=>

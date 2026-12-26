@@ -117,6 +117,36 @@ def picture(i,p):
    radius=128*ease
    arr(d,*origin,origin[0]+radius*math.cos(angle),origin[1]+radius*math.sin(angle),color)
    d.text((402,107),["0°","−30°","−12°"][i],fill=color,font=bold(22))
+  elif draw=='quanta':
+   data=((.4,.4),(1.2,.4),(3,1))[i]
+   scale=(1.2,1.2,3)[i]
+   for k,v in enumerate(data):
+    top=99+k*35
+    d.text((32,top+2),str(k+1),fill=color,font=fm)
+    d.rounded_rectangle((63,top,454,top+16),3,fill=(193,216,219))
+    d.rounded_rectangle((63,top,63+391*ease*v/scale,top+16),3,fill=color if k==0 else (75,130,162))
+    d.text((469,top),format(v,'g'),fill=(30,56,63),font=fm)
+  elif draw=='choices':
+   for k in range(2):
+    x=127+218*k
+    d.rounded_rectangle((x,87,x+92,164),7,outline=color,width=3)
+    for j in range(3):
+     y=101+18*j
+     d.ellipse((x+12,y-2,x+17,y+3),fill=color)
+     d.line((x+25,y,x+25+47*ease,y),fill=color if k==i%2 else (135,171,176),width=2)
+  elif draw=='stimulus':
+   x=175+0
+   d.line((x,99,x,157),fill=(97,144,165),width=9)
+   d.ellipse((x-10,148,x+10,168),outline=(97,144,165),width=3)
+   d.line((x,155,x,151-50*ease),fill=color,width=5)
+   d.rounded_rectangle((324,113,417,143),7,outline=color,width=3)
+   for j in range(6):d.line((330+j*15,144,330+j*15,144+19*ease),fill=color,width=3)
+  elif draw=='cue':
+   d.rounded_rectangle((75,105,128,148),7,fill=color);d.text((94,113),'A',fill=(255,255,255),font=bold(17))
+   for j,letter in enumerate(('B','C')):
+    y=86+63*j;x=398
+    d.rounded_rectangle((x,y,x+54,y+31),7,outline=color,width=3)
+    d.text((x+19,y+4),letter,fill=color,font=fm);arr(d,133,126,133+(x-146)*ease,126+(y-111)*ease,color if j==i%2 else (133,171,182))
   else:
    for j in range(2):
     c=color if j==i or i==2 else (151,178,187)

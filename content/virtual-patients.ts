@@ -22,6 +22,10 @@ import { m2Batch, m2BatchId } from "./virtual-patient-m2-batch";
 import { m12Batch, m12BatchId } from "./virtual-patient-m12-batch";
 import { m18Batch, m18BatchId } from "./virtual-patient-m18-batch";
 import { m25Batch, m25BatchId } from "./virtual-patient-m25-batch";
+import { m5R19, m5R19Id } from "./virtual-patient-m5-r19";
+import { m16R19, m16R19Id } from "./virtual-patient-m16-r19";
+import { m19R19, m19R19Id } from "./virtual-patient-m19-r19";
+import { m23R19, m23R19Id } from "./virtual-patient-m23-r19";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -529,10 +533,12 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   2: [{ id:m2BatchId, scenario:m2Batch }],
   12: [{ id:m12BatchId, scenario:m12Batch }],
   18: [{ id:m18BatchId, scenario:m18Batch }],
+  16: [{ id:m16R19Id, scenario:m16R19 }],
+  19: [{ id:m19R19Id, scenario:m19R19 }],
   25: [{ id:m25BatchId, scenario:m25Batch }],
   3: [{ id:m3CaseId, scenario:m3Case }],
   4: [{ id:m4CaseId, scenario:m4Case }],
-  5: [{ id:m5CaseId, scenario:m5Case }],
+  5: [{ id:m5CaseId, scenario:m5Case }, { id:m5R19Id, scenario:m5R19 }],
   7: [{ id:m7CaseId, scenario:m7Case }],
   8: [{ id:m8CaseId, scenario:m8Case }],
   9: [{ id:m9CaseId, scenario:m9Case }],
@@ -546,7 +552,7 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   13: [{ id:m13RecordedId, scenario:m13Recorded }],
   14: [{ id:m14SimulationId, scenario:m14Simulation }],
   21: [{ id:m21RecordedId, scenario:m21Recorded }, { id:m21SmellSimulationId, scenario:m21SmellSimulation }, { id:m21VestibularRecordedId, scenario:m21VestibularRecorded }],
-  23: [{ id:m23SimulationId, scenario:m23Simulation }],
+  23: [{ id:m23SimulationId, scenario:m23Simulation }, { id:m23R19Id, scenario:m23R19 }],
   24: [{ id:m24RecordedId, scenario:m24Recorded }],
 };
 
