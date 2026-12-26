@@ -1,4 +1,5 @@
 import { modules, type Language } from "./course";
+import { pontineCase, pontineCaseId } from "./virtual-patient-pontine";
 import { topics } from "./course-foundation/topics";
 
 type Localized = Record<Language, string>;
@@ -20,11 +21,13 @@ export type VirtualPatientStage = {
 };
 
 export type VirtualPatientScenario = {
+  id: string;
   moduleId: number;
   title: string;
   patient: string;
   profile: string;
-  visualProfile: PatientVisualProfile;
+  visualProfile: PatientVisualProfile | null;
+  comparisonLink?: { href: string; title: string };
   opening: string;
   syntheticNote: string;
   stages: VirtualPatientStage[];
@@ -429,32 +432,31 @@ const evidenceLead: Record<Language, string[][]> = {
   ],
 };
 
-function subjectTask(language: Language, stage: number, moduleTitle: string, observation: string, decisions: [string, string, string]) {
-  const [first, second, third] = decisions;
+function subjectTask(language: Language, stage: number, observation: string) {
   const tasks: Record<Language, string[]> = {
     RU: [
-      `Наблюдение на этом этапе: ${observation} Что следует проверить первым? Выберите действие, которое непосредственно проверяет наблюдаемый признак: «${first}», «${second}» или «${third}».`,
-      `Наблюдение на этом этапе: ${observation} Какое действие напрямую сравнит нарушенную функцию с сохранённой: «${first}», «${second}» или «${third}»?`,
-      `Наблюдение на этом этапе: ${observation} Какое объяснение связывает этот признак с конкретным механизмом нервной системы: «${first}», «${second}» или «${third}»?`,
-      `Наблюдение на этом этапе: ${observation} Какое действие позволит различить возможные механизмы результата: «${first}», «${second}» или «${third}»?`,
-      `Наблюдение на этом этапе: ${observation} Какой вывод учитывает все полученные данные, а не один признак: «${first}», «${second}» или «${third}»?`,
-      `Финальная проверка: ${observation} Какое объяснение лучше всего показывает цепочку «причина → изменение → результат»: «${first}», «${second}» или «${third}»?`,
+      `Наблюдение на этом этапе: ${observation} Что следует проверить первым? Выберите действие, которое непосредственно проверяет наблюдаемый признак.`,
+      `Наблюдение на этом этапе: ${observation} Какое действие напрямую сравнит нарушенную функцию с сохранённой?`,
+      `Наблюдение на этом этапе: ${observation} Какое объяснение связывает этот признак с конкретным механизмом нервной системы?`,
+      `Наблюдение на этом этапе: ${observation} Какое действие позволит различить возможные механизмы результата?`,
+      `Наблюдение на этом этапе: ${observation} Какой вывод учитывает все полученные данные, а не один признак?`,
+      `Финальная проверка: ${observation} Какое объяснение лучше всего показывает цепочку «причина → изменение → результат»?`,
     ],
     EN: [
-      `Observation at this stage: ${observation} What should be checked first? Choose the action that directly tests the observed feature: “${first}”, “${second}”, or “${third}”.`,
-      `Observation at this stage: ${observation} Which action directly compares the impaired function with a preserved one: “${first}”, “${second}”, or “${third}”?`,
-      `Observation at this stage: ${observation} Which explanation links this feature to a specific nervous-system mechanism: “${first}”, “${second}”, or “${third}”?`,
-      `Observation at this stage: ${observation} Which action can distinguish the possible mechanisms behind the result: “${first}”, “${second}”, or “${third}”?`,
-      `Observation at this stage: ${observation} Which conclusion accounts for all the case data rather than one feature: “${first}”, “${second}”, or “${third}”?`,
-      `Final check: ${observation} Which explanation best shows the chain “cause → change → result”: “${first}”, “${second}”, or “${third}”?`,
+      `Observation at this stage: ${observation} What should be checked first? Choose the action that directly tests the observed feature.`,
+      `Observation at this stage: ${observation} Which action directly compares the impaired function with a preserved one?`,
+      `Observation at this stage: ${observation} Which explanation links this feature to a specific nervous-system mechanism?`,
+      `Observation at this stage: ${observation} Which action can distinguish the possible mechanisms behind the result?`,
+      `Observation at this stage: ${observation} Which conclusion accounts for all the case data rather than one feature?`,
+      `Final check: ${observation} Which explanation best shows the chain “cause → change → result”?`,
     ],
     KZ: [
-      `Осы кезеңдегі бақылау: ${observation} Алдымен нені тексеру керек? Бақыланған белгіні тікелей тексеретін әрекетті таңдаңыз: «${first}», «${second}» немесе «${third}».`,
-      `Осы кезеңдегі бақылау: ${observation} Қай әрекет бұзылған қызметті сақталған қызметпен тікелей салыстырады: «${first}», «${second}» немесе «${third}»?`,
-      `Осы кезеңдегі бақылау: ${observation} Қай түсіндіру бұл белгіні жүйке жүйесінің нақты механизмімен байланыстырады: «${first}», «${second}» немесе «${third}»?`,
-      `Осы кезеңдегі бақылау: ${observation} Қай әрекет нәтиженің ықтимал механизмдерін ажыратуға мүмкіндік береді: «${first}», «${second}» немесе «${third}»?`,
-      `Осы кезеңдегі бақылау: ${observation} Қай қорытынды бір белгіні емес, жағдайдағы барлық деректі ескереді: «${first}», «${second}» немесе «${third}»?`,
-      `Қорытынды тексеру: ${observation} «Себеп → өзгеріс → нәтиже» тізбегін қай түсіндіру жақсы көрсетеді: «${first}», «${second}» немесе «${third}»?`,
+      `Осы кезеңдегі бақылау: ${observation} Алдымен нені тексеру керек? Бақыланған белгіні тікелей тексеретін әрекетті таңдаңыз.`,
+      `Осы кезеңдегі бақылау: ${observation} Қай әрекет бұзылған қызметті сақталған қызметпен тікелей салыстырады?`,
+      `Осы кезеңдегі бақылау: ${observation} Қай түсіндіру бұл белгіні жүйке жүйесінің нақты механизмімен байланыстырады?`,
+      `Осы кезеңдегі бақылау: ${observation} Қай әрекет нәтиженің ықтимал механизмдерін ажыратуға мүмкіндік береді?`,
+      `Осы кезеңдегі бақылау: ${observation} Қай қорытынды бір белгіні емес, жағдайдағы барлық деректі ескереді?`,
+      `Қорытынды тексеру: ${observation} «Себеп → өзгеріс → нәтиже» тізбегін қай түсіндіру жақсы көрсетеді?`,
     ],
   };
   return tasks[language][stage];
@@ -490,7 +492,16 @@ function subjectMentor(language: Language, stage: number, observation: string, c
   return comments[language][stage];
 }
 
-export function getVirtualPatientScenario(moduleId: number, language: Language): VirtualPatientScenario | null {
+export const defaultVirtualPatientId = "original";
+
+export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string}[] {
+  if (!seeds.some(item=>item.moduleId===moduleId)) return [];
+  const titles = {RU:"Исходный случай",KZ:"Бастапқы жағдай",EN:"Original case"};
+  return [{id:defaultVirtualPatientId,title:titles[language]}, ...(moduleId===10 ? [{id:pontineCaseId,title:pontineCase(language).title}] : [])];
+}
+
+export function getVirtualPatientScenario(moduleId: number, language: Language, caseId = defaultVirtualPatientId): VirtualPatientScenario | null {
+  if (caseId !== defaultVirtualPatientId) return moduleId === 10 && caseId === pontineCaseId ? pontineCase(language) : null;
   const seed = seeds.find((item) => item.moduleId === moduleId);
   if (!seed) return null;
   const authoredDecisions = caseDecisions[moduleId];
@@ -508,6 +519,7 @@ export function getVirtualPatientScenario(moduleId: number, language: Language):
   const revealed = evidence.map((_, index) => index < 5 ? evidence[index + 1] : `${finalResultLead} ${seed.exam[language]}`);
   const consequences = consequenceCopy[language];
   return {
+    id: defaultVirtualPatientId,
     moduleId,
     title: `${c.title}: ${moduleTitle}`,
     patient: c.patient,
@@ -520,7 +532,7 @@ export function getVirtualPatientScenario(moduleId: number, language: Language):
       const correctDecision = authoredDecisions[index][language];
       const competingDecisionA = authoredDecisions[(index + 1) % 6][language];
       const competingDecisionB = authoredDecisions[(index + 3) % 6][language];
-      const task = subjectTask(language, index, moduleTitle, observations[index], [correctDecision, competingDecisionA, competingDecisionB]);
+      const task = subjectTask(language, index, observations[index]);
       const mentorComment = subjectMentor(language, index, observations[index], interpretation, correctDecision);
       const candidates = [
         { text: correctDecision, response: `${consequences.correct} ${revealed[index]}`, feedback: `${consequences.correctFeedback} ${mentorComment}` },

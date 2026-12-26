@@ -42,10 +42,10 @@ export default function PageVoiceTools({ language, contentId, section, moduleId 
       if (!(target instanceof HTMLElement) || target.closest('[data-testid="page-voice-tools"]')) return;
       if (event.type !== "click" || target.closest("button,input,select,a,summary")) window.dispatchEvent(new Event("neuro-speech-stop"));
     };
-    root.addEventListener("input", stopForInteraction);
-    root.addEventListener("change", stopForInteraction);
-    root.addEventListener("click", stopForInteraction);
-    return () => { root.removeEventListener("input", stopForInteraction); root.removeEventListener("change", stopForInteraction); root.removeEventListener("click", stopForInteraction); };
+    root.addEventListener("input", stopForInteraction, true);
+    root.addEventListener("change", stopForInteraction, true);
+    root.addEventListener("click", stopForInteraction, true);
+    return () => { root.removeEventListener("input", stopForInteraction, true); root.removeEventListener("change", stopForInteraction, true); root.removeEventListener("click", stopForInteraction, true); };
   }, [contentId, language]);
   function update(text: string) {
     setNote(text);

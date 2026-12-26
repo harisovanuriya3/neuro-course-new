@@ -1,5 +1,6 @@
 "use client";
 
+import { prepareCourseSpeech } from "../lib/speech";
 import { useState } from "react";
 import type { Language } from "../content/course";
 import { topics } from "../content/course-foundation/topics";
@@ -81,7 +82,7 @@ export default function FoundationVirtualPatient({moduleId,language}:{moduleId:n
  const [revised,setRevised]=useState(false);
  if(!topic)return null;
  const c=ui[language], scenario=scenarioFor(moduleId), guides=[scenario.finding[language],topic.mechanism[language],topic.interpretation[language]];
- const speak=(value:string)=>{if(typeof window==="undefined"||!("speechSynthesis" in window))return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(value);u.lang={RU:"ru-RU",EN:"en-US",KZ:"kk-KZ"}[language];window.speechSynthesis.speak(u)};
+ const speak=(value:string)=>{const utterance=prepareCourseSpeech(value,language); if(utterance)window.speechSynthesis.speak(utterance);};
  const teacher=path==="mechanism"?topic.mechanism[language]:path==="alternative"?topic.interpretation[language]:"";
  const pathResult=path==="mechanism"?scenario.test[language]:path==="alternative"?scenario.alternative[language]:"";
  const stateLabels=language==="RU"?["Исходное состояние","После первого шага","После проверки"]:language==="EN"?["Baseline","After first step","After verification"]:["Бастапқы күй","Бірінші қадамнан кейін","Тексеруден кейін"];

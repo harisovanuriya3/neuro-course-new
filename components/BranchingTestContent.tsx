@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useReducer, useRef } from "react";
+import { useEffect, useMemo, useState, useRef } from "react";
 import type { Language } from "../content/types";
 import type { BranchingTest, TheoryTarget } from "../content/tests";
 import { initialState, summarize, transition, type TestAction, type TestState } from "../lib/tests/engine";
+import { browserLegacyRevision, historicalMainTotal, isMeaningfulTestAttempt, readTestAttempt, testRevisionStorage } from "../lib/tests/savedAttempt";
 import { recordOutcome } from "../lib/courseProgress";
 import styles from "./BranchingTestContent.module.css";
 
@@ -13,42 +14,91 @@ const labels = {
   EN: { selectHint:"Select one answer option first.", retry: "Retry incorrect questions", retryResult: "Retry result", original: "Original attempt result", answer: "Correct answer", retryNote: "Retrying does not change the original attempt result.", score:"Score", mastered:"Mastered", forming:"Developing", review:"Needs review", next:"Next step", nextGood:"Continue to case problems or the virtual patient.", nextForming:"Review weak topics and retry the incorrect questions.", nextReview:"Return to theory for weak topics, then repeat the test." },
 };
 
-export default function BranchingTestContent({ test, language, moduleId }: { test: BranchingTest; language: Language; moduleId: number }) {
-  const storageKey = `neuro-course:test:${moduleId}:${language}:${moduleId===1?"v1":"v2"}`;
-  const [state, dispatch] = useReducer(
-    (state: TestState, action: TestAction) => transition(test, state, action),
-    test,
-    (value) => {
-      if (typeof window === "undefined") return initialState(value);
-      try {
-        const raw = JSON.parse(localStorage.getItem(storageKey) || "null") as TestState | null;
-        if (!raw || typeof raw !== "object" || typeof raw.current !== "string" || !["question","feedback","remediation","results"].includes(raw.phase)) return initialState(value);
-        if (raw.current !== "end" && !value.nodes[raw.current]) return initialState(value);
-        return { ...initialState(value), ...raw, selected: typeof raw.selected === "string" ? raw.selected : null };
-      } catch { return initialState(value); }
-    }
-  );
+type Props={test:BranchingTest;language:Language;moduleId:number};
+const versionsCopy={
+ RU:{versions:"Версия теста",current:"Текущий тест",archived:"Сохранённая прежняя попытка",note:"Прежняя попытка открывается с исходными заданиями и не заменяет результат текущего теста.",loading:"Открываю тест…",unavailable:"Сохранённые ответы не совпадают с доступной версией. Они не удалены и не пересчитаны."},
+ EN:{versions:"Test version",current:"Current test",archived:"Saved earlier attempt",note:"The earlier attempt uses its original questions and does not replace the current test result.",loading:"Opening test…",unavailable:"The saved answers do not match an available version. They have not been deleted or rescored."},
+ KZ:{versions:"Тест нұсқасы",current:"Қазіргі тест",archived:"Сақталған алдыңғы талпыныс",note:"Алдыңғы талпыныс бастапқы тапсырмаларымен ашылады және қазіргі тест нәтижесін алмастырмайды.",loading:"Тест ашылып жатыр…",unavailable:"Сақталған жауаптар қолжетімді нұсқаға сәйкес келмейді. Олар жойылған жоқ және қайта бағаланған жоқ."},
+} as const;
+
+export default function BranchingTestContent(props:Props) {
+  return <VersionedTest key={`${props.moduleId}:${props.language}:${props.test.revisions?.current??browserLegacyRevision}`} {...props} />;
+}
+
+function VersionedTest({test,language,moduleId}:Props){
+  const current=test.revisions?.current??browserLegacyRevision;
+  const [choice,setChoice]=useState<string|null>(null);
+  const [archived,setArchived]=useState<string[]>([]);
+  const [incompatible,setIncompatible]=useState<string[]>([]);
+  const rootKey=`neuro-course:test-version:${moduleId}:${language}:v1`;
+  const v=versionsCopy[language];
+  const registry=useMemo(()=>({...test.revisions?.archived,[current]:test}),[current,test]);
+  useEffect(()=>{
+    const existing:string[]=[],invalid:string[]=[];
+    try{
+      for(const [revision,bank] of Object.entries(registry)){
+        const raw=localStorage.getItem(testRevisionStorage(moduleId,language,revision));
+        const saved=readTestAttempt(bank,raw);
+        if(raw&&!saved)invalid.push(revision);
+        if(revision!==current&&isMeaningfulTestAttempt(saved))existing.push(revision);
+      }
+      const savedChoice=localStorage.getItem(rootKey);
+      setChoice(savedChoice&&(savedChoice===current||existing.includes(savedChoice))
+        ? savedChoice
+        : existing[0]??current);
+    }catch{setChoice(current)}
+    setArchived(existing);setIncompatible(invalid);
+  },[registry,current,moduleId,language,rootKey]);
+  if(choice===null)return <p role="status">{v.loading}</p>;
+  function choose(value:string){setChoice(value);try{localStorage.setItem(rootKey,value)}catch{}}
+  const previous=choice!==current;
+  return <>
+    {!!archived.length&&<nav aria-label={v.versions} data-testid="test-bank-picker" style={{display:"flex",gap:12,flexWrap:"wrap",marginBottom:12}}>
+      <button type="button" data-bank={current} aria-pressed={!previous} onClick={()=>choose(current)}>{v.current}</button>
+      {archived.map(id=><button key={id} type="button" data-bank={id} aria-pressed={choice===id} onClick={()=>choose(id)}>{v.archived}{archived.length>1?` (${id})`:""}</button>)}
+    </nav>}
+    {previous&&<p>{v.note}</p>}
+    {!!incompatible.length&&<p role="status">{v.unavailable}</p>}
+    {!incompatible.includes(choice)&&<TestAttempt key={choice} test={registry[choice]} language={language} moduleId={moduleId} revision={choice} archived={previous}/>}
+  </>;
+}
+
+function TestAttempt({ test, language, moduleId,revision,archived }: Props & {revision:string;archived:boolean}) {
+  const storageKey = testRevisionStorage(moduleId,language,revision);
+  const [state,setState]=useState(() => {
+    try {return readTestAttempt(test,localStorage.getItem(storageKey))??initialState(test)} catch{return initialState(test)}
+  });
+  const [frozenTotal,setFrozenTotal]=useState(()=>historicalMainTotal(state,test));
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => { heading.current?.focus(); }, [state.current, state.phase]);
-  useEffect(() => {
-    try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch { /* Optional local storage */ }
-  }, [state, storageKey]);
   const ui = test.ui;
   const copy = labels[language];
-  const result = summarize(test, state);
+  const result = summarize(test, state, frozenTotal??undefined);
   const percent = result.total ? Math.round((result.firstCorrect / result.total) * 100) : 0;
   const levelLabel = percent >= 80 ? copy.mastered : percent >= 50 ? copy.forming : copy.review;
   const nextAdvice = percent >= 80 ? copy.nextGood : percent >= 50 ? copy.nextForming : copy.nextReview;
-  useEffect(() => {
-    if (state.phase === "results" && state.retryIds === null) {
-      recordOutcome(moduleId, "tests", result.firstCorrect, result.total);
-      const initiallyWrong = [...new Set(state.attempts.filter(attempt => attempt.level === "main" && !attempt.correct).map(attempt => attempt.competency))];
+  function dispatch(action:TestAction){
+    if(archived&&action.type==="restart")return;
+    const updated=transition(test,state,action);
+    if(updated===state)return;
+    const ended=state.phase!=="results"&&updated.phase==="results"&&updated.retryIds===null;
+    const denom=action.type==="restart"?null:ended?test.mainIds.length:frozenTotal;
+    setFrozenTotal(denom);setState(updated);
+    try{localStorage.setItem(storageKey,JSON.stringify(updated))}catch{}
+    if(ended){
+      const completed=summarize(test,updated,denom??undefined);
+      if (archived) {
+        recordOutcome(moduleId, "tests-history:"+revision, completed.firstCorrect, completed.total);
+        return;
+      }
+      recordOutcome(moduleId, "tests", completed.firstCorrect, completed.total);
+      const initiallyWrong = [...new Set(updated.attempts.filter(attempt => attempt.level === "main" && !attempt.correct).map(attempt => attempt.competency))];
       const corrected = initiallyWrong.filter(competency =>
-        state.attempts.some(attempt => attempt.competency === competency && attempt.level !== "main" && attempt.correct)
+        updated.attempts.some(attempt => attempt.competency === competency && attempt.level !== "main" && attempt.correct)
       );
       if (initiallyWrong.length) recordOutcome(moduleId, "criterion:correction", corrected.length, initiallyWrong.length);
       for (const competency of Object.keys(test.competencies)) {
-        const mainAttempt = state.attempts.find(attempt => attempt.level === "main" && attempt.competency === competency);
+        const mainAttempt = updated.attempts.find(attempt => attempt.level === "main" && attempt.competency === competency);
         if (mainAttempt) recordOutcome(moduleId, `criterion:${competency}`, mainAttempt.correct ? 1 : 0, 1);
       }
       // Module 1 is the richer pilot: preserve its ten topic competencies and
@@ -63,16 +113,16 @@ export default function BranchingTestContent({ test, language, moduleId }: { tes
         };
         for (const [criterion, competencies] of Object.entries(groups)) {
           const attempts = competencies
-            .map(competency => state.attempts.find(attempt => attempt.level === "main" && attempt.competency === competency))
+            .map(competency => updated.attempts.find(attempt => attempt.level === "main" && attempt.competency === competency))
             .filter((attempt): attempt is NonNullable<typeof attempt> => Boolean(attempt));
           if (attempts.length) recordOutcome(moduleId, `criterion:${criterion}`, attempts.filter(attempt => attempt.correct).length, attempts.length);
         }
       }
     }
-  }, [state.phase, state.retryIds, result.firstCorrect, result.total, moduleId, state.attempts, test.competencies]);
+  }
   const node = test.nodes[state.current];
   const displayedOptions = useMemo(() => {
-    if (node.type !== "question") return [];
+    if (node?.type !== "question") return [];
     // Stable per question/language: remove answer-position cues without reshuffling during interaction.
     const seed = `${moduleId}:${language}:${node.id}`.split("").reduce((acc, char) => ((acc * 31) + char.charCodeAt(0)) >>> 0, 2166136261);
     return node.options
@@ -90,7 +140,7 @@ export default function BranchingTestContent({ test, language, moduleId }: { tes
   );
 
   return (
-    <article className={styles.test} data-testid="branching-test" lang={language === "KZ" ? "kk" : language.toLowerCase()}>
+    <article className={styles.test} data-testid="branching-test" data-bank={revision} lang={language === "KZ" ? "kk" : language.toLowerCase()}>
       <h1>{test.title}</h1>
       <p>{ui.introduction}</p>
       <p className={styles.note}>{ui.localNote} {ui.languageWarning}</p>
@@ -117,7 +167,7 @@ export default function BranchingTestContent({ test, language, moduleId }: { tes
           {result.weak.length ? <ul>{result.weak.map(id => <li key={id}>{test.competencies[id].title}: {result.unresolved.includes(id) ? ui.needsReview : ui.recovered}. {theory(test.competencies[id].theoryTarget)}</li>)}</ul> : <p>{ui.noWeakTopics}</p>}
           <div className={styles.actions}>
             {canRetry && <button data-action="retry" onClick={() => dispatch({ type: "retry" })}>{copy.retry}</button>}
-            <button data-action="restart" onClick={() => dispatch({ type: "restart" })}>{ui.restart}</button>
+            {!archived&&<button data-action="restart" onClick={() => dispatch({ type: "restart" })}>{ui.restart}</button>}
           </div>
           <details><summary>{ui.route}</summary><ol>{state.history.map((event, index) => <li key={index}>{event.type === "review" ? `${ui.theoryVisit}: ${test.competencies[event.competency].title}` : `${test.nodes[event.attempt.nodeId].type === "question" ? test.competencies[event.attempt.competency].title : ""}: ${event.attempt.correct ? ui.correct : ui.reviewNeeded}`}</li>)}</ol></details>
         </section>

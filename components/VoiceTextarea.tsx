@@ -41,43 +41,71 @@ export default function VoiceTextarea({ language, label, value, onValue, id, dis
     setListening(false);
     setMessage(null);
     setSupported(Boolean(browser.SpeechRecognition || browser.webkitSpeechRecognition));
-    const cancel = () => recognition.current?.abort();
+    const cancel = () => {
+      const active = recognition.current;
+      if (!active) return;
+      recognition.current = null;
+      try { active.abort(); } catch { /* browser already ended */ }
+      setListening(false);
+    };
     window.addEventListener("neuro-dictation-stop", cancel);
     return () => {
       window.removeEventListener("neuro-dictation-stop", cancel);
       const active = recognition.current;
-      if (active) { active.onresult = null; active.onerror = null; active.onend = null; active.abort(); }
       recognition.current = null;
+      try { active?.abort(); } catch { /* browser already ended */ }
     };
   }, [language]);
-  useEffect(() => { if (disabled) { const active = recognition.current; recognition.current = null; active?.abort(); setListening(false); } }, [disabled]);
+  useEffect(() => {
+    if (!disabled) return;
+    const active = recognition.current;
+    recognition.current = null;
+    try { active?.abort(); } catch { /* browser already ended */ }
+    setListening(false);
+  }, [disabled]);
   function change(text: string) {
     const next = maxLength ? text.slice(0, maxLength) : text;
     if (callback.current.onValue) callback.current.onValue(next); else setLocalValue(next);
   }
   function start() {
     if (disabled) return;
-    if (listening) { recognition.current?.stop(); return; }
+    if (recognition.current) { try { recognition.current.stop(); } catch { /* waiting for end */ } return; }
     const browser = window as RecognitionWindow;
     const Constructor = browser.SpeechRecognition || browser.webkitSpeechRecognition;
     if (!Constructor) return;
     window.dispatchEvent(new Event("neuro-dictation-stop"));
     window.dispatchEvent(new Event("neuro-speech-stop"));
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-    const instance = new Constructor();
+    let instance: Recognition;
+    try { instance = new Constructor(); } catch { setMessage("error"); return; }
     recognition.current = instance;
     instance.lang = { RU: "ru-RU", EN: "en-US", KZ: "kk-KZ" }[language];
     instance.continuous = false; instance.interimResults = false;
     setMessage(null);
+    const finals = new Map<number,string>();
+    let failed = false;
     instance.onresult = event => {
-      if (recognition.current !== instance) return;
-      let transcript = "";
-      for (let index = event.resultIndex; index < event.results.length; index++) if (event.results[index].isFinal) transcript += `${event.results[index][0].transcript} `;
-      if (transcript.trim()) { change(`${callback.current.currentValue.trimEnd()}${callback.current.currentValue.trim() ? " " : ""}${transcript.trim()}`); setMessage("ready"); }
+      if (recognition.current !== instance || failed) return;
+      for (let index = event.resultIndex; index < event.results.length; index++) {
+        if (event.results[index].isFinal) finals.set(index, event.results[index][0].transcript.trim());
+      }
     };
-    instance.onerror = event => { if (recognition.current === instance && event.error !== "aborted") setMessage(event.error === "not-allowed" || event.error === "service-not-allowed" ? "denied" : "error"); };
-    instance.onend = () => { if (recognition.current === instance) { setListening(false); recognition.current = null; } };
-    try { instance.start(); setListening(true); } catch { setMessage("error"); setListening(false); }
+    instance.onerror = event => {
+      if (recognition.current !== instance) return;
+      failed = true;
+      if (event.error !== "aborted") setMessage(event.error === "not-allowed" || event.error === "service-not-allowed" ? "denied" : "error");
+    };
+    instance.onend = () => {
+      if (recognition.current !== instance) return;
+      recognition.current = null;
+      setListening(false);
+      if (failed) return;
+      const transcript = [...finals].sort(([a],[b])=>a-b).map(([,text])=>text).filter(Boolean).join(" ");
+      if (transcript) { change([callback.current.currentValue.trimEnd(),transcript].filter(Boolean).join(" ")); setMessage("ready"); }
+    };
+    try { setListening(true); instance.start(); } catch {
+      recognition.current = null; setMessage("error"); setListening(false);
+    }
   }
   return <div className={styles.field} data-no-narration>
     {label && <label htmlFor={fieldId}>{label}</label>}

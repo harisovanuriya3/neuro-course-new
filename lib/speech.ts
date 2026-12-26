@@ -52,3 +52,25 @@ export function visiblePageText(root: HTMLElement): string[] {
   }
   return lines;
 }
+
+export const missingBrowserVoice: Record<Language, string> = {
+  RU: "На устройстве нет голоса для выбранного языка. Можно прочитать текст.",
+  EN: "This device has no voice for the selected language. You can read the text instead.",
+  KZ: "Құрылғыда таңдалған тілдің дауысы жоқ. Мәтінді оқи аласыз.",
+};
+
+// Prepare only an utterance with a matching installed voice. Call within a user gesture.
+export function prepareCourseSpeech(text: string, language: Language, preferredName?: string): SpeechSynthesisUtterance | null {
+  if (typeof window === "undefined" || !("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window) || !text.trim()) return null;
+  const matching = languageVoices(window.speechSynthesis.getVoices(), language);
+  const voice = (preferredName ? matching.find(item => item.name === preferredName) : undefined) ?? matching[0];
+  if (!voice) return null;
+  window.dispatchEvent(new Event("neuro-speech-stop"));
+  window.dispatchEvent(new Event("neuro-video-stop"));
+  window.dispatchEvent(new Event("neuro-dictation-stop"));
+  window.speechSynthesis.cancel();
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.voice = voice;
+  utterance.lang = voice.lang.replace(/_/g, "-") || speechLocales[language];
+  return utterance;
+}

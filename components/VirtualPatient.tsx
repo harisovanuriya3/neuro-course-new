@@ -1,5 +1,6 @@
 "use client";
 
+import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -87,7 +88,7 @@ const text = {
     optionFeedback: [[], ["Бұл ең ақпаратты таңдау: ол сезімталдықтың таралуын және ортаңғы жүйкеге байланысты бұлшықет қызметін тексереді.", "Қарашық реакциялары басқа функционалдық жүйені бағалайды және қолдың жергілікті ұюын түсіндірмейді.", "Сезімталдықты тексермеу нейроанатомиялық локализация үшін маңызды деректерден айырады."], ["Бұл нұсқа бас бармақ, сұқ және ортаңғы саусақтардың ұюына және түнгі симптомдарға ең жақсы сәйкес келеді.", "Оқшауланған шынтақ жүйкесі невропатиясында шынашақ пен аты жоқ саусақтың шынтақ жақ жартысында симптомдар жиірек күтіледі.", "Симптомдар жұмыс гипотезасын қалыптастырады, бірақ диагнозды өздігінен дәлелдемейді; тексеру және қажет болса қосымша зерттеулер керек."]],
     feedback: ["Қай саусақтың ұюы және симптомдардың түнде пайда болуы зерттеу бағытын таңдауға көмектеседі. Бұл мәліметтердің өзі диагноз емес.", "Саусақтардың сезімталдығын тексеру шағымды ортаңғы жүйкенің аймағымен салыстыруға көмектеседі. Осы оқу жағдайында бас бармақтың, сұқ және ортаңғы саусақтардың сезімталдығы төмен, ал шынашақтікі сақталған. Бір белгі толық бағалауды алмастырмайды.", "Ең орынды алдын ала диагноз — карпальды туннель синдромы: саусақтардағы таралуы және түнгі симптомдар ортаңғы жүйкенің қысылуына сәйкес келеді. Растау үшін клиникалық бағалау қажет; жағдай зақым дәрежесін немесе емді анықтамайды."],
     examTitle: "Интерактивті тексеру нәтижелері", examFindings: ["Бас бармақ: сезімталдық төмендеген", "Сұқ саусақ: сезімталдық төмендеген", "Ортаңғы саусақ: сезімталдық төмендеген", "Шынашақ: сезімталдық сақталған", "Тенар: күш аздап төмендеген"], localization: "Көрініс ортаңғы жүйке аймағына сәйкес келеді.", voicePatient: "Пациент жауабын дыбыстау",
-    stage: "Кезең", ask: "Жауапты есту үшін сұрақты таңдаңыз", asked: "Пациенттің жауабы", hint: "Әрі қарай өту үшін қай саусақтар ұятынын және симптомдар қашан болатынын біліңіз.", choice: "Шешімді таңдаңыз", correct: "Негізді таңдау", revise: "Шешімді қайта қараңыз", next: "Келесі кезең", previous: "Алдыңғы кезең", result: "Нәтижені көру", explanation: "Талдау", finished: "Сценарий аяқталды", independent: "Бірінші әрекеттен дұрыс", saved: "Нәтиже осы браузерде сақталады.", progress: "Менің үлгерімім", reset: "Қайта бастау", sources: "Оқу дереккөздері",
+    stage: "Кезең", ask: "Жауапты есту үшін сұрақты таңдаңыз", asked: "Пациенттің жауабы", hint: "Әрі қарай өту үшін қай саусақтардың ұйитынын және симптомдар қашан болатынын біліңіз.", choice: "Шешімді таңдаңыз", correct: "Негізді таңдау", revise: "Шешімді қайта қараңыз", next: "Келесі кезең", previous: "Алдыңғы кезең", result: "Нәтижені көру", explanation: "Талдау", finished: "Сценарий аяқталды", independent: "Бірінші әрекеттен дұрыс", saved: "Нәтиже осы браузерде сақталады.", progress: "Менің үлгерімім", reset: "Қайта бастау", sources: "Оқу дереккөздері",
   },
 } as const;
 
@@ -99,7 +100,17 @@ export default function VirtualPatient({ language }: { language: Language }) {
   const [questionText, setQuestionText] = useState("");
   const [dialogue, setDialogue] = useState<Array<{ question: string; reply: string; feedback?: string }>>([]);
   const [diagnosisAssessment, setDiagnosisAssessment] = useState<"good" | "partial" | "review" | null>(null);
-  useEffect(() => { setProgress(readPatientProgress()); setReady(true); }, []);
+  useEffect(() => {
+    const restored = readPatientProgress();
+    setProgress(restored);
+    const pending = restored.answers.findIndex(value => value === null);
+    setStage(pending < 0 ? 5 : pending);
+    if (restored.answers[4] !== null && restored.diagnosisText.trim()) {
+      const level = classifyStatement(restored.diagnosisText, language);
+      setDiagnosisAssessment(level === "supported" ? "good" : level === "partial" ? "partial" : "review");
+    }
+    setReady(true);
+  }, [language]);
   const c = text[language];
   const d = dialogueCopy[language];
   const answered = progress.answers.filter(value => value !== null).length;
@@ -124,14 +135,14 @@ export default function VirtualPatient({ language }: { language: Language }) {
   function submitQuestion() {
     const clean = questionText.trim();
     if (!clean) return;
-    const index = classifyQuestion(clean, language);
-    const looksLikeStatement = /(^|\\s)(думаю|считаю|полагаю|это|диагноз|because|think|diagnosis|болуы|деп ойлаймын)(\\s|$)/i.test(clean);
+    const looksLikeStatement = /(^|\s)(думаю|считаю|полагаю|это|диагноз|because|think|diagnosis|болуы|деп ойлаймын)(\s|[.,!:;?]|$)/i.test(clean);
+    const index = looksLikeStatement ? -1 : classifyQuestion(clean, language);
     const reasoning = looksLikeStatement ? classifyStatement(clean, language) : null;
     const reply = index >= 0 ? c.replies[index] : reasoning ? d[reasoning] : d.unknown;
     setDialogue(items => [...items, { question: clean, reply, feedback: reasoning ? d[reasoning] : undefined }]);
     setQuestionText("");
     if (index >= 0) ask(index);
-    speakPatient(reply);
+    if (reasoning) speakTeacher(reply); else speakPatient(reply);
   }
   function evaluateDiagnosis() {
     const level = classifyStatement(progress.diagnosisText, language);
@@ -154,21 +165,22 @@ export default function VirtualPatient({ language }: { language: Language }) {
     setMasterVolume(master); setPatientVolume(patient); setTeacherVolume(teacher);
     if (typeof window !== "undefined") window.localStorage.setItem("neuro-course:voice-mixer", JSON.stringify({master,patient,teacher}));
   }
+  const [audioUnavailable, setAudioUnavailable] = useState(false);
   function speakTeacher(reply: string) {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(reply);
-    utterance.lang = language === "RU" ? "ru-RU" : language === "KZ" ? "kk-KZ" : "en-US";
+    const utterance = prepareCourseSpeech(reply, language);
+    setAudioUnavailable(!utterance);
+    if (!utterance) return;
+    utterance.onerror = () => setAudioUnavailable(true);
     utterance.rate = 0.86;
     utterance.pitch = 0.92;
     utterance.volume = Math.min(1, masterVolume * teacherVolume);
     window.speechSynthesis.speak(utterance);
   }
   function speakPatient(reply: string) {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(reply);
-    utterance.lang = language === "RU" ? "ru-RU" : language === "KZ" ? "kk-KZ" : "en-US";
+    const utterance = prepareCourseSpeech(reply, language);
+    setAudioUnavailable(!utterance);
+    if (!utterance) return;
+    utterance.onerror = () => setAudioUnavailable(true);
     utterance.volume = Math.min(1, masterVolume * patientVolume);
     window.speechSynthesis.speak(utterance);
   }
@@ -186,6 +198,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         : diagnosisCopy[language].note;
   return <article className={styles.patient}>
     <h1>{c.title}</h1><p>{c.intro}</p>
+    {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <details className={styles.voiceMixer}>
       <summary>🔊 {language === "RU" ? "Микшер голосов" : language === "KZ" ? "Дауыс микшері" : "Voice mixer"}</summary>
       <div className={styles.mixerGrid}>
@@ -227,8 +240,8 @@ export default function VirtualPatient({ language }: { language: Language }) {
           {selected === null && <p>{c.hint}</p>}
         </div> : (stage !== 4 || showOptions || selected !== null) && <fieldset disabled={!ready}>
           <legend>{c.choice}</legend>
-          {branchOptions[stage].map((option, index) => <label key={option} className={selected === index ? styles.selected : undefined}>
-            <input type="radio" name={`patient-${stage}`} checked={selected === index} onChange={() => select(index)} /> {option}
+          {([0,1,2].map(position => (position+stage)%3)).map(index => <label key={index} className={selected === index ? styles.selected : undefined}>
+            <input type="radio" name={`patient-${stage}`} checked={selected === index} onChange={() => select(index)} /> {branchOptions[stage][index]}
           </label>)}
         </fieldset>}
         {stage >= 1 && stage <= 3 && selected === 0 && <section className={styles.examMap}><h3>{c.examTitle}</h3>
@@ -238,7 +251,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
               <path className={styles.medianZone} d="M109 181 L113 67 C114 51 124 42 137 44 C149 46 154 56 153 70 L151 173 L160 48 C162 31 173 22 186 25 C199 28 203 39 201 54 L190 176 L205 73 C208 57 219 49 232 53 C244 57 247 68 244 82 L224 190 C214 209 202 225 187 239 C164 260 137 263 111 245 Z"/>
               <path className={styles.thenarZone} d="M91 219 C101 191 125 180 145 193 C158 203 157 226 143 244 C127 264 105 266 91 250 Z"/>
               <path className={styles.carpalZone} d="M103 278 Q158 258 220 278 L216 302 Q160 286 99 302 Z"/>
-              <text x="151" y="294" className={styles.svgLabel}>Median nerve / carpal tunnel</text>
+              <text x="151" y="294" className={styles.svgLabel}>{language==="RU"?"Срединный нерв / запястный канал":language==="KZ"?"Ортаңғы жүйке / білезік өзегі":"Median nerve / carpal tunnel"}</text>
               <circle className={styles.pulsePoint} cx="159" cy="288" r="8"/>
             </svg>
             <div className={styles.sensoryLegend}><span className={styles.affected}>I–III ↓</span><span className={styles.preserved}>V ✓</span></div>
@@ -265,7 +278,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         </div>
       </aside>
     </div>
-    {answered === 6 && <section role="status" className={styles.finished}><h3>{d.summary}</h3><p>{diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong}</p><button type="button" onClick={() => speakTeacher(diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong)}>🔊 {d.voiceTeacher}</button><p>{c.independent}: {progress.firstTryCorrect.filter(Boolean).length} / 6. {c.saved}</p><div className={styles.actions}><button type="button" onClick={() => { const wrong = progress.firstTryCorrect.map((v,i)=>v?null:i).filter(v=>v!==null) as number[]; const cleared = emptyPatientProgress(); update({...cleared, asked: wrong.includes(0)?[]:progress.asked}); setStage(wrong[0] ?? 0); setShowOptions(false); setDiagnosisAssessment(null); }}>{d.retry}</button><Link href={`/modules/1/theory?lang=${language}`}>{d.theory}</Link><Link href={`/modules/1/progress?lang=${language}`}>{c.progress}</Link></div></section>}
+    {answered === 6 && <section role="status" className={styles.finished}><h3>{d.summary}</h3><p>{diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong}</p><button type="button" onClick={() => speakTeacher(diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong)}>🔊 {d.voiceTeacher}</button><p>{c.independent}: {progress.firstTryCorrect.filter(Boolean).length} / 6. {c.saved}</p><div className={styles.actions}><button type="button" onClick={() => { const firstWrong = progress.firstTryCorrect.findIndex(value => !value); const restart = firstWrong < 0 ? 0 : firstWrong; const cleared = emptyPatientProgress(); update({...cleared, asked: restart > 0 ? progress.asked : [], answers: progress.answers.map((value,index) => index < restart ? value : null), firstTryCorrect: progress.firstTryCorrect.map((value,index) => index < restart && value), diagnosisText:restart>4 ? progress.diagnosisText : ""}); setStage(restart); setShowOptions(false); if(restart<=4)setDiagnosisAssessment(null); }}>{d.retry}</button><Link href={`/modules/1/theory?lang=${language}`}>{d.theory}</Link><Link href={`/modules/1/progress?lang=${language}`}>{c.progress}</Link></div></section>}
     <button type="button" className={styles.reset} onClick={reset}>{c.reset}</button>
     <p className={styles.sources}>{c.sources}: <a href="https://www.niams.nih.gov/health-topics/carpal-tunnel-syndrome" target="_blank" rel="noopener noreferrer">NIAMS</a> · <a href="https://orthoinfo.aaos.org/globalassets/pdfs/plain-language-summary_carpal-tunnel-syndrome-2024.pdf" target="_blank" rel="noopener noreferrer">AAOS</a></p>
   </article>;

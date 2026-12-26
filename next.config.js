@@ -3,11 +3,10 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
-      { source: "/modules/module-1", destination: "/modules/1", permanent: true },
-      { source: "/modules-dynamic/1", destination: "/modules/1", permanent: true },
+      { source: "/modules/module-:id([1-9]|1[0-9]|2[0-5])", destination: "/modules/:id", permanent: true },
+      { source: "/modules-dynamic/:id", destination: "/modules/:id", permanent: true },
     ];
   },
-  // другие настройки можно добавить здесь
 };
 
 module.exports = nextConfig;

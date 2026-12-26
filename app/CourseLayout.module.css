@@ -65,3 +65,22 @@
 .sectionShell :is(button,a,input,select,textarea):focus-visible{outline:3px solid #b45309;outline-offset:3px}
 .sectionShell button{white-space:normal;overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){.sectionShell *{scroll-behavior:auto!important}}
+
+.preface { display: grid; grid-template-columns: minmax(0, 1fr) minmax(180px, .42fr); gap: clamp(18px,3vw,48px); align-items: start; max-width: 1120px; margin: 0 auto 32px; padding: clamp(20px, 3vw, 40px); border: 1px solid #bed4e2; border-radius: 20px; background: #fff; scroll-margin-top: 12px; box-shadow: 0 6px 20px #133e6510; }
+.prefaceBody { min-width: 0; }
+.prefaceBody h2, .prefaceContents h2 { color: #083d61; margin: 0 0 14px; font-size: clamp(1.35rem, 3vw, 2.15rem); line-height: 1.18; }
+.prefaceBody p, .prefaceContents p, .outcome { color: #294f6a; line-height: 1.54; }
+.prefaceEyebrow { margin: 0 0 .55rem; color: #075a72 !important; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; font-size: .78rem; }
+.prefaceFigure { margin: 0; min-width: 0; text-align: center; }
+.prefaceFigure img { display: block; width: 100%; height: auto; border-radius: 14px; background: #edf4f8; }
+.prefaceFigure figcaption { padding-top: .5rem; color: #365a73; font-size: .88rem; }
+.prefaceVoiceNote { font-size: .91rem; }
+.prefaceContents { margin: 28px 0 20px; }
+.prefaceContents h2 { margin-bottom: .4rem; }
+.prefaceContents p { margin: 0; }
+.outcome { margin: .6rem 0 .2rem; }
+.preface :is(button,a,input,select,summary):focus-visible { outline: 3px solid #b45309; outline-offset: 3px; }
+@media (max-width: 780px) {
+  .preface { grid-template-columns: minmax(0, 1fr); }
+  .prefaceFigure { max-width: 240px; }
+}

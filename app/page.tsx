@@ -1,7 +1,12 @@
 import Link from "next/link";
+import Image from "next/image";
+import LecturerVideo from "../components/LecturerVideo";
+import PrefaceNarration from "../components/PrefaceNarration";
+import { moduleOutcomes, preface } from "../content/preface";
 import DocumentLanguage from "../components/DocumentLanguage";
 import { interfaceText, htmlLanguage } from "../lib/interface";
 import styles from "./CourseLayout.module.css";
+import { loginHref } from "../lib/accountNavigation";
 
 import { modules, type Language as Lang } from "../content/course";
 
@@ -70,6 +75,7 @@ export default async function HomePage({
       : "RU";
 
   const t = ui[lang];
+  const intro = preface[lang];
 
   return (
     <main
@@ -84,7 +90,6 @@ export default async function HomePage({
     >
       <DocumentLanguage language={lang} />
       <section
-        id="course"
         style={{
           maxWidth: "1500px",
           margin: "0 auto",
@@ -107,7 +112,7 @@ export default async function HomePage({
           {(["RU", "KZ", "EN"] as const).map((code) => (
             <Link
               key={code}
-              href={`/?lang=${code}#course`}
+              href={`/?lang=${code}#preface`}
               aria-current={lang === code ? "page" : undefined}
               style={{
                 color: "#005b9f",
@@ -120,7 +125,7 @@ export default async function HomePage({
         </nav>
 
         <div style={{display:"grid",gridTemplateColumns:"repeat(2, minmax(0, 1fr))",gap:"clamp(6px, 1.5vw, 12px)",width:"100%",maxWidth:480,margin:"0 auto 24px"}}>
-          <Link href={`/login?next=/dashboard?lang=${lang}`} style={{padding:"12px 5px",minWidth:0,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#005b96",color:"#fff",fontWeight:800,textDecoration:"none"}}>{t.login}</Link>
+          <Link href={loginHref(lang)} style={{padding:"12px 5px",minWidth:0,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#005b96",color:"#fff",fontWeight:800,textDecoration:"none"}}>{t.login}</Link>
           <Link href={`/dashboard?lang=${lang}`} style={{padding:"12px 5px",minWidth:0,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#fff",color:"#005b96",border:"1px solid #b9d3e6",fontWeight:800,textDecoration:"none"}}>{t.dashboard}</Link>
         </div>
 
@@ -152,13 +157,40 @@ export default async function HomePage({
             {t.subtitle}
           </p>
           <p>{interfaceText[lang].author}: {interfaceText[lang].authorName}</p>
+          <Link href={`/modules/1/objectives?lang=${lang}`} data-testid="guest-entry" style={{display:"inline-block",padding:"12px 16px",borderRadius:10,background:"#075681",color:"#fff",fontWeight:700,textDecoration:"none"}}>
+            {lang==="RU"?"Начать учиться без входа":lang==="KZ"?"Кірмей оқуды бастау":"Start learning without signing in"}
+          </Link>
         </div>
+
+        <section id="preface" className={styles.preface} aria-labelledby="preface-heading" data-testid="course-preface">
+          <div className={styles.prefaceBody}>
+            <p className={styles.prefaceEyebrow}>{intro.eyebrow}</p>
+            <h2 id="preface-heading">{intro.heading}</h2>
+            {intro.paragraphs.map((p) => <p key={p}>{p}</p>)}
+            <p className={styles.prefaceVoiceNote}>{intro.voiceNote}{" "}
+              <a href="#author-avatar">{lang==="RU"?"К видеоаватару автора":lang==="KZ"?"Автордың бейнеаватарына өту":"Go to the author’s video avatar"}</a>
+            </p>
+            <PrefaceNarration language={lang} lines={[intro.heading, ...intro.paragraphs]} label={intro.listen} />
+          </div>
+          <div id="author-avatar" className={styles.prefaceFigure}>
+            <LecturerVideo key={lang} language={lang} full />
+            <figure style={{margin:0}}>
+            <Image src="/images/module1/virtual-mentor-clinic.png" alt="" width={1448} height={1086}
+              sizes="(max-width: 780px) 100vw, 315px" />
+            <figcaption>{intro.speaker}</figcaption>
+            </figure>
+          </div>
+        </section>
 
         <nav aria-label={lang === "RU" ? "Ресурсы учебных модулей" : lang === "KZ" ? "Оқу модульдерінің ресурстары" : "Module learning resources"} style={{display:"flex",justifyContent:"center",margin:"0 auto 24px",maxWidth:480}}>
           <Link href={`/resources?lang=${lang}`} style={{padding:"14px 22px",minWidth:220,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#eaf7fb",color:"#005b96",border:"1px solid #8fc2d7",fontWeight:800,textDecoration:"none"}}>{lang === "RU" ? "Медиатека" : lang === "KZ" ? "Медиатека" : "Media library"}</Link>
         </nav>
 
-        {/* 25 modules */}
+        <section id="course" aria-labelledby="course-contents">
+        <header className={styles.prefaceContents}>
+          <h2 id="course-contents">{intro.contents}</h2>
+          <p>{intro.contentsHint}</p>
+        </header>
         <div
           style={{
             display: "grid",
@@ -198,7 +230,7 @@ export default async function HomePage({
                   {t.module} {moduleNumber}
                 </div>
 
-                <h2
+                <h3
                   style={{
                     margin: 0,
                     fontSize: "19px",
@@ -207,10 +239,15 @@ export default async function HomePage({
                   }}
                 >
                   {moduleNumber}. {title}
-                </h2>
+                </h3>
+                <p className={styles.outcome} data-testid="module-outcome">
+                  {moduleOutcomes[index]?.summary[lang]}
+                </p>
 
                 <Link
                   href={`/modules/${moduleNumber}?lang=${lang}`}
+                  aria-label={`${t.open} ${moduleNumber}. ${title}`}
+                  data-module-entry={moduleNumber}
                   style={{
                     display: "inline-block",
                     marginTop: "auto",
@@ -226,6 +263,7 @@ export default async function HomePage({
             );
           })}
         </div>
+        </section>
         <section style={{ marginTop: "32px", background: "#ffffff", border: "2px solid #b9d3e6", borderRadius: "18px", padding: "26px" }}>
           <h2 style={{ marginTop: 0 }}>{t.exam}</h2>
           <p style={{ color: "#60758a" }}>{t.examDescription}</p>

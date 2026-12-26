@@ -1,19 +1,111 @@
 "use client";
-import {useMemo,useState} from "react";
+
+import {useEffect,useId,useState} from "react";
 import type {Language} from "../content/course";
 import ExperimentReflection from "./ExperimentReflection";
 import {recordOutcome} from "../lib/courseProgress";
 import AnatomyReference from "./AnatomyReference";
-type Row={id:number;a:number;b:number;out:number;note:string};
-const C={RU:{title:"Зрительная адаптация",a:"Условная яркость",b:"Условный контраст",c:"Условный индекс зрительного ответа",task:"Сформулируйте прогноз. Измените один параметр, сохранив второй постоянным; затем поменяйте второй и сравните результаты.",save:"Записать опыт",prediction:"Прогноз перед опытом",note:"Физиологическое объяснение",limit:"Модель объединяет адаптацию к среднему уровню освещения и чувствительность к контрасту. Фоторецепторы гиперполяризуются на свет, а контраст кодируется также сетчаточными цепями. Безразмерный индекс 0–100 — не сила фоторецептора, острота зрения или клиническое измерение."},EN:{title:"Visual adaptation",a:"Conditional luminance",b:"Conditional contrast",c:"Conditional visual-response index",task:"Make a prediction. Change one parameter while holding the other constant, then change the second and compare results.",save:"Record trial",prediction:"Prediction before trial",note:"Physiological explanation",limit:"The model combines adaptation to mean luminance with contrast sensitivity. Photoreceptors hyperpolarize to light, while retinal circuits also encode contrast. The dimensionless 0–100 index is not photoreceptor strength, visual acuity, or a clinical measurement."},KZ:{title:"Көру бейімделуі",a:"Шартты жарықтылық",b:"Шартты контраст",c:"Көру жауабының шартты индексі",task:"Алдымен болжам жасаңыз. Бір параметрді тұрақты екіншісінде өзгертіңіз, кейін екіншісін өзгертіп нәтижелерді салыстырыңыз.",save:"Тәжірибені жазу",prediction:"Тәжірибеге дейінгі болжам",note:"Физиологиялық түсіндірме",limit:"Модель орташа жарықтылыққа бейімделу мен контраст сезімталдығын біріктіреді. Фоторецепторлар жарыққа гиперполяризацияланады, контрастты торқабық тізбектері де кодтайды. Өлшемсіз 0–100 индексі фоторецептор күші, көру өткірлігі немесе клиникалық өлшем емес."}} as const;
-function calc(a:number,b:number){return Math.max(0,Math.min(100,Math.round((Math.log10(a+1)/2.01)*65+b*.35)))}
-const P={RU:{prompt:"Выберите, какой параметр измените первым, и предскажите направление изменения условного индекса зрительного ответа при неизменном втором параметре.",parameter:"Изменяемый параметр",direction:"Прогноз индекса",luminance:"Яркость",contrast:"Контраст",up:"Увеличится",down:"Уменьшится",same:"Не изменится"},EN:{prompt:"Choose the parameter to change first and predict the direction of the conditional visual-response index while the other parameter remains fixed.",parameter:"Parameter changed",direction:"Index prediction",luminance:"Luminance",contrast:"Contrast",up:"Increase",down:"Decrease",same:"No change"},KZ:{prompt:"Алдымен өзгертілетін параметрді таңдап, екінші параметр тұрақты кезде көру жауабының шартты индексі қай бағытта өзгеретінін болжаңыз.",parameter:"Өзгертілетін параметр",direction:"Индекс болжамы",luminance:"Жарықтылық",contrast:"Контраст",up:"Жоғарылайды",down:"Төмендейді",same:"Өзгермейді"}} as const;
-type Target="luminance"|"contrast";type Direction="up"|"down"|"same";
-export default function Lab({language}:{language:Language}){
- const t=C[language],p=P[language];const[a,setA]=useState(60),[b,setB]=useState(50),[target,setTarget]=useState<Target|null>(null),[direction,setDirection]=useState<Direction|null>(null),[revealed,setRevealed]=useState(false),[rows,setRows]=useState<Row[]>([]);const out=useMemo(()=>calc(a,b),[a,b]);const ready=target!==null&&direction!==null;
- return <section style={{margin:"28px 0",padding:20,border:"1px solid #cfe0ea",borderRadius:16}}><h2>{t.title}</h2><AnatomyReference moduleId={20} language={language}/><p><strong>{p.prompt}</strong></p>
- <fieldset><legend>{t.prediction}</legend><p><strong>{p.parameter}</strong></p>{(["luminance","contrast"] as Target[]).map(x=><label key={x} style={{display:"inline-flex",gap:6,marginRight:16,minHeight:44,alignItems:"center"}}><input type="radio" name="target" checked={target===x} onChange={()=>{setTarget(x);setRevealed(false)}}/>{p[x]}</label>)}<p><strong>{p.direction}</strong></p>{(["up","down","same"] as Direction[]).map(x=><label key={x} style={{display:"inline-flex",gap:6,marginRight:16,minHeight:44,alignItems:"center"}}><input type="radio" name="direction" checked={direction===x} onChange={()=>{setDirection(x);setRevealed(false)}}/>{p[x]}</label>)}</fieldset>
- <label>{t.a}: {a}/100<input type="range" min="0" max="100" value={a} onChange={e=>{setA(+e.target.value);setRevealed(false)}} style={{width:"100%"}}/></label><label>{t.b}: {b}/100<input type="range" min="0" max="100" value={b} onChange={e=>{setB(+e.target.value);setRevealed(false)}} style={{width:"100%"}}/></label>
- <svg viewBox="0 0 680 190" style={{width:"100%",background:"#fff",margin:"14px 0"}} role="img" aria-label={t.title}><circle cx="90" cy="95" r={18+a/7} fill="none" stroke="currentColor" strokeWidth="3"/><path d="M130 95 H500" stroke="currentColor" strokeWidth={2+out/30}/><circle cx="560" cy="95" r={12+out/8} fill="none" stroke="currentColor" strokeWidth="3"/><text x="245" y="70">{t.c}</text>{revealed&&<text x="300" y="120">{out}/100</text>}</svg>
- <button type="button" disabled={!ready} onClick={()=>{setRevealed(true);recordOutcome(20,"interactive",1,1);recordOutcome(20,"criterion:application:lab",1,1);recordOutcome(20,"criterion:mechanism:lab-prediction",1,1);setRows(r=>[...r,{id:Date.now(),a,b,out,note:""}])}}>{t.save}</button><div style={{overflowX:"auto"}}><table><thead><tr><th>#</th><th>{t.a}</th><th>{t.b}</th><th>{t.c}</th><th>{t.note}</th></tr></thead><tbody>{rows.map((r,i)=><tr key={r.id}><td>{i+1}</td><td>{r.a}/100</td><td>{r.b}/100</td><td>{r.out}/100</td><td><input aria-label={t.note} value={r.note} onChange={e=>{const note=e.target.value;setRows(xs=>xs.map(q=>q.id===r.id?{...q,note}:q));if(note.trim().length>=30)recordOutcome(20,"criterion:justification:lab",1,1)}}/></td></tr>)}</tbody></table></div><p><small>{t.limit}</small></p><ExperimentReflection language={language} theoryHref={`/modules/20/theory?lang=${language}`}/></section>
+import {evaluateVisionTrial, visionDirections, visionParameters, type VisionDirection, type VisionInputs, type VisionParameter, type VisionPrediction} from "../lib/visionModel";
+
+const C={
+ RU:{title:"Зрительная адаптация",luminance:"Условная яркость",contrast:"Условный контраст",index:"Условный индекс зрительного ответа",start:"1. Настройте исходные параметры, выберите один параметр для изменения и зафиксируйте прогноз.",run:"2. Измените только выбранный параметр. Запишите опыт, чтобы увидеть результат.",parameter:"Изменяемый параметр",direction:"Прогноз изменения индекса",lock:"Зафиксировать прогноз",baseline:"Исходные параметры",trial:"Параметры опыта",waiting:"Измените выбранный параметр, чтобы записать опыт.",save:"Записать опыт",next:"Новый опыт",cancel:"Изменить прогноз",history:"Записанные опыты",input:"Значения параметров",comparison:"Индекс до и после",actual:"Результат модели",match:"Прогноз совпал.",miss:"Прогноз не совпал.",note:"Физиологическое объяснение (без автоматической оценки)",hidden:"Индекс будет виден после записи опыта.",up:"Увеличился",down:"Уменьшился",same:"Не изменился",pUp:"Увеличится",pDown:"Уменьшится",pSame:"Не изменится",limit:"Сравниваются округлённые значения модельного индекса. Малый сдвиг или достижение потолка 100 могут не менять итог. Индекс безразмерный: это не мембранный потенциал фоторецептора, не острота зрения и не клиническое измерение. Реальные фоторецепторы гиперполяризуются на свет; сетчаточные цепи также кодируют контраст."},
+ EN:{title:"Visual adaptation",luminance:"Model luminance",contrast:"Model contrast",index:"Model visual-response index",start:"1. Set the starting values, choose one parameter to change, and lock your prediction.",run:"2. Adjust only the selected parameter. Record the trial to see the result.",parameter:"Parameter to change",direction:"Predicted change in the index",lock:"Lock prediction",baseline:"Starting settings",trial:"Trial settings",waiting:"Change the selected parameter to record a trial.",save:"Record trial",next:"New trial",cancel:"Change prediction",history:"Recorded trials",input:"Input settings",comparison:"Index before and after",actual:"Model result",match:"Prediction matched.",miss:"Prediction did not match.",note:"Physiological explanation (not automatically graded)",hidden:"The index is hidden until you record the trial.",up:"Increased",down:"Decreased",same:"Did not change",pUp:"Increase",pDown:"Decrease",pSame:"No change",limit:"The comparison uses rounded model values. A small change or the ceiling of 100 can leave the index unchanged. The index is dimensionless, not photoreceptor membrane voltage, visual acuity or a clinical measurement. Real photoreceptors hyperpolarize in light; retinal circuits also encode contrast."},
+ KZ:{title:"Көру бейімделуі",luminance:"Модельдік жарықтылық",contrast:"Модельдік контраст",index:"Көру жауабының модельдік индексі",start:"1. Бастапқы мәндерді қойып, өзгертетін бір параметрді таңдаңыз да, болжамды бекітіңіз.",run:"2. Тек таңдалған параметрді өзгертіңіз. Нәтижені көру үшін тәжірибені жазыңыз.",parameter:"Өзгертілетін параметр",direction:"Индекс өзгерісінің болжамы",lock:"Болжамды бекіту",baseline:"Бастапқы параметрлер",trial:"Тәжірибе параметрлері",waiting:"Тәжірибені жазу үшін таңдалған параметрді өзгертіңіз.",save:"Тәжірибені жазу",next:"Жаңа тәжірибе",cancel:"Болжамды өзгерту",history:"Жазылған тәжірибелер",input:"Параметр мәндері",comparison:"Индекстің бастапқы және соңғы мәні",actual:"Модель нәтижесі",match:"Болжам сәйкес келді.",miss:"Болжам сәйкес келмеді.",note:"Физиологиялық түсіндірме (автоматты бағаланбайды)",hidden:"Индекс тәжірибені жазғаннан кейін көрінеді.",up:"Артты",down:"Төмендеді",same:"Өзгермеді",pUp:"Артады",pDown:"Төмендейді",pSame:"Өзгермейді",limit:"Модельдің дөңгелектелген мәндері салыстырылады. Аз өзгеріс немесе 100 шегіне жету индексті өзгертпеуі мүмкін. Бұл өлшемсіз индекс фоторецептордың мембраналық потенциалы, көру өткірлігі немесе клиникалық өлшем емес. Нақты фоторецепторлар жарықта гиперполяризацияланады; торқабық тізбектері контрастты да кодтайды."},
+} as const;
+
+type Result=NonNullable<ReturnType<typeof evaluateVisionTrial>>;
+type Row={id:number; result:Result; note:string};
+const storageKey="neuro-course:vision-trials:verified:v1";
+const initial={luminance:60,contrast:50};
+function restore(raw:string|null):Row[]{
+ try {
+   const parsed=JSON.parse(raw||"[]");
+   if(!Array.isArray(parsed))return [];
+   return parsed.slice(-30).flatMap(row=>{
+     if(!Number.isSafeInteger(row?.id)||!row.result||!visionParameters.includes(row.result.target)||!visionDirections.includes(row.result.expected))return [];
+     const result=evaluateVisionTrial(row.result,row.result.trial);
+     return result?[{id:row.id,result,note:typeof row.note==="string"?row.note.slice(0,2000):""}]:[];
+   });
+ } catch {return []}
+}
+
+export default function VisionLab({language}:{language:Language}){
+ const t=C[language],uid=useId();
+ const [baseline,setBaseline]=useState<VisionInputs>(initial),[trial,setTrial]=useState<VisionInputs>(initial);
+ const [param,setParam]=useState<VisionParameter|null>(null),[direction,setDirection]=useState<VisionDirection|null>(null);
+ const [prediction,setPrediction]=useState<VisionPrediction|null>(null),[recorded,setRecorded]=useState<Result|null>(null);
+ const [rows,setRows]=useState<Row[]>([]),[loaded,setLoaded]=useState(false);
+ useEffect(()=>{try {setRows(restore(localStorage.getItem(storageKey)))} catch {} setLoaded(true)},[]);
+ useEffect(()=>{if(loaded){try {localStorage.setItem(storageKey,JSON.stringify(rows))}catch{}}},[loaded,rows]);
+ const canRecord=!!prediction && !recorded && trial[prediction.target]!==prediction.baseline[prediction.target];
+ const forecast=(value:VisionDirection)=>value==="up"?t.pUp:value==="down"?t.pDown:t.pSame;
+ const settings=(v:VisionInputs)=>`${t.luminance}: ${v.luminance}; ${t.contrast}: ${v.contrast}`;
+ function reset(continueFromTrial:boolean){
+   if(continueFromTrial)setBaseline({...trial});
+   setPrediction(null);setRecorded(null);setDirection(null);setParam(null);
+ }
+ function record(){
+   if(!prediction||recorded||!loaded)return;
+   const result=evaluateVisionTrial(prediction,trial);
+   if(!result)return;
+   setRecorded(result);
+   setRows(previous=>[...previous,{id:(previous.at(-1)?.id??0)+1,result,note:""}].slice(-30));
+   recordOutcome(20,"interactive",1,1);
+   recordOutcome(20,"criterion:application:lab",1,1);
+   // Keep the latest prospectively verified answer separate from legacy completion and from dashboard mastery.
+   recordOutcome(20,"vision:prediction-verified-v1",result.matched?1:0,1);
+ }
+ return <section data-testid="vision-verified-lab" style={{margin:"28px 0",padding:20,border:"1px solid #cfe0ea",borderRadius:16}}>
+   <h2>{t.title}</h2><AnatomyReference moduleId={20} language={language}/>
+   <p>{prediction?t.run:t.start}</p>
+   <fieldset disabled={!!prediction} data-testid="vision-baseline" style={{minWidth:0}}><legend>{t.baseline}</legend>
+     {visionParameters.map(key=><label key={key} style={{display:"block"}}>{t[key]}: {baseline[key]}/100
+       <input data-parameter={key} type="range" min={0} max={100} value={baseline[key]} onChange={e=>setBaseline({...baseline,[key]:+e.target.value})} style={{width:"100%"}} />
+     </label>)}
+   </fieldset>
+   <fieldset disabled={!!prediction} style={{minWidth:0}}><legend>{t.parameter}</legend>
+     {visionParameters.map(key=><label key={key} style={{display:"inline-block",marginRight:10}}><input type="radio" name={uid+"-parameter"} data-parameter-choice={key} checked={param===key} onChange={()=>setParam(key)}/>{t[key]}</label>)}
+   </fieldset>
+   <fieldset disabled={!!prediction} style={{minWidth:0}}><legend>{t.direction}</legend>
+     {visionDirections.map(key=><label key={key} style={{display:"inline-block",marginRight:10}}><input type="radio" name={uid+"-direction"} data-direction={key} checked={direction===key} onChange={()=>setDirection(key)}/>{forecast(key)}</label>)}
+   </fieldset>
+   {!prediction&&<button type="button" data-testid="vision-lock" disabled={!loaded||!param||!direction} onClick={()=>{
+     if(!param||!direction)return;
+     setTrial({...baseline});setPrediction({baseline:{...baseline},target:param,expected:direction});
+   }}>{t.lock}</button>}
+   {prediction&&<>
+     <fieldset data-testid="vision-trial" disabled={!!recorded} style={{minWidth:0}}><legend>{t.trial}</legend>
+       {visionParameters.map(key=><label key={key} style={{display:"block"}}>{t[key]}: {trial[key]}/100
+         <input data-parameter={key} type="range" min={0} max={100} disabled={prediction.target!==key} value={trial[key]}
+           onChange={e=>{if(!recorded&&prediction.target===key)setTrial({...trial,[key]:+e.target.value})}} style={{width:"100%"}} />
+       </label>)}
+     </fieldset>
+     {!recorded&&<>
+       <p>{t.hidden}</p>{!canRecord&&<p>{t.waiting}</p>}
+       <button type="button" data-testid="vision-record" disabled={!canRecord} onClick={record}>{t.save}</button>
+       <button type="button" onClick={()=>reset(false)}>{t.cancel}</button>
+     </>}
+   </>}
+   <div role="status" aria-live="polite" aria-atomic="true">
+     {recorded&&<p data-testid="vision-debrief" data-matched={recorded.matched}>
+       <strong>{recorded.matched?t.match:t.miss}</strong> {t.direction}: {forecast(recorded.expected)}. {t.actual}: {t[recorded.actual]}.
+       {" "}{t.index}: {recorded.from} → {recorded.to}.
+     </p>}
+   </div>
+   {recorded&&<>
+     <svg data-testid="vision-result-graphic" viewBox="0 0 680 115" style={{width:"100%",background:"#fff",margin:"14px 0"}} role="img" aria-label={`${t.index}: ${recorded.from} → ${recorded.to}`}>
+       <circle cx="95" cy="55" r={12+recorded.from/7} fill="none" stroke="currentColor" strokeWidth="3"/><text x="110" y="103">{recorded.from}</text>
+       <path d="M135 55 H520" stroke="currentColor" strokeWidth="2"/><circle cx="560" cy="55" r={12+recorded.to/7} fill="none" stroke="currentColor" strokeWidth="3"/><text x="575" y="103">{recorded.to}</text>
+     </svg>
+     <button type="button" data-testid="vision-new" onClick={()=>reset(true)}>{t.next}</button>
+   </>}
+   {!!rows.length&&<div style={{overflowX:"auto"}}><table data-testid="vision-history"><caption>{t.history}</caption>
+     <thead><tr><th scope="col">{t.input}</th><th scope="col">{t.comparison}</th><th scope="col">{t.direction}</th><th scope="col">{t.note}</th></tr></thead>
+     <tbody>{rows.map(({id,result,note})=><tr key={id}>
+       <td>{settings(result.baseline)} → {settings(result.trial)}</td><td>{result.from} → {result.to}</td><td>{forecast(result.expected)}. {result.matched?t.match:t.miss}</td>
+       <td><input aria-label={`${t.note}: ${id}`} type="text" maxLength={2000} value={note}
+         onChange={e=>{const value=e.target.value;setRows(previous=>previous.map(row=>row.id===id?{...row,note:value}:row))}} /></td>
+     </tr>)}</tbody></table></div>}
+   <p><small>{t.limit}</small></p><ExperimentReflection language={language} theoryHref={`/modules/20/theory?lang=${language}`}/>
+ </section>;
 }

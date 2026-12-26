@@ -1,3 +1,6 @@
+import OneMinuteRecall from "../../../../components/OneMinuteRecall";
+import { moduleOutcomes } from "../../../../content/preface";
+import LecturerVideo from "../../../../components/LecturerVideo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -248,6 +251,7 @@ export default async function SectionPage({
               <Link href={`/modules/2/interactive?lang=${lang}`} style={{color:"#075783",fontWeight:700}}>{lang==="RU"?"Лабораторная работа: запись ЭЭГ":lang==="EN"?"Laboratory: EEG recording":"Зертханалық жұмыс: ЭЭГ тіркеу"}</Link>
             </nav>
           )}
+          {section === "theory" && <LecturerVideo language={lang} />}
           <div id="module1-page-content">
           {moduleNumber === 1 && section === "virtual-patient" ? (
             <VirtualPatient language={lang} />
@@ -312,12 +316,18 @@ export default async function SectionPage({
             <PlasticityLab language={lang} />
           ) : lesson ? (
             <>
+              {section === "one-minute" ? (
+                <OneMinuteRecall key={`${id}/${lang}`} moduleId={moduleNumber} language={lang} topic={moduleOutcomes[moduleNumber-1].summary[lang]}>
+                  <SectionContent lesson={lesson} moduleId={id} language={lang} />
+                </OneMinuteRecall>
+              ) : (
               <SectionContent
                 key={`${id}/${section}/${lang}`}
                 lesson={lesson}
                 moduleId={id}
                 language={lang}
               />
+              )}
               {section === "theory" && moduleNumber <= 10 && <AuthorRestoredVisuals moduleId={moduleNumber} language={lang} />}
               {moduleNumber === 2 && ["theory","practice","cases","clinical"].includes(section) && (
                 <section aria-label={lang === "RU" ? "Восстановленные материалы модуля 2" : lang === "EN" ? "Restored module 2 materials" : "2-модульдің қалпына келтірілген материалдары"} style={{marginTop:28}}>

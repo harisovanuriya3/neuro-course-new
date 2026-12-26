@@ -1,12 +1,14 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { Language } from "../content/course";
-import { getVirtualPatientScenario } from "../content/virtual-patients";
+import { defaultVirtualPatientId, getVirtualPatientScenario, listVirtualPatientCases } from "../content/virtual-patients";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
+import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { recordOutcome } from "../lib/courseProgress";
 
 const interfaceCopy = {
@@ -21,24 +23,62 @@ const decisionCopy = {
   KZ: { profile:"Шешімдер профилі", correct:"Сәйкес шешімдер", strong:"Осы жағдайдағы шешімдердің көбі дұрыс", forming:"Клиникалық ойлау қалыптасуда", review:"Механизмді қайталау қажет", next:"Ұсыныс", strongNext:"Келесі модульге немесе қорытынды бақылауға өтіңіз.", formingNext:"Қате кезеңдерді қайталап, механизмді қайта түсіндіріңіз.", reviewNext:"Теория мен клиникалық көпірге оралып, пациент жағдайын қайта өтіңіз.", errorStage:"Талдау қажет" },
 } as const;
 
-import { emptyUnifiedPatient as emptyState, restoreUnifiedPatient, type UnifiedPatientState as StoredState } from "../lib/unifiedPatientState";
+import { emptyUnifiedPatient as emptyState, restoreUnifiedPatient, commitUnifiedStage, retryUnifiedStage, type UnifiedPatientState as StoredState } from "../lib/unifiedPatientState";
 
-export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId: number; language: Language }) {
-  const scenario = useMemo(() => getVirtualPatientScenario(moduleId, language), [moduleId, language]);
+type Props = { moduleId: number; language: Language };
+export default function UnifiedVirtualPatient({ moduleId, language }: Props) {
+  // Reset the picker on module change, not language change.
+  return <PatientCasePicker key={moduleId} moduleId={moduleId} language={language} />;
+}
+function PatientCasePicker({ moduleId, language }: Props) {
+  const cases = useMemo(() => listVirtualPatientCases(moduleId, language), [moduleId, language]);
+  const [selectedCase, setSelectedCase] = useState<string | null>(null);
+  const key = `neuro-course:patient-case-picker:${moduleId}:v1`;
+  useEffect(() => {
+    if (cases.length<2) return;
+    setSelectedCase(previous => {
+      if (previous && cases.some(item=>item.id===previous)) return previous;
+      try {
+        const stored=localStorage.getItem(key);
+        if (cases.some(item=>item.id===stored)) return stored;
+      } catch {}
+      return defaultVirtualPatientId;
+    });
+  }, [key, cases]);
+  const title={RU:"Выберите учебный случай",EN:"Choose a teaching case",KZ:"Оқу жағдайын таңдаңыз"}[language];
+  const scope={RU:"Ответы и последний результат каждого случая сохраняются отдельно в этом браузере. Дополнительный случай не меняет оценку основного.",EN:"Each case retains separate answers and its last result in this browser. The extra case does not change the main case score.",KZ:"Әр жағдайдың жауаптары мен соңғы нәтижесі осы браузерде бөлек сақталады. Қосымша жағдай негізгі жағдайдың бағасын өзгертпейді."}[language];
+  const caseId=cases.length<2 ? defaultVirtualPatientId : selectedCase;
+  return <>
+    {cases.length>1 && <fieldset data-testid="vp-case-picker" style={{margin:"0 0 16px",padding:14,borderRadius:12,border:"1px solid #c3d9e6",minWidth:0}}>
+      <legend>{title}</legend><div style={{display:"flex",gap:12,flexWrap:"wrap"}}>
+        {cases.map(item=><button key={item.id} type="button" data-case-id={item.id} aria-pressed={selectedCase===item.id} disabled={selectedCase===null} onClick={()=>{
+          try { localStorage.setItem(key,item.id); } catch {}
+          setSelectedCase(item.id);
+        }}>{item.title}</button>)}
+      </div><p>{scope}</p>
+    </fieldset>}
+    {caseId && <PatientAttempt key={caseId} moduleId={moduleId} language={language} caseId={caseId} />}
+  </>;
+}
+
+function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string }) {
+  const scenario = useMemo(() => getVirtualPatientScenario(moduleId, language,caseId), [moduleId, language,caseId]);
+  const original = caseId===defaultVirtualPatientId;
   const [state, setState] = useState<StoredState>(emptyState);
   const [loadedKey, setLoadedKey] = useState<string | null>(null);
+  const [audioUnavailable, setAudioUnavailable] = useState(false);
   const [activeAudio, setActiveAudio] = useState<"patient" | "mentor" | null>(null);
-  const storageKey = `neuro-course:virtual-patient:${moduleId}:v2`;
+  const storageKey = original ? `neuro-course:virtual-patient:${moduleId}:v2` : `neuro-course:virtual-patient:${moduleId}:case:${caseId}:v1`;
   const ready = loadedKey === storageKey;
 
   useEffect(() => {
     if (loadedKey === storageKey) return;
     try {
-      const raw = localStorage.getItem(storageKey) ?? localStorage.getItem(`neuro-course:virtual-patient:${moduleId}:${language}:v1`);
+      const raw = localStorage.getItem(storageKey) ?? (original ? localStorage.getItem(`neuro-course:virtual-patient:${moduleId}:${language}:v1`) : null);
       setState(restoreUnifiedPatient(raw));
     } catch { setState(emptyState()); }
     setLoadedKey(storageKey);
-  }, [storageKey, moduleId, language, loadedKey]);
+  }, [storageKey, moduleId, language, loadedKey,original]);
 
   useEffect(() => {
     if (!ready) return;
@@ -51,13 +91,15 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
     return () => { if ("speechSynthesis" in window) window.speechSynthesis.cancel(); };
   }, [moduleId, language, state.current, state.selected[state.current]]);
 
-  const allStagesCompleted = state.selected.every(value => value !== null) && state.notes.every(note => note.trim().length >= 12);
+  const allStagesCompleted = state.committed.every(Boolean);
   useEffect(() => {
-    if (!scenario || !allStagesCompleted) return;
+    if (!ready || !scenario || !allStagesCompleted) return;
     const correct = scenario.stages.reduce((sum, reviewStage, index) => sum + (state.selected[index] === reviewStage.correctOption ? 1 : 0), 0);
-    recordOutcome(moduleId, "virtual-patient", correct, scenario.stages.length);
-    recordOutcome(moduleId, "criterion:clinical:virtual-patient", correct, scenario.stages.length);
-  }, [scenario, allStagesCompleted, moduleId, state.selected]);
+    if (original) {
+      recordOutcome(moduleId, "virtual-patient", correct, scenario.stages.length);
+      recordOutcome(moduleId, "criterion:clinical:virtual-patient", correct, scenario.stages.length);
+    } else recordOutcome(moduleId, "patient-case:"+caseId, correct, scenario.stages.length);
+  }, [ready,scenario, allStagesCompleted, moduleId, state.selected,original,caseId]);
 
   if (!scenario) return null;
   const c = interfaceCopy[language];
@@ -68,7 +110,12 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
   const previousOption = previousSelection === null ? null : scenario.stages[state.current - 1].options[previousSelection];
   const complete = selected !== null;
   const reasoningComplete = state.notes[state.current].trim().length >= 12;
-  const decisionCommitted = complete && reasoningComplete;
+  const decisionCommitted = state.committed[state.current];
+  const submitCopy = {
+    RU: { check: "Показать разбор", retry: "Повторить с этого этапа", warning: "Повтор этого этапа сбросит ответы на нём и на последующих этапах." },
+    EN: { check: "Reveal feedback", retry: "Retry from this stage", warning: "Retrying clears this stage and any later answers." },
+    KZ: { check: "Талдауды көрсету", retry: "Осы кезеңнен қайталау", warning: "Қайталау осы және кейінгі кезеңдердің жауаптарын тазартады." },
+  }[language];
   const d = decisionCopy[language];
   const correctDecisions = scenario.stages.reduce((sum, reviewStage, index) => sum + (state.selected[index] === reviewStage.correctOption ? 1 : 0), 0);
   const decisionPercent = Math.round((correctDecisions / scenario.stages.length) * 100);
@@ -76,16 +123,13 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
   const decisionAdvice = decisionPercent >= 80 ? d.strongNext : decisionPercent >= 50 ? d.formingNext : d.reviewNext;
 
   function speak(value: string, role: "patient" | "mentor") {
-    if (!("speechSynthesis" in window)) return;
-    window.dispatchEvent(new Event("neuro-dictation-stop"));
-    window.dispatchEvent(new Event("neuro-speech-stop"));
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(value);
-    utterance.lang = language === "RU" ? "ru-RU" : language === "KZ" ? "kk-KZ" : "en-US";
+    const utterance = prepareCourseSpeech(value, language);
+    setAudioUnavailable(!utterance);
+    if (!utterance) return;
     utterance.rate = role === "mentor" ? 0.88 : 0.94;
     utterance.pitch = role === "mentor" ? 0.92 : 1;
     utterance.onend = () => setActiveAudio(null);
-    utterance.onerror = () => setActiveAudio(null);
+    utterance.onerror = () => { setActiveAudio(null); setAudioUnavailable(true); };
     setActiveAudio(role);
     window.speechSynthesis.speak(utterance);
   }
@@ -104,15 +148,15 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
   }
 
   function choose(index: number) {
-    setState((value) => ({ ...value, selected: value.selected.map((item, i) => i === value.current ? index : item) }));
+    setState((value) => value.committed[value.current] ? value : ({ ...value, selected: value.selected.map((item, i) => i === value.current ? index : item) }));
   }
 
   function updateNote(note: string) {
-    setState((value) => ({ ...value, notes: value.notes.map((item, i) => i === value.current ? note : item) }));
+    setState((value) => value.committed[value.current] ? value : ({ ...value, notes: value.notes.map((item, i) => i === value.current ? note : item) }));
   }
 
   function next() {
-    if (!complete || !reasoningComplete || state.current === 5) return;
+    if (!decisionCommitted || state.current === 5) return;
     setState((value) => ({ ...value, current: value.current + 1, unlocked: Math.max(value.unlocked, value.current + 1) }));
   }
 
@@ -121,11 +165,12 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
     setState(emptyState());
   }
 
-  return <article className={styles.patient} data-testid="unified-virtual-patient" data-module-id={moduleId} lang={language === "KZ" ? "kk" : language.toLowerCase()}>
+  return <article className={styles.patient} data-testid="unified-virtual-patient" data-module-id={moduleId} data-case-id={caseId} lang={language === "KZ" ? "kk" : language.toLowerCase()}>
     <header className={styles.header}>
       <div><h1>{scenario.title}</h1><p>{scenario.syntheticNote}</p></div>
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
+    {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <progress value={state.current + 1} max={6} aria-label={`${c.stage} ${state.current + 1}/6`} />
     <nav className={styles.stageNav} aria-label={c.stage}>
       {scenario.stages.map((item, index) => {
@@ -136,11 +181,11 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
     <p className={styles.stageHelp}>{c.stagesLocked}</p>
     <div className={styles.desk}>
       <aside className={styles.patientCard}>
-        <div className={styles.patientPortrait} data-patient-age={scenario.visualProfile.age} data-patient-sex={scenario.visualProfile.sex} data-patient-age-group={scenario.visualProfile.visualAgeGroup}>
+        {scenario.visualProfile && <><div className={styles.patientPortrait} data-patient-age={scenario.visualProfile.age} data-patient-sex={scenario.visualProfile.sex} data-patient-age-group={scenario.visualProfile.visualAgeGroup}>
           <Image src={scenario.visualProfile.patientVisual} width={1536} height={1024} priority sizes="(max-width: 700px) 100vw, (max-width: 900px) 320px, 280px" alt={`${c.case}: ${scenario.profile}`} />
           <span>{c.stage} {state.current + 1}/6</span>
         </div>
-        <VirtualPatientVisual moduleId={moduleId} stage={state.current + 1} selected={decisionCommitted ? selected : null} language={language} />
+        <VirtualPatientVisual moduleId={moduleId} stage={state.current + 1} selected={decisionCommitted ? selected : null} language={language} /></>}
         <div className={styles.caseLabel}>{c.case}</div><h2>{scenario.patient}</h2><p className={styles.profile}>{scenario.profile}</p><div className={styles.patientBubble}>{scenario.opening}</div>
       </aside>
       <section className={styles.workspace} aria-labelledby="vp-stage-title">
@@ -150,15 +195,17 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
         <section className={styles.situationCard}><h3>{c.situation}</h3><p>{stage.situation}</p></section>
         <section className={styles.dataCard}><h3>{c.newData}</h3><p>{stage.newData}</p></section>
         <section className={styles.taskCard}><h3>{c.task}</h3><p>{stage.task}</p></section>
-        <fieldset disabled={!ready}><legend>{c.choose}</legend>
-          {stage.options.map((option, index) => <label key={option.id} className={selected === index ? styles.selected : undefined}><input type="radio" name={`vp-${moduleId}-${state.current}`} checked={selected === index} onChange={() => choose(index)} /> {option.text}</label>)}
+        <fieldset disabled={!ready || decisionCommitted}><legend>{c.choose}</legend>
+          {stage.options.map((option, index) => <label key={option.id} className={selected === index ? styles.selected : undefined}><input type="radio" name={`vp-${moduleId}-${caseId}-${state.current}`} checked={selected === index} onChange={() => choose(index)} /> {option.text}</label>)}
         </fieldset>
-        <label className={styles.reasoning}><strong>{c.answer}</strong><VoiceTextarea language={language} value={state.notes[state.current]} onValue={updateNote} placeholder={c.placeholder} rows={4} /></label>
+        <label className={styles.reasoning}><strong>{c.answer}</strong><VoiceTextarea language={language} value={state.notes[state.current]} onValue={updateNote} placeholder={c.placeholder} rows={4} disabled={!ready || decisionCommitted} /></label>
         <p className={styles.saved}>{c.saved}</p>
+        {!decisionCommitted && <button type="button" data-testid="vp-submit" disabled={!ready || !complete || !reasoningComplete} onClick={() => setState(commitUnifiedStage)}>{submitCopy.check}</button>}
+        {decisionCommitted && <div><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button><p className={styles.saved}>{submitCopy.warning}</p></div>}
         {selectedOption && !reasoningComplete && <p role="status" className={styles.saved}>{c.reasoningRequired}</p>}
-        {selectedOption && reasoningComplete && <div className={styles.response} role="status" aria-live="polite"><div className={styles.responseHeaderControls}><h3>{c.patient}</h3><AudioControls value={selectedOption.response} role="patient" /></div><div className={styles.audioText}><p>{selectedOption.response}</p></div></div>}
-        {selectedOption && reasoningComplete && <div className={selected === stage.correctOption ? styles.feedbackGood : styles.feedbackReview}><h3>{c.feedback}</h3><strong>{selected === stage.correctOption ? c.correct : c.revise}</strong><p>{selectedOption.feedback}</p><h3>{c.why}</h3><p>{stage.mechanism}</p></div>}
-        {state.current === 5 && complete && reasoningComplete && <section className={styles.final} data-testid="virtual-patient-review">
+        {selectedOption && decisionCommitted && <div className={styles.response} role="status" aria-live="polite"><div className={styles.responseHeaderControls}><h3>{c.patient}</h3><AudioControls value={selectedOption.response} role="patient" /></div><div className={styles.audioText}><p>{selectedOption.response}</p></div></div>}
+        {selectedOption && decisionCommitted && <div className={selected === stage.correctOption ? styles.feedbackGood : styles.feedbackReview}><h3>{c.feedback}</h3><strong>{selected === stage.correctOption ? c.correct : c.revise}</strong><p>{selectedOption.feedback}</p><h3>{c.why}</h3><p>{stage.mechanism}</p></div>}
+        {state.current === 5 && allStagesCompleted && <section className={styles.final} data-testid="virtual-patient-review">
           <h3>{c.final}</h3><p><strong>{c.completed}</strong></p>
           <div style={{margin:"14px 0",padding:"14px 16px",border:"1px solid #d6e3eb",borderRadius:12,background:"#f8fcff"}}>
             <h4 style={{margin:"0 0 8px"}}>{d.profile}</h4>
@@ -168,6 +215,7 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
             <p style={{margin:0}}><strong>{d.next}:</strong> {decisionAdvice}</p>
           </div>
           <p>{scenario.mechanismSummary}</p>
+          {scenario.comparisonLink && <p><Link href={scenario.comparisonLink.href}>{scenario.comparisonLink.title}</Link></p>}
           <ol className={styles.reviewList}>
             {scenario.stages.map((reviewStage, index) => {
               const reviewSelection = state.selected[index];
@@ -179,17 +227,17 @@ export default function UnifiedVirtualPatient({ moduleId, language }: { moduleId
             })}
           </ol>
         </section>}
-        <div className={styles.actions}><button type="button" disabled={state.current === 0} onClick={() => setState((value) => ({ ...value, current: value.current - 1 }))}>{c.previous}</button>{state.current < 5 && <button type="button" disabled={!complete || !reasoningComplete} onClick={next}>{c.next}</button>}</div>
+        <div className={styles.actions}><button type="button" disabled={state.current === 0} onClick={() => setState((value) => ({ ...value, current: value.current - 1 }))}>{c.previous}</button>{state.current < 5 && <button type="button" disabled={!decisionCommitted} onClick={next}>{c.next}</button>}</div>
       </section>
       <aside className={styles.mentorCard} aria-live="polite">
         <Image src="/images/module1/virtual-mentor-clinic.png" width={1456} height={1024} sizes="(max-width: 700px) 100vw, 270px" alt={c.mentor} />
         <details className={styles.mentorDetails} open>
           <summary>{c.mentor}</summary>
-          <div className={styles.mentorHeaderControls}><h2>{c.mentor}</h2><AudioControls value={selectedOption && reasoningComplete ? selectedOption.feedback : stage.mentorPrompt} role="mentor" /></div>
-          <div className={styles.mentorText}><p>{selectedOption && reasoningComplete ? selectedOption.feedback : stage.mentorPrompt}</p></div>
+          <div className={styles.mentorHeaderControls}><h2>{c.mentor}</h2><AudioControls value={selectedOption && decisionCommitted ? selectedOption.feedback : stage.mentorPrompt} role="mentor" /></div>
+          <div className={styles.mentorText}><p>{selectedOption && decisionCommitted ? selectedOption.feedback : stage.mentorPrompt}</p></div>
         </details>
       </aside>
     </div>
-    <button type="button" className={styles.reset} onClick={reset}>{c.reset}</button>
+    <button type="button" className={styles.reset} data-testid="vp-reset" disabled={!ready} onClick={reset}>{c.reset}</button>
   </article>;
 }
