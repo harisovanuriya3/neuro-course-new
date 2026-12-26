@@ -1,3 +1,4 @@
+import { repairExplainedRoutes } from "./course-foundation/repair-explained-routes";
 import { addExplainedRevision,hasExplainedRevision } from "./course-foundation/explained-m1-m2";
 import { applyVisualExplainedRevision } from "./course-foundation/module-twenty-explained-revision";
 import { applyR14InjuryRecoveryGlossary } from "./author-review/module-25-glossary-r14";
@@ -187,8 +188,12 @@ export function getLessonBeforeR14(moduleId: number, section: Section, language:
 
 export function getLesson(moduleId: number, section: Section, language: Language) {
   const original = getLessonBeforeR14(moduleId, section, language);
-  if(section==="tests"&&original?.kind==="tests"&&hasExplainedRevision(moduleId))return addExplainedRevision(original,language,moduleId);
-  if(moduleId===20&&section==="tests"&&original?.kind==="tests")return applyVisualExplainedRevision(original,language);
+  if(section==="tests"&&original?.kind==="tests"){
+    const active=hasExplainedRevision(moduleId)
+      ? addExplainedRevision(original,language,moduleId)
+      : moduleId===20 ? applyVisualExplainedRevision(original,language) : original;
+    return repairExplainedRoutes(active,moduleId);
+  }
   switch(moduleId) {
     case 19: {
       const glossary = applyR14SomatosensoryGlossary(moduleId, language, original);
