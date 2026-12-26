@@ -62,11 +62,11 @@ let patientStages=0, leakChecks=0;
 const cases=Array.from({length:25},(_,i)=>i+1).flatMap(id=>listVirtualPatientCases(id,"RU").map(c=>[id,c.id]));
 const expectedCases=Array.from({length:25},(_,i)=>[i+1,"original"]);
 expectedCases.push([3,"two-water-compartments-r2"],[4,"cool-segment-conduction-r2"],[5,"chloride-shunt-r2"],[7,"two-waves-one-muscle-r2"],[8,"two-peaks-r2"],[9,"sacral-signal-r2"],[10,"crossed-signs-r1"],[20,"missing-corner-r2"],[22,"sweat-reflex-r2"]);
-expectedCases.push([6,"feedforward-time-window"],[13,"cerebellar-network-published"],[14,"parallel-sensory-routes-simulation"],[21,"published-auditory-dissociation"],[23,"remember-to-press-simulation-r1"],[24,"daytime-tone-published-r1"]);
+expectedCases.push([6,"feedforward-time-window"],[13,"cerebellar-network-published"],[14,"parallel-sensory-routes-simulation"],[21,"published-auditory-dissociation"],[21,"flavor-without-aroma-r1"],[21,"vestibular-caloric-conversion-published"],[23,"remember-to-press-simulation-r1"],[24,"daytime-tone-published-r1"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
-  fail("expected exactly 25 original cases and fifteen separately authored cases");
+  fail("case registry count or IDs differ from the expected manifest");
 }
 for(const [id,caseId] of cases)for(const language of ["RU","EN","KZ"]){
   const scenario=getVirtualPatientScenario(id,language,caseId);
@@ -86,6 +86,26 @@ for(const [id,caseId] of cases)for(const language of ["RU","EN","KZ"]){
 patientStages===expectedCases.length*18&&leakChecks===(expectedCases.length-1)*18
   ? pass(`${patientStages} localized stages have three choices; ${leakChecks} active unified patient prompts do not repeat the options`)
   : fail("wrong localized patient-stage count");
+
+// Both new M21 cases must retain independent branches and scientific provenance.
+for (const [caseId,kind,source] of [
+  ["flavor-without-aroma-r1", "simulation", "https://pubmed.ncbi.nlm.nih.gov/16102541/"],
+  ["vestibular-caloric-conversion-published", "published-case", "https://pmc.ncbi.nlm.nih.gov/articles/PMC4960214/"],
+]) for (const language of ["RU","EN","KZ"]) {
+  const scenario=getVirtualPatientScenario(21,language,caseId);
+  const provenance=scenario?.provenance;
+  if (provenance?.kind!==kind || !provenance.citations.some(item=>item.href===source) ||
+      (kind==="published-case" ? provenance.documented.length<6 : provenance.documented.length!==0)) {
+    fail("M21 provenance incomplete: "+caseId+"/"+language);
+  }
+  const mechanisms=scenario?.stages.map(step=>step.mechanism) ?? [];
+  if (new Set(mechanisms).size!==6 || mechanisms.some(x=>x.length<40) ||
+      scenario?.stages.some(step=>["response","feedback"].some(field=>
+        new Set(step.options.map(option=>option[field])).size!==3 ||
+        step.options.some(option=>!option[field]?.trim())))) {
+    fail("M21 case needs distinct evidence, corrections and mechanisms: "+caseId+"/"+language);
+  }
+}
 
 const examSignals = [
   ["shuffled(q.options)", "Exam Center shuffles answer positions"],

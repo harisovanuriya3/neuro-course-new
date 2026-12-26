@@ -12,6 +12,8 @@ import { m6Simulation, m6SimulationId } from "./virtual-patient-m6-simulation";
 import { m13Recorded, m13RecordedId } from "./virtual-patient-m13-recorded";
 import { m14Simulation, m14SimulationId } from "./virtual-patient-m14-simulation";
 import { m21Recorded, m21RecordedId } from "./virtual-patient-m21-recorded";
+import { m21SmellSimulation, m21SmellSimulationId } from "./virtual-patient-m21-smell-simulation";
+import { m21VestibularRecorded, m21VestibularRecordedId } from "./virtual-patient-m21-vestibular-recorded";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -528,7 +530,7 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   6: [{ id:m6SimulationId, scenario:m6Simulation }],
   13: [{ id:m13RecordedId, scenario:m13Recorded }],
   14: [{ id:m14SimulationId, scenario:m14Simulation }],
-  21: [{ id:m21RecordedId, scenario:m21Recorded }],
+  21: [{ id:m21RecordedId, scenario:m21Recorded }, { id:m21SmellSimulationId, scenario:m21SmellSimulation }, { id:m21VestibularRecordedId, scenario:m21VestibularRecorded }],
   23: [{ id:m23SimulationId, scenario:m23Simulation }],
   24: [{ id:m24RecordedId, scenario:m24Recorded }],
 };
