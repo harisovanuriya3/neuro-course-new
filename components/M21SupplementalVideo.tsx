@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
+import { batchPatientMedia } from "../content/virtual-patient-batch-media";
 import type { Language } from "../content/course";
 import styles from "./UnifiedVirtualPatient.module.css";
 
 const copy = {
- RU: {title:"Видеоразбор", narration:"Озвучка и субтитры · Три языка", audio:"Язык видео", transcript:"Краткий разбор без видео", failed:"Не удалось воспроизвести видео. Краткий разбор доступен ниже.", caption:"Русские субтитры"},
- EN: {title:"Video review", narration:"Narration and captions · Three languages", audio:"Video language", transcript:"Read the summary without video", failed:"The video could not be played. The summary is available below.", caption:"English subtitles"},
- KZ: {title:"Бейнеталдау", narration:"Дыбыстау және субтитрлер · Үш тіл", audio:"Бейне тілі", transcript:"Қысқаша талдауды бейнесіз оқу", failed:"Бейне ойнатылмады. Төменде қысқаша талдауды оқуға болады.", caption:"Қазақша субтитрлер"},
+ RU: {title:"Видеоразбор", clip:"Фрагмент этапа", narration:"Озвучка и субтитры · Три языка", audio:"Язык видео", transcript:"Краткий разбор без видео", failed:"Не удалось воспроизвести видео. Краткий разбор доступен ниже.", caption:"Русские субтитры"},
+ EN: {title:"Video review", clip:"Stage video excerpt", narration:"Narration and captions · Three languages", audio:"Video language", transcript:"Read the summary without video", failed:"The video could not be played. The summary is available below.", caption:"English subtitles"},
+ KZ: {title:"Бейнеталдау", clip:"Кезеңнің бейнеүзіндісі", narration:"Дыбыстау және субтитрлер · Үш тіл", audio:"Бейне тілі", transcript:"Қысқаша талдауды бейнесіз оқу", failed:"Бейне ойнатылмады. Төменде қысқаша талдауды оқуға болады.", caption:"Қазақша субтитрлер"},
 } as const;
 
 const files: Record<string,string> = {
@@ -17,16 +18,16 @@ const files: Record<string,string> = {
 
 const languageName = { RU:"Русский", EN:"English", KZ:"Қазақша" } as const;
 
-export default function M21SupplementalVideo({ caseId, language, title, summary }: {caseId:string; language:Language; title:string; summary:string}) {
+export default function M21SupplementalVideo({ caseId, language, title, summary, stageExcerpt = false }: {caseId:string; language:Language; title:string; summary:string; stageExcerpt?:boolean}) {
  const [audioLanguage,setAudioLanguage] = useState<Language>(language);
  const [failed,setFailed] = useState(false);
- const name=files[caseId];
+ const name=stageExcerpt ? batchPatientMedia[caseId]?.file : (files[caseId] ?? batchPatientMedia[caseId]?.file);
  if (!name) return null;
  const c=copy[language];
- const label=c.title+": "+title;
+ const label=(stageExcerpt ? c.clip : c.title)+": "+title;
  const code=audioLanguage==="KZ"?"kk":audioLanguage.toLowerCase();
- const path="/media/patients/"+name+"-"+code;
- return <section data-testid="vp-case-video" aria-label={label} className={styles.caseVideo}>
+ const path="/media/patients/"+name+(stageExcerpt?"-excerpt":"")+"-"+code;
+ return <section data-testid={stageExcerpt ? "vp-case-clip" : "vp-case-video"} aria-label={label} className={styles.caseVideo}>
    <h4>{label}</h4><p>{c.narration}</p>
    <label className={styles.m21AudioLanguage}>{c.audio}
      <select value={audioLanguage} onChange={event=>{

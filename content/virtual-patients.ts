@@ -14,6 +14,10 @@ import { m14Simulation, m14SimulationId } from "./virtual-patient-m14-simulation
 import { m21Recorded, m21RecordedId } from "./virtual-patient-m21-recorded";
 import { m21SmellSimulation, m21SmellSimulationId } from "./virtual-patient-m21-smell-simulation";
 import { m21VestibularRecorded, m21VestibularRecordedId } from "./virtual-patient-m21-vestibular-recorded";
+import { m11Batch, m11BatchId } from "./virtual-patient-m11-batch";
+import { m15Batch, m15BatchId } from "./virtual-patient-m15-batch";
+import { m17Batch, m17BatchId } from "./virtual-patient-m17-batch";
+import { m20Batch, m20BatchId } from "./virtual-patient-m20-batch";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -525,7 +529,10 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   8: [{ id:m8CaseId, scenario:m8Case }],
   9: [{ id:m9CaseId, scenario:m9Case }],
   10: [{ id:pontineCaseId, scenario:pontineCase }],
-  20: [{ id:visualCaseId, scenario:visualCase }],
+  11: [{ id:m11BatchId, scenario:m11Batch }],
+  15: [{ id:m15BatchId, scenario:m15Batch }],
+  17: [{ id:m17BatchId, scenario:m17Batch }],
+  20: [{ id:visualCaseId, scenario:visualCase }, { id:m20BatchId, scenario:m20Batch }],
   22: [{ id:autonomicCaseId, scenario:autonomicCase }],
   6: [{ id:m6SimulationId, scenario:m6Simulation }],
   13: [{ id:m13RecordedId, scenario:m13Recorded }],

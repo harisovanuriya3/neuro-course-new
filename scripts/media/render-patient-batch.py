@@ -1,0 +1,124 @@
+from PIL import Image,ImageDraw,ImageFont
+from pathlib import Path
+import argparse, subprocess, os, math, wave, textwrap, tempfile, json, shutil
+a=argparse.ArgumentParser()
+a.add_argument('spec');a.add_argument('case');a.add_argument('lang');a.add_argument('output')
+a.add_argument('--panel',type=int,choices=[1,2,3])
+args=a.parse_args()
+rows=json.loads(Path(args.spec).read_text())
+m=rows[args.case]; l=args.lang; tag={'ru':'rus','en':'eng','kk':'kaz'}[l]
+label={'ru':'РЕАЛЬНЫЙ СЛУЧАЙ' if m["published"] else 'УЧЕБНАЯ СИМУЛЯЦИЯ','en':'PUBLISHED CASE' if m["published"] else 'TEACHING SIMULATION','kk':'ЖАРИЯЛАНҒАН ЖАҒДАЙ' if m["published"] else 'ОҚУ СИМУЛЯЦИЯСЫ'}[l]
+W,H=560,316; FPS=14
+folder=Path(args.output).resolve()
+folder.mkdir(parents=True,exist_ok=True)
+name=m["media"]+("-excerpt" if args.panel else "")+"-"+l
+preview=m[l]
+color=tuple(m["color"])
+pad=.45
+FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
+BOLD='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+font=lambda z:ImageFont.truetype(FONT,z)
+bold=lambda z:ImageFont.truetype(BOLD,z)
+ft,fb,fs,fm=font(17),bold(21),font(10),bold(11)
+es_local="/tmp/m21tts/root/usr/lib/x86_64-linux-gnu"
+tts=os.environ.get("ESPEAK_BIN") or shutil.which("espeak-ng") or "/tmp/m21tts/root/usr/bin/espeak-ng"
+env=dict(os.environ)
+es_data=os.environ.get("ESPEAK_BUNDLE")
+if tts.startswith("/tmp/m21tts/"):
+ es_data=es_data or es_local
+if es_data:
+ env["LD_LIBRARY_PATH"]=es_data+(":"+env["LD_LIBRARY_PATH"] if env.get("LD_LIBRARY_PATH") else "")
+path_args=["--path="+es_data] if es_data else []
+voice={'ru':'ru','en':'en-us','kk':'kk'}[l]
+def lines(text, width):
+   out=[];buf=''
+   for word in text.split():
+     q=(buf+' '+word).strip()
+     if ft.getlength(q)>width and buf: out.append(buf);buf=word
+     else:buf=q
+   if buf:out.append(buf)
+   return out
+def arr(d,x,y,xe,ye,fill):
+   d.line((x,y,xe,ye),fill=fill,width=3)
+   angle=math.atan2(ye-y,xe-x)
+   d.polygon([(xe,ye),(xe-9*math.cos(angle+.52),ye-9*math.sin(angle+.52)),(xe-9*math.cos(angle-.52),ye-9*math.sin(angle-.52))],fill=fill)
+def picture(i,p):
+  im=Image.new('RGB',(W,H),(240,248,249)); d=ImageDraw.Draw(im)
+  d.rectangle((0,0,W,52),fill=(17,41,48))
+  d.text((18,12),label,fill=(179,231,222),font=fm)
+  d.text((18,27),m['name'][l],fill=(255,255,255),font=fs)
+  if not args.panel: d.text((493,19),f'{i+1} / 3',fill=(255,255,255),font=ft)
+  d.rounded_rectangle((16,66,544,184),10,fill=(226,240,242),outline=(178,204,212))
+  d.rounded_rectangle((18,68,18+522*min(1,p),73),2,fill=color)
+  draw=m["draw"];ease=min(1,p*3)
+  if draw=="reach":
+   for j, v in enumerate((6,4,2)):
+     x=196+j*82;y=165-v*10*ease
+     d.rounded_rectangle((x,y,x+44,165),3,fill=color if j==i else (118,156,163))
+     d.text((x+15,110-v*6*ease),str(v),fill=(17,41,48),font=fm)
+   d.text((22,101),{'ru':'Ошибка, см','en':'Error, cm','kk':'Қате, см'}[l],fill=(17,41,48),font=fm)
+   d.text((22,125),{'ru':'Данные симуляции','en':'Simulated data','kk':'Оқу деректері'}[l],fill=(17,41,48),font=fs)
+  elif draw=="corridor":
+   d.line((105,87,458,87),fill=(116,147,156),width=2);d.line((105,167,458,167),fill=(116,147,156),width=2)
+   for x,y in ((192,104),(277,137),(366,96)):
+     d.rounded_rectangle((x,y,x+21,y+23),3,fill=(128,150,159))
+   nodes=[(112,130),(170,144),(230,145),(265,117),(330,115),(405,147),(455,135)]
+   count=min(6,max(1,int(7*ease)))
+   if i==1:
+    for j in range(count): arr(d,*nodes[j],*nodes[j+1],color)
+   else:
+    d.ellipse((111+200*ease,123,125+200*ease,137),fill=color)
+    if i==2:d.text((473,105),'?',fill=color,font=bold(27))
+  elif draw=='thermal':
+   units={'ru':'г/мин','en':'g/min','kk':'г/мин'}[l]
+   data=(10,10) if i==0 else (8,3)
+   labels={'ru':['Сухо','Влажно'],'en':['Dry','Humid'],'kk':['Құрғақ','Ылғалды']}[l]
+   for j,v in enumerate(data):
+    y=98+j*37
+    d.text((33,y+2),labels[j],fill=(17,41,48),font=fm)
+    d.rounded_rectangle((125,y,456,y+18),3,fill=(196,217,222))
+    d.rounded_rectangle((125,y,125+331*v/10*ease,y+18),3,fill=color if j==0 else (97,128,155))
+    d.text((470,y+2),f'{v} {units}',fill=(17,41,48),font=fm)
+  else:
+   for j in range(2):
+    c=color if j==i or i==2 else (151,178,187)
+    y=104+j*42
+    d.ellipse((118,y-10,138,y+10),fill=c)
+    arr(d,144,y,144+225*ease,y,c)
+    d.ellipse((375,y-10,395,y+10),outline=c,width=3)
+  title, text=preview[i]
+  d.text((19,199),title,fill=(14,50,63),font=fb)
+  for j,line in enumerate(lines(text,517)): d.text((19,233+j*20),line,fill=(30,56,63),font=ft)
+  if not args.panel: d.text((19,298),m['credit'],fill=(65,91,96),font=fs)
+  d.line((18,292,542,292),fill=(166,184,189),width=1)
+  return im
+def timing(seconds):
+ ms=round(seconds*1000)
+ return f'{ms//3600000:02d}:{(ms//60000)%60:02d}:{(ms//1000)%60:02d}.{ms%1000:03d}'
+with tempfile.TemporaryDirectory(prefix=name) as tmp:
+ tmp=Path(tmp); sounds=[]; cues=[]; pos=0
+ for i,(title,line) in enumerate(preview):
+  if args.panel and i!=args.panel-1: continue
+  wav=tmp/f'{i}.wav'
+  subprocess.run([tts,*path_args,'-v',voice,'-s','144','-w',str(wav),line],env=env,check=True,stderr=subprocess.DEVNULL)
+  out=tmp/f'{i}-24.wav'
+  subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i',str(wav),'-ar','24000','-ac','1',str(out)],check=True)
+  with wave.open(str(out),'rb') as w: n=w.getnframes();raw=w.readframes(n)
+  frame_count=math.ceil((pad+n/24000+.75)*FPS)
+  duration=frame_count/FPS; sounds.append((i,frame_count, b'\0'*round(24000*pad)*2 + raw))
+  cues.append((pos+pad,pos+pad+n/24000,line));pos+=duration
+ aud=tmp/'narration.wav'
+ total_frames=0
+ with wave.open(str(aud),'wb') as w:
+  w.setparams((1,2,24000,0,'NONE','not compressed'))
+  for _,n,raw in sounds:
+   audioframes=round((total_frames+n)*24000/FPS)-round(total_frames*24000/FPS)
+   w.writeframes(raw+b'\0'*(audioframes*2-len(raw)));total_frames+=n
+ (folder/(name+'.vtt')).write_text('WEBVTT\n\n'+'\n\n'.join(f'{timing(a)} --> {timing(b)}\n'+textwrap.fill(line,42) for a,b,line in cues)+'\n',encoding='utf-8')
+ out=folder/(name+'.mp4')
+ proc=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',str(aud),'-c:v','libx264','-preset','veryfast','-crf','25','-pix_fmt','yuv420p','-c:a','aac','-b:a','56k','-af','loudnorm=I=-18:TP=-1.8:LRA=10','-ar','48000','-metadata:s:a:0','language='+tag,'-movflags','+faststart','-shortest',str(out)],stdin=subprocess.PIPE)
+ for i,n,_ in sounds:
+  for j in range(n):proc.stdin.write(picture(i,j/max(1,n-1)).tobytes())
+ proc.stdin.close()
+ if proc.wait(): raise RuntimeError(name)
+ print(name,out.stat().st_size,round(pos,2))

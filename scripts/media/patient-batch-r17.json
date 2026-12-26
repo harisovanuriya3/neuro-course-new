@@ -1,0 +1,30 @@
+{
+ "m11": {
+  "media":"m11-reaching-review","draw":"reach","published":false,"color":[25,104,116],"credit":"Gordon · Ghez et al. | PMID 7714577 / 7714578",
+  "name":{"ru":"Точность движения","en":"Reaching accuracy","kk":"Қимыл дәлдігі"},
+  "ru":[["Сила сохранена","Рука развивает силу, но промахивается без зрительной подсказки."],["Где кисть?","Когда кисть скрыта, труднее назвать её положение."],["Курсор помогает","Ошибка в симуляции: 6 сантиметров без курсора, 4 после предварительного показа и 2 с курсором во время движения."]],
+  "en":[["Strength is preserved","The arm produces force but misses the target without visual feedback."],["Where is the hand?","When the hand is hidden, its position is harder to report."],["The cursor helps","Simulated error: six centimeters without a cursor, four after preview and two with a cursor during movement."]],
+  "kk":[["Бұлшықет күші сақталған","Қол күш шығарады, бірақ көру белгісінсіз нысанаға дәл жетпейді."],["Қол басы қайда?","Қол басы көрінбесе, оның қалпын айту қиындайды."],["Меңзер көмектеседі","Симуляциядағы қате: меңзерсіз алты, алдын ала көргенде төрт, ал қозғалыс кезінде меңзер көрінсе екі сантиметр."]]
+ },
+ "m15": {
+  "media":"m15-evaporation-review","draw":"thermal","published":false,"color":[156,77,40],"credit":"Berglund & Gonzalez | PMID 863845",
+  "name":{"ru":"Пот и теплоотдача","en":"Sweat and heat loss","kk":"Тер және жылу берілуі"},
+  "ru":[["Пота выделяется поровну","В модели в обоих условиях выделяется по 10 граммов пота в минуту."],["Испарение различается","В сухом воздухе испаряется 8 граммов в минуту, во влажном — 3."],["Теплоотдача различается","Когда испаряется меньше пота, этот путь отводит меньше тепла."]],
+  "en":[["Same sweat production","In the model, sweat secretion is ten grams per minute in both conditions."],["Evaporation differs","Eight grams evaporate per minute in dry air, compared with three in humid air."],["Heat loss differs","When less sweat evaporates, less heat is removed by this route."]],
+  "kk":[["Тер бірдей бөлінеді","Үлгіде екі жағдайда да минутына он грамм тер бөлінеді."],["Булану әртүрлі","Құрғақ ауада минутына сегіз грамм, ал ылғалды ауада үш грамм тер буланады."],["Жылу берілуі әртүрлі","Тер аз буланса, осы жолмен жылу да азырақ бөлінеді."]]
+ },
+ "m17": {
+  "media":"m17-two-inputs-review","draw":"inputs","published":true,"color":[98,67,138],"credit":"Feinstein et al. | PMID 21167712 / 23377128",
+  "name":{"ru":"Два источника сигнала","en":"Two signal sources","kk":"Сигналдың екі көзі"},
+  "ru":[["Внешние сигналы","В одном исследовании внешние стимулы вызывали у участницы слабый страх."],["Внутренний сигнал","В другом исследовании у той же участницы зарегистрировали паническую реакцию."],["Вывод ограничен","Разные условия дали разные ответы. Это не карта всех путей страха."]],
+  "en":[["External cues","In one study, external stimuli elicited little fear in the participant."],["Internal signal","The same participant experienced panic in a second study."],["Limits of inference","The conditions produced different responses. This does not map all pathways of fear."]],
+  "kk":[["Сыртқы белгілер","Бір зерттеуде сыртқы әсерлер қатысушыда әлсіз қорқыныш тудырды."],["Ішкі сигнал","Басқа зерттеуде сол қатысушының үрей реакциясы тіркелді."],["Қорытынды шектеулі","Әртүрлі жағдайларда жауаптар әртүрлі болды. Бұл қорқыныштың барлық жолдарын көрсетпейді."]]
+ },
+ "m20": {
+  "media":"m20-blindsight-review","draw":"corridor","published":true,"color":[32,105,118],"credit":"de Gelder et al. | DOI 10.1016/j.cub.2008.11.002",
+  "name":{"ru":"Обнаружение и обход","en":"Detection versus navigation","kk":"Анықтау және кедергіні айналып өту"},
+  "ru":[["Исходные пробы","В исходных пробах участник не мог надёжно обнаружить зрительные стимулы."],["Проба с препятствиями","В описанной пробе участник обошёл препятствия, ни с одним не столкнувшись. Схема условная."],["Точный путь неизвестен","Результат не доказывает, какой нервный путь обеспечил обход препятствий."]],
+  "en":[["Baseline tests","In baseline tests the participant could not reliably detect visual targets."],["Obstacle trial","In the reported trial the participant avoided obstacles without collisions. The diagram is illustrative."],["The pathway is unknown","The result does not establish which neural pathway enabled obstacle avoidance."]],
+  "kk":[["Бастапқы сынамалар","Бастапқы сынамаларда қатысушы көру нысандарын сенімді анықтай алмады."],["Кедергілер бар сынама","Сипатталған сынамада қатысушы кедергілерге соқтықпай айналып өтті. Сызба шартты."],["Нақты жол белгісіз","Нәтиже кедергілерді айналып өтуге қандай жүйкелік жол мүмкіндік бергенін дәлелдемейді."]]
+ }
+}

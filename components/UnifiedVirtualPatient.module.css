@@ -147,3 +147,9 @@
 .caseVideo video.m21WideVideo { width: min(100%, 630px); }
 .m21AudioLanguage { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
 .m21AudioLanguage select { max-width: 100%; }
+
+.vpBatchBars,.vpBatchCompare { list-style: none; padding: 0; margin: .8rem 0 0; display: grid; gap: .55rem; }
+.vpBatchBars li { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: .2rem .6rem; align-items:center; overflow-wrap: break-word; }
+.vpBatchBars li > .m21Track {grid-column: 1 / -1;}
+.vpBatchCompare { grid-template-columns: repeat(auto-fit,minmax(min(100%, 14rem),1fr)); }
+.vpBatchCompare li {display:grid; grid-template-columns:auto minmax(0,1fr); gap:.6rem; align-items:start; border:1px solid #c4dbe0; padding:.6rem; background:#fff; border-radius:8px; overflow-wrap:break-word; }

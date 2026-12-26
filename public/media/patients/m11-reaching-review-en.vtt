@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.400
+The arm produces force but misses the
+target without visual feedback.
+
+00:00:06.664 --> 00:00:10.826
+When the hand is hidden, its position is
+harder to report.
+
+00:00:12.093 --> 00:00:20.063
+Simulated error: six centimeters without a
+cursor, four after preview and two with a
+cursor during movement.

@@ -63,6 +63,7 @@ const cases=Array.from({length:25},(_,i)=>i+1).flatMap(id=>listVirtualPatientCas
 const expectedCases=Array.from({length:25},(_,i)=>[i+1,"original"]);
 expectedCases.push([3,"two-water-compartments-r2"],[4,"cool-segment-conduction-r2"],[5,"chloride-shunt-r2"],[7,"two-waves-one-muscle-r2"],[8,"two-peaks-r2"],[9,"sacral-signal-r2"],[10,"crossed-signs-r1"],[20,"missing-corner-r2"],[22,"sweat-reflex-r2"]);
 expectedCases.push([6,"feedforward-time-window"],[13,"cerebellar-network-published"],[14,"parallel-sensory-routes-simulation"],[21,"published-auditory-dissociation"],[21,"flavor-without-aroma-r1"],[21,"vestibular-caloric-conversion-published"],[23,"remember-to-press-simulation-r1"],[24,"daytime-tone-published-r1"]);
+expectedCases.push([11,"reaching-without-hand-vision"],[15,"evaporation-bottleneck-batch"],[17,"fear-two-inputs-published-r1"],[20,"blindsight-route-published"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
@@ -104,6 +105,28 @@ for (const [caseId,kind,source] of [
         new Set(step.options.map(option=>option[field])).size!==3 ||
         step.options.some(option=>!option[field]?.trim())))) {
     fail("M21 case needs distinct evidence, corrections and mechanisms: "+caseId+"/"+language);
+  }
+}
+
+const {batchPatientMedia}=load("content/virtual-patient-batch-media.ts");
+for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
+  for (const [language,code] of [["RU","ru"],["EN","en"],["KZ","kk"]]) {
+    const data=getVirtualPatientScenario(asset.moduleId,language,caseId);
+    const expectedKind=[17,20].includes(asset.moduleId) ? "published-case" : "simulation";
+    if (!data?.stages.some(s=>s.id===asset.stageId) || data?.provenance?.kind!==expectedKind ||
+         !(data?.provenance?.citations.length>0) ||
+         data?.stages.some(step=>["response","feedback"].some(field=>
+          new Set(step.options.map(option=>option[field])).size!==3))) {
+      fail("invalid batch patient/branch/provenance mapping: "+caseId+"/"+language);
+    }
+    const stem="public/media/patients/"+asset.file+"-"+code;
+    if (!fs.existsSync(path.join(root,stem+".mp4")) || fs.statSync(path.join(root,stem+".mp4")).size<1000 ||
+         !fs.existsSync(path.join(root,stem+".vtt")) || !read(stem+".vtt").startsWith("WEBVTT") ||
+         !fs.existsSync(path.join(root,"public/media/patients/"+asset.file+"-excerpt-"+code+".mp4")) ||
+         !fs.existsSync(path.join(root,"public/media/patients/"+asset.file+"-excerpt-"+code+".vtt")) ||
+         (asset.values && (!asset.max || asset.copy[language].rows.length!==asset.values.length || asset.values.some(x=>x<0||x>asset.max)))) {
+      fail("batch patient media missing or invalid: "+caseId+"/"+language);
+    }
   }
 }
 
