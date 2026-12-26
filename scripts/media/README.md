@@ -21,3 +21,10 @@ Use `--panel N` to build a self-contained excerpt with its own matched captions.
 M11 uses panel 3; M15, M17 and M20 use panel 2. Each excerpt is gated by the
 specific submitted decision for that stage, and deliberately omits later
 findings. Full reviews remain available only after all six decisions.
+
+To build a whole new pack with paired stage excerpts, include one medically
+reviewed `excerptPanel` per case in the manifest and run:
+
+```sh
+python scripts/media/build-patient-pack.py scripts/media/patient-batch-r18.json public/media/patients
+```

@@ -18,6 +18,10 @@ import { m11Batch, m11BatchId } from "./virtual-patient-m11-batch";
 import { m15Batch, m15BatchId } from "./virtual-patient-m15-batch";
 import { m17Batch, m17BatchId } from "./virtual-patient-m17-batch";
 import { m20Batch, m20BatchId } from "./virtual-patient-m20-batch";
+import { m2Batch, m2BatchId } from "./virtual-patient-m2-batch";
+import { m12Batch, m12BatchId } from "./virtual-patient-m12-batch";
+import { m18Batch, m18BatchId } from "./virtual-patient-m18-batch";
+import { m25Batch, m25BatchId } from "./virtual-patient-m25-batch";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -522,6 +526,10 @@ function subjectMentor(language: Language, stage: number, observation: string, c
 export const defaultVirtualPatientId = "original";
 
 const supplementalPatientCases: Record<number, { id:string; scenario:(language:Language)=>VirtualPatientScenario }[]> = {
+  2: [{ id:m2BatchId, scenario:m2Batch }],
+  12: [{ id:m12BatchId, scenario:m12Batch }],
+  18: [{ id:m18BatchId, scenario:m18Batch }],
+  25: [{ id:m25BatchId, scenario:m25Batch }],
   3: [{ id:m3CaseId, scenario:m3Case }],
   4: [{ id:m4CaseId, scenario:m4Case }],
   5: [{ id:m5CaseId, scenario:m5Case }],

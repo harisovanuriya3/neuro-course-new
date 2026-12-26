@@ -1,0 +1,30 @@
+{
+ "m2": {
+  "media":"m02-emg-control-review","draw":"emg","published":false,"excerptPanel":2,"color":[24,110,123],"credit":"De Luca et al. | PMID 20206934",
+  "name":{"ru":"Сигнал мышцы или артефакт?","en":"Muscle signal or artifact?","kk":"Бұлшықет сигналы ма, әлде артефакт па?"},
+  "ru":[["Кисть движется","В учебной записи широкий выброс совпадает с началом движения."],["Движется только кабель","Похожий выброс появляется при неподвижной кисти. Это указывает на вклад артефакта."],["Кабель закреплён","При удержании усилия отдельный ЭМГ-сигнал сохраняется. Не вся активность была артефактом."]],
+  "en":[["The wrist moves","In the simulation a broad deflection coincides with movement onset."],["Only the lead moves","A similar deflection appears with the wrist still, consistent with a contribution from artifact."],["The lead is secured","A separate EMG signal persists while force is held. Not all activity was artifact."]],
+  "kk":[["Білезік қозғалады","Оқу жазбасында кең ауытқу қимылдың басталуымен сәйкес келеді."],["Тек сым қозғалады","Білезік қозғалмаса да, ұқсас ауытқу бар. Бұған артефакт үлес қосуы мүмкін."],["Сым бекітілген","Күшті ұстап тұрғанда бөлек ЭМГ сигналы сақталады. Белсенділіктің бәрі артефакт емес."]]
+ },
+ "m12": {
+  "media":"m12-caudate-review","draw":"laterality","published":true,"excerptPanel":2,"color":[139,69,67],"credit":"Cureus 2023 | PMC10693717",
+  "name":{"ru":"Гемихорея и хвостатое ядро","en":"Hemichorea and the caudate","kk":"Гемихорея және құйрықты ядро"},
+  "ru":[["Правая сторона","В статье описаны непроизвольные движения справа и слабость на той же стороне."],["Левое хвостатое ядро","На МРТ выявили острый очаг в левом хвостатом ядре. Механизм по одному снимку не установить."],["Разная динамика","Со временем слабость справа уменьшилась, а хореические движения участились."]],
+  "en":[["Right side","The report describes right-sided involuntary movements and weakness on the same side."],["Left caudate","MRI showed an acute lesion in the left caudate. Imaging alone cannot establish the mechanism."],["Different trajectories","Over time right-sided weakness eased while choreiform movements became more frequent."]],
+  "kk":[["Оң жақ","Мақалада оң жақтағы еріксіз қимылдар мен оң жақтағы әлсіздік сипатталған."],["Сол жақтағы құйрықты ядро","МРТ сол жақтағы құйрықты ядрода жедел ошақты көрсетті. Бір кескіннен тетікті анықтау мүмкін емес."],["Өзгерісі әртүрлі","Кейін оң жақтағы әлсіздік азайып, хореялық қимылдар жиіледі."]]
+ },
+ "m18": {
+  "media":"m18-face-identity-review","draw":"faces","published":true,"excerptPanel":2,"color":[37,102,130],"credit":"Busigny et al. | PMID 20362595",
+  "name":{"ru":"Лица и предметы","en":"Faces and objects","kk":"Бет-әлпет пен заттар"},
+  "ru":[["Две группы стимулов","Исследователи отдельно оценивали индивидуальное распознавание лиц и отдельных экземпляров предметов."],["Лица трудно различить","В описанном случае распознавание индивидуальной принадлежности лица оказалось затруднено."],["Результаты с предметами","В проверенных заданиях распознавание отдельных экземпляров предметов было сохранено."]],
+  "en":[["Two groups of stimuli","The researchers assessed recognition of individual faces and individual objects separately."],["Facial identity is impaired","In this case the participant had difficulty recognizing facial identity."],["Object performance","Recognition of individual objects was preserved in the tasks used."]],
+  "kk":[["Тітіркендіргіштердің екі тобы","Зерттеушілер жеке бет-әлпеттер мен жеке заттарды тануды бөлек бағалады."],["Бет-әлпетті ажырату қиын","Осы жағдайда қатысушының адамды бет-әлпетінен тануы қиындаған."],["Заттарды тану","Тексерілген тапсырмаларда жеке заттарды тану сақталған."]]
+ },
+ "m25": {
+  "media":"m25-cursor-adaptation-review","draw":"adapt","published":false,"excerptPanel":3,"color":[107,78,141],"credit":"Mazzoni & Krakauer; Taylor et al. | PMID 16597717 / 24553942",
+  "name":{"ru":"Последействие адаптации","en":"Adaptation aftereffect","kk":"Бейімделудің кейінгі әсері"},
+  "ru":[["До поворота","В учебной модели рука и курсор направлены прямо: ноль градусов."],["Смещение курсора","Курсор повёрнут на плюс тридцать. Руку направляют на минус тридцать, и курсор идёт прямо."],["Поворота уже нет","Студент целится прямо, курсор скрыт, но рука отклоняется на минус двенадцать градусов."]],
+  "en":[["Before rotation","In the simulation the hand and cursor point straight ahead, at zero degrees."],["Cursor rotation","With plus thirty degrees of rotation, the hand aims at minus thirty and the cursor goes straight."],["Rotation is removed","The participant aims straight with the cursor hidden, but the hand deviates by minus twelve degrees."]],
+  "kk":[["Бұрылуға дейін","Оқу үлгісінде қол мен меңзер тура бағытталған: нөл градус."],["Меңзер бұрылды","Меңзер плюс отыз градусқа бұрылады. Қол минус отызға бағытталса, меңзер тура жүреді."],["Бұрылу өшірілді","Қатысушы тура көздейді, меңзер жасырылған, бірақ қол минус он екі градусқа ауытқиды."]]
+ }
+}

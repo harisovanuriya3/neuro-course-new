@@ -79,6 +79,44 @@ def picture(i,p):
     d.rounded_rectangle((125,y,456,y+18),3,fill=(196,217,222))
     d.rounded_rectangle((125,y,125+331*v/10*ease,y+18),3,fill=color if j==0 else (97,128,155))
     d.text((470,y+2),f'{v} {units}',fill=(17,41,48),font=fm)
+  elif draw=='emg':
+   for j in range(2):
+    y=106+j*44
+    d.line((88,y,474,y),fill=(143,169,179),width=1)
+    pts=[]
+    for k in range(max(2,round(300*ease))):
+     envelope=math.exp(-((k-119)/48)**2)
+     raw=(math.sin(k*0.21)*.25+math.sin(k*.58)*.32+math.sin(k*.07)*.60)*envelope
+     pulse=math.exp(-((k-119)/24)**2)
+     pts.append((88+k*1.23,round(y+17*(raw if j==0 else pulse))))
+    d.line(pts,fill=color if j==i%2 else (83,127,158),width=2)
+  elif draw=='laterality':
+   for j in range(2):
+    x=170+220*j
+    d.ellipse((x-23,86,x+23,132),outline=(83,130,141),width=3)
+    d.ellipse((x-8,101,x+8,117),fill=color if j==0 else (167,191,197))
+    d.rounded_rectangle((x-42,141,x+42,165),8,outline=(83,130,141),width=2)
+   highlight=int(129*ease+85)
+   d.rounded_rectangle((348,141,432,165),8,outline=(highlight,105,99),width=3)
+  elif draw=='faces':
+   cx=188;cy=125
+   d.ellipse((cx-37,cy-42,cx+37,cy+42),outline=color,width=4)
+   for dx in [-12,12]: d.ellipse((cx+dx-3,cy-14,cx+dx+3,cy-8),fill=color)
+   d.arc((cx-15,cy-1,cx+15,cy+23),10,170,fill=color,width=3)
+   d.rounded_rectangle((323,90,388,158),10,outline=(83,130,141),width=4)
+   for k in range(3):
+    x=338+12*k
+    if ease>(k/3): d.line((x,116,x,137),fill=color,width=3)
+  elif draw=='adapt':
+   origin=(115,153); reach=235; goal=(350,153)
+   d.line((origin,goal),fill=(132,160,168),width=2)
+   if i<2:
+    d.ellipse((goal[0]-10,goal[1]-10,goal[0]+10,goal[1]+10),outline=(83,130,141),width=3)
+   angle=math.radians([0,-30,-12][i])
+   # Schematic hand vector: clockwise is positive with the image y-axis down.
+   radius=128*ease
+   arr(d,*origin,origin[0]+radius*math.cos(angle),origin[1]+radius*math.sin(angle),color)
+   d.text((402,107),["0°","−30°","−12°"][i],fill=color,font=bold(22))
   else:
    for j in range(2):
     c=color if j==i or i==2 else (151,178,187)
