@@ -1,7 +1,7 @@
 "use client";
 
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Language } from "../content/course";
@@ -9,6 +9,7 @@ import { emptyPatientProgress, readPatientProgress, savePatientProgress, type Pa
 import styles from "./VirtualPatient.module.css";
 import VoiceTextarea from "./VoiceTextarea";
 import {recordOutcome} from "../lib/courseProgress";
+import { patientAnswerTextCopy, patientAnswerTextStatus } from "../lib/patientAnswerText";
 
 const diagnosisCopy = {
   RU: { label: "Ваше предварительное предположение", compare: "Сравнить с вариантами", note: "Сначала напишите своими словами, что вы думаете и почему. Затем сравните с вариантами и разбором." },
@@ -95,6 +96,7 @@ const text = {
 export default function VirtualPatient({ language }: { language: Language }) {
   const [progress, setProgress] = useState<PatientProgress>(emptyPatientProgress);
   const [ready, setReady] = useState(false);
+  const textHintId = useId();
   const [stage, setStage] = useState(0);
   const [showOptions, setShowOptions] = useState(false);
   const [questionText, setQuestionText] = useState("");
@@ -113,6 +115,11 @@ export default function VirtualPatient({ language }: { language: Language }) {
   }, [language]);
   const c = text[language];
   const d = dialogueCopy[language];
+  const writing = patientAnswerTextCopy[language];
+  const diagnosisStatus = patientAnswerTextStatus(progress.diagnosisText);
+  const questionStatus = patientAnswerTextStatus(questionText,"question");
+  const requiredQuestions = Number(progress.asked.includes(0)) + Number(progress.asked.includes(1));
+  const historyReady = {RU:"Оба обязательных вопроса заданы. Нажмите «Дальше».",EN:"Both required questions were asked. Select Continue.",KZ:"Екі міндетті сұрақ қойылды. «Әрі қарай» түймесін басыңыз."}[language];
   const answered = progress.answers.filter(value => value !== null).length;
   useEffect(() => {
     if (!ready || answered !== 6) return;
@@ -134,7 +141,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
   }
   function submitQuestion() {
     const clean = questionText.trim();
-    if (!clean) return;
+    if (patientAnswerTextStatus(clean,"question") !== "ready") return;
     const looksLikeStatement = /(^|\s)(думаю|считаю|полагаю|это|диагноз|because|think|diagnosis|болуы|деп ойлаймын)(\s|[.,!:;?]|$)/i.test(clean);
     const index = looksLikeStatement ? -1 : classifyQuestion(clean, language);
     const reasoning = looksLikeStatement ? classifyStatement(clean, language) : null;
@@ -145,12 +152,14 @@ export default function VirtualPatient({ language }: { language: Language }) {
     if (reasoning) speakTeacher(reply); else speakPatient(reply);
   }
   function evaluateDiagnosis() {
+    if (!ready || patientAnswerTextStatus(progress.diagnosisText) !== "ready") return;
     const level = classifyStatement(progress.diagnosisText, language);
     const result = level === "supported" ? "good" : level === "partial" ? "partial" : "review";
     setDiagnosisAssessment(result);
     setShowOptions(true);
   }
   function select(index: number) {
+    if (!ready || (stage === 4 && selected === null && (!showOptions || diagnosisStatus !== "ready"))) return;
     update({ ...progress, answers: progress.answers.map((answer, i) => i === stage ? index : answer), firstTryCorrect: progress.firstTryCorrect.map((correct, i) => i === stage && progress.answers[i] === null ? index === 0 : correct) });
   }
   const [masterVolume, setMasterVolume] = useState(1);
@@ -221,14 +230,15 @@ export default function VirtualPatient({ language }: { language: Language }) {
         <progress value={answered} max={6} aria-label={c.stage} />
         <h2>{stage===0?c.tasks[0]:stages[stage]}</h2>
         {stage === 4 && <div>
-          <VoiceTextarea language={language} label={diagnosisCopy[language].label} rows={4} maxLength={5000} value={progress.diagnosisText} disabled={!ready} onValue={text => update({ ...progress, diagnosisText: text })} />
-          <p>{diagnosisCopy[language].note}</p>
-          {!showOptions && selected === null && <button type="button" disabled={!progress.diagnosisText.trim()} onClick={evaluateDiagnosis}>{diagnosisCopy[language].compare}</button>}
+          <VoiceTextarea language={language} label={diagnosisCopy[language].label} rows={4} maxLength={5000} value={progress.diagnosisText} aria-describedby={textHintId} disabled={!ready} onValue={text => update({ ...progress, diagnosisText: text })} />
+          <p id={textHintId} data-testid="vp-m1-answer-hint">{diagnosisStatus === "placeholder" ? writing.placeholder : diagnosisStatus === "too-short" ? writing.short : diagnosisCopy[language].note}</p>
+          {!showOptions && selected === null && <button type="button" data-testid="vp-m1-compare" disabled={!ready || diagnosisStatus !== "ready"} onClick={evaluateDiagnosis}>{diagnosisCopy[language].compare}</button>}
           {diagnosisAssessment && <div className={styles.teacherDecision} role="status"><strong>{d.teacher}:</strong><p>{teacherNow}</p><button type="button" onClick={() => speakTeacher(teacherNow)}>🔊 {d.voiceTeacher}</button></div>}
         </div>}
         {stage === 0 ? <div>
-          <VoiceTextarea language={language} label={d.label} rows={2} maxLength={500} value={questionText} disabled={!ready} onValue={setQuestionText} />
-          <button type="button" disabled={!questionText.trim()} onClick={submitQuestion}>{d.send}</button>
+          <VoiceTextarea language={language} label={d.label} rows={2} maxLength={500} value={questionText} aria-describedby={textHintId} disabled={!ready} onValue={setQuestionText} />
+          <button type="button" data-testid="vp-m1-ask" disabled={!ready || questionStatus !== "ready"} onClick={submitQuestion}>{d.send}</button>
+          <p id={textHintId}>{questionStatus === "placeholder" ? writing.question : requiredQuestions === 2 ? historyReady : c.hint} ({requiredQuestions}/2)</p>
           {dialogue.length > 0 && <div className={styles.dialogue} aria-live="polite">{dialogue.map((turn,i)=><div key={i}><p><strong>{d.student}:</strong> {turn.question}</p><p><strong>{d.patient}:</strong> {turn.reply}</p>{turn.feedback && <div className={styles.teacherFeedback}><Image className={styles.teacherAvatarImage} src="/images/module1/virtual-mentor-clinic.png" width={96} height={96} alt=""/><div><p><strong>{d.teacher}:</strong> {turn.feedback}</p><button type="button" onClick={() => speakTeacher(turn.feedback!)}>🔊 {d.voiceTeacher}</button></div></div>}</div>)}</div>}
 
           {progress.asked.length > 0 && <aside className={styles.findings}><strong>{d.known}:</strong><ul>{progress.asked.map(i => <li key={i}>{c.replies[i]}</li>)}</ul></aside>}
@@ -237,8 +247,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
             <button type="button" disabled={!ready || progress.asked.includes(i)} onClick={() => ask(i)}>{question}</button>
             {progress.asked.includes(i) && <div><p><strong>{c.asked}:</strong> {c.replies[i]}</p><button type="button" onClick={() => speakPatient(c.replies[i])}>🔊 {c.voicePatient}</button></div>}
           </div>)}</div>
-          {selected === null && <p>{c.hint}</p>}
-        </div> : (stage !== 4 || showOptions || selected !== null) && <fieldset disabled={!ready}>
+        </div> : (stage !== 4 || (showOptions && diagnosisStatus === "ready") || selected !== null) && <fieldset disabled={!ready}>
           <legend>{c.choice}</legend>
           {([0,1,2].map(position => (position+stage)%3)).map(index => <label key={index} className={selected === index ? styles.selected : undefined}>
             <input type="radio" name={`patient-${stage}`} checked={selected === index} onChange={() => select(index)} /> {branchOptions[stage][index]}
@@ -263,7 +272,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         </div>}
         <div className={styles.actions}>
           <button type="button" onClick={() => setStage(value => value - 1)} disabled={stage === 0}>{c.previous}</button>
-          {stage < 5 ? <button type="button" onClick={() => setStage(value => value + 1)} disabled={selected === null}>{c.next}</button> : answered === 6 ? <Link href={`/modules/1/progress?lang=${language}`}>{c.result}</Link> : null}
+          {stage < 5 ? <button type="button" data-testid="vp-m1-next" onClick={() => setStage(value => value < 5 && progress.answers[value] !== null ? value + 1 : value)} disabled={selected === null}>{c.next}</button> : answered === 6 ? <Link href={`/modules/1/progress?lang=${language}`}>{c.result}</Link> : null}
         </div>
       </div>
       <aside className={styles.teacherPanel} aria-live="polite">

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useState } from "react";
 import type { Language } from "../content/course";
 import { defaultVirtualPatientId, getVirtualPatientScenario, listVirtualPatientCases } from "../content/virtual-patients";
 import AuditoryCaseVideo from "./AuditoryCaseVideo";
@@ -14,6 +14,7 @@ import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { recordOutcome } from "../lib/courseProgress";
+import { patientAnswerTextStatus, patientAnswerTextCopy } from "../lib/patientAnswerText";
 
 const interfaceCopy = {
   RU: { stage: "Этап", case: "Пациент / учебный случай", situation: "Что происходит", newData: "Что стало известно", task: "Что нужно решить", why: "Почему так происходит", answer: "Почему вы выбрали этот вариант?", placeholder: "Напишите коротко своими словами…", patient: "Что получилось", mentor: "Наставник", feedback: "Разбор решения", next: "Дальше", previous: "Назад", reset: "Пройти случай заново", listen: "Слушать", stop: "Остановить", restartAudio: "Сначала", choose: "Выберите решение", correct: "Да, этот выбор подходит к ситуации.", revise: "Этот вариант стоит пересмотреть. Сравните его с данными случая.", locked: "Сначала закончите предыдущий этап.", final: "Итог по случаю", saved: "Ответы сохраняются при переходе между этапами.", history: "Что произошло после прошлого решения", completed: "Случай завершён: все 6 этапов пройдены.", reasoningRequired: "Коротко напишите, почему вы выбрали этот вариант.", stagesLocked: "Этапы открываются по порядку. Закончите текущий, чтобы перейти дальше." },
@@ -27,7 +28,7 @@ const decisionCopy = {
   KZ: { profile:"Шешімдер профилі", correct:"Сәйкес шешімдер", strong:"Осы жағдайдағы шешімдердің көбі дұрыс", forming:"Клиникалық ойлау қалыптасуда", review:"Механизмді қайталау қажет", next:"Ұсыныс", strongNext:"Келесі модульге немесе қорытынды бақылауға өтіңіз.", formingNext:"Қате кезеңдерді қайталап, механизмді қайта түсіндіріңіз.", reviewNext:"Теория мен клиникалық көпірге оралып, пациент жағдайын қайта өтіңіз.", errorStage:"Талдау қажет" },
 } as const;
 
-import { emptyUnifiedPatient as emptyState, restoreUnifiedPatient, commitUnifiedStage, retryUnifiedStage, type UnifiedPatientState as StoredState } from "../lib/unifiedPatientState";
+import { emptyUnifiedPatient as emptyState, restoreUnifiedPatient, commitUnifiedStage, advanceUnifiedStage, retryUnifiedStage, type UnifiedPatientState as StoredState } from "../lib/unifiedPatientState";
 
 const provenanceCopy = {
   RU: { published:"По опубликованному клиническому случаю", simulation:"Учебная симуляция", pending:"Источники откроются после прохождения случая.", section:"Научная основа и происхождение данных", documented:"Что описано в статье", adaptation:"Что добавлено для обучения", sources:"Источники" },
@@ -92,6 +93,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
   const [activeAudio, setActiveAudio] = useState<"patient" | "mentor" | null>(null);
   const storageKey = original ? `neuro-course:virtual-patient:${moduleId}:v2` : `neuro-course:virtual-patient:${moduleId}:case:${caseId}:v1`;
   const ready = loadedKey === storageKey;
+  const answerHintId = useId();
 
   useEffect(() => {
     if (loadedKey === storageKey) return;
@@ -133,7 +135,9 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
   const previousSelection = state.current > 0 ? state.selected[state.current - 1] : null;
   const previousOption = previousSelection === null ? null : scenario.stages[state.current - 1].options[previousSelection];
   const complete = selected !== null;
-  const reasoningComplete = state.notes[state.current].trim().length >= 12;
+  const answerStatus = patientAnswerTextStatus(state.notes[state.current]);
+  const reasoningComplete = answerStatus === "ready";
+  const validation = patientAnswerTextCopy[language];
   const decisionCommitted = state.committed[state.current];
   const submitCopy = {
     RU: { check: "Показать разбор", retry: "Повторить с этого этапа", warning: "Повтор этого этапа сбросит ответы на нём и на последующих этапах." },
@@ -179,11 +183,6 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
     setState((value) => value.committed[value.current] ? value : ({ ...value, notes: value.notes.map((item, i) => i === value.current ? note : item) }));
   }
 
-  function next() {
-    if (!decisionCommitted || state.current === 5) return;
-    setState((value) => ({ ...value, current: value.current + 1, unlocked: Math.max(value.unlocked, value.current + 1) }));
-  }
-
   function reset() {
     try { localStorage.removeItem(storageKey); } catch {}
     setState(emptyState());
@@ -227,11 +226,17 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         <fieldset disabled={!ready || decisionCommitted}><legend>{c.choose}</legend>
           {stage.options.map((option, index) => <label key={option.id} className={selected === index ? styles.selected : undefined}><input type="radio" name={`vp-${moduleId}-${caseId}-${state.current}`} checked={selected === index} onChange={() => choose(index)} /> {option.text}</label>)}
         </fieldset>
-        <label className={styles.reasoning}><strong>{c.answer}</strong><VoiceTextarea language={language} value={state.notes[state.current]} onValue={updateNote} placeholder={c.placeholder} rows={4} disabled={!ready || decisionCommitted} /></label>
+        <label className={styles.reasoning}><strong>{c.answer}</strong><VoiceTextarea language={language} value={state.notes[state.current]} onValue={updateNote} placeholder={c.placeholder} rows={4} maxLength={5000} aria-describedby={answerHintId} disabled={!ready || decisionCommitted} /></label>
+        <p id={answerHintId} data-testid="vp-answer-hint" className={styles.saved} role="status">
+          {decisionCommitted
+            ? (state.current < 5 ? validation.next : c.completed)
+            : (answerStatus === "too-short" ? validation.short
+               : answerStatus === "placeholder" ? validation.placeholder
+               : validation.explanation)}
+        </p>
         <p className={styles.saved}>{c.saved}</p>
         {!decisionCommitted && <button type="button" data-testid="vp-submit" disabled={!ready || !complete || !reasoningComplete} onClick={() => setState(commitUnifiedStage)}>{submitCopy.check}</button>}
-        {decisionCommitted && <div><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button><p className={styles.saved}>{submitCopy.warning}</p></div>}
-        {selectedOption && !reasoningComplete && <p role="status" className={styles.saved}>{c.reasoningRequired}</p>}
+        {decisionCommitted && <div className={styles.actions}><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button>{state.current < 5 && <button type="button" data-testid="vp-next" onClick={() => setState(advanceUnifiedStage)}>{c.next}</button>}<p className={styles.saved}>{submitCopy.warning}</p></div>}
         {selectedOption && decisionCommitted && <div className={styles.response} role="status" aria-live="polite"><div className={styles.responseHeaderControls}><h3>{c.patient}</h3><AudioControls value={selectedOption.response} role="patient" /></div><div className={styles.audioText}><p>{selectedOption.response}</p></div></div>}
         {selectedOption && decisionCommitted && <div className={selected === stage.correctOption ? styles.feedbackGood : styles.feedbackReview}><h3>{c.feedback}</h3><strong>{selected === stage.correctOption ? c.correct : c.revise}</strong><p>{selectedOption.feedback}</p><h3>{c.why}</h3><p>{stage.mechanism}</p></div>}
         {moduleId === 21 && ready && selectedOption && decisionCommitted && <M21PatientVisual stageId={stage.id} language={language} />}
@@ -271,7 +276,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
             })}
           </ol>
         </section>}
-        <div className={styles.actions}><button type="button" disabled={state.current === 0} onClick={() => setState((value) => ({ ...value, current: value.current - 1 }))}>{c.previous}</button>{state.current < 5 && <button type="button" disabled={!decisionCommitted} onClick={next}>{c.next}</button>}</div>
+        <div className={styles.actions}><button type="button" disabled={state.current === 0} onClick={() => setState((value) => ({ ...value, current: value.current - 1 }))}>{c.previous}</button></div>
       </section>
       <aside className={styles.mentorCard} aria-live="polite">
         <Image src="/images/module1/virtual-mentor-clinic.png" width={1456} height={1024} sizes="(max-width: 700px) 100vw, 270px" alt={c.mentor} />

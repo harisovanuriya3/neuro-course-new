@@ -1,3 +1,5 @@
+import { patientAnswerTextStatus } from "./patientAnswerText";
+
 export type UnifiedPatientState = { current: number; unlocked: number; selected: (number | null)[]; notes: string[]; committed: boolean[] };
 const stageCount = 6;
 export function emptyUnifiedPatient(): UnifiedPatientState {
@@ -10,7 +12,7 @@ export function restoreUnifiedPatient(raw: string | null): UnifiedPatientState {
     const selected = Array.from({ length: stageCount }, (_, index) => Number.isInteger(parsed.selected[index]) && parsed.selected[index] >= 0 && parsed.selected[index] <= 2 ? parsed.selected[index] as number : null);
     const notes = Array.from({ length: stageCount }, (_, index) => typeof parsed.notes[index] === "string" ? parsed.notes[index].slice(0, 5000) as string : "");
     const explicit = Array.isArray(parsed.committed);
-    const committed = Array.from({ length: stageCount }, (_, index) => selected[index] !== null && notes[index].trim().length >= 12 && (!explicit || parsed.committed[index] === true));
+    const committed = Array.from({ length: stageCount }, (_, index) => selected[index] !== null && (explicit ? (parsed.committed[index] === true && Boolean(notes[index].trim())) : notes[index].trim().length >= 12));
     const firstIncomplete = committed.indexOf(false);
     const available = firstIncomplete < 0 ? stageCount - 1 : firstIncomplete;
     for(let i=available+1;i<stageCount;i++){selected[i]=null;notes[i]="";committed[i]=false;}
@@ -21,8 +23,13 @@ export function restoreUnifiedPatient(raw: string | null): UnifiedPatientState {
 }
 export function commitUnifiedStage(state: UnifiedPatientState): UnifiedPatientState {
   const stage = state.current;
-  if (state.committed[stage] || state.selected[stage] === null || state.notes[stage].trim().length < 12) return state;
+  if (state.committed[stage] || state.selected[stage] === null || patientAnswerTextStatus(state.notes[stage]) !== "ready") return state;
   return {...state, committed: state.committed.map((item,index) => index === stage || item)};
+}
+export function advanceUnifiedStage(state: UnifiedPatientState): UnifiedPatientState {
+  if (!state.committed[state.current] || state.current >= stageCount - 1) return state;
+  const current = state.current + 1;
+  return {...state, current, unlocked: Math.max(state.unlocked,current)};
 }
 export function retryUnifiedStage(state: UnifiedPatientState): UnifiedPatientState {
   if (!state.committed[state.current]) return state;
