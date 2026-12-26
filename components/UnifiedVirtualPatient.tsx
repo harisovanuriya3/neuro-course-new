@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Language } from "../content/course";
 import { defaultVirtualPatientId, getVirtualPatientScenario, listVirtualPatientCases } from "../content/virtual-patients";
 import AuditoryCaseVideo from "./AuditoryCaseVideo";
+import { M21PatientVisual } from "./M21PatientVisual";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
@@ -231,6 +232,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         {selectedOption && !reasoningComplete && <p role="status" className={styles.saved}>{c.reasoningRequired}</p>}
         {selectedOption && decisionCommitted && <div className={styles.response} role="status" aria-live="polite"><div className={styles.responseHeaderControls}><h3>{c.patient}</h3><AudioControls value={selectedOption.response} role="patient" /></div><div className={styles.audioText}><p>{selectedOption.response}</p></div></div>}
         {selectedOption && decisionCommitted && <div className={selected === stage.correctOption ? styles.feedbackGood : styles.feedbackReview}><h3>{c.feedback}</h3><strong>{selected === stage.correctOption ? c.correct : c.revise}</strong><p>{selectedOption.feedback}</p><h3>{c.why}</h3><p>{stage.mechanism}</p></div>}
+        {moduleId === 21 && ready && selectedOption && decisionCommitted && <M21PatientVisual stageId={stage.id} language={language} />}
         {state.current === 5 && allStagesCompleted && <section className={styles.final} data-testid="virtual-patient-review">
           <h3>{c.final}</h3><p><strong>{c.completed}</strong></p>
           <div style={{margin:"14px 0",padding:"14px 16px",border:"1px solid #d6e3eb",borderRadius:12,background:"#f8fcff"}}>

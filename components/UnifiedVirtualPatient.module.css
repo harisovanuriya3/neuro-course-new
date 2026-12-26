@@ -96,3 +96,50 @@
   background: #132523;
   border-radius: 8px;
 }
+
+.m21Figure {
+  margin: 1rem 0;
+  padding: clamp(.65rem, 2vw, 1rem);
+  border: 1px solid #b9cfd8;
+  border-radius: 12px;
+  color: #153543;
+  background: #f2fafb;
+  min-width: 0;
+}
+.m21Figure figcaption small {
+  display: block;
+  margin-top: .3rem;
+}
+.m21Figure p {
+  margin: .65rem 0 0;
+  font-size: .88rem;
+}
+.m21Route, .m21Bars {
+  padding: 0;
+  list-style: none;
+  margin: .75rem 0 0;
+}
+.m21Route {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+.m21Route li {
+  flex: 1 1 9.4rem;
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: .4rem;
+  min-width: 0;
+  padding: .52rem .6rem;
+  border: 1px solid #bdd7dd;
+  background: #fff;
+  border-radius: 8px;
+  overflow-wrap: break-word;
+}
+.m21Node { display: grid; place-items: center; width: 1.55rem; height: 1.55rem; border-radius: 50%; color: #fff; background: #11616a; font-weight: bold; }
+.m21Arrow { color: #11616a; font-weight: bold; }
+.m21Bars { display: grid; gap: .5rem; }
+.m21Bars li { display: grid; grid-template-columns: minmax(5.25rem,1.2fr) minmax(2.1rem,2fr) 2.5rem; align-items: center; gap: .45rem; font-variant-numeric: tabular-nums; }
+.m21Track { display: block; height: .7rem; background: #dce9ed; border-radius: 4px; overflow: hidden; }
+.m21Track span { display: block; height: 100%; background: #157985; }
