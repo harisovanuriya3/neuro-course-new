@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Language } from "../content/course";
 import { defaultVirtualPatientId, getVirtualPatientScenario, listVirtualPatientCases } from "../content/virtual-patients";
+import { isLabExercise, listLabExercises } from "../content/exercise-expansion";
+import LabExerciseView from "./LabExercise";
 import AuditoryCaseVideo from "./AuditoryCaseVideo";
 import M21SupplementalVideo from "./M21SupplementalVideo";
 import { M21PatientVisual } from "./M21PatientVisual";
@@ -48,7 +50,7 @@ export default function UnifiedVirtualPatient({ moduleId, language }: Props) {
   return <PatientCasePicker key={moduleId} moduleId={moduleId} language={language} />;
 }
 function PatientCasePicker({ moduleId, language }: Props) {
-  const cases = useMemo(() => listVirtualPatientCases(moduleId, language), [moduleId, language]);
+  const cases = useMemo(() => [...listVirtualPatientCases(moduleId, language), ...listLabExercises(moduleId,language)], [moduleId, language]);
   const [selectedCase, setSelectedCase] = useState<string | null>(null);
   const key = `neuro-course:patient-case-picker:${moduleId}:v1`;
   useEffect(() => {
@@ -92,12 +94,15 @@ function PatientCasePicker({ moduleId, language }: Props) {
           const url=new URL(window.location.href);
           url.searchParams.set("case",item.id);
           if(url.href!==window.location.href)window.history.replaceState(null,"",url);
-        }}>{item.title}<small style={{display:"block"}}>{isSupplementalPatientExercise(item.id) ? categories.extra : item.origin==="published-case" ? provenanceCopy[language].published : group.kind==="clinical" ? categories.fictional : provenanceCopy[language].simulation}</small></button>)}
+        }}>{item.title}<small style={{display:"block"}}>{(isSupplementalPatientExercise(item.id) || isLabExercise(moduleId,item.id)) ? categories.extra : item.origin==="published-case" ? provenanceCopy[language].published : group.kind==="clinical" ? categories.fictional : provenanceCopy[language].simulation}</small></button>)}
         </div>
       </section>)}<p>{scope}</p>
       <Link href={`/modules/virtual-patient?lang=${language}`}>{({RU:"Все виртуальные пациенты",EN:"All virtual patients",KZ:"Барлық виртуалды пациенттер"})[language]}</Link>
+    <Link href={`/modules/virtual-patient?lang=${language}&type=simulation`} style={{display:"inline-block",marginInlineStart:"1rem"}}>{categories.simulation}</Link>
     </fieldset>}
-    {caseId && (moduleId === 1 && caseId === defaultVirtualPatientId
+    {caseId && (isLabExercise(moduleId,caseId)
+      ? <LabExerciseView key={caseId} moduleId={moduleId} language={language} caseId={caseId} />
+      : moduleId === 1 && caseId === defaultVirtualPatientId
       ? <VirtualPatient language={language} />
       : <PatientAttempt key={caseId} moduleId={moduleId} language={language} caseId={caseId} />)}
   </>;

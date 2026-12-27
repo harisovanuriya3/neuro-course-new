@@ -1,0 +1,1109 @@
+[
+  {
+    "id": "exercise-r62-m01-one-delayed-trial",
+    "moduleId": 1,
+    "title": [
+      "Одна задержка в серии",
+      "One delayed trial",
+      "Топтамадағы бір кідіріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m01-context-accuracy",
+    "moduleId": 1,
+    "title": [
+      "Точность с разными основаниями",
+      "Accuracy with unequal denominators",
+      "Бөлімдері әртүрлі дәлдік"
+    ]
+  },
+  {
+    "id": "exercise-r62-m01-practice-order-counterbalance",
+    "moduleId": 1,
+    "title": [
+      "Порядок или свойство стимула?",
+      "Order or stimulus property?",
+      "Рет әсері ме, стимул қасиеті ме?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m01-baseline-and-final",
+    "moduleId": 1,
+    "title": [
+      "Одинаковый итог — разный сдвиг",
+      "Same endpoint, different change",
+      "Бірдей мәре, әртүрлі өзгеріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m01-ceiling-and-transfer",
+    "moduleId": 1,
+    "title": [
+      "Слишком лёгкая шкала",
+      "A test that is too easy",
+      "Тым жеңіл шкала"
+    ]
+  },
+  {
+    "id": "exercise-r62-m02-voltage-range-clipping",
+    "moduleId": 2,
+    "title": [
+      "Срезанные вершины при записи",
+      "Clipped peaks in a recording",
+      "Жазбадағы кесілген шыңдар"
+    ]
+  },
+  {
+    "id": "exercise-r62-m02-missed-trials-selection",
+    "moduleId": 2,
+    "title": [
+      "Какие пробы исчезли?",
+      "Which trials went missing?",
+      "Қай сынамалар жоғалды?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m02-synthetic-event-detector",
+    "moduleId": 2,
+    "title": [
+      "Лишние метки детектора",
+      "Extra detector marks",
+      "Детектордың артық белгілері"
+    ]
+  },
+  {
+    "id": "exercise-r62-m02-thin-and-thick-digital-steps",
+    "moduleId": 2,
+    "title": [
+      "Когда меньше шага прибора",
+      "When a change is smaller than a digital step",
+      "Өзгеріс цифрлық қадамнан кіші болса"
+    ]
+  },
+  {
+    "id": "exercise-r62-m02-comparing-reference-offset",
+    "moduleId": 2,
+    "title": [
+      "Один эталон для двух каналов",
+      "One calibration reference, two channels",
+      "Екі арнаға бір калибрлеу эталоны"
+    ]
+  },
+  {
+    "id": "exercise-r62-m03-tracer-in-extracellular-space",
+    "moduleId": 3,
+    "title": [
+      "В каком объёме растворилась метка?",
+      "Which volume diluted the tracer?",
+      "Таңба қандай көлемде сұйылды?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m03-tracing-myelin-segments",
+    "moduleId": 3,
+    "title": [
+      "Одна клетка, несколько участков",
+      "One cell, several segments",
+      "Бір жасуша, бірнеше бөлік"
+    ]
+  },
+  {
+    "id": "exercise-r62-m03-marker-intensity-vs-cell-number",
+    "moduleId": 3,
+    "title": [
+      "Стало ярче или клеток больше?",
+      "Brighter signal or more cells?",
+      "Сигнал күшейді ме, жасуша көбейді ме?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m03-volume-and-mass-balance",
+    "moduleId": 3,
+    "title": [
+      "Объём увеличился: что разбавилось?",
+      "Volume grew: what was diluted?",
+      "Көлем артты: не сұйылды?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m03-soma-and-neurite-surface",
+    "moduleId": 3,
+    "title": [
+      "Два отростка, разное сопротивление",
+      "Two neurites, different resistance",
+      "Екі өсінді, әртүрлі кедергі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m04-two-leaks-one-rest",
+    "moduleId": 4,
+    "title": [
+      "Как два тока задают покой",
+      "How two currents set rest",
+      "Екі ток тыныштықты қалай белгілейді?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m04-clamp-command-and-voltage",
+    "moduleId": 4,
+    "title": [
+      "Напряжение команды и мембраны",
+      "Command voltage and membrane voltage",
+      "Командалық және мембраналық кернеу"
+    ]
+  },
+  {
+    "id": "exercise-r62-m04-membrane-capacitance-size",
+    "moduleId": 4,
+    "title": [
+      "Сколько заряда нужно мембране?",
+      "How much charge does the membrane need?",
+      "Мембранаға қанша заряд қажет?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m04-intermittent-channel-openings",
+    "moduleId": 4,
+    "title": [
+      "Амплитуда тока или доля времени открытия?",
+      "Current amplitude or open-time fraction?",
+      "Ток амплитудасы ма, әлде ашық уақыт үлесі ме?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m04-currents-changes-and-threshold",
+    "moduleId": 4,
+    "title": [
+      "Предварительное напряжение и натриевый ток",
+      "Holding voltage and sodium current",
+      "Алдын ала ұсталған кернеу және натрий тогы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m05-occupancy-not-response",
+    "moduleId": 5,
+    "title": [
+      "Занятые рецепторы, разные ответы",
+      "Similar occupancy, different responses",
+      "Рецепторлардың толуы ұқсас, жауаптары әртүрлі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m05-independent-or-common-release",
+    "moduleId": 5,
+    "title": [
+      "Молчат оба входа",
+      "Both inputs are silent",
+      "Екі кіріс те үнсіз"
+    ]
+  },
+  {
+    "id": "exercise-r62-m05-linear-gain-not-bias",
+    "moduleId": 5,
+    "title": [
+      "Смещение или усиление?",
+      "Offset or gain?",
+      "Ығысу ма, күшейту ме?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m05-timing-across-a-contact",
+    "moduleId": 5,
+    "title": [
+      "Где возникла лишняя задержка?",
+      "Where did the extra delay arise?",
+      "Қосымша кідіріс қайда пайда болды?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m05-pooling-currents-and-masking",
+    "moduleId": 5,
+    "title": [
+      "Когда две ветви маскируют друг друга",
+      "When two branches mask each other",
+      "Екі тармақ бірін-бірі бүркемелегенде"
+    ]
+  },
+  {
+    "id": "exercise-r62-m06-silent-conductance",
+    "moduleId": 6,
+    "title": [
+      "Дополнительная проводимость",
+      "An added conductance",
+      "Қосымша өткізгіштік"
+    ]
+  },
+  {
+    "id": "exercise-r62-m06-conductance-loading",
+    "moduleId": 6,
+    "title": [
+      "Одинаковый ток, разный ответ",
+      "Same current, different response",
+      "Бірдей ток, әртүрлі жауап"
+    ]
+  },
+  {
+    "id": "exercise-r62-m06-rebound-gate",
+    "moduleId": 6,
+    "title": [
+      "Две длительности торможения",
+      "Two durations of inhibition",
+      "Тежелудің екі ұзақтығы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m06-balanced-fluctuation",
+    "moduleId": 6,
+    "title": [
+      "Средний потенциал скрывает колебания",
+      "A mean can hide fluctuations",
+      "Орташа потенциал тербелісті жасырады"
+    ]
+  },
+  {
+    "id": "exercise-r62-m06-coincidence-delay",
+    "moduleId": 6,
+    "title": [
+      "Совпадение входов во времени",
+      "Timing two converging inputs",
+      "Кірістердің уақыт бойынша қабаттасуы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m07-paired-perturbation",
+    "moduleId": 7,
+    "title": [
+      "Сила или длина?",
+      "Force or length?",
+      "Күш пе, ұзындық па?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m07-phase-reset",
+    "moduleId": 7,
+    "title": [
+      "Два пика после импульса",
+      "Two peaks after a pulse",
+      "Импульстен кейінгі екі шың"
+    ]
+  },
+  {
+    "id": "exercise-r62-m07-prepulse-controls",
+    "moduleId": 7,
+    "title": [
+      "Предсигнал и подавление реакции",
+      "A prepulse and response suppression",
+      "Алдын ала белгі және жауаптың бәсеңдеуі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m07-feedback-clamp",
+    "moduleId": 7,
+    "title": [
+      "Разомкнутая дуга",
+      "An opened feedback loop",
+      "Кері байланысы ажыратылған доға"
+    ]
+  },
+  {
+    "id": "exercise-r62-m07-split-central-delay",
+    "moduleId": 7,
+    "title": [
+      "Задержка между двумя записями",
+      "Delay between two recordings",
+      "Екі жазба арасындағы кідіріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m08-dual-site-velocity",
+    "moduleId": 8,
+    "title": [
+      "Скорость без задержки запуска",
+      "Velocity without trigger delay",
+      "Іске қосу кідірісінсіз жылдамдық"
+    ]
+  },
+  {
+    "id": "exercise-r62-m08-crossed-branches",
+    "moduleId": 8,
+    "title": [
+      "До и после перекрёста",
+      "Before and after a crossing",
+      "Айқасуға дейін және кейін"
+    ]
+  },
+  {
+    "id": "exercise-r62-m08-ascending-parallel",
+    "moduleId": 8,
+    "title": [
+      "Параллельные восходящие каналы",
+      "Parallel ascending channels",
+      "Параллель көтерілетін арналар"
+    ]
+  },
+  {
+    "id": "exercise-r62-m08-tract-dispersion",
+    "moduleId": 8,
+    "title": [
+      "Два компонента и один суммарный пик",
+      "Two components and one compound peak",
+      "Екі құрауыш және бір жиынтық шың"
+    ]
+  },
+  {
+    "id": "exercise-r62-m08-sampling-map",
+    "moduleId": 8,
+    "title": [
+      "Карта окончаний и плотность отбора",
+      "Terminal maps and sampling density",
+      "Ұштар картасы және іріктеу тығыздығы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m09-root-side-isolation",
+    "moduleId": 9,
+    "title": [
+      "Разделение входа и выхода корешков",
+      "Separating root input and output",
+      "Түбір кірісі мен шығысын бөлу"
+    ]
+  },
+  {
+    "id": "exercise-r62-m09-sequential-recruitment",
+    "moduleId": 9,
+    "title": [
+      "Рекрутирование и частота разрядов",
+      "Recruitment versus firing rate",
+      "Қосылу және разряд жиілігі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m09-cutaneous-state",
+    "moduleId": 9,
+    "title": [
+      "Один вход при двух фазах шага",
+      "One input at two step phases",
+      "Қадамның екі фазасындағы бір кіріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m09-motor-pool-spread",
+    "moduleId": 9,
+    "title": [
+      "Локальный или межсегментарный выход?",
+      "Local or intersegmental output?",
+      "Жергілікті ме, сегментаралық па?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m09-spinal-gain-ratio",
+    "moduleId": 9,
+    "title": [
+      "Сопоставление входа и выхода",
+      "Comparing input and output",
+      "Кіріс пен шығысты салыстыру"
+    ]
+  },
+  {
+    "id": "exercise-r62-m10-auditory-interpeak",
+    "moduleId": 10,
+    "title": [
+      "Слуховой ответ: от метки до метки",
+      "Auditory response: peak to peak",
+      "Есту жауабы: шыңнан шыңға"
+    ]
+  },
+  {
+    "id": "exercise-r62-m10-swallow-sequence",
+    "moduleId": 10,
+    "title": [
+      "Порядок событий при глотании",
+      "Swallowing event order",
+      "Жұтыну кезіндегі оқиға реті"
+    ]
+  },
+  {
+    "id": "exercise-r62-m10-retinal-slip",
+    "moduleId": 10,
+    "title": [
+      "Компенсирующий поворот глаз",
+      "Compensatory eye rotation",
+      "Көздің өтемдік бұрылуы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m10-arousal-state-control",
+    "moduleId": 10,
+    "title": [
+      "Состояние сети и фоновая активность",
+      "Network state and baseline activity",
+      "Желі күйі және фондық белсенділік"
+    ]
+  },
+  {
+    "id": "exercise-r62-m10-orienting-modalities",
+    "moduleId": 10,
+    "title": [
+      "Два сигнала, одно ориентирование",
+      "Two signals, one orienting response",
+      "Екі сигнал, бір бағдарлау жауабы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m11-target-width",
+    "moduleId": 11,
+    "title": [
+      "Ширина мишени и время наведения",
+      "Target width and aiming time",
+      "Нысана ені және көздеу уақыты"
+    ]
+  },
+  {
+    "id": "exercise-r62-m11-goal-axis-correction",
+    "moduleId": 11,
+    "title": [
+      "Куда направлена поправка?",
+      "Which way is the correction?",
+      "Түзету қай бағытта?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m11-reaction-vs-execution",
+    "moduleId": 11,
+    "title": [
+      "Пауза перед движением",
+      "The pause before movement",
+      "Қозғалыс алдындағы кідіріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m11-joint-sum-tradeoff",
+    "moduleId": 11,
+    "title": [
+      "Два сустава, одна цель",
+      "Two joints, one goal",
+      "Екі буын, бір мақсат"
+    ]
+  },
+  {
+    "id": "exercise-r62-m11-motor-vector-sum",
+    "moduleId": 11,
+    "title": [
+      "Команды в разных направлениях",
+      "Commands in different directions",
+      "Әртүрлі бағыттағы пәрмендер"
+    ]
+  },
+  {
+    "id": "exercise-r62-m12-tonic-output",
+    "moduleId": 12,
+    "title": [
+      "Пауза в тормозном выходе",
+      "A pause in inhibitory output",
+      "Тежегіш шығыстағы үзіліс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m12-parallel-route-latency",
+    "moduleId": 12,
+    "title": [
+      "Три маршрута одной команды",
+      "Three routes for one command",
+      "Бір пәрменнің үш жолы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m12-competing-channels",
+    "moduleId": 12,
+    "title": [
+      "Два конкурирующих действия",
+      "Two competing actions",
+      "Екі бәсекелес әрекет"
+    ]
+  },
+  {
+    "id": "exercise-r62-m12-beta-bursts-summary",
+    "moduleId": 12,
+    "title": [
+      "Одинаковое среднее, разные профили бета-активности",
+      "Same mean, different beta-power profiles",
+      "Орташа бірдей, бета-белсенділік бейіндері әртүрлі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m12-sequence-boundaries",
+    "moduleId": 12,
+    "title": [
+      "Паузы внутри и между блоками",
+      "Pauses within and between chunks",
+      "Блоктардың ішіндегі және арасындағы кідіріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m13-future-state-delay",
+    "moduleId": 13,
+    "title": [
+      "Поправка с учётом задержки",
+      "Correction despite delay",
+      "Кідірісті ескеретін түзету"
+    ]
+  },
+  {
+    "id": "exercise-r62-m13-complex-spike-rate",
+    "moduleId": 13,
+    "title": [
+      "Сложный разряд и ошибка: условная доля",
+      "Complex spikes and errors: a conditional proportion",
+      "Күрделі разряд пен қате: шартты үлес"
+    ]
+  },
+  {
+    "id": "exercise-r62-m13-purkinje-balanced-input",
+    "moduleId": 13,
+    "title": [
+      "Входы глубокого ядра",
+      "Inputs to a deep nucleus",
+      "Терең ядроның кірістері"
+    ]
+  },
+  {
+    "id": "exercise-r62-m13-sensory-reliability",
+    "moduleId": 13,
+    "title": [
+      "Какая метка надёжнее?",
+      "Which marker is more reliable?",
+      "Қай белгі сенімдірек?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m13-calibration-transfer",
+    "moduleId": 13,
+    "title": [
+      "Где сохраняется калибровка?",
+      "Where does calibration transfer?",
+      "Калибрлеу қайда сақталады?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m14-relay-rebound-state",
+    "moduleId": 14,
+    "title": [
+      "Один вход, два режима ответа",
+      "One input, two response modes",
+      "Бір кіріс, жауаптың екі режимі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m14-reticular-sidebrake",
+    "moduleId": 14,
+    "title": [
+      "Разность ответов двух каналов",
+      "The difference between two channels",
+      "Екі арнаның жауап айырмасы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m14-lgn-additive-vs-gain",
+    "moduleId": 14,
+    "title": [
+      "Латеральное коленчатое тело: сдвиг или усиление?",
+      "Lateral geniculate response: offset or gain?",
+      "Латералды тізелі дененің жауабы: ығысу ма, күшейту ме?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m14-pulvinar-timing-coherence",
+    "moduleId": 14,
+    "title": [
+      "Средняя активность и согласование",
+      "Mean activity and coordination",
+      "Орташа белсенділік және үйлесу"
+    ]
+  },
+  {
+    "id": "exercise-r62-m14-driver-response-depression",
+    "moduleId": 14,
+    "title": [
+      "Первый и второй сигнал на входе",
+      "First and second input pulses",
+      "Кірістегі бірінші және екінші импульс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m15-preoptic-response-bands",
+    "moduleId": 15,
+    "title": [
+      "Температура и пороги эффекторов",
+      "Temperature and effector thresholds",
+      "Температура және эффектор табалдырықтары"
+    ]
+  },
+  {
+    "id": "exercise-r62-m15-oral-vs-blood-feedback",
+    "moduleId": 15,
+    "title": [
+      "Быстрый сигнал о питье",
+      "Fast drinking feedback",
+      "Су ішу туралы жедел белгі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m15-gnrh-temporal-pattern",
+    "moduleId": 15,
+    "title": [
+      "Один средний уровень, два ритма",
+      "One average level, two rhythms",
+      "Бір орташа деңгей, екі ырғақ"
+    ]
+  },
+  {
+    "id": "exercise-r62-m15-milk-ejection-pulse-lag",
+    "moduleId": 15,
+    "title": [
+      "Импульс окситоцина и задержка ответа",
+      "Oxytocin pulses and effector lag",
+      "Окситоцин импульсі және жауап кідірісі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m15-appetite-cue-withdrawal",
+    "moduleId": 15,
+    "title": [
+      "Вид пищи и энергетический баланс",
+      "Food cues and energy balance",
+      "Тағам белгісі және энергия теңгерімі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m16-delay-discount",
+    "moduleId": 16,
+    "title": [
+      "Цена ожидания",
+      "Cost of waiting",
+      "Күтудің құны"
+    ]
+  },
+  {
+    "id": "exercise-r62-m16-instrumental-transfer",
+    "moduleId": 16,
+    "title": [
+      "Сигнал и ранее выученное действие",
+      "A cue and a learned action",
+      "Белгі және бұрын үйренген әрекет"
+    ]
+  },
+  {
+    "id": "exercise-r62-m16-prediction-error-sign",
+    "moduleId": 16,
+    "title": [
+      "Одна награда, разные ожидания",
+      "Same reward, different expectations",
+      "Бір марапат, әртүрлі күтілетін нәтиже"
+    ]
+  },
+  {
+    "id": "exercise-r62-m16-social-reference-effect",
+    "moduleId": 16,
+    "title": [
+      "Справедливо ли одно число?",
+      "Is the same number equally fair?",
+      "Бірдей сан бірдей әділ ме?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m16-preference-perseveration",
+    "moduleId": 16,
+    "title": [
+      "Предпочтение и привычка повторять",
+      "Preference and response repetition",
+      "Қалау және жауапты қайталау"
+    ]
+  },
+  {
+    "id": "exercise-r62-m17-cue-degradation",
+    "moduleId": 17,
+    "title": [
+      "Связь или совпадение?",
+      "Association or coincidence?",
+      "Байланыс па, сәйкестік пе?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m17-conditioned-cue-blocking",
+    "moduleId": 17,
+    "title": [
+      "Новый сигнал рядом со старым",
+      "A new cue beside an old one",
+      "Ескі белгінің жанындағы жаңа белгі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m17-latent-inhibition",
+    "moduleId": 17,
+    "title": [
+      "Знакомый фон в новом обучении",
+      "A familiar background in new learning",
+      "Жаңа үйренудегі таныс фон"
+    ]
+  },
+  {
+    "id": "exercise-r62-m17-second-order-association",
+    "moduleId": 17,
+    "title": [
+      "Журнал предъявлений A и B",
+      "Presentation log for A and B",
+      "A мен B көрсетілімдерінің журналы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m17-arousal-valence-factorial",
+    "moduleId": 17,
+    "title": [
+      "Возбуждение или эмоциональный знак?",
+      "Arousal or emotional valence?",
+      "Қозу ма, эмоциялық реңк пе?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m18-finger-map-overlap",
+    "moduleId": 18,
+    "title": [
+      "Перекрытие карт пальцев",
+      "Overlapping finger maps",
+      "Саусақ карталарының қабаттасуы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m18-decoding-session-leakage",
+    "moduleId": 18,
+    "title": [
+      "Декодер и границы сессий",
+      "Decoding across sessions",
+      "Декодер және сессия шекарасы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m18-language-baseline-specificity",
+    "moduleId": 18,
+    "title": [
+      "Контраст зависит от базы",
+      "The baseline changes the contrast",
+      "Салыстыру базасы нәтижені өзгертеді"
+    ]
+  },
+  {
+    "id": "exercise-r62-m18-cortical-timing-inference",
+    "moduleId": 18,
+    "title": [
+      "Кто сработал раньше?",
+      "Which response came first?",
+      "Қай жауап ертерек болды?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m18-network-hub-vs-size",
+    "moduleId": 18,
+    "title": [
+      "Связность или объём?",
+      "Connectivity or size?",
+      "Байланыстылық па, көлем бе?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m19-bias-false-alarms",
+    "moduleId": 19,
+    "title": [
+      "Когда «да» становится чаще",
+      "When “yes” becomes more frequent",
+      "«Иә» жауабы жиілегенде"
+    ]
+  },
+  {
+    "id": "exercise-r62-m19-adaptation-onset-offset",
+    "moduleId": 19,
+    "title": [
+      "Начало, удержание и отпускание",
+      "Onset, hold, and release",
+      "Басталу, ұстап тұру және босату"
+    ]
+  },
+  {
+    "id": "exercise-r62-m19-vibration-masking",
+    "moduleId": 19,
+    "title": [
+      "Маскировка вибрацией",
+      "Vibration masking",
+      "Дірілмен бүркемелеу"
+    ]
+  },
+  {
+    "id": "exercise-r62-m19-temporal-summation-intervals",
+    "moduleId": 19,
+    "title": [
+      "Интервал и сумма ответов",
+      "Interval and response summation",
+      "Аралық пен жауаптардың қосылуы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m19-threshold-reversal-estimate",
+    "moduleId": 19,
+    "title": [
+      "Порог из разворотов",
+      "Threshold from reversals",
+      "Бұрылу нүктелерінен шек"
+    ]
+  },
+  {
+    "id": "exercise-r62-m20-stereo-disparity-relative",
+    "moduleId": 20,
+    "title": [
+      "Глубина по разности положений",
+      "Depth from positional disparity",
+      "Орын айырмасынан тереңдікті бағалау"
+    ]
+  },
+  {
+    "id": "exercise-r62-m20-direction-aftereffect",
+    "moduleId": 20,
+    "title": [
+      "Кажущееся движение после адаптации",
+      "Apparent motion after adaptation",
+      "Бейімделуден кейінгі көрінерлік қозғалыс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m20-flicker-sampling",
+    "moduleId": 20,
+    "title": [
+      "Мерцание и частота регистрации",
+      "Flicker and sampling rate",
+      "Жыпылықтау және тіркеу жиілігі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m20-saccade-visual-timing",
+    "moduleId": 20,
+    "title": [
+      "Метка рядом с саккадой",
+      "A probe near a saccade",
+      "Саккада маңындағы белгі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m21-masker-notch",
+    "moduleId": 21,
+    "title": [
+      "Тон в шуме с частотным вырезом",
+      "Tone in notched noise",
+      "Жиілік ойығы бар шудың ішіндегі тон"
+    ]
+  },
+  {
+    "id": "exercise-r62-m21-interaural-arrival",
+    "moduleId": 21,
+    "title": [
+      "Запаздывание между ушами",
+      "Arrival lag between ears",
+      "Құлақтар арасындағы келу кідірісі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m21-vestibular-gaze-gain",
+    "moduleId": 21,
+    "title": [
+      "Стабилизация взгляда при повороте",
+      "Gaze stabilization during rotation",
+      "Бұрылғанда көзқарасты тұрақтандыру"
+    ]
+  },
+  {
+    "id": "exercise-r62-m21-taste-mixture",
+    "moduleId": 21,
+    "title": [
+      "Модель вкусовой смеси",
+      "Taste mixture model",
+      "Дәм қоспасының моделі"
+    ]
+  },
+  {
+    "id": "exercise-r62-m21-odor-similarity-strength",
+    "moduleId": 21,
+    "title": [
+      "Запах: сходство или интенсивность?",
+      "Odor: similarity or intensity?",
+      "Иіс: ұқсастық па, қарқындылық па?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m22-autonomic-path-interruption",
+    "moduleId": 22,
+    "title": [
+      "Два звена вегетативного пути",
+      "Two links of an autonomic pathway",
+      "Вегетативтік жолдың екі буыны"
+    ]
+  },
+  {
+    "id": "exercise-r62-m22-tonic-vascular-signal",
+    "moduleId": 22,
+    "title": [
+      "Тонус и просвет сосуда",
+      "Tone and vessel lumen",
+      "Тонус пен тамыр саңылауы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m22-coactivation-heart-model",
+    "moduleId": 22,
+    "title": [
+      "Два входа к водителю ритма",
+      "Two inputs to the pacemaker",
+      "Ырғақ жүргізушісіне екі кіріс"
+    ]
+  },
+  {
+    "id": "exercise-r62-m22-sweat-evaporative-output",
+    "moduleId": 22,
+    "title": [
+      "Пот и фактическое испарение",
+      "Sweat and actual evaporation",
+      "Тер және нақты булану"
+    ]
+  },
+  {
+    "id": "exercise-r62-m22-skin-core-order",
+    "moduleId": 22,
+    "title": [
+      "Кожные и центральные входы",
+      "Skin and central inputs",
+      "Терілік және орталық кірістер"
+    ]
+  },
+  {
+    "id": "exercise-r62-m23-detection-response-policy",
+    "moduleId": 23,
+    "title": [
+      "Память или склонность отвечать «да»?",
+      "Memory or a tendency to say yes?",
+      "Жад па, әлде «иә» деуге бейімдік пе?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m23-semantic-priming-baseline",
+    "moduleId": 23,
+    "title": [
+      "Смысловая подсказка и контроль",
+      "Semantic cue and control",
+      "Мағыналық белгі және бақылау"
+    ]
+  },
+  {
+    "id": "exercise-r62-m23-source-tags-recall",
+    "moduleId": 23,
+    "title": [
+      "Узнал предмет, но из какого списка?",
+      "Recognized the item, but from which list?",
+      "Затты таныды, бірақ қай тізімнен?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m23-speed-accuracy-rule",
+    "moduleId": 23,
+    "title": [
+      "Скорость и точность вместе",
+      "Speed and accuracy together",
+      "Жылдамдық пен дәлдік бірге"
+    ]
+  },
+  {
+    "id": "exercise-r62-m23-spacing-delayed-test",
+    "moduleId": 23,
+    "title": [
+      "Интервал между повторениями",
+      "Spacing between repetitions",
+      "Қайталаулар арасындағы аралық"
+    ]
+  },
+  {
+    "id": "exercise-r62-m24-phase-drift-marker",
+    "moduleId": 24,
+    "title": [
+      "Дрейф метки суточной фазы",
+      "Circadian phase marker drift",
+      "Тәуліктік фаза белгісінің ығысуы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m24-sleep-fragment-run-count",
+    "moduleId": 24,
+    "title": [
+      "Одинаковый сон по минутам?",
+      "Equal sleep in minutes?",
+      "Минут бойынша бірдей ұйқы ма?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m24-spindle-event-density",
+    "moduleId": 24,
+    "title": [
+      "Плотность сонных веретён",
+      "Sleep spindle density",
+      "Ұйқы ұршықтарының тығыздығы"
+    ]
+  },
+  {
+    "id": "exercise-r62-m24-rhythm-two-time-samples",
+    "moduleId": 24,
+    "title": [
+      "Гормональный ритм и время отбора",
+      "Hormone rhythm and sampling time",
+      "Гормон ырғағы және сынама алу уақыты"
+    ]
+  },
+  {
+    "id": "exercise-r62-m25-homeostatic-relative-weights",
+    "moduleId": 25,
+    "title": [
+      "Масштабирование синаптических весов",
+      "Scaling synaptic weights",
+      "Синапстық салмақтарды масштабтау"
+    ]
+  },
+  {
+    "id": "exercise-r62-m25-activity-coincidence-pairs",
+    "moduleId": 25,
+    "title": [
+      "Совпадение импульсов или просто частота?",
+      "Coincidence or just rate?",
+      "Импульстердің сәйкесуі ме, әлде жай жиілік пе?"
+    ]
+  },
+  {
+    "id": "exercise-r62-m25-myelin-delay-distance",
+    "moduleId": 25,
+    "title": [
+      "Проведение на двух расстояниях",
+      "Conduction over two distances",
+      "Екі қашықтықтағы өткізу"
+    ]
+  },
+  {
+    "id": "exercise-r62-m25-network-redundancy-paths",
+    "moduleId": 25,
+    "title": [
+      "Резерв в учебной сети",
+      "Redundancy in a toy network",
+      "Оқу желісіндегі қор"
+    ]
+  },
+  {
+    "id": "exercise-r62-m25-retention-after-pause",
+    "moduleId": 25,
+    "title": [
+      "Изменение ответа: сразу и после паузы",
+      "Response change immediately and after a pause",
+      "Жауап өзгерісі: дереу және үзілістен кейін"
+    ]
+  }
+]

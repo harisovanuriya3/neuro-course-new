@@ -1,0 +1,4661 @@
+[
+  {
+    "id": "exercise-r62-m01-one-delayed-trial",
+    "moduleId": 1,
+    "title": [
+      "Одна задержка в серии",
+      "One delayed trial",
+      "Топтамадағы бір кідіріс"
+    ],
+    "opening": [
+      "Сравните устойчивость двух показателей времени ответа на короткую вспышку.",
+      "Compare how robust two measures of response time to a flash are.",
+      "Қысқа жарқылға жауап уақытының екі көрсеткішінің орнықтылығын салыстырыңыз."
+    ],
+    "summary": [
+      "Медиана описывает центральную пробу, а разбор длинных задержек требует отдельной проверки.",
+      "The median summarizes the central trial; long delays require separate investigation.",
+      "Медиана орталық сынаманы сипаттайды, ал ұзақ кідірістер бөлек тексеріледі."
+    ],
+    "stages": [
+      {
+        "key": "estimate",
+        "title": [
+          "Типичное время",
+          "Typical response time",
+          "Әдеттегі жауап уақыты"
+        ],
+        "data": [
+          "Пять времен ответа записаны в таблице. Медиана — третье значение в упорядоченной серии.",
+          "The table lists five response times. The median is the third ordered value.",
+          "Кестеде бес жауап уақыты берілген. Медиана — реттелген топтамадағы үшінші мән."
+        ],
+        "task": [
+          "Чему равны медиана и среднее арифметическое?",
+          "What are the median and arithmetic mean?",
+          "Медиана мен арифметикалық орта нешеге тең?"
+        ],
+        "mechanism": [
+          "Медиана выбирается по рангу, тогда как среднее включает 870 мс в сумму. Это объясняет их различие в этой серии.",
+          "The median uses rank, while the mean includes 870 ms in its sum. This explains the difference in this series.",
+          "Медиана реттік орынмен анықталады, ал орташа мәннің қосындысына 870 мс кіреді. Осы топтамада айырма содан шығады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Медиана 336 мс, среднее 205 мс",
+              "Median 336 ms, mean 205 ms",
+              "Медиана 336 мс, орташа 205 мс"
+            ],
+            "feedback": [
+              "Порядок перепутан: 336 мс — среднее, не медиана.",
+              "The statistics are reversed: 336 ms is the mean, not the median.",
+              "Көрсеткіштер орын ауыстырған: 336 мс — медиана емес, орташа."
+            ]
+          },
+          {
+            "text": [
+              "Медиана 205 мс, среднее 336 мс",
+              "Median 205 ms, mean 336 ms",
+              "Медиана 205 мс, орташа 336 мс"
+            ],
+            "feedback": [
+              "205 мс — третье упорядоченное значение; сумма 1680 мс, среднее 1680/5 = 336 мс.",
+              "The third ordered time is 205 ms; the sum is 1680 ms, giving 1680/5 = 336 ms.",
+              "Үшінші реттелген мән 205 мс; қосындысы 1680 мс, ортасы 1680/5 = 336 мс."
+            ]
+          },
+          {
+            "text": [
+              "Медиана 200 мс, среднее 336 мс",
+              "Median 200 ms, mean 336 ms",
+              "Медиана 200 мс, орташа 336 мс"
+            ],
+            "feedback": [
+              "Это вторая, а не средняя по рангу проба.",
+              "This is the second trial by rank, not the middle one.",
+              "Бұл орталық емес, реттік орны бойынша екінші сынама."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "check",
+        "title": [
+          "Проверка задержки",
+          "Investigating the delay",
+          "Кідірісті тексеру"
+        ],
+        "data": [
+          "Журнал вспышек показывает правильную метку начала для всех пяти проб; причина пробы 870 мс неизвестна.",
+          "The flash log shows a valid onset marker for all five trials; the cause of the 870 ms trial is unknown.",
+          "Жарқыл журналы бес сынаманың басталу белгісі дұрыс екенін көрсетеді; 870 мс сынаманың себебі белгісіз."
+        ],
+        "task": [
+          "Что записать в отчёт до выяснения причины?",
+          "What should be reported before the cause is known?",
+          "Себеп анықталғанға дейін есепке не жазу керек?"
+        ],
+        "mechanism": [
+          "Длительный ответ может отражать поведение или сбой регистрации; одна метка начала причины не различает.",
+          "A long response can reflect behavior or recording failure; the onset marker alone cannot distinguish them.",
+          "Ұзақ жауап мінез-құлықтан не тіркеу қатесінен тууы мүмкін; басталу белгісі олардың аражігін ажыратпайды."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Удалить пробу без пояснения",
+              "Delete the trial without explanation",
+              "Сынаманы түсіндірместен жою"
+            ],
+            "feedback": [
+              "Удаление без правила скрывает структуру данных.",
+              "Undeclared deletion hides the structure of the data.",
+              "Ережесіз жою деректердің құрылымын жасырады."
+            ]
+          },
+          {
+            "text": [
+              "Назвать замедление нарушением проведения",
+              "Label the delay as impaired conduction",
+              "Кідірісті қозудың өтуі бұзылды деп атау"
+            ],
+            "feedback": [
+              "Время кнопки включает несколько процессов, не только проведение.",
+              "Button time includes several processes, not conduction alone.",
+              "Батырманы басу уақыты тек қозудың өтуін емес, бірнеше үдерісті қамтиды."
+            ]
+          },
+          {
+            "text": [
+              "Сохранить пробу, пометить её и проверить журнал ответа",
+              "Retain and flag the trial, then inspect the response log",
+              "Сынаманы сақтап, белгілеу және жауап журналын тексеру"
+            ],
+            "feedback": [
+              "Это сохраняет данные и отделяет наблюдение от гипотезы.",
+              "This preserves the data and separates observation from hypothesis.",
+              "Бұл деректерді сақтап, бақылауды болжамнан ажыратады."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Проба",
+          "Trial",
+          "Сынама"
+        ],
+        [
+          "Время, мс",
+          "Time, ms",
+          "Уақыт, мс"
+        ]
+      ],
+      "rows": [
+        [
+          1,
+          190
+        ],
+        [
+          2,
+          200
+        ],
+        [
+          3,
+          205
+        ],
+        [
+          4,
+          215
+        ],
+        [
+          5,
+          870
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m01-context-accuracy",
+    "moduleId": 1,
+    "title": [
+      "Точность с разными основаниями",
+      "Accuracy with unequal denominators",
+      "Бөлімдері әртүрлі дәлдік"
+    ],
+    "opening": [
+      "Оцените точность распознавания учебных символов в двух условиях.",
+      "Compare symbol recognition accuracy in two teaching conditions.",
+      "Екі оқу жағдайында таңбаларды ажырату дәлдігін салыстырыңыз."
+    ],
+    "summary": [
+      "Число верных ответов и их доля отвечают на разные вопросы; пропуски нужно учитывать отдельно.",
+      "Counts correct and fractions correct answer different questions; omissions need a separate accounting.",
+      "Дұрыс жауаптар саны мен олардың үлесі әртүрлі сұраққа жауап береді; жауап берілмеген сынамалар бөлек есептеледі."
+    ],
+    "stages": [
+      {
+        "key": "compare",
+        "title": [
+          "Одинаковый знаменатель?",
+          "Same denominator?",
+          "Бөлімдері бірдей ме?"
+        ],
+        "data": [
+          "Таблица показывает выполненные пробы. Точность среди выполненных равна доле верных ответов.",
+          "The table shows completed trials. Accuracy among completed trials is the fraction correct.",
+          "Кестеде орындалған сынамалар берілген. Олардың дәлдігі — дұрыс жауаптардың үлесі."
+        ],
+        "task": [
+          "Где выше указанная точность?",
+          "Which condition has higher accuracy as defined here?",
+          "Осы анықтама бойынша дәлдік қай жерде жоғары?"
+        ],
+        "mechanism": [
+          "Абсолютное число зависит от объёма серии; доля сопоставляет успехи с числом выполненных проб.",
+          "The absolute count depends on series length; a fraction relates successes to completed trials.",
+          "Абсолют сан топтама көлеміне тәуелді; үлес дұрыс жауаптарды орындалған сынамалар санымен салыстырады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "B: 70% против 60% у A",
+              "B: 70% versus 60% in A",
+              "B: 70%, ал A: 60%"
+            ],
+            "feedback": [
+              "14/20 выше, чем 18/30.",
+              "14/20 exceeds 18/30.",
+              "14/20-ның үлесі 18/30-дан жоғары."
+            ]
+          },
+          {
+            "text": [
+              "A, потому что 18 больше 14",
+              "A, because 18 exceeds 14",
+              "A, себебі 18 саны 14-тен көп"
+            ],
+            "feedback": [
+              "Так сравнивают числители, а не точность.",
+              "That compares numerators, not accuracy.",
+              "Бұл дәлдікті емес, алымдарды салыстырады."
+            ]
+          },
+          {
+            "text": [
+              "Одинакова: разница 4 ответа",
+              "Identical: four answers apart",
+              "Бірдей: айырмасы төрт жауап"
+            ],
+            "feedback": [
+              "Разность верных ответов не определяет отношение.",
+              "A difference in correct counts does not determine a ratio.",
+              "Дұрыс жауаптар санының айырмасы қатынасты анықтамайды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "audit",
+        "title": [
+          "Проверка пропусков",
+          "Accounting for omissions",
+          "Өткізіп алған сынамаларды есептеу"
+        ],
+        "data": [
+          "В A верно выполнено 18 проб, в B — 14. Всего предложили по 30 проб; в B десять остались без ответа.",
+          "A had 18 correct trials and B had 14. Each offered 30 trials; ten were unanswered in B.",
+          "A-да 18, B-де 14 сынама дұрыс орындалды. Екі жағдайда да 30 сынама ұсынылды; B-де оны жауапсыз қалды."
+        ],
+        "task": [
+          "Что изменится при подсчёте успехов среди всех предложенных проб?",
+          "What changes when success is measured across all offered trials?",
+          "Барлық ұсынылған сынамадағы дұрыс жауаптар үлесін есептесек, не өзгереді?"
+        ],
+        "mechanism": [
+          "Знаменатель привязан к вопросу: точность выполненных проб не измеряет вероятность успеха во всех предъявлениях.",
+          "The denominator depends on the question: accuracy among completed trials is not success across all presentations.",
+          "Бөлім қойылған сұраққа тәуелді: орындалған сынамалардың дәлдігі барлық ұсынылған сынамадағы табысты білдірмейді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Преимущество B сохраняется",
+              "B remains ahead",
+              "B артықшылығы сақталады"
+            ],
+            "feedback": [
+              "70% относится только к завершённым пробам B.",
+              "70% applies only to completed trials in B.",
+              "70% тек B-дегі орындалған сынамаларға қатысты."
+            ]
+          },
+          {
+            "text": [
+              "A выше: 18/30 против 14/30",
+              "A is higher: 18/30 versus 14/30",
+              "A жоғары: 18/30, B-де 14/30"
+            ],
+            "feedback": [
+              "Это разные показатели; в отчёте стоит привести оба.",
+              "These are distinct measures; report both.",
+              "Бұл әртүрлі көрсеткіштер; есепте екеуін де көрсеткен жөн."
+            ]
+          },
+          {
+            "text": [
+              "Становится 18/40 у A",
+              "A becomes 18/40",
+              "A үшін 18/40 шығады"
+            ],
+            "feedback": [
+              "У A предложено 30 проб, а не 40.",
+              "A had 30 offered trials, not 40.",
+              "A жағдайында 40 емес, 30 сынама ұсынылды."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Условие",
+          "Condition",
+          "Жағдай"
+        ],
+        [
+          "Верно",
+          "Correct",
+          "Дұрыс"
+        ],
+        [
+          "Выполнено",
+          "Completed",
+          "Орындалған"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          18,
+          30
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          14,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m01-practice-order-counterbalance",
+    "moduleId": 1,
+    "title": [
+      "Порядок или свойство стимула?",
+      "Order or stimulus property?",
+      "Рет әсері ме, стимул қасиеті ме?"
+    ],
+    "opening": [
+      "В учебном задании сравнивают скорость различения двух фигур при двух последовательностях.",
+      "A teaching task compares discrimination speed for two shapes under two presentation orders.",
+      "Оқу тапсырмасында екі пішінді ажырату жылдамдығы екі ұсыну ретімен салыстырылады."
+    ],
+    "summary": [
+      "Если быстрее второй блок независимо от фигуры, эффект порядка нужно отделить от эффекта стимула.",
+      "If the second block is faster regardless of shape, separate order from stimulus effects.",
+      "Пішінге қарамастан екінші блок жылдамырақ болса, реттің әсерін стимул әсерінен ажырату керек."
+    ],
+    "stages": [
+      {
+        "key": "infer",
+        "title": [
+          "Две последовательности",
+          "Two presentation orders",
+          "Ұсынудың екі реті"
+        ],
+        "data": [
+          "Все пробы в каждом блоке проведены по одинаковой инструкции; в таблице средние времена.",
+          "All blocks used the same instructions; the table shows mean times.",
+          "Барлық блокта бірдей нұсқау қолданылған; кестеде орташа уақыт берілген."
+        ],
+        "task": [
+          "Какая закономерность повторяется в обеих подгруппах?",
+          "Which pattern repeats in both subgroups?",
+          "Екі топшада да қандай заңдылық қайталанады?"
+        ],
+        "mechanism": [
+          "Повтор задания меняет подготовку или стратегию. Перестановка блоков помогает выявить влияние позиции.",
+          "Repetition can change preparation or strategy. Reversing block order helps reveal position effects.",
+          "Тапсырманы қайталау дайындықты не стратегияны өзгертуі мүмкін. Блоктардың ретін ауыстыру орын әсерін анықтауға көмектеседі."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Фигура A всегда быстрее",
+              "Shape A is always faster",
+              "A пішіні әрдайым жылдамырақ"
+            ],
+            "feedback": [
+              "У подгруппы A→B быстрее второй блок с B.",
+              "For A→B the second block, with B, is faster.",
+              "A→B топшасында B бар екінші блок жылдамырақ."
+            ]
+          },
+          {
+            "text": [
+              "Фигура B всегда быстрее",
+              "Shape B is always faster",
+              "B пішіні әрдайым жылдамырақ"
+            ],
+            "feedback": [
+              "У подгруппы B→A быстрее второй блок с A.",
+              "For B→A the second block, with A, is faster.",
+              "B→A топшасында A бар екінші блок жылдамырақ."
+            ]
+          },
+          {
+            "text": [
+              "Второй блок быстрее независимо от фигуры",
+              "The second block is faster regardless of shape",
+              "Пішінге қарамастан екінші блок жылдамырақ"
+            ],
+            "feedback": [
+              "В обеих последовательностях от первого блока ко второму время снижается.",
+              "Time falls from the first block to the second in both sequences.",
+              "Екі ретте де бірінші блоктан екіншіге өткенде уақыт қысқарады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "design",
+        "title": [
+          "План повторения",
+          "Designing a repeat",
+          "Қайта өткізу жоспары"
+        ],
+        "data": [
+          "Ещё одна серия должна отделить свойства фигуры от эффекта порядка; длительности блоков одинаковы.",
+          "A new series should separate shape properties from order; block lengths are equal.",
+          "Жаңа топтама пішін қасиеттерін рет әсерінен ажыратуы тиіс; блок ұзақтығы бірдей."
+        ],
+        "task": [
+          "Как распределить последовательности?",
+          "How should presentation orders be allocated?",
+          "Ұсыну ретін қалай бөлу керек?"
+        ],
+        "mechanism": [
+          "Случайное распределение с равными долями двух порядков уменьшает систематическое смешение порядка и фигуры.",
+          "Random allocation with equal representation of both orders reduces systematic confounding of order and shape.",
+          "Екі ретті тең үлеспен кездейсоқ бөлу пішін мен рет әсерлерінің жүйелі шатасуын азайтады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Случайно распределить поровну в A→B и B→A",
+              "Randomly assign equal numbers to A→B and B→A",
+              "A→B және B→A реттеріне тең әрі кездейсоқ бөлу"
+            ],
+            "feedback": [
+              "Так каждая фигура одинаково часто стоит первой и второй.",
+              "Each shape then occurs first and second equally often.",
+              "Сонда әр пішін бірінші және екінші орында бірдей жиі тұрады."
+            ]
+          },
+          {
+            "text": [
+              "Всем оставить A→B",
+              "Use A→B for everyone",
+              "Барлық топта A→B ретін сақтау"
+            ],
+            "feedback": [
+              "Фигура снова совпадёт с позицией блока.",
+              "Shape remains confounded with block position.",
+              "Пішін әсері қайтадан блок орнымен шатасады."
+            ]
+          },
+          {
+            "text": [
+              "Выбрать порядок по результату первой пробы",
+              "Choose order from the first trial result",
+              "Ретті алғашқы сынама нәтижесіне қарай таңдау"
+            ],
+            "feedback": [
+              "Это связывает порядок с исходной скоростью.",
+              "That links order to baseline speed.",
+              "Бұл ретті бастапқы жылдамдықпен байланыстырады."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Ряд",
+          "Sequence",
+          "Рет"
+        ],
+        [
+          "Блок 1, мс",
+          "Block 1, ms",
+          "1-блок, мс"
+        ],
+        [
+          "Блок 2, мс",
+          "Block 2, ms",
+          "2-блок, мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A→B",
+            "A→B",
+            "A→B"
+          ],
+          430,
+          390
+        ],
+        [
+          [
+            "B→A",
+            "B→A",
+            "B→A"
+          ],
+          425,
+          385
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m01-baseline-and-final",
+    "moduleId": 1,
+    "title": [
+      "Одинаковый итог — разный сдвиг",
+      "Same endpoint, different change",
+      "Бірдей мәре, әртүрлі өзгеріс"
+    ],
+    "opening": [
+      "В симуляторе курса измеряют ошибку удержания указателя до и после тренировки.",
+      "A course simulator measures pointer-holding error before and after practice.",
+      "Курс симуляторында жаттығуға дейінгі және кейінгі меңзерді ұстау қатесі өлшенеді."
+    ],
+    "summary": [
+      "Разница относительно своего исходного значения описывает изменение; она сама по себе не доказывает эффект тренировки.",
+      "Change from one’s own baseline describes improvement; it does not by itself prove a training effect.",
+      "Өз бастапқы мәніне қатысты айырма өзгерісті сипаттайды; оның өзі жаттығу әсерін дәлелдемейді."
+    ],
+    "stages": [
+      {
+        "key": "change",
+        "title": [
+          "Изменение внутри группы",
+          "Within-group change",
+          "Топ ішіндегі өзгеріс"
+        ],
+        "data": [
+          "Ошибка дана в мм; меньшее число соответствует более точному удержанию.",
+          "Error is in mm; a lower number means steadier holding.",
+          "Қате мм-мен берілген; аз сан меңзердің орнықтырақ ұсталғанын білдіреді."
+        ],
+        "task": [
+          "Какова разница исходного и итогового значения у каждой группы?",
+          "What is the decrease from baseline to final for each group?",
+          "Әр топта бастапқыдан соңғы мәнге дейінгі төмендеу қанша?"
+        ],
+        "mechanism": [
+          "Итоговые значения могут совпасть, даже если группы начали с разных уровней и изменились неодинаково.",
+          "Endpoints can match even though groups started at different levels and changed by different amounts.",
+          "Топтардың бастапқы деңгейі мен өзгерісі әртүрлі болса да, соңғы мәндері тең болуы мүмкін."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Обе снизили на 3 мм",
+              "Both decreased by 3 mm",
+              "Екеуі де 3 мм-ге төмендеді"
+            ],
+            "feedback": [
+              "3 мм — итог, а не сдвиг.",
+              "3 mm is the endpoint, not the change.",
+              "3 мм — соңғы мән, өзгеріс емес."
+            ]
+          },
+          {
+            "text": [
+              "A на 5 мм; B на 2 мм",
+              "A by 5 mm; B by 2 mm",
+              "A 5 мм-ге, B 2 мм-ге"
+            ],
+            "feedback": [
+              "Вычитаем 3 из 8 и из 5.",
+              "Subtract 3 from 8 and from 5.",
+              "8-ден және 5-тен 3-ті азайтамыз."
+            ]
+          },
+          {
+            "text": [
+              "A на 8 мм; B на 5 мм",
+              "A by 8 mm; B by 5 mm",
+              "A 8 мм-ге, B 5 мм-ге"
+            ],
+            "feedback": [
+              "Это стартовые величины.",
+              "Those are baseline values.",
+              "Бұлар бастапқы мәндер."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "control",
+        "title": [
+          "Что изменилось бы без тренировки?",
+          "What would change without practice?",
+          "Жаттығусыз не өзгерер еді?"
+        ],
+        "data": [
+          "По протоколу и A, и B тренировались. До оценки организаторы не записали группу сравнения.",
+          "Under the protocol both groups practiced. Organizers did not collect a comparison group before assessment.",
+          "Хаттама бойынша A және B топтары жаттыққан. Бағалау алдында салыстыру тобы енгізілмеген."
+        ],
+        "task": [
+          "Какое сравнение лучше проверяет эффект самой тренировки?",
+          "Which comparison better tests the effect of practice itself?",
+          "Қандай салыстыру жаттығудың өз әсерін жақсырақ тексереді?"
+        ],
+        "mechanism": [
+          "Повторное тестирование, адаптация и случайные колебания могут влиять на результат без тренировки.",
+          "Retesting, adaptation, and random variation may affect results without practice.",
+          "Жаттығу болмаса да, қайта сынау, бейімделу және кездейсоқ ауытқу нәтижеге әсер етуі мүмкін."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Сравнить только конечные 3 мм двух тренировочных групп",
+              "Compare only the 3 mm endpoints of the training groups",
+              "Жаттығу топтарының тек соңғы 3 мм мәндерін салыстыру"
+            ],
+            "feedback": [
+              "Здесь сходный итог не показывает изменение без тренировки.",
+              "A matching endpoint does not show change without practice.",
+              "Бірдей соңғы мән жаттығусыз өзгерісті көрсетпейді."
+            ]
+          },
+          {
+            "text": [
+              "Собрать третью группу, которая тоже тренируется",
+              "Collect a third group that also practices",
+              "Дәл солай жаттығатын үшінші топты қосу"
+            ],
+            "feedback": [
+              "Нужна группа с иным условием, а не ещё одно повторение того же.",
+              "A different condition is needed, not another repeat of the same one.",
+              "Сол жағдайды қайталау емес, басқа жағдайдағы топ қажет."
+            ]
+          },
+          {
+            "text": [
+              "Случайно распределить людей на тренировку или только повторное тестирование и сравнить изменения",
+              "Randomly assign participants to practice or retest only, and compare their changes",
+              "Қатысушыларды жаттығуға не тек қайта сынауға кездейсоқ бөліп, өзгерістерін салыстыру"
+            ],
+            "feedback": [
+              "Одинаковые тесты и интервалы помогают отделить эффект тренировки от повторного тестирования.",
+              "Matched tests and intervals help separate the practice effect from retesting.",
+              "Сынақ пен уақыт аралығы бірдей болса, жаттығу әсерін қайта сынау әсерінен бөлу жеңілдейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Группа",
+          "Group",
+          "Топ"
+        ],
+        [
+          "До, мм",
+          "Before, mm",
+          "Дейін, мм"
+        ],
+        [
+          "После, мм",
+          "After, mm",
+          "Кейін, мм"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          8,
+          3
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          5,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m01-ceiling-and-transfer",
+    "moduleId": 1,
+    "title": [
+      "Слишком лёгкая шкала",
+      "A test that is too easy",
+      "Тым жеңіл шкала"
+    ],
+    "opening": [
+      "Оцените, может ли простой тест показать дальнейшее улучшение распознавания сигналов.",
+      "Assess whether an easy test can show further gains in signal recognition.",
+      "Жеңіл сынақ сигналдарды танудағы кейінгі ілгерілеуді көрсете ала ма, бағалаңыз."
+    ],
+    "summary": [
+      "У верхней границы шкалы возможность измерить реальные различия уменьшается.",
+      "Near the top of a scale, the ability to measure real differences is reduced.",
+      "Шкаланың жоғарғы шегіне жақын кезде нақты айырмашылықтарды өлшеу мүмкіндігі азаяды."
+    ],
+    "stages": [
+      {
+        "key": "detect",
+        "title": [
+          "Запас шкалы",
+          "Room to improve",
+          "Шкаланың қолжетімді ауқымы"
+        ],
+        "data": [
+          "У каждой серии 20 равнозначных проб; выше 20 баллов получить нельзя.",
+          "Each series contains 20 equally weighted trials; the maximum is 20 points.",
+          "Әр топтамада салмағы бірдей 20 сынама бар; 20 балдан жоғары жинау мүмкін емес."
+        ],
+        "task": [
+          "Что ограничивает интерпретацию результатов A?",
+          "What limits interpretation of series A?",
+          "A топтамасының нәтижесін түсіндіруге не кедергі?"
+        ],
+        "mechanism": [
+          "Когда исходный результат почти на максимуме, оценка почти не может отразить улучшение.",
+          "When baseline performance is near the maximum, the score has little capacity to show improvement.",
+          "Бастапқы нәтиже ең жоғары шекке жақын болса, баға ілгерілеуді көрсете алмай қалуы мүмкін."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Потолочный эффект: у A оставался только один балл",
+              "A ceiling effect: A had only one point of headroom",
+              "Төбе әсері: A үшін бір балл ғана қалған"
+            ],
+            "feedback": [
+              "19 из 20 оставляет место лишь для одного дополнительного верного ответа.",
+              "19 out of 20 leaves room for only one extra correct response.",
+              "20-ның 19-ы тек бір қосымша дұрыс жауапқа орын қалдырады."
+            ]
+          },
+          {
+            "text": [
+              "Обязательное утомление в конце A",
+              "Inevitable fatigue at the end of A",
+              "A соңындағы міндетті шаршау"
+            ],
+            "feedback": [
+              "Снижения не показано, и причина по этим числам не определяется.",
+              "There is no drop here and these scores do not identify a cause.",
+              "Нәтиже төмендеген жоқ, бұл сандар себепті анықтамайды."
+            ]
+          },
+          {
+            "text": [
+              "Оба условия имели одинаковый запас",
+              "Both conditions had identical headroom",
+              "Екі жағдайда да шкала қоры бірдей"
+            ],
+            "feedback": [
+              "У B оставалось шесть баллов до максимума, у A один.",
+              "B had six points to the maximum; A had one.",
+              "B-де шекке дейін алты, A-да бір балл қалды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "extend",
+        "title": [
+          "Перенос результата",
+          "Testing transfer",
+          "Нәтиженің тасымалын тексеру"
+        ],
+        "data": [
+          "Нужна новая серия, чтобы проверить распознавание вне набора, на котором тренировались.",
+          "A new series should test recognition beyond the practiced item set.",
+          "Жаңа топтама жаттыққан жиынтықтан тыс тануды тексеруі керек."
+        ],
+        "task": [
+          "Какой новый тест лучше подходит?",
+          "Which new test is better suited to this?",
+          "Қай жаңа сынақ қолайлырақ?"
+        ],
+        "mechanism": [
+          "Новые стимулы умеренной трудности уменьшают влияние запоминания отдельных ответов и оставляют запас шкалы.",
+          "New, moderately challenging stimuli reduce reliance on memorized responses and leave room on the scale.",
+          "Орташа қиындықтағы жаңа стимулдар жеке жауаптарды жаттаудың ықпалын азайтып, шкалада қор қалдырады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Показать те же пробы, пояснив ответы заранее",
+              "Show the same trials after explaining their answers",
+              "Жауаптарын алдын ала түсіндіріп, сол сынамаларды көрсету"
+            ],
+            "feedback": [
+              "Так тестируется прежде всего знакомство с ответами.",
+              "That mostly tests familiarity with the answers.",
+              "Бұл негізінен жауаптарды білу деңгейін тексереді."
+            ]
+          },
+          {
+            "text": [
+              "Использовать новые стимулы умеренной трудности без подсказок",
+              "Use novel, moderately demanding stimuli without hints",
+              "Жауап нұсқауын бермей, орташа қиындықтағы жаңа стимулдарды қолдану"
+            ],
+            "feedback": [
+              "Это проверяет перенос навыка при меньшем риске потолка.",
+              "This tests transfer while reducing ceiling risk.",
+              "Бұл дағдының тасымалын тексеріп, төбе әсері қаупін азайтады."
+            ]
+          },
+          {
+            "text": [
+              "Ещё укоротить ту же лёгкую серию",
+              "Shorten the same easy set further",
+              "Сол жеңіл топтаманы әрі қарай қысқарту"
+            ],
+            "feedback": [
+              "Это не решает проблему знакомых проб и верхней границы.",
+              "That does not solve familiar items or the ceiling.",
+              "Бұл таныс сынамалар мен жоғарғы шек мәселесін шешпейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Серия",
+          "Series",
+          "Топтама"
+        ],
+        [
+          "До, баллы",
+          "Before, points",
+          "Дейін, балл"
+        ],
+        [
+          "После, баллы",
+          "After, points",
+          "Кейін, балл"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          19,
+          20
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          14,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m02-voltage-range-clipping",
+    "moduleId": 2,
+    "title": [
+      "Срезанные вершины при записи",
+      "Clipped peaks in a recording",
+      "Жазбадағы кесілген шыңдар"
+    ],
+    "opening": [
+      "Проверьте влияние диапазона измерителя на учебную запись нервного импульса.",
+      "Check how acquisition range affects a teaching record of a neural pulse.",
+      "Өлшеу ауқымының жүйке импульсінің оқу жазбасына әсерін тексеріңіз."
+    ],
+    "summary": [
+      "Ограниченный диапазон может скрыть истинную амплитуду; увеличение диапазона защищает от насыщения ценой разрешения при той же разрядности.",
+      "A limited range can hide true amplitude; a larger range reduces clipping at the cost of resolution for the same bit depth.",
+      "Шектеулі ауқым шынайы амплитуданы жасыруы мүмкін; разрядтылығы бірдей болса кең ауқым шектелуді азайтып, ажыратымдылықты төмендетеді."
+    ],
+    "stages": [
+      {
+        "key": "spot",
+        "title": [
+          "Граница прибора",
+          "Instrument limit",
+          "Құрылғының шегі"
+        ],
+        "data": [
+          "Один и тот же синтетический сигнал записан параллельно. Границы канала A — ±2 мВ; канала B — ±5 мВ.",
+          "The same synthetic signal was recorded in parallel. Channel A limits are ±2 mV; channel B limits are ±5 mV.",
+          "Бір синтетикалық сигнал қатар жазылған. A арнасының шегі ±2 мВ, B арнасының шегі ±5 мВ."
+        ],
+        "task": [
+          "Как объяснить значения A при 2 и 3 мс?",
+          "How should A’s values at 2 and 3 ms be explained?",
+          "2 және 3 мс кезіндегі A мәндері қалай түсіндіріледі?"
+        ],
+        "mechanism": [
+          "За пределом входного диапазона тракт выдаёт близкое к пределу значение независимо от дальнейшего роста сигнала.",
+          "Beyond its input range, the acquisition chain returns a value near its limit despite further signal growth.",
+          "Кіріс ауқымынан асқанда сигнал әрі қарай өссе де жазба жүйесі шекке жақын мәнді көрсетеді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Вход достиг устойчивого плато 2 мВ",
+              "The input reached a stable 2 mV plateau",
+              "Кіріс 2 мВ тұрақты деңгейге жетті"
+            ],
+            "feedback": [
+              "Канал B показывает разные значения выше 2 мВ.",
+              "B shows two unequal values above 2 mV.",
+              "B арнасында 2 мВ-тан жоғары екі түрлі мән бар."
+            ]
+          },
+          {
+            "text": [
+              "Частота исходного сигнала удвоилась",
+              "The input frequency doubled",
+              "Кіріс сигналының жиілігі екі еселенді"
+            ],
+            "feedback": [
+              "Эти отсчёты не показывают удвоения частоты.",
+              "These samples do not show a doubling of frequency.",
+              "Бұл өлшемдер жиіліктің екі еселенгенін көрсетпейді."
+            ]
+          },
+          {
+            "text": [
+              "Канал A ограничивает амплитуду",
+              "Channel A clips the amplitude",
+              "A арнасы амплитуданы шектейді"
+            ],
+            "feedback": [
+              "Два разных отсчёта B превращаются в одно предельное значение A.",
+              "Two distinct B samples collapse to A’s single limit value.",
+              "B арнасындағы екі түрлі өлшем A-да бір шектік мәнге айналады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "adjust",
+        "title": [
+          "Выбор настройки",
+          "Choosing a setting",
+          "Баптауды таңдау"
+        ],
+        "data": [
+          "Нужно повторить запись с каналом A. Ожидаемый пик — около 3 мВ, а другой диапазон прибора — ±5 мВ.",
+          "The recording must be repeated with A. An approximately 3 mV peak is expected and another available range is ±5 mV.",
+          "Жазбаны A арнасымен қайталау қажет. Күтілетін шың шамамен 3 мВ, құрылғының басқа ауқымы ±5 мВ."
+        ],
+        "task": [
+          "Что сделать до записи?",
+          "What should be done before recording?",
+          "Жазуға дейін не істеу қажет?"
+        ],
+        "mechanism": [
+          "При том же числе цифровых уровней широкий диапазон увеличивает шаг квантования, но позволяет измерить высокий пик.",
+          "At fixed digital resolution, a wider range increases quantization step size but captures the high peak.",
+          "Цифрлық деңгей саны өзгермесе, кең ауқым кванттау қадамын үлкейтеді, бірақ биік шыңды өлшеуге мүмкіндік береді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Поставить ±5 мВ и проверить отсутствие среза",
+              "Use ±5 mV and verify no clipping",
+              "±5 мВ ауқымын таңдап, шектелудің жоқтығын тексеру"
+            ],
+            "feedback": [
+              "Ожидаемый пик попадёт внутрь диапазона.",
+              "The expected peak fits in the range.",
+              "Күтілетін шың ауқымның ішіне кіреді."
+            ]
+          },
+          {
+            "text": [
+              "Домножить записанный канал A на 1,5",
+              "Multiply the recorded A trace by 1.5",
+              "A жазбасының мәндерін 1,5-ке көбейту"
+            ],
+            "feedback": [
+              "Пересчёт не вернёт потерянную форму.",
+              "Rescaling cannot recover the lost waveform.",
+              "Масштабты өзгерту жоғалған пішінді қалпына келтірмейді."
+            ]
+          },
+          {
+            "text": [
+              "Сузить диапазон до ±1 мВ",
+              "Narrow to ±1 mV",
+              "Ауқымды ±1 мВ-қа дейін тарылту"
+            ],
+            "feedback": [
+              "Тогда будут срезаны ещё более низкие значения.",
+              "This would clip even smaller values.",
+              "Бұл одан да аз мәндерді шектейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Время, мс",
+          "Time, ms",
+          "Уақыт, мс"
+        ],
+        [
+          "A, мВ",
+          "A, mV",
+          "A, мВ"
+        ],
+        [
+          "B, мВ",
+          "B, mV",
+          "B, мВ"
+        ]
+      ],
+      "rows": [
+        [
+          1,
+          1.2,
+          1.2
+        ],
+        [
+          2,
+          2,
+          2.7
+        ],
+        [
+          3,
+          2,
+          3.1
+        ],
+        [
+          4,
+          0.8,
+          0.8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m02-missed-trials-selection",
+    "moduleId": 2,
+    "title": [
+      "Какие пробы исчезли?",
+      "Which trials went missing?",
+      "Қай сынамалар жоғалды?"
+    ],
+    "opening": [
+      "Учебная программа отклоняла записи с неполной меткой ответа. Проверьте, какие выводы от этого зависят.",
+      "Teaching software discarded recordings with incomplete response markers. Check which conclusions depend on those losses.",
+      "Оқу бағдарламасы жауап белгісі толық емес жазбаларды алып тастады. Қорытындылардың қайсысы соған тәуелді екенін тексеріңіз."
+    ],
+    "summary": [
+      "Отбор по качеству данных становится смещающим, если потери связаны с условиями или измеряемым эффектом.",
+      "Quality filtering can bias results when losses depend on the condition or outcome.",
+      "Деректерді сапаға қарай сүзу, егер шығын жағдайға не өлшенетін нәтижеге байланысты болса, жүйелі ығысу тудыруы мүмкін."
+    ],
+    "stages": [
+      {
+        "key": "count",
+        "title": [
+          "Доля отбракованных записей",
+          "Discard rate",
+          "Алып тасталған жазба үлесі"
+        ],
+        "data": [
+          "В таблице две серии с одинаковым числом запущенных проб. Сохранённые пробы имеют полную метку.",
+          "Both runs in the table began with the same number of trials. Retained trials have complete markers.",
+          "Кестедегі екі топтама бірдей сынама санымен басталды. Сақталған сынамалардың белгісі толық."
+        ],
+        "task": [
+          "Насколько чаще пропуск в серии B?",
+          "How much more common are losses in run B?",
+          "B топтамасында жазба қаншалық жиі жоғалған?"
+        ],
+        "mechanism": [
+          "Деление числа пропусков на число запущенных проб даёт сравнимые доли.",
+          "Dividing losses by started trials gives comparable rates.",
+          "Жоғалған жазба санын басталған сынама санына бөлу салыстырмалы үлес береді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "В два раза: 8 против 4",
+              "Twice as common: 8 versus 4",
+              "Екі есе: 8 және 4"
+            ],
+            "feedback": [
+              "Для A потеряно две, а не четыре пробы.",
+              "A lost two trials, not four.",
+              "A топтамасында төрт емес, екі сынама жоғалған."
+            ]
+          },
+          {
+            "text": [
+              "В четыре раза: 20% против 5%",
+              "Four times as common: 20% versus 5%",
+              "Төрт есе: 20% және 5%"
+            ],
+            "feedback": [
+              "Потери равны 8/40 и 2/40.",
+              "The loss rates are 8/40 and 2/40.",
+              "Шығын үлестері 8/40 және 2/40."
+            ]
+          },
+          {
+            "text": [
+              "Частоты одинаковы",
+              "Loss rates are identical",
+              "Жоғалу жиіліктері бірдей"
+            ],
+            "feedback": [
+              "Число исходных проб одинаково, но потери различаются.",
+              "Trial totals are equal, but losses differ.",
+              "Басталған сынама саны бірдей, бірақ жоғалғандары әртүрлі."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "diagnose",
+        "title": [
+          "Проверка отбора",
+          "Checking selection",
+          "Іріктеу әсерін тексеру"
+        ],
+        "data": [
+          "Технические журналы сохранили независимую метку движения для всех проб, даже если утрачена метка ответа.",
+          "Technical logs retained an independent movement marker for all trials, even if the response marker was lost.",
+          "Техникалық журналдар жауап белгісі жоғалғанның өзінде барлық сынама үшін бөлек қозғалыс белгісін сақтаған."
+        ],
+        "task": [
+          "Что проверить перед выводом о физиологической разнице?",
+          "What should be checked before inferring a physiological difference?",
+          "Физиологиялық айырмашылық туралы қорытындыдан бұрын нені тексеру қажет?"
+        ],
+        "mechanism": [
+          "Если движение связано и с пропуском, и с исходом, сравнение только полных записей может скрыть или исказить эффект.",
+          "If movement relates to both missingness and the outcome, a complete-record comparison can hide or distort the effect.",
+          "Қозғалыс жоғалуға да, нәтижеге де байланысты болса, тек толық жазбаларды салыстыру әсерді жасыруы не бұрмалауы мүмкін."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Подставить среднее каждой серии во все пробелы без проверки",
+              "Fill every gap with its series mean without checking",
+              "Тексерместен әр бос мәнді өз топтамасының орташа мәнімен алмастыру"
+            ],
+            "feedback": [
+              "Такая подстановка не подтверждает случайность пропусков.",
+              "This substitution does not establish random missingness.",
+              "Мұндай алмастыру жоғалудың кездейсоқ екенін растамайды."
+            ]
+          },
+          {
+            "text": [
+              "Считать все пропуски нулевыми ответами",
+              "Treat every missing trial as a zero response",
+              "Жоғалған сынамалардың бәрін нөлдік жауап деп санау"
+            ],
+            "feedback": [
+              "Утерянная метка не означает нулевой ответ.",
+              "A missing marker does not mean a zero response.",
+              "Жоғалған белгі жауап нөлге тең деген сөз емес."
+            ]
+          },
+          {
+            "text": [
+              "Сопоставить движение в сохранённых и отбракованных пробах",
+              "Compare movement across retained and discarded trials",
+              "Сақталған және алып тасталған сынамалардағы қозғалысты салыстыру"
+            ],
+            "feedback": [
+              "Независимая метка позволяет проверить одну причину неслучайных потерь.",
+              "The independent marker helps test one cause of nonrandom losses.",
+              "Бөлек белгі кездейсоқ емес жоғалудың бір себебін тексеруге мүмкіндік береді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Серия",
+          "Run",
+          "Топтама"
+        ],
+        [
+          "Запущено",
+          "Started",
+          "Басталған"
+        ],
+        [
+          "Сохранено",
+          "Retained",
+          "Сақталған"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          40,
+          38
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          40,
+          32
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m02-synthetic-event-detector",
+    "moduleId": 2,
+    "title": [
+      "Лишние метки детектора",
+      "Extra detector marks",
+      "Детектордың артық белгілері"
+    ],
+    "opening": [
+      "Сравните два порога детектора пиков на размеченном учебном сигнале.",
+      "Compare two peak-detection thresholds on a labeled teaching signal.",
+      "Белгіленген оқу сигналында шыңдарды анықтайтын екі шекті салыстырыңыз."
+    ],
+    "summary": [
+      "Изменение порога меняет баланс истинных обнаружений и ложных меток; выбор зависит от задачи.",
+      "Threshold changes trade true detections against false marks; the choice depends on the goal.",
+      "Шекті өзгерту дұрыс анықтау мен жалған белгі арасындағы тепе-теңдікті өзгертеді; таңдау мақсатқа байланысты."
+    ],
+    "stages": [
+      {
+        "key": "metric",
+        "title": [
+          "Доля найденных событий",
+          "Fraction of events found",
+          "Табылған оқиғалар үлесі"
+        ],
+        "data": [
+          "В сигнале 20 заранее размеченных событий. В таблице показаны истинные и ложные метки.",
+          "There are 20 pre-labeled events. The table shows true and false detections.",
+          "Сигналда алдын ала белгіленген 20 оқиға бар. Кестеде дұрыс және жалған белгілер көрсетілген."
+        ],
+        "task": [
+          "Какой порог нашёл большую долю размеченных событий?",
+          "Which threshold recovered a higher fraction of labeled events?",
+          "Қай шек белгіленген оқиғалардың көбірек үлесін тапты?"
+        ],
+        "mechanism": [
+          "Чувствительность детектора равна числу найденных истинных событий, делённому на все размеченные события.",
+          "Detector sensitivity is true detections divided by all labeled events.",
+          "Детектор сезімталдығы — табылған шынайы оқиға санының барлық белгіленген оқиға санына қатынасы."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Низкий: 18/20 против 14/20",
+              "Low: 18/20 versus 14/20",
+              "Төмен шек: 18/20, жоғарыда 14/20"
+            ],
+            "feedback": [
+              "Низкий порог находит 90%, высокий — 70%.",
+              "The low threshold finds 90%; the high threshold finds 70%.",
+              "Төмен шек 90%, жоғары шек 70% табады."
+            ]
+          },
+          {
+            "text": [
+              "Высокий, потому что ложных меток меньше",
+              "High, because it produces fewer false marks",
+              "Жоғары, себебі жалған белгі аз"
+            ],
+            "feedback": [
+              "Число ложных меток не определяет долю найденных истинных событий.",
+              "False marks do not determine the share of true events recovered.",
+              "Жалған белгі саны табылған шынайы оқиғалар үлесін анықтамайды."
+            ]
+          },
+          {
+            "text": [
+              "Пороги равны, потому что событий 20",
+              "Equal, because there are 20 events",
+              "Тең, себебі 20 оқиға бар"
+            ],
+            "feedback": [
+              "Знаменатели равны, но числители разные.",
+              "Denominators match, but numerators differ.",
+              "Бөлімдер бірдей, ал алымдар әртүрлі."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "decide",
+        "title": [
+          "Требование к ложным меткам",
+          "False-mark requirement",
+          "Жалған белгілер шектеуі"
+        ],
+        "data": [
+          "Для этого учебного фрагмента допускается не более двух ложных меток. При низком пороге: 18 из 20 истинных событий и 6 ложных меток; при высоком: 14 из 20 и 1 ложная метка.",
+          "This teaching segment allows at most two false marks. The low threshold yielded 18 of 20 true events and 6 false marks; the high threshold yielded 14 of 20 and 1 false mark.",
+          "Бұл оқу үзіндісінде ең көбі екі жалған белгіге жол беріледі. Төмен шек 20 нақты оқиғаның 18-ін және 6 жалған белгіні, жоғары шек 20-ның 14-ін және 1 жалған белгіні берді."
+        ],
+        "task": [
+          "Какой показанный порог удовлетворяет условию, и чем приходится платить?",
+          "Which shown threshold satisfies the requirement, and at what cost?",
+          "Көрсетілген шектердің қайсысы талапқа сай және оның кемшілігі қандай?"
+        ],
+        "mechanism": [
+          "Более высокий порог может подавить слабые ложные срабатывания, но вместе с ними потерять и слабые истинные события.",
+          "A higher threshold can suppress weak false detections, but it may lose weak true events as well.",
+          "Жоғарырақ шек әлсіз жалған белгілерді азайтады, бірақ әлсіз шынайы оқиғаларды да жоғалтуы мүмкін."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Низкий, потому что найдено 18 событий",
+              "Low, because 18 true events are found",
+              "Төмен шек, себебі 18 шынайы оқиға табылды"
+            ],
+            "feedback": [
+              "Шесть ложных меток нарушают условие.",
+              "Six false marks violate the requirement.",
+              "Алты жалған белгі қойылған талапқа сай емес."
+            ]
+          },
+          {
+            "text": [
+              "Высокий: одна ложная метка, но шесть пропусков",
+              "High: one false mark, but six missed events",
+              "Жоғары шек: бір жалған белгі, бірақ алты оқиға табылмады"
+            ],
+            "feedback": [
+              "1 не превышает 2; пропущено 20 − 14 = 6.",
+              "1 does not exceed 2; 20 − 14 = 6 events are missed.",
+              "1 саны 2-ден аспайды; 20 − 14 = 6 оқиға табылмады."
+            ]
+          },
+          {
+            "text": [
+              "Оба, потому что у обоих есть верные метки",
+              "Both, because both detect true events",
+              "Екеуі де, себебі екеуі де шынайы оқиғаны табады"
+            ],
+            "feedback": [
+              "Лимит относится к ложным меткам.",
+              "The requirement concerns false marks.",
+              "Шектеу жалған белгілерге қатысты."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Порог",
+          "Threshold",
+          "Шек"
+        ],
+        [
+          "Истинные метки",
+          "True detections",
+          "Шынайы белгілер"
+        ],
+        [
+          "Ложные метки",
+          "False detections",
+          "Жалған белгілер"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Низкий",
+            "Low",
+            "Төмен"
+          ],
+          18,
+          6
+        ],
+        [
+          [
+            "Высокий",
+            "High",
+            "Жоғары"
+          ],
+          14,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m02-thin-and-thick-digital-steps",
+    "moduleId": 2,
+    "title": [
+      "Когда меньше шага прибора",
+      "When a change is smaller than a digital step",
+      "Өзгеріс цифрлық қадамнан кіші болса"
+    ],
+    "opening": [
+      "Оцените, какой измерительный режим надёжнее разделяет два близких значения сигнала.",
+      "Assess which acquisition setting better distinguishes two nearby signal values.",
+      "Қай жазу режимі сигналдың екі жақын мәнін жақсырақ ажырататынын бағалаңыз."
+    ],
+    "summary": [
+      "Цифровой шаг ограничивает разрешение амплитуды; его не следует путать с частотой выборки.",
+      "Digital step size limits amplitude resolution; it is not the sampling rate.",
+      "Цифрлық қадам амплитудалық ажыратымдылықты шектейді; оны өлшем алу жиілігімен шатастырмау керек."
+    ],
+    "stages": [
+      {
+        "key": "select",
+        "title": [
+          "Амплитудный шаг",
+          "Amplitude step",
+          "Амплитудалық қадам"
+        ],
+        "data": [
+          "В учебной модели сигнал переходит с 1,00 на 1,12 мВ. Оба прибора округляют к ближайшему кратному своему шагу.",
+          "The synthetic signal changes from 1.00 to 1.12 mV. Both recorders round to the nearest multiple of their step size.",
+          "Оқу моделінде сигнал 1,00-ден 1,12 мВ-қа өзгереді. Екі құрылғы да өз қадамына ең жақын еселікке дөңгелектейді."
+        ],
+        "task": [
+          "При каком режиме два уровня разделяются в выходных кодах?",
+          "In which setting do the two levels produce distinct output values?",
+          "Қай режимде екі деңгей әртүрлі шығыс мәнін береді?"
+        ],
+        "mechanism": [
+          "Округление объединяет разные входы, если они попадают в один интервал квантования.",
+          "Rounding maps different inputs to the same output if they fall within one quantization interval.",
+          "Әртүрлі кіріс бір кванттау аралығына түссе, дөңгелектеу оларды бір шығыс мәніне келтіреді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Только A",
+              "A only",
+              "Тек A"
+            ],
+            "feedback": [
+              "1,12 мВ округляется до 1,00 мВ с шагом 0,50 мВ.",
+              "With a 0.50 mV step, 1.12 mV rounds to 1.00 mV.",
+              "0,50 мВ қадамында 1,12 мВ 1,00 мВ-қа дөңгелектеледі."
+            ]
+          },
+          {
+            "text": [
+              "Оба, поскольку 1,00 не равно 1,12",
+              "Both, because 1.00 differs from 1.12",
+              "Екеуі де, себебі 1,00 және 1,12 әртүрлі"
+            ],
+            "feedback": [
+              "Разные входы не гарантируют разные цифровые коды.",
+              "Distinct inputs need not produce distinct output codes.",
+              "Әртүрлі кіріс міндетті түрде әртүрлі цифрлық код бермейді."
+            ]
+          },
+          {
+            "text": [
+              "Только B",
+              "B only",
+              "Тек B"
+            ],
+            "feedback": [
+              "С шагом 0,05 мВ получаются 1,00 и 1,10 мВ.",
+              "A 0.05 mV step gives 1.00 and 1.10 mV.",
+              "0,05 мВ қадамында 1,00 және 1,10 мВ шығады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "separate",
+        "title": [
+          "Два вида разрешения",
+          "Two kinds of resolution",
+          "Ажыратымдылықтың екі түрі"
+        ],
+        "data": [
+          "У A удвоили частоту отсчётов с 1000 до 2000 Гц; округление к ближайшему шагу 0,50 мВ не изменилось. Уровни 1,00 и 1,12 мВ остаются постоянными на своих плато.",
+          "A’s sampling rate doubled from 1000 to 2000 Hz; rounding to the nearest 0.50 mV step is unchanged. The 1.00 and 1.12 mV levels remain steady on their respective plateaus.",
+          "A-ның дискреттеу жиілігі 1000-нан 2000 Гц-ке өсті; ең жақын 0,50 мВ қадамға дөңгелектеу өзгермеді. 1,00 және 1,12 мВ деңгейлері өз платоларында тұрақты."
+        ],
+        "task": [
+          "Что произойдёт с различением этих двух плато в A?",
+          "What happens to discrimination between the two plateaus in A?",
+          "A режимінде осы екі тұрақты деңгейді ажырату қалай өзгереді?"
+        ],
+        "mechanism": [
+          "Частота выборки задаёт плотность точек по времени, а квантование — сетку измеряемых амплитуд.",
+          "Sampling rate sets the timing density; quantization sets the grid of measurable amplitudes.",
+          "Өлшем алу жиілігі уақыт бойынша нүктелер тығыздығын, кванттау өлшенетін амплитудалар торын белгілейді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Кодов станет больше по времени, но оба плато останутся 1,00 мВ",
+              "More samples in time, but both plateaus still read 1.00 mV",
+              "Уақыт бойынша өлшем көбейеді, бірақ екі деңгей де 1,00 мВ болады"
+            ],
+            "feedback": [
+              "Один и тот же амплитудный шаг даёт прежнее округление.",
+              "The same amplitude step yields the same rounding.",
+              "Амплитуда қадамы өзгермесе, дөңгелектеу де өзгермейді."
+            ]
+          },
+          {
+            "text": [
+              "Шаг уменьшится до 0,25 мВ",
+              "The step becomes 0.25 mV",
+              "Қадам 0,25 мВ-қа дейін азаяды"
+            ],
+            "feedback": [
+              "Удвоение частоты не меняет шаг.",
+              "Doubling sample rate does not change step size.",
+              "Жиілікті екі есе арттыру қадамды өзгертпейді."
+            ]
+          },
+          {
+            "text": [
+              "Второе плато станет ровно 1,12 мВ",
+              "The second plateau becomes exactly 1.12 mV",
+              "Екінші деңгей дәл 1,12 мВ болады"
+            ],
+            "feedback": [
+              "Такого кода в заданной сетке нет.",
+              "That value is not on the given grid.",
+              "Бұл мән берілген торда жоқ."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Режим",
+          "Setting",
+          "Режим"
+        ],
+        [
+          "Шаг, мВ",
+          "Step, mV",
+          "Қадам, мВ"
+        ],
+        [
+          "Частота, Гц",
+          "Rate, Hz",
+          "Жиілік, Гц"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          0.5,
+          1000
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          0.05,
+          1000
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m02-comparing-reference-offset",
+    "moduleId": 2,
+    "title": [
+      "Один эталон для двух каналов",
+      "One calibration reference, two channels",
+      "Екі арнаға бір калибрлеу эталоны"
+    ],
+    "opening": [
+      "Разберите проверку постоянного смещения каналов перед показом учебных биотоков.",
+      "Review a zero-offset check before displaying teaching biopotentials.",
+      "Биоэлектрлік оқу сигналдарын көрсетуден бұрын арналардың нөлдік ығысуын тексеріңіз."
+    ],
+    "summary": [
+      "Измерение на нулевом входе выявляет смещение, а ненулевая калибровка проверяет масштаб.",
+      "Zero-input testing reveals offset, and nonzero calibration checks scale.",
+      "Нөлдік кіріс ығысуды, нөлден өзге калибрлеу масштабты анықтайды."
+    ],
+    "stages": [
+      {
+        "key": "transform",
+        "title": [
+          "Поправка нуля",
+          "Zero correction",
+          "Нөлді түзету"
+        ],
+        "data": [
+          "Оба канала проверены известным нулём; позже их соединили с одним учебным источником. Вычтите нулевое показание каждого канала.",
+          "Both channels were tested on a known zero and later connected to one teaching source. Subtract each channel’s zero reading.",
+          "Екі арна да белгілі нөл мәнімен тексеріліп, кейін бір оқу көзіне қосылды. Әр арнаның нөлдік көрсеткішін азайтыңыз."
+        ],
+        "task": [
+          "Какие значения останутся после поправки?",
+          "What values remain after zero correction?",
+          "Түзеткеннен кейін қандай мәндер қалады?"
+        ],
+        "mechanism": [
+          "Постоянное смещение складывается с полезным сигналом и вычитается с учётом знака.",
+          "A constant offset is added to the signal and is subtracted with its sign.",
+          "Тұрақты ығысу сигналға қосылады, оны таңбасын сақтап азайтады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "A: 0,50; B: 0,10 мВ",
+              "A: 0.50; B: 0.10 mV",
+              "A: 0,50; B: 0,10 мВ"
+            ],
+            "feedback": [
+              "Это сырые показания источника.",
+              "Those are the raw source readings.",
+              "Бұл — көзге қосылғандағы түзетілмеген көрсеткіштер."
+            ]
+          },
+          {
+            "text": [
+              "A: 0,30; B: 0,30 мВ",
+              "A: 0.30; B: 0.30 mV",
+              "A: 0,30; B: 0,30 мВ"
+            ],
+            "feedback": [
+              "0,50 − 0,20 = 0,30; 0,10 − (−0,20) = 0,30.",
+              "0.50 − 0.20 = 0.30; 0.10 − (−0.20) = 0.30.",
+              "0,50 − 0,20 = 0,30; 0,10 − (−0,20) = 0,30."
+            ]
+          },
+          {
+            "text": [
+              "A: 0,70; B: −0,10 мВ",
+              "A: 0.70; B: −0.10 mV",
+              "A: 0,70; B: −0,10 мВ"
+            ],
+            "feedback": [
+              "Смещение прибавлено вместо вычитания.",
+              "Those values add rather than subtract the offset.",
+              "Бұл мәндерде ығысу азайтылмай, қосылған."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "check-scale",
+        "title": [
+          "Что даёт ещё одна точка?",
+          "What does one more point show?",
+          "Тағы бір нүкте нені көрсетеді?"
+        ],
+        "data": [
+          "Новый этап — проверить линейную модель отклонения: наблюдаемое значение = смещение + коэффициент × истинное значение.",
+          "The next step checks a linear error model: reading = offset + gain × true value.",
+          "Келесі қадам сызықтық қате моделін тексереді: көрсеткіш = ығысу + коэффициент × нақты мән."
+        ],
+        "task": [
+          "Какое дополнительное измерение нужно для оценки коэффициента?",
+          "What additional measurement is needed to estimate gain?",
+          "Коэффициентті бағалау үшін қандай қосымша өлшем қажет?"
+        ],
+        "mechanism": [
+          "Нулевой вход оценивает пересечение с осью; известный ненулевой вход даёт изменение выхода на единицу входа.",
+          "Zero input estimates the intercept; a known nonzero input gives output change per unit of input.",
+          "Нөлдік кіріс осьпен қиылысуды, белгілі нөлден өзге кіріс кіріс бірлігіне шаққандағы шығыс өзгерісін береді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Снова измерить только ноль",
+              "Measure only zero again",
+              "Тек нөлді қайта өлшеу"
+            ],
+            "feedback": [
+              "Повтор нуля улучшает оценку смещения, но не оценивает наклон.",
+              "A repeated zero helps estimate offset, not slope.",
+              "Нөлді қайталау ығысуды нақтылайды, бірақ еңістікті бағаламайды."
+            ]
+          },
+          {
+            "text": [
+              "Увеличить частоту выборки",
+              "Increase the sampling rate",
+              "Өлшем алу жиілігін жоғарылату"
+            ],
+            "feedback": [
+              "Число отсчётов в секунду само не даёт масштаб амплитуды.",
+              "Samples per second do not by themselves establish amplitude gain.",
+              "Секундына өлшем саны амплитудалық масштабты өздігінен анықтамайды."
+            ]
+          },
+          {
+            "text": [
+              "Подать известное ненулевое напряжение на оба канала",
+              "Feed a known nonzero voltage into both channels",
+              "Екі арнаға белгілі нөлден өзге кернеуді беру"
+            ],
+            "feedback": [
+              "Разность показаний нуля и эталона позволяет оценить коэффициент.",
+              "The difference between zero and the reference reading estimates gain.",
+              "Нөл мен эталон көрсеткішінің айырмасы коэффициентті бағалауға мүмкіндік береді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Вход",
+          "Input",
+          "Кіріс"
+        ],
+        [
+          "A, мВ",
+          "A, mV",
+          "A, мВ"
+        ],
+        [
+          "B, мВ",
+          "B, mV",
+          "B, мВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Известный ноль",
+            "Known zero",
+            "Белгілі нөл"
+          ],
+          0.2,
+          -0.2
+        ],
+        [
+          [
+            "Учебный источник",
+            "Teaching source",
+            "Оқу көзі"
+          ],
+          0.5,
+          0.1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m03-tracer-in-extracellular-space",
+    "moduleId": 3,
+    "title": [
+      "В каком объёме растворилась метка?",
+      "Which volume diluted the tracer?",
+      "Таңба қандай көлемде сұйылды?"
+    ],
+    "opening": [
+      "Сопоставьте внеклеточные объёмы двух одинаковых по размеру учебных блоков ткани.",
+      "Compare extracellular volumes in two equally sized synthetic tissue blocks.",
+      "Өлшемі бірдей екі оқу тін блогының жасушадан тыс көлемдерін салыстырыңыз."
+    ],
+    "summary": [
+      "Одинаковое количество вещества даёт большую концентрацию при меньшем доступном объёме; скорость распространения этим не определяется.",
+      "An equal amount gives a higher concentration in a smaller accessible volume; spread rate is not determined by this alone.",
+      "Зат мөлшері бірдей болса, қолжетімді көлем азайғанда концентрация жоғарылайды; таралу жылдамдығы тек осыған байланысты емес."
+    ],
+    "stages": [
+      {
+        "key": "calculate",
+        "title": [
+          "Доступный объём",
+          "Accessible volume",
+          "Қолжетімді көлем"
+        ],
+        "data": [
+          "Метка не входит в клетки, не связывается и равномерно распределилась во внеклеточном объёме. C = количество / объём.",
+          "The tracer neither enters cells nor binds, and is evenly mixed extracellularly. C = amount / volume.",
+          "Таңба жасушаға кірмейді, байланыспайды және жасушадан тыс көлемде біркелкі таралған. C = мөлшер / көлем."
+        ],
+        "task": [
+          "Каковы концентрации метки в нмоль/мкл?",
+          "What are the tracer concentrations in nmol/µL?",
+          "Таңба концентрациялары нмоль/мкл-мен қанша?"
+        ],
+        "mechanism": [
+          "Делить нужно на доступный внеклеточный объём, а не на полный объём ткани.",
+          "Divide by accessible extracellular volume, not the entire tissue volume.",
+          "Бүкіл тін көлеміне емес, қолжетімді жасушадан тыс көлемге бөлу қажет."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "A: 2; B: 1 нмоль/мкл",
+              "A: 2; B: 1 nmol/µL",
+              "A: 2; B: 1 нмоль/мкл"
+            ],
+            "feedback": [
+              "Делим 4 на 2 для A и на 4 для B.",
+              "Divide 4 by 2 for A and by 4 for B.",
+              "A үшін 4-ті 2-ге, B үшін 4-ті 4-ке бөлеміз."
+            ]
+          },
+          {
+            "text": [
+              "В обоих 0,4 нмоль/мкл",
+              "0.4 nmol/µL in both",
+              "Екеуінде де 0,4 нмоль/мкл"
+            ],
+            "feedback": [
+              "Здесь использован полный объём 10 мкл вместо доступного.",
+              "This uses the total 10 µL instead of accessible volume.",
+              "Мұнда қолжетімді көлемнің орнына 10 мкл жалпы көлем алынған."
+            ]
+          },
+          {
+            "text": [
+              "A: 1; B: 2 нмоль/мкл",
+              "A: 1; B: 2 nmol/µL",
+              "A: 1; B: 2 нмоль/мкл"
+            ],
+            "feedback": [
+              "При меньшем объёме концентрация больше, а не меньше.",
+              "Less volume means higher, not lower, concentration.",
+              "Көлем аз болса, концентрация төмен емес, жоғары болады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "kinetics",
+        "title": [
+          "Скорость распространения",
+          "Rate of spread",
+          "Таралу жылдамдығы"
+        ],
+        "data": [
+          "Расчёт выполнен после перемешивания; ранних пространственных данных нет.",
+          "The calculation uses equilibrium data; no early spatial measurements are available.",
+          "Есеп біркелкі таралғаннан кейін жасалған; ертеректегі кеңістік бойынша өлшемдер жоқ."
+        ],
+        "task": [
+          "Какая проверка нужна, чтобы сравнить скорость распространения?",
+          "Which check is needed to compare how quickly the tracer spreads?",
+          "Таңбаның таралу жылдамдығын салыстыру үшін қандай тексеріс керек?"
+        ],
+        "mechanism": [
+          "Конечная концентрация не описывает путь к равновесию; временной ряд на нескольких расстояниях показывает динамику.",
+          "Final concentration does not describe the path to equilibrium; time series at multiple distances show dynamics.",
+          "Соңғы концентрация тепе-теңдікке жету барысын сипаттамайды; бірнеше қашықтықтағы уақыттық қатар өзгеру барысын көрсетеді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Удвоить итоговую концентрацию каждой ткани",
+              "Double each tissue’s final concentration",
+              "Әр тіннің соңғы концентрациясын екі есе көбейту"
+            ],
+            "feedback": [
+              "Масштабирование не добавляет времени или расстояния.",
+              "Rescaling supplies no time or distance information.",
+              "Масштабты өзгерту уақыт пен қашықтық туралы дерек қоспайды."
+            ]
+          },
+          {
+            "text": [
+              "Измерять метку на нескольких расстояниях и в несколько моментов",
+              "Measure tracer at multiple distances and times",
+              "Таңбаны бірнеше қашықтықта және бірнеше уақытта өлшеу"
+            ],
+            "feedback": [
+              "Так появится информация о распространении, не только о разбавлении.",
+              "This measures spread, not just dilution.",
+              "Бұл тек сұйылуды емес, таралуды да өлшейді."
+            ]
+          },
+          {
+            "text": [
+              "Сравнить только общие объёмы блоков",
+              "Compare only the total block volumes",
+              "Тек блоктардың жалпы көлемін салыстыру"
+            ],
+            "feedback": [
+              "Они равны и не описывают динамику.",
+              "They are equal and give no dynamic information.",
+              "Олар тең және өзгеру барысы туралы ақпарат бермейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Блок",
+          "Block",
+          "Блок"
+        ],
+        [
+          "Всего, мкл",
+          "Total, µL",
+          "Жалпы, мкл"
+        ],
+        [
+          "Вне клеток, мкл",
+          "Extracellular, µL",
+          "Жасушадан тыс, мкл"
+        ],
+        [
+          "Метка, нмоль",
+          "Tracer, nmol",
+          "Таңба, нмоль"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          10,
+          2,
+          4
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          10,
+          4,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m03-tracing-myelin-segments",
+    "moduleId": 3,
+    "title": [
+      "Одна клетка, несколько участков",
+      "One cell, several segments",
+      "Бір жасуша, бірнеше бөлік"
+    ],
+    "opening": [
+      "По разметке учебной модели проследите отростки миелинизирующих клеток на разных аксонах.",
+      "Trace processes from myelinating cells to different axons in a labeled teaching model.",
+      "Белгіленген оқу моделінде миелин түзуші жасушалардың өсінділерін әртүрлі аксонға дейін қадағалаңыз."
+    ],
+    "summary": [
+      "Сегмент миелина и число миелинизирующих клеток — разные единицы структурного подсчёта.",
+      "Myelin segments and myelinating cells are different units of structural counting.",
+      "Миелин бөліктері мен миелин түзуші жасушалар — құрылымдық есептің екі бөлек бірлігі."
+    ],
+    "stages": [
+      {
+        "key": "trace",
+        "title": [
+          "Подсчёт по связям",
+          "Counting traced links",
+          "Байланыстар бойынша санау"
+        ],
+        "data": [
+          "В модели отростки прослежены непрерывно от тела клетки до каждого миелинового сегмента; метки S1, S2 и S3 обозначают разные сегменты.",
+          "The model traces processes continuously from each cell body to the myelin segments; S1, S2, S3 are different segments.",
+          "Модельде өсінділер жасуша денесінен әр миелин бөлігіне дейін үздіксіз қадағаланған; S1, S2, S3 — әртүрлі бөліктер."
+        ],
+        "task": [
+          "Сколько клеток образовали три показанных сегмента?",
+          "How many cells formed the three shown segments?",
+          "Көрсетілген үш бөлікті неше жасуша түзген?"
+        ],
+        "mechanism": [
+          "Один олигодендроцит в ЦНС может формировать несколько сегментов на разных аксонах.",
+          "A single CNS oligodendrocyte can form several segments on different axons.",
+          "ОЖЖ-де бір олигодендроцит әртүрлі аксонда бірнеше миелин бөлігін түзе алады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Три, потому что три сегмента",
+              "Three, one for each segment",
+              "Үш, себебі үш бөлік бар"
+            ],
+            "feedback": [
+              "Сегменты S1 и S2 прослежены к одной клетке G1.",
+              "S1 and S2 trace to the same cell G1.",
+              "S1 және S2 бір G1 жасушасына тиесілі."
+            ]
+          },
+          {
+            "text": [
+              "Две: G1 и G2",
+              "Two: G1 and G2",
+              "Екі: G1 және G2"
+            ],
+            "feedback": [
+              "У G1 два сегмента, у G2 один.",
+              "G1 forms two segments; G2 forms one.",
+              "G1 екі, G2 бір бөлік түзген."
+            ]
+          },
+          {
+            "text": [
+              "Одна, потому что A1 повторяется",
+              "One, because A1 repeats",
+              "Бір, себебі A1 қайталанады"
+            ],
+            "feedback": [
+              "A1 несёт два отдельных сегмента от разных клеток.",
+              "A1 carries two distinct segments from different cells.",
+              "A1-де әртүрлі жасушалар түзген екі бөлек бөлік бар."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "validate",
+        "title": [
+          "Контроль происхождения",
+          "Checking the origin",
+          "Шығу тегін тексеру"
+        ],
+        "data": [
+          "На другой схеме видны две соседние оболочки, но маркировка отростков от клеточных тел потеряна.",
+          "A second diagram shows adjacent sheaths, but labels tracing processes back to cell bodies are missing.",
+          "Екінші сызбада көршілес екі қабық көрінеді, бірақ өсінділерді жасуша денесіне дейін қадағалайтын белгілер жоқ."
+        ],
+        "task": [
+          "Какие данные помогут установить, одна ли клетка образовала обе оболочки?",
+          "Which evidence could establish whether one cell formed both sheaths?",
+          "Екі қабықты бір жасуша түзгенін қандай дерек көрсете алады?"
+        ],
+        "mechanism": [
+          "Соседство в изображении не устанавливает клеточную принадлежность; необходимо проследить непрерывную структуру или устойчивый клеточный идентификатор.",
+          "Image proximity does not establish cellular origin; continuous tracing or a stable cell identifier is needed.",
+          "Суреттегі жақындық жасушалық текті дәлелдемейді; үздіксіз құрылымды қадағалау не тұрақты жасушалық белгі қажет."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Трассировка отростков от обеих оболочек до тел клеток",
+              "Trace processes from both sheaths to cell bodies",
+              "Екі қабықтың өсінділерін жасуша денелеріне дейін қадағалау"
+            ],
+            "feedback": [
+              "Это напрямую связывает оболочки с клетками.",
+              "This directly links sheaths with their cells.",
+              "Бұл қабықтарды өз жасушаларымен тікелей байланыстырады."
+            ]
+          },
+          {
+            "text": [
+              "Только измерение длины оболочек",
+              "Measure sheath length only",
+              "Қабық ұзындығын ғана өлшеу"
+            ],
+            "feedback": [
+              "Равные длины не подтверждают общее происхождение.",
+              "Equal lengths do not prove a shared origin.",
+              "Ұзындықтың теңдігі ортақ текті дәлелдемейді."
+            ]
+          },
+          {
+            "text": [
+              "Только расстояние между аксонами",
+              "Measure only the distance between axons",
+              "Аксондар арасындағы қашықтықты ғана өлшеу"
+            ],
+            "feedback": [
+              "Близость аксонов не указывает, какая клетка их миелинизирует.",
+              "Close axons need not be myelinated by the same cell.",
+              "Аксондардың жақындығы оларды бір жасуша миелиндейді дегенді білдірмейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Сегмент",
+          "Segment",
+          "Бөлік"
+        ],
+        [
+          "Аксон",
+          "Axon",
+          "Аксон"
+        ],
+        [
+          "Клетка",
+          "Cell",
+          "Жасуша"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "S1",
+            "S1",
+            "S1"
+          ],
+          [
+            "A1",
+            "A1",
+            "A1"
+          ],
+          [
+            "G1",
+            "G1",
+            "G1"
+          ]
+        ],
+        [
+          [
+            "S2",
+            "S2",
+            "S2"
+          ],
+          [
+            "A2",
+            "A2",
+            "A2"
+          ],
+          [
+            "G1",
+            "G1",
+            "G1"
+          ]
+        ],
+        [
+          [
+            "S3",
+            "S3",
+            "S3"
+          ],
+          [
+            "A1",
+            "A1",
+            "A1"
+          ],
+          [
+            "G2",
+            "G2",
+            "G2"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m03-marker-intensity-vs-cell-number",
+    "moduleId": 3,
+    "title": [
+      "Стало ярче или клеток больше?",
+      "Brighter signal or more cells?",
+      "Сигнал күшейді ме, жасуша көбейді ме?"
+    ],
+    "opening": [
+      "Разберите два способа подсчёта на виртуальных изображениях глии.",
+      "Evaluate two ways of measuring virtual images of glial cells.",
+      "Глияның виртуалды суреттеріндегі екі өлшеу әдісін салыстырыңыз."
+    ],
+    "summary": [
+      "Рост сигнала маркера может отражать более сильное мечение клеток, а не увеличение их числа.",
+      "Increased marker signal may reflect stronger labeling per cell rather than increased cell number.",
+      "Маркер сигналының артуы жасуша санының көбеюін емес, әр жасушаның күштірек белгіленуін көрсетуі мүмкін."
+    ],
+    "stages": [
+      {
+        "key": "normalize",
+        "title": [
+          "Сигнал на клетку",
+          "Signal per cell",
+          "Бір жасушаға шаққандағы сигнал"
+        ],
+        "data": [
+          "В двух полях площадь одинакова. Независимая разметка даёт число тех же глиальных клеток, из которых подсчитан суммарный сигнал.",
+          "Both fields cover the same area. Independent annotation gives the number of the same glial cells used to compute total signal.",
+          "Екі өрістің ауданы бірдей. Бөлек таңбалау жиынтық сигналы есептелген сол глия жасушаларының санын береді."
+        ],
+        "task": [
+          "Что показывает деление суммарного сигнала на число клеток?",
+          "What does dividing total signal by cell count show?",
+          "Жиынтық сигналды жасуша санына бөлу нені көрсетеді?"
+        ],
+        "mechanism": [
+          "Если число клеток одинаково, изменение суммарного сигнала меняет средний сигнал на клетку.",
+          "If cell counts are equal, a different total signal changes the mean signal per cell.",
+          "Жасуша саны бірдей болса, жиынтық сигналдың өзгеруі бір жасушаның орташа сигналын өзгертеді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "В B вдвое больше клеток",
+              "B has twice as many cells",
+              "B-де жасуша саны екі есе көп"
+            ],
+            "feedback": [
+              "В обоих полях по 20 клеток.",
+              "Both fields contain 20 cells.",
+              "Екі өрісте де 20 жасушадан."
+            ]
+          },
+          {
+            "text": [
+              "Сигнал на клетку одинаков",
+              "Signal per cell is identical",
+              "Бір жасушаның сигналы бірдей"
+            ],
+            "feedback": [
+              "Суммы различаются при одинаковом знаменателе.",
+              "Totals differ with the same denominator.",
+              "Бөлімдер тең болғанмен жиынтық сигнал әртүрлі."
+            ]
+          },
+          {
+            "text": [
+              "У A 10, у B 20 усл. ед. на клетку",
+              "A has 10; B has 20 a.u. per cell",
+              "A-да 10, B-де 20 шартты бірлік/жасуша"
+            ],
+            "feedback": [
+              "200/20 = 10; 400/20 = 20.",
+              "200/20 = 10; 400/20 = 20.",
+              "200/20 = 10; 400/20 = 20."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "confound",
+        "title": [
+          "Проверка экспозиции",
+          "Checking exposure",
+          "Экспозицияны тексеру"
+        ],
+        "data": [
+          "Журнал показывает, что B снято с вдвое большей экспозицией. Сигнал камеры в этом диапазоне линеен.",
+          "The log shows that B was acquired with double the exposure. The camera is linear in this range.",
+          "Журналда B екі есе ұзағырақ экспозициямен түсірілгені көрсетілген. Осы ауқымда камераның сигналы сызықтық."
+        ],
+        "task": [
+          "Что проверить, прежде чем приписывать разницу ткани?",
+          "What should be checked before attributing the difference to tissue?",
+          "Айырманы тін қасиетіне жатқызбас бұрын нені тексеру керек?"
+        ],
+        "mechanism": [
+          "В линейном диапазоне измеренная интенсивность зависит от экспозиции. Единые настройки и контроль фона необходимы, но сами по себе не доказывают изменение количества молекул маркера.",
+          "In the linear range, measured intensity depends on exposure. Matching settings and controlling background are necessary but do not by themselves prove a change in marker abundance.",
+          "Сызықтық ауқымда өлшенген қарқындылық экспозицияға тәуелді. Баптауларды теңестіру және фонды бақылау қажет, бірақ бұл маркер молекулалары санының өзгергенін өздігінен дәлелдемейді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Считать отличие доказанным, число клеток ведь одинаково",
+              "Call the difference proven because cell counts match",
+              "Жасуша саны тең болғандықтан айырманы дәлелденді деп санау"
+            ],
+            "feedback": [
+              "Одинаковый счёт клеток не устраняет различие экспозиций.",
+              "Matching counts do not remove the exposure difference.",
+              "Жасуша санының теңдігі экспозиция айырмасын жоймайды."
+            ]
+          },
+          {
+            "text": [
+              "Повторить при одинаковой экспозиции и контроле фона",
+              "Repeat at equal exposure and control background",
+              "Экспозицияны теңестіріп, фонды бақылап қайта түсіру"
+            ],
+            "feedback": [
+              "Так устраняется выявленное аппаратное смешение.",
+              "This removes the identified acquisition confound.",
+              "Бұл анықталған аппараттық әсерді жояды."
+            ]
+          },
+          {
+            "text": [
+              "Измерить только размер каждой клетки",
+              "Measure only each cell’s size",
+              "Тек әр жасушаның өлшемін өлшеу"
+            ],
+            "feedback": [
+              "Это не калибрует яркость.",
+              "This does not calibrate brightness.",
+              "Бұл жарықтықты калибрлемейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Поле",
+          "Field",
+          "Өріс"
+        ],
+        [
+          "Клеток",
+          "Cells",
+          "Жасуша саны"
+        ],
+        [
+          "Суммарный сигнал, усл. ед.",
+          "Total signal, a.u.",
+          "Жиынтық сигнал, шартты бірлік"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          20,
+          200
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          20,
+          400
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m03-volume-and-mass-balance",
+    "moduleId": 3,
+    "title": [
+      "Объём увеличился: что разбавилось?",
+      "Volume grew: what was diluted?",
+      "Көлем артты: не сұйылды?"
+    ],
+    "opening": [
+      "Разберите баланс вещества в двух точках виртуального наблюдения за клеткой.",
+      "Check mass balance at two points in a virtual cell observation.",
+      "Жасушаны виртуалды бақылаудың екі нүктесіндегі зат балансын талдаңыз."
+    ],
+    "summary": [
+      "При сохранённом количестве растворённой метки один только приток воды снижает её концентрацию.",
+      "With tracer amount conserved, water entry alone lowers its concentration.",
+      "Еріген таңба мөлшері сақталса, судың кіруінің өзі оның концентрациясын төмендетеді."
+    ],
+    "stages": [
+      {
+        "key": "solve",
+        "title": [
+          "Количество и концентрация",
+          "Amount and concentration",
+          "Мөлшер және концентрация"
+        ],
+        "data": [
+          "Метка остаётся внутри клетки. Для учебных единиц количество = концентрация × объём.",
+          "Tracer stays inside the cell. In the teaching units, amount = concentration × volume.",
+          "Таңба жасушаның ішінде қалады. Оқу бірліктерінде мөлшер = концентрация × көлем."
+        ],
+        "task": [
+          "Какая концентрация B согласуется с сохранением количества?",
+          "Which concentration at B is compatible with conserved tracer amount?",
+          "B нүктесіндегі қай концентрация таңба мөлшерінің сақталуына сәйкес келеді?"
+        ],
+        "mechanism": [
+          "Увеличение объёма перераспределяет ту же метку в большем объёме.",
+          "A volume increase redistributes the same tracer over more space.",
+          "Көлем ұлғайғанда сол таңба үлкенірек көлемге таралады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "30 усл. ед./пл",
+              "30 a.u./pL",
+              "30 шартты бірлік/пл"
+            ],
+            "feedback": [
+              "Изначально 40×1,5 = 60; затем 60/2 = 30.",
+              "Initially 40×1.5 = 60; then 60/2 = 30.",
+              "Бастапқыда 40×1,5 = 60; кейін 60/2 = 30."
+            ]
+          },
+          {
+            "text": [
+              "40 усл. ед./пл",
+              "40 a.u./pL",
+              "40 шартты бірлік/пл"
+            ],
+            "feedback": [
+              "40×2 означало бы увеличение количества до 80.",
+              "40×2 would imply an increase in amount to 80.",
+              "40×2 мөлшердің 80-ге дейін артуын білдіреді."
+            ]
+          },
+          {
+            "text": [
+              "60 усл. ед./пл",
+              "60 a.u./pL",
+              "60 шартты бірлік/пл"
+            ],
+            "feedback": [
+              "60 — количество, не концентрация.",
+              "60 is the amount, not concentration.",
+              "60 — мөлшер, концентрация емес."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "controls",
+        "title": [
+          "Проверка утечки",
+          "Testing for leakage",
+          "Сыртқа шығуды тексеру"
+        ],
+        "data": [
+          "Исходно объём 1,5 пЛ, концентрация 40 усл. ед./пЛ. В повторной пробе после роста объёма до 2 пЛ измерили 20 усл. ед./пЛ. Объём и концентрацию определяли независимо.",
+          "Baseline volume is 1.5 pL and concentration 40 a.u./pL. In the repeat, after volume reached 2 pL, concentration was 20 a.u./pL. Volume and concentration were estimated independently.",
+          "Бастапқы көлем 1,5 пЛ, концентрация 40 шартты бірлік/пЛ. Қайта сынауда көлем 2 пЛ-ге жеткенде концентрация 20 шартты бірлік/пЛ болды. Көлем мен концентрация тәуелсіз анықталды."
+        ],
+        "task": [
+          "Как проверить гипотезу утечки метки, а не просто разбавления?",
+          "How would you test tracer leakage rather than simple dilution?",
+          "Жай сұйылу емес, таңбаның сыртқа шығу болжамын қалай тексеруге болады?"
+        ],
+        "mechanism": [
+          "При 2 пЛ и 20 усл. ед./пЛ внутри осталось 40 усл. ед. вместо исходных 60. Уменьшение количества не объясняется одним разведением; сигнал вне клетки поддержал бы гипотезу утечки, но не доказывает, что это единственная причина.",
+          "At 2 pL and 20 a.u./pL, 40 a.u. remain inside compared with the original 60. Dilution alone cannot explain the amount decrease; an external signal would support leakage without proving it is the only cause.",
+          "2 пЛ және 20 шартты бірлік/пЛ кезінде жасуша ішінде бастапқы 60 орнына 40 шартты бірлік қалды. Мөлшердің азаюын тек сұйылумен түсіндіру мүмкін емес; жасуша сыртындағы сигнал ағып шығу болжамын қолдар еді, бірақ оның жалғыз себеп екенін дәлелдемейді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Сравнить только объёмы B в двух прогонах",
+              "Compare only B volumes across repeats",
+              "Екі қайталаудағы B көлемдерін ғана салыстыру"
+            ],
+            "feedback": [
+              "Объём одинаков, хотя концентрации различаются.",
+              "The volume matches while concentrations differ.",
+              "Концентрация әртүрлі, бірақ көлем бірдей."
+            ]
+          },
+          {
+            "text": [
+              "Перестроить график концентрации без новых измерений",
+              "Redraw the concentration graph without new measures",
+              "Жаңа өлшемсіз концентрация графигін қайта салу"
+            ],
+            "feedback": [
+              "Новый график не покажет, появилась ли метка снаружи.",
+              "A new plot cannot establish whether tracer appeared outside.",
+              "Жаңа график таңбаның сыртта пайда болғанын анықтамайды."
+            ]
+          },
+          {
+            "text": [
+              "Искать недостающую метку во внешней среде с контролем фона",
+              "Look for missing tracer in the external medium with a background control",
+              "Жетіспейтін таңбаны фонды бақылай отырып сыртқы ортадан іздеу"
+            ],
+            "feedback": [
+              "Это отличает простое разведение от перераспределения метки при надёжном учёте.",
+              "With reliable measurement, this tests redistribution against simple dilution.",
+              "Өлшем сенімді болса, бұл таңбаның қайта таралуын жай сұйылудан ажыратады."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Точка",
+          "Time point",
+          "Нүкте"
+        ],
+        [
+          "Объём, пл",
+          "Volume, pL",
+          "Көлем, пл"
+        ],
+        [
+          "Концентрация, усл. ед./пл",
+          "Concentration, a.u./pL",
+          "Концентрация, шартты бірлік/пл"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          1.5,
+          40
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          2,
+          [
+            "Не показана",
+            "Not shown",
+            "Көрсетілмеген"
+          ]
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m03-soma-and-neurite-surface",
+    "moduleId": 3,
+    "title": [
+      "Два отростка, разное сопротивление",
+      "Two neurites, different resistance",
+      "Екі өсінді, әртүрлі кедергі"
+    ],
+    "opening": [
+      "Сопоставьте геометрию двух идеализированных отростков и сопротивление вдоль них.",
+      "Connect geometry with axial resistance in two idealized neurites.",
+      "Екі идеалдандырылған өсіндінің геометриясы мен бойлық кедергісін байланыстырыңыз."
+    ],
+    "summary": [
+      "Геометрия влияет на пассивный ток вдоль отростка; она не заменяет измерение возбудимости мембраны.",
+      "Geometry affects passive axial current; it does not substitute for measuring membrane excitability.",
+      "Геометрия өсінді бойындағы пассив токқа әсер етеді, бірақ мембрана қозғыштығын өлшеуді алмастырмайды."
+    ],
+    "stages": [
+      {
+        "key": "ratio",
+        "title": [
+          "Сечение и длина",
+          "Cross-section and length",
+          "Қима және ұзындық"
+        ],
+        "data": [
+          "У отростков одинаковы длина и удельное сопротивление. В модели продольное R обратно пропорционально площади сечения, а площадь — квадрату радиуса.",
+          "Length and resistivity match. In the model axial R is inversely proportional to cross-sectional area, which scales with radius squared.",
+          "Өсінділердің ұзындығы мен меншікті кедергісі бірдей. Модельде бойлық R қима ауданына кері, ал аудан радиус квадратына тура пропорционал."
+        ],
+        "task": [
+          "Каково отношение сопротивлений R(A)/R(B)?",
+          "What is the resistance ratio R(A)/R(B)?",
+          "R(A)/R(B) кедергілерінің қатынасы неге тең?"
+        ],
+        "mechanism": [
+          "Удвоение радиуса увеличивает площадь проводящего сечения вчетверо и уменьшает продольное сопротивление вчетверо.",
+          "Doubling radius quadruples the conducting cross-section and cuts axial resistance to one quarter.",
+          "Радиус екі еселенсе, өткізгіш қима ауданы төрт есе артып, бойлық кедергі төрт есе азаяды."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "2",
+              "2",
+              "2"
+            ],
+            "feedback": [
+              "Это отношение радиусов, а не их квадратов.",
+              "This is the radius ratio, not the ratio of squares.",
+              "Бұл радиустардың қатынасы, олардың квадраттарының қатынасы емес."
+            ]
+          },
+          {
+            "text": [
+              "4",
+              "4",
+              "4"
+            ],
+            "feedback": [
+              "Более тонкий A имеет вчетверо меньшее сечение и вчетверо большее R.",
+              "The thinner A has a quarter of the area and four times the resistance.",
+              "Жіңішке A-ның қимасы төрт есе кіші және R кедергісі төрт есе жоғары."
+            ]
+          },
+          {
+            "text": [
+              "1/4",
+              "1/4",
+              "1/4"
+            ],
+            "feedback": [
+              "Это было бы R(B)/R(A).",
+              "That would be R(B)/R(A).",
+              "Бұл R(B)/R(A) болар еді."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": [
+          "От пассивной модели к измерению",
+          "From a passive model to measurement",
+          "Пассив модельден өлшеуге дейін"
+        ],
+        "data": [
+          "В модели не заданы плотность каналов, сопротивление мембраны и миелин.",
+          "The model specifies no channel density, membrane resistance, or myelination.",
+          "Модельде арна тығыздығы, мембрана кедергісі және миелин берілмеген."
+        ],
+        "task": [
+          "Можно ли из этой таблицы получить фактическую скорость потенциала действия?",
+          "Can actual action-potential velocity be obtained from this table?",
+          "Бұл кестеден әрекет потенциалының нақты жылдамдығын алуға бола ма?"
+        ],
+        "mechanism": [
+          "Скорость импульса зависит от пассивных свойств и активного восстановления сигнала, а не от одного продольного сопротивления.",
+          "Impulse speed depends on passive properties and active regeneration, not axial resistance alone.",
+          "Импульс жылдамдығы тек бойлық кедергіге емес, пассив қасиеттер мен сигналдың белсенді қайта түзілуіне де тәуелді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Да, у B она точно вчетверо выше",
+              "Yes, it is exactly fourfold higher in B",
+              "Иә, B-де ол дәл төрт есе жоғары"
+            ],
+            "feedback": [
+              "Отношение R нельзя переносить на отношение скоростей.",
+              "The resistance ratio cannot be transferred to velocity.",
+              "Кедергі қатынасын жылдамдыққа тікелей көшіруге болмайды."
+            ]
+          },
+          {
+            "text": [
+              "Да, их скорости одинаковы из-за равной длины",
+              "Yes, speeds match because lengths match",
+              "Иә, ұзындық бірдей болғандықтан жылдамдықтар тең"
+            ],
+            "feedback": [
+              "Равная длина не гарантирует равное время прохождения.",
+              "Equal length does not guarantee equal travel time.",
+              "Ұзындықтың теңдігі таралу уақыттарының теңдігіне кепіл емес."
+            ]
+          },
+          {
+            "text": [
+              "Нет: нужны измерения задержки на известном расстоянии или полная модель",
+              "No: compare delays over a known distance or use a complete model",
+              "Жоқ: белгілі қашықтықтағы кідірісті өлшеу немесе толық модель қажет"
+            ],
+            "feedback": [
+              "Для скорости нужны данные о распространении или модель, способная его предсказать.",
+              "Velocity requires propagation data or a model that can predict it.",
+              "Жылдамдық үшін таралу дерегі не оны болжайтын модель қажет."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Отросток",
+          "Neurite",
+          "Өсінді"
+        ],
+        [
+          "Длина, мкм",
+          "Length, µm",
+          "Ұзындық, мкм"
+        ],
+        [
+          "Радиус, мкм",
+          "Radius, µm",
+          "Радиус, мкм"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          100,
+          1
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          100,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m04-two-leaks-one-rest",
+    "moduleId": 4,
+    "title": [
+      "Как два тока задают покой",
+      "How two currents set rest",
+      "Екі ток тыныштықты қалай белгілейді?"
+    ],
+    "opening": [
+      "Изучите покой модели с двумя постоянными проводимостями и без внешнего тока.",
+      "Study rest in a model with two constant conductances and no external current.",
+      "Екі тұрақты өткізгіштігі бар, сыртқы тогы жоқ модельдің тыныштық күйін зерттеңіз."
+    ],
+    "summary": [
+      "В этой линейной модели потенциал покоя — среднее потенциалов реверсии, взвешенное по проводимостям, а не простое среднее.",
+      "In this linear model, resting potential is a conductance-weighted mean of reversal potentials, not a simple mean.",
+      "Осы сызықтық модельде тыныштық потенциалы — реверсия потенциалдарының жай орташа мәні емес, өткізгіштікпен өлшенген орташа мәні."
+    ],
+    "stages": [
+      {
+        "key": "balance",
+        "title": [
+          "Нулевой суммарный ток",
+          "Zero net current",
+          "Жиынтық ток нөлге тең"
+        ],
+        "data": [
+          "I = g(V − E) для каждой ветви. При покое 3(V + 90) + 1(V − 50) = 0; числа в таблице соответствуют этой модели.",
+          "For each branch, I = g(V − E). At rest 3(V + 90) + 1(V − 50) = 0; the table lists the model values.",
+          "Әр тармақ үшін I = g(V − E). Тыныштықта 3(V + 90) + 1(V − 50) = 0; кестеде модель мәндері берілген."
+        ],
+        "task": [
+          "Какое V соответствует этому условию?",
+          "Which V meets this condition?",
+          "Бұл шартқа қандай V сәйкес келеді?"
+        ],
+        "mechanism": [
+          "При большем g потенциал притягивается в сторону E этой ветви; сумма токов нулевая при ненулевых отдельных токах.",
+          "A larger g pulls voltage toward that branch’s E; net current can be zero while individual currents are nonzero.",
+          "g үлкен болса, кернеу сол тармақтың E мәніне жақындайды; жеке токтар нөлден өзгеше болса да, жиынтығы нөл болуы мүмкін."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "−90 мВ",
+              "−90 mV",
+              "−90 мВ"
+            ],
+            "feedback": [
+              "Тогда обнуляется ток K⁺, но остаётся ток Na⁺.",
+              "This would zero the K⁺ current but not the Na⁺ current.",
+              "Бұл K⁺ тогын нөлге теңейді, бірақ Na⁺ тогы қалады."
+            ]
+          },
+          {
+            "text": [
+              "−20 мВ",
+              "−20 mV",
+              "−20 мВ"
+            ],
+            "feedback": [
+              "Это простое среднее, оно подходит при равных проводимостях.",
+              "That is the simple mean, which applies when conductances match.",
+              "Бұл жай орташа мән, өткізгіштіктер тең болғанда жарайды."
+            ]
+          },
+          {
+            "text": [
+              "−55 мВ",
+              "−55 mV",
+              "−55 мВ"
+            ],
+            "feedback": [
+              "При этом 3×35 и 1×(−105) взаимно компенсируются.",
+              "Here 3×35 and 1×(−105) cancel.",
+              "Бұл мәнде 3×35 пен 1×(−105) бірін-бірі өтейді."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "predict",
+        "title": [
+          "Перераспределение проводимости",
+          "Redistributing conductance",
+          "Өткізгіштіктің қайта бөлінуі"
+        ],
+        "data": [
+          "Проводимость Na⁺ растёт с 1 до 3 нСм; у K⁺ она остаётся 3 нСм. Равновесные потенциалы прежние: K⁺ −90 мВ, Na⁺ +50 мВ.",
+          "Na⁺ conductance rises from 1 to 3 nS; K⁺ stays at 3 nS. Reversal potentials remain K⁺ −90 mV and Na⁺ +50 mV.",
+          "Na⁺ өткізгіштігі 1-ден 3 нСм-ге өседі; K⁺ өткізгіштігі 3 нСм болып қалады. Реверсия потенциалдары өзгермейді: K⁺ −90 мВ, Na⁺ +50 мВ."
+        ],
+        "task": [
+          "Как изменится стационарное V в этой модели?",
+          "How does steady V change in this model?",
+          "Осы модельде орныққан V қалай өзгереді?"
+        ],
+        "mechanism": [
+          "При равных проводимостях равновесие токов достигается в середине между E двух ветвей.",
+          "With equal conductances, the balance point lies halfway between the branch reversal potentials.",
+          "Өткізгіштіктер тең болса, токтар тепе-теңдігі екі тармақ E мәндерінің ортасында болады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Сдвинется к −90 мВ",
+              "Shifts toward −90 mV",
+              "−90 мВ-қа қарай ығысады"
+            ],
+            "feedback": [
+              "Здесь увеличена не калиевая, а натриевая проводимость.",
+              "It is sodium, not potassium, conductance that increased.",
+              "Калий емес, натрий өткізгіштігі артты."
+            ]
+          },
+          {
+            "text": [
+              "Станет −20 мВ, то есть менее отрицательным",
+              "Becomes −20 mV, less negative",
+              "−20 мВ болады, яғни терістігі азаяды"
+            ],
+            "feedback": [
+              "Новые веса одинаковы: (−90 + 50)/2 = −20 мВ.",
+              "New weights match: (−90 + 50)/2 = −20 mV.",
+              "Жаңа салмақтар тең: (−90 + 50)/2 = −20 мВ."
+            ]
+          },
+          {
+            "text": [
+              "Не изменится, ведь E не менялись",
+              "Does not change, because E values stay fixed",
+              "Өзгермейді, себебі E мәндері өзгермеді"
+            ],
+            "feedback": [
+              "Веса меняются даже при неизменных E.",
+              "Weights change even with fixed reversal values.",
+              "Реверсия мәндері өзгермесе де салмақтар өзгереді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Ветвь",
+          "Branch",
+          "Тармақ"
+        ],
+        [
+          "g, нСм",
+          "g, nS",
+          "g, нСм"
+        ],
+        [
+          "E, мВ",
+          "E, mV",
+          "E, мВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "K⁺",
+            "K⁺",
+            "K⁺"
+          ],
+          3,
+          -90
+        ],
+        [
+          [
+            "Na⁺",
+            "Na⁺",
+            "Na⁺"
+          ],
+          1,
+          50
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m04-clamp-command-and-voltage",
+    "moduleId": 4,
+    "title": [
+      "Напряжение команды и мембраны",
+      "Command voltage and membrane voltage",
+      "Командалық және мембраналық кернеу"
+    ],
+    "opening": [
+      "Оцените ошибку идеализированного фиксатора напряжения при сопротивлении электрода.",
+      "Estimate voltage-clamp error from electrode resistance in a simplified model.",
+      "Электрод кедергісінен туған кернеу бекіткішінің қатесін жеңілдетілген модельде бағалаңыз."
+    ],
+    "summary": [
+      "Ошибка фиксации возрастает с модулем тока и сопротивлением, поэтому сравнение больших токов требует проверки контроля напряжения.",
+      "Clamp error increases with current magnitude and resistance, so comparisons of large currents require checking voltage control.",
+      "Бекіту қатесі ток модулі мен кедергі өскенде артады, сондықтан үлкен токтарды салыстырғанда кернеу бақылануын тексеру қажет."
+    ],
+    "stages": [
+      {
+        "key": "estimate",
+        "title": [
+          "Контроль абсолютной ошибки",
+          "Estimating absolute error",
+          "Абсолют қатені бағалау"
+        ],
+        "data": [
+          "В модели модуль ошибки равен произведению модуля I на последовательное сопротивление. 1 нА × 1 МОм = 1 мВ.",
+          "In this model the error magnitude is the magnitude of I times series resistance. 1 nA × 1 MΩ = 1 mV.",
+          "Бұл модельде қате модулі I модулі мен тізбектік кедергінің көбейтіндісі. 1 нА × 1 МОм = 1 мВ."
+        ],
+        "task": [
+          "Где больше ошибка и чему она равна?",
+          "Which record has a larger error, and how large is it?",
+          "Қай жазбада қате үлкен және ол қанша?"
+        ],
+        "mechanism": [
+          "Падение напряжения на последовательном сопротивлении растёт с амплитудой тока, даже при неизменной команде.",
+          "Voltage loss across series resistance grows with current magnitude even if the command is unchanged.",
+          "Команда өзгермесе де тізбектік кедергідегі кернеу түсуі ток амплитудасымен бірге өседі."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "B: 12 мВ",
+              "B: 12 mV",
+              "B: 12 мВ"
+            ],
+            "feedback": [
+              "2 нА × 6 МОм = 12 мВ; в A 0,5×6 = 3 мВ.",
+              "2 nA × 6 MΩ = 12 mV; A gives 0.5×6 = 3 mV.",
+              "2 нА × 6 МОм = 12 мВ; A-да 0,5×6 = 3 мВ."
+            ]
+          },
+          {
+            "text": [
+              "A: 6 мВ",
+              "A: 6 mV",
+              "A: 6 мВ"
+            ],
+            "feedback": [
+              "6 — сопротивление в МОм, а не ошибка.",
+              "6 is resistance in MΩ, not error.",
+              "6 — қате емес, МОм-мен берілген кедергі."
+            ]
+          },
+          {
+            "text": [
+              "Одинакова: команда одна",
+              "Same error: same command",
+              "Қате бірдей: команда бірдей"
+            ],
+            "feedback": [
+              "Разные токи дают разные падения напряжения.",
+              "Different currents give different voltage losses.",
+              "Әртүрлі ток кернеудің әртүрлі түсуін береді."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "sensitivity",
+        "title": [
+          "Проверка вывода о канале",
+          "Testing the channel conclusion",
+          "Арна туралы қорытындыны тексеру"
+        ],
+        "data": [
+          "Наблюдатель видит у B иной порог активации на графике «ток–команда». Проверено, что ошибка меняется между точками графика.",
+          "B appears to activate at a different threshold on a current–command plot. Voltage error differs across plot points.",
+          "B-де «ток–команда» графигінде белсену шегі өзгеше көрінеді. График нүктелеріндегі кернеу қатесінің әртүрлі екені тексерілген."
+        ],
+        "task": [
+          "Что нужно до биологического вывода?",
+          "What is needed before drawing a biological conclusion?",
+          "Биологиялық қорытындыдан бұрын не қажет?"
+        ],
+        "mechanism": [
+          "При переменной ошибке командное напряжение не по всем точкам одинаково близко к мембранному; кривая может сместиться без изменения канала.",
+          "When error varies, command voltage is not equally close to membrane voltage across points; the curve can shift with no channel change.",
+          "Қате өзгермелі болса, командалық кернеу барлық нүктеде мембраналық кернеуге бірдей жақын емес; арна өзгермесе де қисық ығысуы мүмкін."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Считать порог доказанным по графику команды",
+              "Accept the threshold shift from command values alone",
+              "Командалық график бойынша шек ығысқанын дәлелденді деп санау"
+            ],
+            "feedback": [
+              "Команда не равна мембранному напряжению при заметной ошибке.",
+              "Command differs from membrane voltage when error is appreciable.",
+              "Қате елеулі болса, команда мембраналық кернеуге тең емес."
+            ]
+          },
+          {
+            "text": [
+              "Вычесть из всех точек один и тот же отступ без проверки",
+              "Subtract one offset from all points without checking",
+              "Тексермей барлық нүктеден бірдей ығысуды азайту"
+            ],
+            "feedback": [
+              "При разных токах ошибка не постоянна.",
+              "Different currents do not have a constant voltage error.",
+              "Әртүрлі токта кернеу қатесі тұрақты емес."
+            ]
+          },
+          {
+            "text": [
+              "Проверить кривую при меньшей ошибке или по оценке фактического V",
+              "Check with smaller error or estimated actual V",
+              "Қисықты қате азайғанда не нақты V бағасы бойынша тексеру"
+            ],
+            "feedback": [
+              "Это разделяет настройку прибора и возможное свойство канала.",
+              "This separates acquisition settings from possible channel properties.",
+              "Бұл жазу баптауы мен арнаның ықтимал қасиетін ажыратады."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Запись",
+          "Record",
+          "Жазба"
+        ],
+        [
+          "Модуль I, нА",
+          "Current magnitude, nA",
+          "I модулі, нА"
+        ],
+        [
+          "R, МОм",
+          "R, MΩ",
+          "R, МОм"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          0.5,
+          6
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          2,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m04-membrane-capacitance-size",
+    "moduleId": 4,
+    "title": [
+      "Сколько заряда нужно мембране?",
+      "How much charge does the membrane need?",
+      "Мембранаға қанша заряд қажет?"
+    ],
+    "opening": [
+      "В модели две клетки одинаково изменяют напряжение, но имеют разную ёмкость мембраны.",
+      "Two model cells undergo the same voltage change, with different membrane capacitances.",
+      "Екі модель жасушасында кернеу бірдей өзгереді, бірақ мембрана сыйымдылықтары әртүрлі."
+    ],
+    "summary": [
+      "Ёмкость связывает изменение напряжения с зарядом; ток за достаточно короткий интервал приближённо заряжает мембрану до заметной утечки.",
+      "Capacitance links voltage change with charge; over a short enough interval, current charges membrane before appreciable leakage.",
+      "Сыйымдылық кернеу өзгерісін зарядпен байланыстырады; аралық жеткілікті қысқа болса, ток елеулі жылыстауға дейін мембрананы зарядтайды."
+    ],
+    "stages": [
+      {
+        "key": "charge",
+        "title": [
+          "Заряд при ступени",
+          "Charge for a voltage step",
+          "Кернеу сатысындағы заряд"
+        ],
+        "data": [
+          "В модели Q = C × ΔV. Один пФ × один мВ = один фКл.",
+          "In the model Q = C × ΔV. One pF × one mV equals one fC.",
+          "Модельде Q = C × ΔV. Бір пФ × бір мВ = бір фКл."
+        ],
+        "task": [
+          "Какой заряд нужен каждой мембране?",
+          "What charge does each membrane require?",
+          "Әр мембранаға қанша заряд қажет?"
+        ],
+        "mechanism": [
+          "При заданном ΔV большая ёмкость означает большую величину переносимого заряда.",
+          "At fixed ΔV, larger capacitance requires more charge displacement.",
+          "ΔV тұрақты болса, сыйымдылығы үлкен мембранаға көбірек заряд қажет."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "A: 10; B: 10 фКл",
+              "A: 10; B: 10 fC",
+              "A: 10; B: 10 фКл"
+            ],
+            "feedback": [
+              "10 — сама ступень напряжения в мВ.",
+              "10 is the voltage step in mV.",
+              "10 — мВ-мен берілген кернеу өзгерісі."
+            ]
+          },
+          {
+            "text": [
+              "A: 200; B: 600 фКл",
+              "A: 200; B: 600 fC",
+              "A: 200; B: 600 фКл"
+            ],
+            "feedback": [
+              "20×10 = 200; 60×10 = 600.",
+              "20×10 = 200; 60×10 = 600.",
+              "20×10 = 200; 60×10 = 600."
+            ]
+          },
+          {
+            "text": [
+              "A: 600; B: 200 фКл",
+              "A: 600; B: 200 fC",
+              "A: 600; B: 200 фКл"
+            ],
+            "feedback": [
+              "Большая C соответствует большему заряду, а не меньшему.",
+              "Larger C requires more charge, not less.",
+              "C үлкен болғанда заряд аз емес, көп болады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "slope",
+        "title": [
+          "Начальный склон напряжения",
+          "Initial voltage slope",
+          "Кернеудің бастапқы еңістігі"
+        ],
+        "data": [
+          "В A (20 пФ) и B (60 пФ) подают один и тот же короткий ток I. В начале утечкой пренебрегают, dV/dt = I/C.",
+          "A (20 pF) and B (60 pF) receive the same brief current I. Initially leakage is negligible and dV/dt = I/C.",
+          "A-ға (20 пФ) және B-ге (60 пФ) бірдей қысқа I тогы беріледі. Бастапқыда ағып кету тогы елеусіз, dV/dt = I/C."
+        ],
+        "task": [
+          "Чьё напряжение изменится быстрее в начале?",
+          "Whose voltage changes faster initially?",
+          "Бастапқыда қай жасушаның кернеуі жылдамырақ өзгереді?"
+        ],
+        "mechanism": [
+          "При одинаковом токе меньшая ёмкость даёт больший начальный наклон напряжения.",
+          "At equal current, smaller capacitance gives a steeper initial voltage change.",
+          "Ток бірдей болса, сыйымдылығы аз жасушаның бастапқы кернеу еңістігі үлкен болады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "A, в три раза",
+              "A, three times faster",
+              "A, үш есе жылдам"
+            ],
+            "feedback": [
+              "60/20 = 3; отношение наклонов обратно отношению ёмкостей.",
+              "60/20 = 3; slope scales inversely with capacitance.",
+              "60/20 = 3; еңістік сыйымдылыққа кері пропорционал."
+            ]
+          },
+          {
+            "text": [
+              "B, в три раза",
+              "B, three times faster",
+              "B, үш есе жылдам"
+            ],
+            "feedback": [
+              "Большая ёмкость уменьшает начальный наклон.",
+              "Greater capacitance lowers the initial slope.",
+              "Үлкен сыйымдылық бастапқы еңістікті азайтады."
+            ]
+          },
+          {
+            "text": [
+              "Одинаково, ведь ток одинаков",
+              "Equally fast, because current is equal",
+              "Бірдей, себебі ток тең"
+            ],
+            "feedback": [
+              "Одинаковый ток заряжает разные ёмкости с разной скоростью изменения напряжения.",
+              "Equal current gives different voltage slopes at different capacitances.",
+              "Сыйымдылықтар әртүрлі болса, бірдей ток әртүрлі кернеу еңістігін береді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Клетка",
+          "Cell",
+          "Жасуша"
+        ],
+        [
+          "C, пФ",
+          "C, pF",
+          "C, пФ"
+        ],
+        [
+          "Изменение V, мВ",
+          "Voltage change, mV",
+          "V өзгерісі, мВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          20,
+          10
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          60,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m04-intermittent-channel-openings",
+    "moduleId": 4,
+    "title": [
+      "Амплитуда тока или доля времени открытия?",
+      "Current amplitude or open-time fraction?",
+      "Ток амплитудасы ма, әлде ашық уақыт үлесі ме?"
+    ],
+    "opening": [
+      "Посмотрите на условные отсчёты тока через один канал при фиксированном напряжении.",
+      "Interpret simulated current samples from one channel at fixed voltage.",
+      "Тұрақты кернеудегі бір арна тогының шартты өлшемдерін түсіндіріңіз."
+    ],
+    "summary": [
+      "Средний ток зависит и от амплитуды открытого канала, и от доли времени, когда он открыт.",
+      "Mean current depends on both the open-channel current and fraction of time open.",
+      "Орташа ток ашық арна тогына да, арнаның ашық тұрған уақыт үлесіне де тәуелді."
+    ],
+    "stages": [
+      {
+        "key": "derive",
+        "title": [
+          "Средний ток",
+          "Mean current",
+          "Орташа ток"
+        ],
+        "data": [
+          "При одном и том же фиксированном мембранном напряжении модельный канал или открыт (2 пА), или закрыт (0 пА). Отсчёты равноудалены по времени.",
+          "At the same fixed membrane voltage, the model channel is either open (2 pA) or closed (0 pA). Samples are equally spaced.",
+          "Бірдей бекітілген мембраналық кернеуде модельдік арна не ашық (2 пА), не жабық (0 пА). Өлшем нүктелерінің уақыт аралығы тең."
+        ],
+        "task": [
+          "Что объясняет различие средних токов A и B?",
+          "What explains the different mean currents in A and B?",
+          "A мен B-дегі орташа токтардың айырмасын не түсіндіреді?"
+        ],
+        "mechanism": [
+          "При одном и том же токе открытого канала разница средних определяется долей открытых отсчётов. Это оценка доли времени открытия, а не точное знание переходов между отсчётами.",
+          "When open-channel current matches, the mean difference is determined by the sampled open fraction. This estimates time open, rather than resolving transitions between samples.",
+          "Ашық арна тогы бірдей болса, орташа токтар айырмасы ашық өлшемдер үлесіне тәуелді. Бұл ашық уақыт үлесінің бағасы, өлшемдер арасындағы ауысулардың тікелей жазбасы емес."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "B имеет больший ток открытого канала",
+              "B has a greater single-channel open current",
+              "B-де ашық арнаның тогы үлкен"
+            ],
+            "feedback": [
+              "Ток открытого состояния равен 2 пА в обоих режимах.",
+              "Open-state current is 2 pA in both settings.",
+              "Екі режимде де ашық күй тогы 2 пА."
+            ]
+          },
+          {
+            "text": [
+              "Данные дают одинаковые средние",
+              "The two means are identical",
+              "Екі орташа мән бірдей"
+            ],
+            "feedback": [
+              "Открытие встречается в 20% и 60% отсчётов.",
+              "The channel is open in 20% and 60% of samples.",
+              "Арна өлшемдердің 20% және 60%-ында ашық."
+            ]
+          },
+          {
+            "text": [
+              "В B выше доля открытых отсчётов: средние токи A и B — 0,4 и 1,2 пА",
+              "B has a higher fraction of open samples: means in A and B are 0.4 and 1.2 pA",
+              "B-де арна ашық болған өлшемдер үлесі жоғары: A мен B орташа токтары 0,4 және 1,2 пА"
+            ],
+            "feedback": [
+              "Средний ток равен 2 пА, умноженным на долю открытий.",
+              "Mean current equals 2 pA times the open fraction.",
+              "Орташа ток 2 пА-ды ашық күй үлесіне көбейтуге тең."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "disambiguate",
+        "title": [
+          "Одинаковое среднее из разных причин",
+          "The same mean from different causes",
+          "Бірдей орташа мән, әртүрлі себеп"
+        ],
+        "data": [
+          "В третьем режиме среднее 1,2 пА, как в B. Разрешённые уровни тока в третьем режиме ещё не анализировали.",
+          "Mean current in a third setting is 1.2 pA, as in B. The resolved single-channel levels have not yet been analyzed.",
+          "Үшінші режимнің орташа тогы B-дегідей 1,2 пА. Үшінші режимдегі арна тогының жеке деңгейлері әлі талданбаған."
+        ],
+        "task": [
+          "Что лучше различит величину тока при открытии и его частоту по данным записи?",
+          "What recording analysis best separates open-state current from open-state occupancy?",
+          "Жазба арқылы ашық күйдегі ток пен ашық күй үлесін қалай жақсы ажыратуға болады?"
+        ],
+        "mechanism": [
+          "Одинаковое среднее может быть произведением разных пар амплитуды и доли открытого времени.",
+          "The same mean can result from different pairs of open-state amplitude and open fraction.",
+          "Бірдей орташа мән ашық күй амплитудасы мен уақыт үлесінің әртүрлі жұбынан шығуы мүмкін."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Повторно вывести только среднее",
+              "Report only the mean again",
+              "Орташа мәнді ғана қайта көрсету"
+            ],
+            "feedback": [
+              "Один средний ток не разделяет два множителя.",
+              "One mean does not separate the two factors.",
+              "Бір орташа мән екі көбейткішті ажыратпайды."
+            ]
+          },
+          {
+            "text": [
+              "Оценить уровни и долю времени на каждом уровне",
+              "Estimate current levels and time spent at each level",
+              "Ток деңгейлерін және әр деңгейдегі уақыт үлесін бағалау"
+            ],
+            "feedback": [
+              "Раздельные оценки устанавливают амплитуду и долю открытого состояния.",
+              "Separate estimates identify amplitude and open-state fraction.",
+              "Бөлек бағалау амплитуда мен ашық күй үлесін анықтайды."
+            ]
+          },
+          {
+            "text": [
+              "Измерить только длительность всей записи",
+              "Measure only total recording duration",
+              "Тек жазбаның жалпы ұзақтығын өлшеу"
+            ],
+            "feedback": [
+              "Полная длительность не даёт долю открытого состояния без маркировки уровней.",
+              "Total duration alone gives no open fraction without identifying levels.",
+              "Деңгейлерді анықтамай, жалпы ұзақтық ашық күй үлесін бермейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Режим",
+          "Setting",
+          "Режим"
+        ],
+        [
+          "Отсчётов",
+          "Samples",
+          "Өлшем саны"
+        ],
+        [
+          "Открытых отсчётов",
+          "Open samples",
+          "Ашық өлшем саны"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          100,
+          20
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          100,
+          60
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m04-currents-changes-and-threshold",
+    "moduleId": 4,
+    "title": [
+      "Предварительное напряжение и натриевый ток",
+      "Holding voltage and sodium current",
+      "Алдын ала ұсталған кернеу және натрий тогы"
+    ],
+    "opening": [
+      "Изучите, почему предыстория напряжения влияет на доступность каналов в учебной модели.",
+      "Study how voltage history affects channel availability in a teaching model.",
+      "Алдыңғы кернеу тарихы оқу моделінде арна қолжетімділігіне қалай әсер ететінін зерттеңіз."
+    ],
+    "summary": [
+      "Изменение доли доступных Na⁺-каналов может изменить ответ на одну и ту же тестовую ступень.",
+      "Changing the fraction of available Na⁺ channels can change the response to the same test step.",
+      "Қолжетімді Na⁺ арналарының үлесі өзгерсе, бірдей сынақ сатысына жауап та өзгеруі мүмкін."
+    ],
+    "stages": [
+      {
+        "key": "compare",
+        "title": [
+          "Одинаковая тестовая ступень",
+          "Identical test step",
+          "Бірдей сынақ сатысы"
+        ],
+        "data": [
+          "После длительного удержания при указанном напряжении в обоих режимах подана одна и та же тестовая команда. Измерен изолированный входящий Na⁺-ток.",
+          "After holding at the listed voltage, both trials used the same test command. Isolated inward Na⁺ current was measured.",
+          "Көрсетілген кернеуде ұстағаннан кейін екі режимге бірдей сынақ командасы берілді. Оқшауланған ішке бағытталған Na⁺ тогы өлшенді."
+        ],
+        "task": [
+          "Что различается в условиях до теста?",
+          "What differs between conditions before the test?",
+          "Сынаққа дейін жағдайлардың қайсысы өзгеше?"
+        ],
+        "mechanism": [
+          "Длительная деполяризация может инактивировать часть Na⁺-каналов перед пробой. Различие пикового тока согласуется с меньшей доступностью каналов, но само по себе не измеряет порог и не доказывает инактивацию.",
+          "Sustained predepolarization can inactivate some Na⁺ channels before the test. Different peak currents are consistent with reduced availability but neither measure a threshold nor alone establish inactivation.",
+          "Алдын ала ұзақ деполяризация сынаққа дейін Na⁺ арналарының бір бөлігін инактивациялауы мүмкін. Шыңдық токтың айырмасы арналар қолжетімділігінің азаюына сай, бірақ шекті өлшемейді және инактивацияны өздігінен дәлелдемейді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Тестовый потенциал",
+              "Test voltage",
+              "Сынақ кернеуі"
+            ],
+            "feedback": [
+              "Команда теста одинакова по условию.",
+              "The test command is identical by design.",
+              "Шарт бойынша сынақ командасы бірдей."
+            ]
+          },
+          {
+            "text": [
+              "Исходное напряжение удержания",
+              "Holding voltage before the test",
+              "Сынаққа дейін ұстап тұрған кернеу"
+            ],
+            "feedback": [
+              "В B оно менее отрицательно, чем в A.",
+              "B is held at a less negative value than A.",
+              "B-де ұстау кернеуі A-ға қарағанда азырақ теріс."
+            ]
+          },
+          {
+            "text": [
+              "Состав ионов в растворе",
+              "Ionic composition of the solution",
+              "Ерітіндідегі иондық құрам"
+            ],
+            "feedback": [
+              "Изменение состава не задано.",
+              "No solution change is specified.",
+              "Ерітінді құрамының өзгеруі берілмеген."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "recover",
+        "title": [
+          "Проверка обратимой инактивации",
+          "Testing reversible inactivation",
+          "Қайтымды инактивацияны тексеру"
+        ],
+        "data": [
+          "После удержания B добавляют один промежуточный шаг перед неизменным тестом. Гипотеза: часть каналов находится в обратимом инактивированном состоянии.",
+          "After holding B, one intermediate step is added before the unchanged test. Hypothesis: some channels are reversibly inactivated.",
+          "B кернеуінде ұстағаннан кейін өзгеріссіз сынақтың алдына бір аралық қадам қосылады. Болжам: кейбір арна қайтымды белсенді емес күйде."
+        ],
+        "task": [
+          "Какой результат лучше поддержит эту гипотезу?",
+          "Which result best supports the hypothesis?",
+          "Гипотезаны қандай нәтиже жақсырақ қолдайды?"
+        ],
+        "mechanism": [
+          "При достаточно отрицательном потенциале доступность многих Na⁺-каналов восстанавливается. Возврат части пробного тока поддерживает гипотезу обратимой инактивации в модели.",
+          "At a sufficiently negative potential, availability of many Na⁺ channels recovers. Partial recovery of test current supports reversible inactivation in the model.",
+          "Жеткілікті теріс потенциалда көптеген Na⁺ арналарының қолжетімділігі қалпына келеді. Сынақ тогының ішінара қалпына келуі модельдегі қайтымды инактивация болжамын қолдайды."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Достаточная пауза при более отрицательном V увеличит модуль тестового тока",
+              "An adequate pause at more negative V increases test current magnitude",
+              "Терістігі жоғары V-де жеткілікті үзіліс сынақ тогының модулін арттырады"
+            ],
+            "feedback": [
+              "Это соответствует восстановлению доступности до прежней команды.",
+              "This is consistent with recovery before the same test command.",
+              "Бұл бірдей сынақ командасына дейін қолжетімділіктің қалпына келуіне сай."
+            ]
+          },
+          {
+            "text": [
+              "Длительное удержание B всегда восстановит ток без изменения V",
+              "Holding B longer always restores current without changing V",
+              "B-де ұзағырақ ұстау V өзгермесе де токты әрдайым қалпына келтіреді"
+            ],
+            "feedback": [
+              "Гипотеза предсказывает зависимость восстановления от напряжения.",
+              "The hypothesis predicts voltage-dependent recovery.",
+              "Болжам қалпына келудің кернеуге тәуелді екенін айтады."
+            ]
+          },
+          {
+            "text": [
+              "Смена часов регистрации меняет восстановление канала",
+              "Changing recording clocks changes channel recovery",
+              "Тіркеу сағатын ауыстыру арнаның қалпына келуін өзгертеді"
+            ],
+            "feedback": [
+              "Перенумерация меток не меняет состояние канала.",
+              "Relabeling time does not change channel state.",
+              "Уақыт белгілерін өзгерту арна күйін өзгертпейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Режим",
+          "Setting",
+          "Режим"
+        ],
+        [
+          "Удержание, мВ",
+          "Hold, mV",
+          "Ұстау, мВ"
+        ],
+        [
+          "Модуль пика Na⁺, нА",
+          "Na⁺ peak magnitude, nA",
+          "Na⁺ шыңының модулі, нА"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          -90,
+          1.2
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          -55,
+          0.4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m05-occupancy-not-response",
+    "moduleId": 5,
+    "title": [
+      "Занятые рецепторы, разные ответы",
+      "Similar occupancy, different responses",
+      "Рецепторлардың толуы ұқсас, жауаптары әртүрлі"
+    ],
+    "opening": [
+      "В виртуальной системе два условных лиганда сравнивают при измеренной занятости рецепторов.",
+      "A virtual receptor system compares two hypothetical ligands at measured receptor occupancy.",
+      "Виртуалды рецептор жүйесінде екі шартты лиганд рецепторлардың өлшенген толу деңгейі бойынша салыстырылады."
+    ],
+    "summary": [
+      "Занятость рецепторов и величина ответа различаются. Одна концентрация не показывает максимальный эффект, относительную потентность или внутреннюю эффективность лиганда.",
+      "Receptor occupancy and response magnitude differ. A single concentration does not establish maximal effect, relative potency, or intrinsic agonist efficacy.",
+      "Рецепторлардың толуы мен жауап шамасы әртүрлі. Бір концентрация ең жоғары әсерді, салыстырмалы потенттілікті немесе лигандтың ішкі тиімділігін анықтамайды."
+    ],
+    "stages": [
+      {
+        "key": "observe",
+        "title": [
+          "Занятость и эффект",
+          "Occupancy and effect",
+          "Рецепторлардың толуы және әсер"
+        ],
+        "data": [
+          "При каждой пробе используют одну и ту же клеточную модель. Суммарный ответ выражен в процентах от общего эталона.",
+          "Both trials use the same cell model. Response is expressed as a percentage of a shared reference.",
+          "Екі сынамада да бір жасуша моделі қолданылады. Жауап ортақ эталонның пайызы ретінде берілген."
+        ],
+        "task": [
+          "Что следует именно из данных таблицы?",
+          "What follows directly from the table?",
+          "Кесте деректерінен тікелей қандай қорытынды шығады?"
+        ],
+        "mechanism": [
+          "Сходная занятость не требует одинакового ответа. Такое различие может отражать разную эффективность активации, но эта пара измерений не выделяет её среди других свойств системы.",
+          "Similar occupancy need not produce the same response. The contrast can reflect different activation efficacy, but these two measurements do not isolate it from other system properties.",
+          "Рецепторлардың ұқсас толуы бірдей жауапты міндеттемейді. Айырма белсендіру тиімділігімен байланысты болуы мүмкін, бірақ екі өлшем оны жүйенің өзге қасиеттерінен ажыратпайды."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Лиганд B занял вдвое меньше рецепторов",
+              "Ligand B occupied half as many receptors",
+              "B лиганды екі есе аз рецепторды толтырды"
+            ],
+            "feedback": [
+              "Занятость близка: 95% и 94%.",
+              "Occupancy is similar: 95% and 94%.",
+              "Толу үлестері жақын: 95% және 94%."
+            ]
+          },
+          {
+            "text": [
+              "При близкой занятости ответ A больше",
+              "A produces a larger response at similar occupancy",
+              "Толу үлесі жақын болса да, A жауабы үлкен"
+            ],
+            "feedback": [
+              "Это наблюдение не требует гипотезы о сродстве.",
+              "This observation does not require an assumption about binding affinity.",
+              "Бұл бақылау байланысу аффиндігі туралы болжамды қажет етпейді."
+            ]
+          },
+          {
+            "text": [
+              "Лиганд B вообще не связался",
+              "Ligand B did not bind",
+              "B лиганды мүлде байланыспады"
+            ],
+            "feedback": [
+              "Измерена высокая занятость рецепторов и в B.",
+              "High occupancy was measured in B as well.",
+              "B-де де рецепторлардың толу үлесі жоғары болған."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "distinguish",
+        "title": [
+          "Как измерить максимум?",
+          "How to measure a maximum?",
+          "Ең жоғары жауапты қалай өлшейміз?"
+        ],
+        "data": [
+          "Нужно выяснить, сохраняется ли более низкий максимум B при насыщении. Есть только по одной точке на лиганд.",
+          "The goal is to test whether B has a lower maximum at saturation. Only one point per ligand is available.",
+          "Мақсат — қанығу кезінде B жауабының ең жоғары деңгейі төмен болып қала ма, соны тексеру. Әр лиганд үшін бір ғана нүкте бар."
+        ],
+        "task": [
+          "Какое виртуальное измерение подходит?",
+          "Which virtual measurement is appropriate?",
+          "Қандай виртуалды өлшем қолайлы?"
+        ],
+        "mechanism": [
+          "Плато кривой эффект–концентрация оценивает максимально наблюдаемый ответ в данном препарате; одна точка плато не устанавливает.",
+          "A concentration–effect plateau estimates the maximum observed response in that preparation; one point cannot identify a plateau.",
+          "Концентрация–әсер қисығының тұрақты жоғарғы бөлігі сол модельдегі ең жоғары жауапты бағалайды; бір нүкте оны анықтамайды."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Измерить только одну и ту же произвольную концентрацию",
+              "Measure only one arbitrary concentration for both",
+              "Екеуі үшін бір ғана еркін таңдалған концентрацияны өлшеу"
+            ],
+            "feedback": [
+              "Ответ в одной точке не определяет максимума.",
+              "A response at one concentration does not determine a maximum.",
+              "Бір концентрациядағы жауап максимумды анықтамайды."
+            ]
+          },
+          {
+            "text": [
+              "Сравнить цвета подписей A и B",
+              "Compare the label colors for A and B",
+              "A мен B белгілерінің түстерін салыстыру"
+            ],
+            "feedback": [
+              "Цвет метки не является мерой активации.",
+              "Label colors do not measure activation.",
+              "Белгі түсі белсенуді өлшемейді."
+            ]
+          },
+          {
+            "text": [
+              "Построить кривые по серии концентраций вплоть до плато",
+              "Build curves from a concentration series through the plateau",
+              "Концентрацияны біртіндеп өзгертіп, тұрақты жоғарғы бөлікке дейін қисықтарды салу"
+            ],
+            "feedback": [
+              "Измеренное плато позволяет сравнить максимальные ответы в этой системе, а не внутреннюю эффективность в отрыве от системы.",
+              "The measured plateau compares maximal responses in this system, not intrinsic efficacy independent of the system.",
+              "Өлшенген плато жүйеге тәуелсіз ішкі тиімділікті емес, осы жүйедегі ең жоғары жауаптарды салыстырады."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Лиганд",
+          "Ligand",
+          "Лиганд"
+        ],
+        [
+          "Занято, %",
+          "Occupied, %",
+          "Толғаны, %"
+        ],
+        [
+          "Ответ от эталона, %",
+          "Response relative to reference, %",
+          "Эталонмен салыстырған жауап, %"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          95,
+          92
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          94,
+          45
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m05-independent-or-common-release",
+    "moduleId": 5,
+    "title": [
+      "Молчат оба входа",
+      "Both inputs are silent",
+      "Екі кіріс те үнсіз"
+    ],
+    "opening": [
+      "Сравните независимые и связанные события передачи в виртуальной паре синапсов.",
+      "Compare independent and dependent transmission events in a virtual synaptic pair.",
+      "Виртуалды синапс жұбында тәуелсіз және өзара байланысты берілу оқиғаларын салыстырыңыз."
+    ],
+    "summary": [
+      "Равные отдельные вероятности не гарантируют независимости; для неё важна частота совместных событий.",
+      "Equal marginal probabilities do not guarantee independence; joint-event frequency matters.",
+      "Жеке ықтималдықтардың теңдігі тәуелсіздікке кепілдік бермейді; бірлескен оқиға жиілігі маңызды."
+    ],
+    "stages": [
+      {
+        "key": "expect",
+        "title": [
+          "Модель независимости",
+          "Independence model",
+          "Тәуелсіздік моделі"
+        ],
+        "data": [
+          "Для двух виртуальных контактов A и B вероятность пропуска выделения у каждого равна 0,50. Число проб — 100. При независимости вероятности совместного события перемножаются.",
+          "Each virtual contact, A and B, has a 0.50 release-failure probability over 100 trials. Under independence, multiply the probabilities to get the joint failure probability.",
+          "A және B виртуалды контактілерінің әрқайсысында медиатор бөлінбей қалу ықтималдығы 0,50; сынама саны 100. Тәуелсіздікте бірлескен ықтималдық үшін жеке ықтималдықтар көбейтіледі."
+        ],
+        "task": [
+          "Сколько совместных пропусков ожидает модель в 100 пробах?",
+          "How many joint failures does the model predict in 100 trials?",
+          "Модель 100 сынамада қанша бірлескен сәтсіздікті күтеді?"
+        ],
+        "mechanism": [
+          "При независимости пропуск контакта A не меняет вероятность пропуска B.",
+          "Under independence, a failure at A does not alter B’s failure probability.",
+          "Тәуелсіз болса, A контактінің сәтсіздігі B ықтималдығын өзгертпейді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "25",
+              "25",
+              "25"
+            ],
+            "feedback": [
+              "100×0,50×0,50 = 25.",
+              "100×0.50×0.50 = 25.",
+              "100×0,50×0,50 = 25."
+            ]
+          },
+          {
+            "text": [
+              "50",
+              "50",
+              "50"
+            ],
+            "feedback": [
+              "50 ожидается для одного контакта, а не для совместного события.",
+              "50 is expected for one contact, not joint failures.",
+              "50 — бірлескен емес, бір контакт үшін күтілетін сан."
+            ]
+          },
+          {
+            "text": [
+              "100",
+              "100",
+              "100"
+            ],
+            "feedback": [
+              "Складывать вероятности так нельзя для совместной неудачи.",
+              "Adding the probabilities this way does not give joint failure.",
+              "Бірлескен сәтсіздікті табу үшін ықтималдықтарды бұлай қосуға болмайды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "explain",
+        "title": [
+          "Наблюдаемое совпадение",
+          "Observed coincidence",
+          "Бақыланған қабаттасу"
+        ],
+        "data": [
+          "В таблице фактическая разметка 100 модельных проб. Сравните число совместных пропусков с ожиданием при независимости: 25 из 100. Статистическая неопределённость здесь не оценена.",
+          "The table shows observed labels for 100 model trials. Compare the joint failures with the independence expectation of 25 out of 100. Statistical uncertainty is not estimated here.",
+          "Кестеде 100 модельдік сынаманың байқалған белгілері берілген. Бірлескен сәтсіздіктерді тәуелсіздік кезіндегі 100-ден 25 деген күтіліммен салыстырыңыз. Мұнда статистикалық белгісіздік бағаланбаған."
+        ],
+        "task": [
+          "Какой вывод осторожно следует сделать?",
+          "What cautious conclusion follows?",
+          "Қандай сақтықпен тұжырым жасауға болады?"
+        ],
+        "mechanism": [
+          "40 больше 25 в показанной серии. Общие колебания входа или регистрации могут создавать зависимость, но по этому сравнению нельзя установить её причину или оценить устойчивость результата.",
+          "Forty exceeds 25 in the displayed series. Shared variation in input or acquisition can produce dependence, but this comparison does not identify a cause or assess robustness.",
+          "Көрсетілген топтамада 40 саны 25-тен көп. Кіріс не тіркеудегі ортақ ауытқу тәуелділік туғызуы мүмкін, бірақ бұл салыстыру себепті де, нәтиженің орнықтылығын да анықтамайды."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Два контакта доказанно соединены щелевым контактом",
+              "The two contacts are proven to share a gap junction",
+              "Екі контакт саңылаулы түйіспемен байланысқаны дәлелденді"
+            ],
+            "feedback": [
+              "Частоты не идентифицируют структурный механизм.",
+              "Counts do not identify a structural mechanism.",
+              "Жиіліктер құрылымдық механизмді анықтамайды."
+            ]
+          },
+          {
+            "text": [
+              "Совместных пропусков больше ожидаемых; проверьте общий вход и измерение",
+              "There are more joint failures than expected; check common input and acquisition",
+              "Бірлескен сәтсіздіктер күтілгеннен көп; ортақ кіріс пен тіркеуді тексеріңіз"
+            ],
+            "feedback": [
+              "40 больше 25, но причина этим не установлена.",
+              "40 exceeds 25, but that does not establish the cause.",
+              "40 саны 25-тен асады, бірақ себеп анықталған жоқ."
+            ]
+          },
+          {
+            "text": [
+              "Независимость доказана одинаковыми частотами",
+              "Equal marginal rates prove independence",
+              "Жеке жиіліктердің теңдігі тәуелсіздікті дәлелдейді"
+            ],
+            "feedback": [
+              "Независимость проверяют по совместным событиям.",
+              "Independence is tested using joint events.",
+              "Тәуелсіздік бірлескен оқиғалар арқылы тексеріледі."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Показатель",
+          "Measure",
+          "Көрсеткіш"
+        ],
+        [
+          "Проб из 100",
+          "Trials out of 100",
+          "100 сынамадан саны"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Пропуск в A",
+            "Failure at A",
+            "A-да сәтсіздік"
+          ],
+          50
+        ],
+        [
+          [
+            "Пропуск в B",
+            "Failure at B",
+            "B-де сәтсіздік"
+          ],
+          50
+        ],
+        [
+          [
+            "Пропуск в A и B",
+            "Failure at A and B",
+            "A мен B-де сәтсіздік"
+          ],
+          40
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m05-linear-gain-not-bias",
+    "moduleId": 5,
+    "title": [
+      "Смещение или усиление?",
+      "Offset or gain?",
+      "Ығысу ма, күшейту ме?"
+    ],
+    "opening": [
+      "Проверьте действие условного модулятора на связь между входными импульсами и частотой ответа.",
+      "Check how a hypothetical modulator affects the input-to-firing relationship.",
+      "Шартты модулятордың кіріс импульстері мен жауап жиілігінің байланысына әсерін тексеріңіз."
+    ],
+    "summary": [
+      "Усиление меняет наклон вход–выход, а смещение добавляет одинаковую величину при разных входах.",
+      "Gain changes the input–output slope; an offset adds the same amount at each input.",
+      "Күшейту кіріс–шығыс еңістігін өзгертеді, ығысу әртүрлі кірісте бірдей шама қосады."
+    ],
+    "stages": [
+      {
+        "key": "pattern",
+        "title": [
+          "Сравнение приростов",
+          "Comparing increments",
+          "Өсімдерді салыстыру"
+        ],
+        "data": [
+          "Вход и выход даны в Гц. Сравнивают только три показанных входа.",
+          "Input and output are measured in Hz. Only the three listed inputs are compared.",
+          "Кіріс пен шығыс Гц-пен берілген. Тек көрсетілген үш кіріс салыстырылады."
+        ],
+        "task": [
+          "Что меняет модулятор в этом диапазоне?",
+          "What does the modulator change over this range?",
+          "Осы ауқымда модулятор нені өзгертеді?"
+        ],
+        "mechanism": [
+          "Если разность между режимами растёт с входом, это в данном диапазоне согласуется с изменением усиления, а не одним постоянным смещением.",
+          "If the difference grows with input, it is consistent with a gain change over this range rather than one fixed offset.",
+          "Режимдер айырмасы кіріспен бірге артса, осы ауқымда бұл тұрақты ығысудан гөрі күшейтудің өзгеруіне сай."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Добавляет постоянные 3 Гц",
+              "Adds a constant 3 Hz",
+              "Тұрақты 3 Гц қосады"
+            ],
+            "feedback": [
+              "При входах 0 и 20 Гц разности 0 и 6 Гц, а не 3 Гц.",
+              "At inputs of 0 and 20 Hz, differences are 0 and 6 Hz, not 3 Hz.",
+              "Кіріс 0 және 20 Гц кезінде айырма 3 Гц емес, 0 және 6 Гц."
+            ]
+          },
+          {
+            "text": [
+              "Уменьшает частоту ответа при любом входе",
+              "Reduces the response at every input",
+              "Кез келген кірісте жауап жиілігін төмендетеді"
+            ],
+            "feedback": [
+              "При ненулевых входах ответы с модулятором больше.",
+              "At nonzero listed inputs, responses with modulator are larger.",
+              "Көрсетілген нөлден өзге кірістерде модулятормен жауап жоғарырақ."
+            ]
+          },
+          {
+            "text": [
+              "Увеличивает наклон, не меняя ответ при нуле",
+              "Increases slope while preserving zero-input response",
+              "Нөлдік кірістегі жауапты өзгертпей, еңістікті ұлғайтады"
+            ],
+            "feedback": [
+              "Прирост на каждые 10 Гц входа меняется с 5 до 8 Гц выхода.",
+              "Every 10 Hz of input yields 8 rather than 5 Hz more output.",
+              "Әр 10 Гц кірістегі шығыс өсімі 5-тен 8 Гц-ке артады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "limits",
+        "title": [
+          "Проверка диапазона",
+          "Testing the range",
+          "Ауқымды тексеру"
+        ],
+        "data": [
+          "Предполагают, что прямые продолжатся до входа 80 Гц; пока измерения заканчиваются на 20 Гц.",
+          "The lines are hypothesized to remain linear to 80 Hz; measurements stop at 20 Hz.",
+          "Түзулер 80 Гц-ке дейін сызықтық болады деп болжанады; өлшемдер 20 Гц-те аяқталады."
+        ],
+        "task": [
+          "Как проверить предположение?",
+          "How should that prediction be tested?",
+          "Бұл болжамды қалай тексеруге болады?"
+        ],
+        "mechanism": [
+          "В нейронной модели насыщение или порог могут изменить форму кривой вне измеренного диапазона.",
+          "Saturation or thresholds can alter the curve outside the measured portion of a neural model.",
+          "Қанығу не шек өлшенген ауқымнан тыс нейрон моделінің қисығын өзгерте алады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Измерить дополнительные промежуточные и более высокие входы в обоих режимах",
+              "Measure additional intermediate and higher inputs in both settings",
+              "Екі режимде қосымша аралық және жоғары кірістерді өлшеу"
+            ],
+            "feedback": [
+              "Это проверяет форму кривой вне уже измеренных трёх точек.",
+              "This checks the curve outside the three measured points.",
+              "Бұл қисықты өлшенген үш нүктеден тыс тексереді."
+            ]
+          },
+          {
+            "text": [
+              "Просто продолжить прямую и назвать её измерением",
+              "Extend the straight line and label it measured",
+              "Түзуді соза салып, оны өлшем деп атау"
+            ],
+            "feedback": [
+              "Экстраполяция — прогноз, не измерение.",
+              "Extrapolation is prediction, not measurement.",
+              "Экстраполяция — өлшем емес, болжам."
+            ]
+          },
+          {
+            "text": [
+              "Измерить только ответ при нулевом входе повторно",
+              "Repeat only the zero-input measurement",
+              "Нөлдік кірістегі жауапты ғана қайта өлшеу"
+            ],
+            "feedback": [
+              "Это не проверяет область высоких входов.",
+              "That does not test high-input behavior.",
+              "Бұл жоғары кіріс ауқымын тексермейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Вход, Гц",
+          "Input, Hz",
+          "Кіріс, Гц"
+        ],
+        [
+          "Без модулятора, Гц",
+          "Without modulator, Hz",
+          "Модуляторсыз, Гц"
+        ],
+        [
+          "С модулятором, Гц",
+          "With modulator, Hz",
+          "Модулятормен, Гц"
+        ]
+      ],
+      "rows": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          10,
+          7,
+          10
+        ],
+        [
+          20,
+          12,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m05-timing-across-a-contact",
+    "moduleId": 5,
+    "title": [
+      "Где возникла лишняя задержка?",
+      "Where did the extra delay arise?",
+      "Қосымша кідіріс қайда пайда болды?"
+    ],
+    "opening": [
+      "Отделите проведение к контакту от локального интервала передачи в виртуальном синапсе.",
+      "Separate propagation to a contact from local transmission timing at a virtual synapse.",
+      "Виртуалды синапста контактіге дейінгі таралу мен жергілікті берілу аралығын ажыратыңыз."
+    ],
+    "summary": [
+      "Отсчёт от локального пресинаптического события уменьшает влияние проводимости пути, но не раскрывает вклад каждого молекулярного шага.",
+      "Referencing the local presynaptic event reduces the influence of upstream travel time but does not isolate every molecular step.",
+      "Жергілікті пресинапстық оқиғадан санау жоғарыдағы таралу уақытының әсерін азайтады, бірақ әр молекулалық қадамның үлесін ашпайды."
+    ],
+    "stages": [
+      {
+        "key": "subtract",
+        "title": [
+          "Локальные временные метки",
+          "Local timestamps",
+          "Жергілікті уақыт белгілері"
+        ],
+        "data": [
+          "Обе системы в таблице используют общие часы и одинаковый критерий начала. Вычислите время от пресинаптического спайка у контакта до начала постсинаптического тока.",
+          "Both recordings use a shared clock and identical onset criteria. Subtract the local presynaptic spike time from postsynaptic current onset.",
+          "Екі жазбада ортақ сағат пен бірдей басталу критерийі қолданылған. Постсинапстық ток басталуынан контактідегі пресинапстық спайк уақытын азайтыңыз."
+        ],
+        "task": [
+          "Каковы локальные интервалы?",
+          "What are the local intervals?",
+          "Жергілікті уақыт аралықтары қанша?"
+        ],
+        "mechanism": [
+          "Полное время от стимула включает проведение по аксону и процессы в области контакта; разность локальных меток исключает предшествующее проведение.",
+          "Stimulus-to-response time includes axonal propagation and events near the contact; subtracting local markers excludes earlier propagation.",
+          "Стимулдан жауапқа дейінгі уақыт аксонмен таралуды және контакт аймағындағы оқиғаларды қамтиды; жергілікті белгілер айырмасы ертеректегі таралуды алып тастайды."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "4,5 и 7,5 мс",
+              "4.5 and 7.5 ms",
+              "4,5 және 7,5 мс"
+            ],
+            "feedback": [
+              "Это времена от стимула, а не от локального спайка.",
+              "These are stimulus-referenced times, not local spike intervals.",
+              "Бұлар жергілікті спайктан емес, стимулдан бастап берілген уақыттар."
+            ]
+          },
+          {
+            "text": [
+              "Оба 0,5 мс",
+              "Both 0.5 ms",
+              "Екеуі де 0,5 мс"
+            ],
+            "feedback": [
+              "4,5 − 4,0 = 7,5 − 7,0 = 0,5 мс.",
+              "4.5 − 4.0 = 7.5 − 7.0 = 0.5 ms.",
+              "4,5 − 4,0 = 7,5 − 7,0 = 0,5 мс."
+            ]
+          },
+          {
+            "text": [
+              "В B на 3 мс больше",
+              "B is 3 ms longer",
+              "B-де 3 мс көп"
+            ],
+            "feedback": [
+              "И пресинаптическая, и постсинаптическая метки B сдвинуты на 3 мс.",
+              "Both markers in B are shifted by 3 ms.",
+              "B-дегі екі белгі де 3 мс-қа ығысқан."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "interpret",
+        "title": [
+          "Предел локализации",
+          "Limits of localization",
+          "Орнын анықтау шегі"
+        ],
+        "data": [
+          "В модели изменяли неизвестный параметр до контакта. После общего начала стимула в A местный спайк в 4,0 мс, ток в 4,5 мс; в B — 7,0 и 7,5 мс. Других записей вдоль пути нет.",
+          "An unknown upstream parameter varied. After common stimulus onset, A has a local spike at 4.0 ms and current onset at 4.5 ms; B shows 7.0 and 7.5 ms. There are no other recordings along the pathway.",
+          "Модельде контактіге дейінгі белгісіз параметр өзгерді. Ортақ стимул басталғаннан кейін A-да жергілікті спайк 4,0 мс-та, ток 4,5 мс-та; B-де 7,0 және 7,5 мс-та. Жол бойында басқа жазба жоқ."
+        ],
+        "task": [
+          "Какой вывод поддерживают данные?",
+          "Which conclusion do the data support?",
+          "Деректер қандай қорытындыны қолдайды?"
+        ],
+        "mechanism": [
+          "Локальные начала разделяют время пути и измеренный интервал контакта; они не различают отдельные этапы до контакта или после выделения.",
+          "Local onsets distinguish upstream timing from the measured contact interval, but do not separate individual earlier or later molecular steps.",
+          "Жергілікті басталу белгілері алдыңғы жол уақыты мен контакт аралығын ажыратады, бірақ сол жолдың жеке кезеңдерін және молекулалық қадамдарды ажыратпайды."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Измерена задержка выделения одного пузырька",
+              "Vesicle release latency has been measured directly",
+              "Бір көпіршіктің босап шығу кідірісі тікелей өлшенді"
+            ],
+            "feedback": [
+              "Разность включает несколько процессов, в том числе отклик рецепторов.",
+              "The interval spans several processes, including receptor response.",
+              "Аралық рецептор жауабын қоса, бірнеше үдерісті қамтиды."
+            ]
+          },
+          {
+            "text": [
+              "B обязательно имеет более медленные постсинаптические рецепторы",
+              "B must have slower postsynaptic receptors",
+              "B-де постсинапстық рецепторлар міндетті түрде баяу"
+            ],
+            "feedback": [
+              "Локальный интервал одинаков; скорость рецепторов отдельно не измерена.",
+              "The local interval matches; receptor kinetics were not separately measured.",
+              "Жергілікті аралық тең, рецептор кинетикасы бөлек өлшенбеген."
+            ]
+          },
+          {
+            "text": [
+              "Разница появляется до местной пресинаптической метки",
+              "The difference appears before the local presynaptic marker",
+              "Айырмашылық жергілікті пресинапстық белгіге дейін пайда болады"
+            ],
+            "feedback": [
+              "При одинаковом локальном интервале сдвигается время прихода спайка.",
+              "Spike arrival shifts while the local interval remains the same.",
+              "Жергілікті аралық өзгермей, спайктың келу уақыты ығысады."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Запись",
+          "Record",
+          "Жазба"
+        ],
+        [
+          "Спайк, мс от стимула",
+          "Spike, ms after stimulus",
+          "Спайк, стимулдан кейінгі мс"
+        ],
+        [
+          "Ток, мс от стимула",
+          "Current, ms after stimulus",
+          "Ток, стимулдан кейінгі мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          4,
+          4.5
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          7,
+          7.5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m05-pooling-currents-and-masking",
+    "moduleId": 5,
+    "title": [
+      "Когда две ветви маскируют друг друга",
+      "When two branches mask each other",
+      "Екі тармақ бірін-бірі бүркемелегенде"
+    ],
+    "opening": [
+      "Разберите знаки токов двух рецепторных ветвей в учебной модели фиксации напряжения.",
+      "Interpret the current signs of two receptor branches in a teaching voltage-clamp model.",
+      "Кернеуді бекітетін оқу моделінде екі рецептор тармағының ток таңбаларын талдаңыз."
+    ],
+    "summary": [
+      "Малый суммарный ток не гарантирует слабую активацию каждой ветви, если токи противоположны по знаку.",
+      "A small net current does not imply weak activation of each branch when the currents have opposite signs.",
+      "Токтар қарама-қарсы таңбалы болса, жиынтық токтың аз болуы әр тармақ әлсіз белсенгенін білдірмейді."
+    ],
+    "stages": [
+      {
+        "key": "sum",
+        "title": [
+          "Сложение знаковых токов",
+          "Adding signed currents",
+          "Таңбалы токтарды қосу"
+        ],
+        "data": [
+          "В линейной модели отдельные токи при одном V складываются арифметически; отрицательный знак означает входящий ток.",
+          "In this linear model the two currents at one V add algebraically; negative denotes inward current.",
+          "Бұл сызықтық модельде бір V-дегі токтар алгебралық түрде қосылады; теріс таңба ішке бағытталған токты білдіреді."
+        ],
+        "task": [
+          "Каков ожидаемый суммарный ток?",
+          "What is the expected net current?",
+          "Күтілетін жиынтық ток қанша?"
+        ],
+        "mechanism": [
+          "Противоположные по направлению токи могут почти компенсироваться в общем измерении.",
+          "Oppositely directed currents can nearly cancel in a combined measurement.",
+          "Бағыттары қарама-қарсы токтар ортақ өлшемде бірін-бірі дерлік өтейді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "−10 пА",
+              "−10 pA",
+              "−10 пА"
+            ],
+            "feedback": [
+              "−80 + 70 = −10; остаётся небольшой входящий ток.",
+              "−80 + 70 = −10, leaving a small inward current.",
+              "−80 + 70 = −10; ішке бағытталған шағын ток қалады."
+            ]
+          },
+          {
+            "text": [
+              "+150 пА",
+              "+150 pA",
+              "+150 пА"
+            ],
+            "feedback": [
+              "Это сумма модулей, а не знаковых величин.",
+              "This adds magnitudes, not signed values.",
+              "Бұл таңбалы мәндердің емес, модульдердің қосындысы."
+            ]
+          },
+          {
+            "text": [
+              "+10 пА",
+              "+10 pA",
+              "+10 пА"
+            ],
+            "feedback": [
+              "Знак отрицательный, потому что модуль входящего тока больше.",
+              "The sign is negative because the inward component is larger in magnitude.",
+              "Ішке бағытталған ток модулі үлкен болғандықтан таңба теріс."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "unmask",
+        "title": [
+          "Изоляция вклада",
+          "Isolating the contribution",
+          "Үлесті оқшаулау"
+        ],
+        "data": [
+          "В другой пробе показан только малый наблюдаемый суммарный ток. Модель позволяет отключать каждую рецепторную ветвь отдельно без изменения второй.",
+          "In another trial only a small net current is observed. The model allows each receptor branch to be disabled independently of the other.",
+          "Басқа сынамада тек шағын жиынтық ток байқалды. Модель әр рецептор тармағын екіншісіне әсер етпей бөлек өшіруге мүмкіндік береді."
+        ],
+        "task": [
+          "Как проверить, вызван ли малый итог компенсацией?",
+          "How can one test whether a small net result arises from cancellation?",
+          "Шағын жиынтық токтың себепкері өзара өтелу екенін қалай тексеруге болады?"
+        ],
+        "mechanism": [
+          "Изолированные токи при неизменных условиях показывают их величину и знак независимо от суммарного ответа.",
+          "Isolated currents under fixed conditions reveal sign and magnitude independently of net response.",
+          "Жағдай өзгермесе, оқшауланған токтар жиынтық жауапқа тәуелсіз таңба мен шаманы көрсетеді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Отключить сразу обе ветви",
+              "Disable both branches together",
+              "Екі тармақты бірге өшіру"
+            ],
+            "feedback": [
+              "Нулевой ответ без обеих ветвей не покажет их величин.",
+              "Zero after disabling both does not reveal the individual amplitudes.",
+              "Екеуі де өшірілгендегі нөл жеке амплитудаларды көрсетпейді."
+            ]
+          },
+          {
+            "text": [
+              "Отключать ветви по одной при неизменном V и сравнить знаки",
+              "Disable one branch at a time at fixed V and compare signs",
+              "V-ді өзгертпей бір тармақтан кезекпен өшіріп, таңбаларды салыстыру"
+            ],
+            "feedback": [
+              "Раздельная оценка покажет, велики ли противоположные компоненты.",
+              "Separate measurements show whether opposing components are large.",
+              "Бөлек өлшемдер қарама-қарсы бөліктердің үлкен екенін көрсетеді."
+            ]
+          },
+          {
+            "text": [
+              "Считать малый ответ доказательством отсутствия рецепторов",
+              "Treat the small net response as proof that receptors are absent",
+              "Шағын жиынтық жауапты рецепторлар жоқтығының дәлелі деп санау"
+            ],
+            "feedback": [
+              "Малый итог может возникнуть при работе обеих ветвей.",
+              "Both branches can be active despite a small net response.",
+              "Жиынтық ток шағын болса да, екі тармақ та белсенді болуы мүмкін."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 0,
+      "columns": [
+        [
+          "Ветвь",
+          "Branch",
+          "Тармақ"
+        ],
+        [
+          "Изолированный ток, пА",
+          "Isolated current, pA",
+          "Оқшауланған ток, пА"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          -80
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          70
+        ]
+      ]
+    }
+  }
+]

@@ -3,6 +3,7 @@ import DocumentLanguage from "../../../components/DocumentLanguage";
 import ExerciseVideoShelf from "../../../components/ExerciseVideoShelf";
 import { modules, type Language } from "../../../content/course";
 import { listVirtualPatientCases } from "../../../content/virtual-patients";
+import { isLabExercise, listLabExercises } from "../../../content/exercise-expansion";
 import { isSupplementalPatientExercise, patientMaterialKind, virtualPatientCategories, type VirtualPatientCategory } from "../../../content/virtual-patient-categories";
 import styles from "./patient-index.module.css";
 
@@ -24,7 +25,7 @@ export default async function VirtualPatientIndex({ searchParams }: {
   const href = (language: Language, kind: VirtualPatientCategory) => `/modules/virtual-patient?lang=${language}${kind === "clinical" ? "" : "&type=" + kind}`;
   const kinds = (view === "all" ? ["clinical", "simulation"] : [view]) as ("clinical" | "simulation")[];
   const sections = modules[lang].map((title,index) => ({
-    id:index+1,title,cases:listVirtualPatientCases(index+1,lang),
+    id:index+1,title,cases:[...listVirtualPatientCases(index+1,lang), ...listLabExercises(index+1,lang)],
   }));
   const flat = sections.flatMap(m => m.cases.map(c => ({ ...c, moduleId: m.id })));
   const count = flat.length;
@@ -68,7 +69,7 @@ export default async function VirtualPatientIndex({ searchParams }: {
           <ul>{group.cases.map(item => <li key={item.id}>
             <Link data-testid="vp-index-case" href={`/modules/${m.id}/virtual-patient?lang=${lang}&case=${encodeURIComponent(item.id)}`}>
               <span>{item.title}</span>
-              <small>{isSupplementalPatientExercise(item.id) ? labels.extra : item.origin === "published-case" ? t.published : group.kind === "clinical" ? labels.fictional : t.simulation}</small>
+              <small>{(isSupplementalPatientExercise(item.id) || isLabExercise(m.id,item.id)) ? labels.extra : item.origin === "published-case" ? t.published : group.kind === "clinical" ? labels.fictional : t.simulation}</small>
             </Link>
           </li>)}</ul>
         </section>)}

@@ -1,0 +1,4806 @@
+[
+  {
+    "id": "exercise-r62-m06-silent-conductance",
+    "moduleId": 6,
+    "title": [
+      "Дополнительная проводимость",
+      "An added conductance",
+      "Қосымша өткізгіштік"
+    ],
+    "opening": [
+      "В модельном нейроне подают один и тот же возбуждающий импульс на фоне разной проводимости.",
+      "Deliver the same excitatory pulse to a model neuron under two background conductances.",
+      "Модельдік нейронға фондық өткізгіштік әртүрлі болғанда бірдей қоздырғыш импульс беріңіз."
+    ],
+    "summary": [
+      "Канал с потенциалом реверсии около покоя может тормозить без заметной гиперполяризации.",
+      "A conductance with a reversal near rest can inhibit without appreciable hyperpolarization.",
+      "Реверсиясы тыныштық потенциалына жақын арна айқын гиперполяризациясыз тежей алады."
+    ],
+    "stages": [
+      {
+        "key": "predict",
+        "title": [
+          "До импульса",
+          "Before the pulse",
+          "Импульске дейін"
+        ],
+        "data": [
+          "Покой −65 мВ; реверсия добавленной проводимости −65 мВ. Каналы открыты до подачи стимула.",
+          "Rest is −65 mV; the added conductance reverses at −65 mV. Channels open before the stimulus.",
+          "Тыныштық −65 мВ, қосылған өткізгіштік реверсиясы −65 мВ. Арналар стимулға дейін ашық."
+        ],
+        "task": [
+          "Что ожидается непосредственно при открытии каналов?",
+          "What is expected just as the channels open?",
+          "Арна ашылған сәтте не күтіледі?"
+        ],
+        "mechanism": [
+          "В момент совпадения мембранного и реверсивного потенциалов движущая сила для данного тока равна нулю.",
+          "The driving force for that current is zero when membrane and reversal potentials coincide.",
+          "Мембраналық және реверсиялық потенциал тең болса, сол токтың қозғаушы күші нөлге тең."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Сдвиг начального потенциала близок к нулю",
+              "Initial voltage shift is near zero",
+              "Бастапқы потенциал ығысуы нөлге жуық"
+            ],
+            "feedback": [
+              "Разности потенциалов для тока нет.",
+              "There is no voltage difference to drive that current.",
+              "Токты жүргізетін потенциал айырмасы жоқ."
+            ]
+          },
+          {
+            "text": [
+              "Немедленный скачок к 0 мВ",
+              "Immediate jump to 0 mV",
+              "0 мВ-қа дереу секіру"
+            ],
+            "feedback": [
+              "Реверсия задана на −65 мВ, а не на нуле.",
+              "The reversal is −65 mV, not zero.",
+              "Реверсия нөлде емес, −65 мВ-та."
+            ]
+          },
+          {
+            "text": [
+              "Обязательная гиперполяризация",
+              "Hyperpolarization is inevitable",
+              "Гиперполяризация міндетті"
+            ],
+            "feedback": [
+              "Реверсия не отрицательнее покоя.",
+              "The reversal is not more negative than rest.",
+              "Реверсия тыныштықтан теріс емес."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "interpret",
+        "title": [
+          "Проверка стимула",
+          "Stimulus check",
+          "Стимулды тексеру"
+        ],
+        "data": [
+          "В этой пробе меняли только дополнительную проводимость. В таблице измерен пик возбуждающего постсинаптического потенциала (ВПСП) относительно покоя.",
+          "Only the added conductance changed in this trial. The table shows the peak excitatory postsynaptic potential (EPSP) relative to rest.",
+          "Бұл сынамада тек қосымша өткізгіштік өзгертілді. Кестеде қоздырғыш постсинапстық потенциалдың (ҚПСП) тыныштыққа қатысты шыңы берілген."
+        ],
+        "task": [
+          "Как объяснить разницу между пиками?",
+          "How do you explain the difference between peaks?",
+          "Шыңдардың айырмасын қалай түсіндіресіз?"
+        ],
+        "mechanism": [
+          "Дополнительная проводимость уменьшает входное сопротивление; при деполяризации на ней появляется противодействующий ток.",
+          "The extra conductance lowers input resistance and carries an opposing current during depolarization.",
+          "Қосымша өткізгіштік кіріс кедергісін төмендетеді; деполяризация кезінде қарсы ток туады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Возбуждающий вход исчез",
+              "Excitatory input vanished",
+              "Қоздырғыш кіріс жойылды"
+            ],
+            "feedback": [
+              "Вход сохранён, наблюдается ненулевой ВПСП.",
+              "The input is preserved and an EPSP remains.",
+              "Кіріс сақталған, ҚПСП нөл емес."
+            ]
+          },
+          {
+            "text": [
+              "Вход шунтируется: отклонение меньше при том же покое",
+              "The input is shunted: smaller deflection at the same rest",
+              "Кіріс шунтталады: тыныштық өзгермей, ауытқу азаяды"
+            ],
+            "feedback": [
+              "Это объясняет оба столбца одновременно.",
+              "This accounts for both columns together.",
+              "Бұл екі бағанды да түсіндіреді."
+            ]
+          },
+          {
+            "text": [
+              "Покой стал отрицательнее на 6 мВ",
+              "Rest became 6 mV more negative",
+              "Тыныштық 6 мВ-қа терістелді"
+            ],
+            "feedback": [
+              "Оба исходных уровня равны −65 мВ.",
+              "Both baselines are −65 mV.",
+              "Екі бастапқы деңгей де −65 мВ."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Условие",
+          "Condition",
+          "Жағдай"
+        ],
+        [
+          "Покой, мВ",
+          "Rest, mV",
+          "Тыныштық, мВ"
+        ],
+        [
+          "Пик ВПСП, мВ над покоем",
+          "EPSP peak above rest, mV",
+          "ҚПСП шыңы, тыныштықтан жоғары мВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Контроль",
+            "Control",
+            "Бақылау"
+          ],
+          -65,
+          10
+        ],
+        [
+          [
+            "Канал открыт",
+            "Channel opened",
+            "Арна ашық"
+          ],
+          -65,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m06-conductance-loading",
+    "moduleId": 6,
+    "title": [
+      "Одинаковый ток, разный ответ",
+      "Same current, different response",
+      "Бірдей ток, әртүрлі жауап"
+    ],
+    "opening": [
+      "В исследовательской модели измеряют установившееся отклонение при малом тестовом токе.",
+      "Measure steady deflection to a small test current in a research model.",
+      "Зерттеу моделінде шағын сынама тогының орныққан ауытқуын өлшеңіз."
+    ],
+    "summary": [
+      "Сравнение ΔV/ΔI позволяет отличить снижение входного сопротивления от простого сдвига исходной линии.",
+      "Comparing ΔV/ΔI distinguishes reduced input resistance from a baseline shift alone.",
+      "ΔV/ΔI салыстыру кіріс кедергісінің азаюын бастапқы деңгейдің жай ығысуынан ажыратады."
+    ],
+    "stages": [
+      {
+        "key": "estimate",
+        "title": [
+          "Оценка сопротивления",
+          "Estimating resistance",
+          "Кедергіні бағалау"
+        ],
+        "data": [
+          "В первой пробе 50 пА дают 5 мВ установившегося отклонения.",
+          "In the first trial, 50 pA produces a steady 5 mV deflection.",
+          "Алғашқы сынамада 50 пА тогы 5 мВ орныққан ауытқу береді."
+        ],
+        "task": [
+          "Каково входное сопротивление в исходной пробе?",
+          "What is the input resistance in the baseline trial?",
+          "Бастапқы сынамадағы кіріс кедергісі қандай?"
+        ],
+        "mechanism": [
+          "Используют R=ΔV/ΔI; 1 мВ/пА соответствует 1 ГОм.",
+          "Use R=ΔV/ΔI; 1 mV/pA equals 1 GΩ.",
+          "R=ΔV/ΔI; 1 мВ/пА 1 ГОм-ға тең."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "250 МОм",
+              "250 MΩ",
+              "250 МОм"
+            ],
+            "feedback": [
+              "Произведение тока и напряжения не измеряет сопротивление.",
+              "Multiplying current and voltage does not give resistance.",
+              "Ток пен кернеудің көбейтіндісі кедергі емес."
+            ]
+          },
+          {
+            "text": [
+              "100 МОм",
+              "100 MΩ",
+              "100 МОм"
+            ],
+            "feedback": [
+              "5 мВ / 50 пА = 100 МОм.",
+              "5 mV / 50 pA = 100 MΩ.",
+              "5 мВ / 50 пА = 100 МОм."
+            ]
+          },
+          {
+            "text": [
+              "10 МОм",
+              "10 MΩ",
+              "10 МОм"
+            ],
+            "feedback": [
+              "Проверьте перевод милливольт и пикоампер.",
+              "Check the conversion of millivolts and picoamperes.",
+              "Милливольт пен пикоамперді түрлендіруді тексеріңіз."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Две амплитуды тока",
+          "Two current amplitudes",
+          "Токтың екі амплитудасы"
+        ],
+        "data": [
+          "Показаны отклонения относительно собственного исходного уровня каждой пробы.",
+          "Deflections are measured from each trial’s own baseline.",
+          "Ауытқулар әр сынаманың өз бастапқы деңгейінен өлшенген."
+        ],
+        "task": [
+          "Какое изменение объясняет все три результата в линейном диапазоне?",
+          "Which change accounts for all three readings in the linear range?",
+          "Сызықтық ауқымда барлық үш нәтижені қай өзгеріс түсіндіреді?"
+        ],
+        "mechanism": [
+          "Наклон ΔV/ΔI после изменения 50 МОм, то есть половина исходного наклона.",
+          "After the change the slope ΔV/ΔI is 50 MΩ, half the original slope.",
+          "Өзгерістен кейін ΔV/ΔI көлбеулігі 50 МОм, яғни бастапқының жартысы."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Входное сопротивление удвоилось",
+              "Input resistance doubled",
+              "Кіріс кедергісі екі есе өсті"
+            ],
+            "feedback": [
+              "При том же токе отклонение меньше.",
+              "Deflection is smaller at the same current.",
+              "Бірдей токта ауытқу аз."
+            ]
+          },
+          {
+            "text": [
+              "Изменился лишь исходный уровень",
+              "Only the baseline changed",
+              "Тек бастапқы деңгей өзгерді"
+            ],
+            "feedback": [
+              "Отклонение уже измерено от исходного уровня.",
+              "Deflection is already baseline-referenced.",
+              "Ауытқу бастапқы деңгейден өлшенген."
+            ]
+          },
+          {
+            "text": [
+              "Входное сопротивление уменьшилось вдвое",
+              "Input resistance halved",
+              "Кіріс кедергісі екі есе азайды"
+            ],
+            "feedback": [
+              "Оба новых отношения равны 50 МОм.",
+              "Both new ratios are 50 MΩ.",
+              "Екі жаңа қатынас та 50 МОм."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Проба",
+          "Trial",
+          "Сынама"
+        ],
+        [
+          "Ток, пА",
+          "Current, pA",
+          "Ток, пА"
+        ],
+        [
+          "ΔV, мВ",
+          "ΔV, mV",
+          "ΔV, мВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "До изменения",
+            "Before change",
+            "Өзгеріске дейін"
+          ],
+          50,
+          5
+        ],
+        [
+          [
+            "После изменения",
+            "After change",
+            "Өзгерістен кейін"
+          ],
+          50,
+          2.5
+        ],
+        [
+          [
+            "После, усиленный ток",
+            "After, larger current",
+            "Кейін, күштірек ток"
+          ],
+          100,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m06-rebound-gate",
+    "moduleId": 6,
+    "title": [
+      "Две длительности торможения",
+      "Two durations of inhibition",
+      "Тежелудің екі ұзақтығы"
+    ],
+    "opening": [
+      "В модели сравнивают короткую и длинную тормозную команду и ответ после её окончания.",
+      "Compare short and long inhibitory commands and the response after release in a model.",
+      "Модельде қысқа және ұзақ тежегіш пәрменді және олар аяқталғаннан кейінгі жауапты салыстырыңыз."
+    ],
+    "summary": [
+      "Предшествующая гиперполяризация может сделать доступным ток, который включается при последующей деполяризации.",
+      "Prior hyperpolarization can make a current available for activation on subsequent depolarization.",
+      "Алдыңғы гиперполяризация кейінгі деполяризацияда ашылатын токты қолжетімді ете алады."
+    ],
+    "stages": [
+      {
+        "key": "align",
+        "title": [
+          "Выравнивание трасс",
+          "Aligning traces",
+          "Трассаларды туралау"
+        ],
+        "data": [
+          "Тормозные команды стартуют одновременно, но заканчиваются через 20 и 200 мс.",
+          "Inhibitory commands start together but end at 20 and 200 ms.",
+          "Тежегіш пәрмендер бірге басталып, 20 және 200 мс-та аяқталады."
+        ],
+        "task": [
+          "Если возникает послетормозный разряд, от какой метки измерять задержку первого импульса?",
+          "If a post-inhibitory burst occurs, which landmark should be used to measure the first spike latency?",
+          "Тежелуден кейін разрядтар туса, алғашқы импульс кідірісін қай белгіден өлшеу керек?"
+        ],
+        "mechanism": [
+          "Для послетормозного ответа стимулом анализа служит снятие команды, иначе в задержку входит её длительность.",
+          "For a post-inhibitory response, use command release as the reference; otherwise the duration contaminates latency.",
+          "Тежелуден кейінгі жауапты пәрмен аяқталған сәттен өлшейді; әйтпесе оның ұзақтығы кідіріске кіреді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "От начала каждой команды",
+              "From each command’s start",
+              "Әр пәрменнің басталуынан"
+            ],
+            "feedback": [
+              "Эта отсечка смешивает задержку и длительность.",
+              "This combines duration and latency.",
+              "Бұл ұзақтық пен кідірісті араластырады."
+            ]
+          },
+          {
+            "text": [
+              "От начала записи",
+              "From the recording start",
+              "Жазу басталған сәттен"
+            ],
+            "feedback": [
+              "Начало записи не связано со снятием торможения.",
+              "Recording onset is unrelated to release.",
+              "Жазудың басталуы тежелудің тоқтауына байланыссыз."
+            ]
+          },
+          {
+            "text": [
+              "От конца каждой команды",
+              "From each command’s end",
+              "Әр пәрменнің аяқталуынан"
+            ],
+            "feedback": [
+              "Так задержки после снятия торможения сопоставимы.",
+              "This makes post-release latencies comparable.",
+              "Сонда тежелу тоқтағаннан кейінгі кідірістер салыстырмалы болады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "test",
+        "title": [
+          "Проверка переменной модели",
+          "Testing a model variable",
+          "Модель айнымалысын тексеру"
+        ],
+        "data": [
+          "Тормозная команда и исходный потенциал в двух длинных пробах одинаковы. В одной пробе из модели исключён один из возможных входящих токов, остальные параметры неизменны.",
+          "The two long trials use the same command and baseline. One candidate inward current is removed in one trial; all other model settings are unchanged.",
+          "Екі ұзақ сынамада пәрмен мен бастапқы потенциал бірдей. Бір сынамада модельден ықтимал ішке бағытталған токтардың бірі алынып тасталды; қалған параметрлер өзгермеді."
+        ],
+        "task": [
+          "Какой вывод допускает такой контроль?",
+          "What does this control support?",
+          "Мұндай бақылау қандай қорытындыны қолдайды?"
+        ],
+        "mechanism": [
+          "Избирательное удаление переменной показывает, что в этой модели она нужна для серии, но не определяет молекулу реальной клетки.",
+          "Selective removal shows that this model needs the variable for the burst; it does not identify a real-cell molecule.",
+          "Айнымалыны іріктеп алып тастау оның осы модельдегі разрядтар үшін қажет екенін көрсетеді; нақты жасушадағы молекуланы анықтамайды."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Серия зависит от отключённого входящего тока в модели",
+              "The burst depends on the disabled inward current in the model",
+              "Разрядтар сериясы модельдегі өшірілген ішке бағытталған токқа тәуелді"
+            ],
+            "feedback": [
+              "Длинная команда сохранена; изменён один кандидатный ток.",
+              "The long command is unchanged; one candidate current differs.",
+              "Ұзақ пәрмен сақталған; бір ғана ықтимал ток өзгерген."
+            ]
+          },
+          {
+            "text": [
+              "Серия возникает во время длинной команды",
+              "The burst occurs during the long command",
+              "Серия ұзақ пәрмен кезінде пайда болады"
+            ],
+            "feedback": [
+              "Столбец относится к периоду после команды.",
+              "The column covers the post-command interval.",
+              "Баған пәрменнен кейінгі аралықты көрсетеді."
+            ]
+          },
+          {
+            "text": [
+              "Однозначно установлен тип канала реальной клетки",
+              "The real cell’s channel type is conclusively identified",
+              "Нақты жасушаның арна түрі түпкілікті анықталды"
+            ],
+            "feedback": [
+              "Модельный тест не идентифицирует белок.",
+              "A model test does not identify the protein.",
+              "Модельдік сынама ақуызды анықтамайды."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Условие",
+          "Condition",
+          "Жағдай"
+        ],
+        [
+          "Длительность, мс",
+          "Duration, ms",
+          "Ұзақтығы, мс"
+        ],
+        [
+          "Разряды после команды",
+          "Post-command spikes",
+          "Пәрменнен кейінгі разрядтар"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Короткая",
+            "Short",
+            "Қысқа"
+          ],
+          20,
+          0
+        ],
+        [
+          [
+            "Длинная",
+            "Long",
+            "Ұзақ"
+          ],
+          200,
+          4
+        ],
+        [
+          [
+            "Длинная, переменная тока выключена",
+            "Long, current variable disabled",
+            "Ұзақ, ток айнымалысы өшірулі"
+          ],
+          200,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m06-balanced-fluctuation",
+    "moduleId": 6,
+    "title": [
+      "Средний потенциал скрывает колебания",
+      "A mean can hide fluctuations",
+      "Орташа потенциал тербелісті жасырады"
+    ],
+    "opening": [
+      "Одна запись ровная, другая колеблется вокруг того же среднего; модель проверяет барьер порога.",
+      "One record is flat and another fluctuates around the same mean; the model tests threshold crossing.",
+      "Бір жазба тегіс, екіншісі сол орташа маңында тербеледі; модель табалдырықтан өтуді тексереді."
+    ],
+    "summary": [
+      "Средний потенциал одинаковых отрезков не задаёт частоту пересечения порога.",
+      "Mean voltage in equal windows does not determine the rate of threshold crossing.",
+      "Бірдей аралықтардың орташа потенциалы табалдырықтан өту жиілігін анықтамайды."
+    ],
+    "stages": [
+      {
+        "key": "detect",
+        "title": [
+          "Проверка порога",
+          "Threshold check",
+          "Табалдырықты тексеру"
+        ],
+        "data": [
+          "Порог модели −50 мВ. Два соседних отсчёта: −54 и −48 мВ. Между отсчётами сигнал непрерывен.",
+          "The model threshold is −50 mV. Two adjacent samples are −54 and −48 mV. The signal is continuous between them.",
+          "Модель табалдырығы −50 мВ. Көршілес екі өлшем −54 және −48 мВ. Олардың арасындағы сигнал үздіксіз."
+        ],
+        "task": [
+          "Как классифицировать этот переход без оценки точного времени?",
+          "How do you classify this transition without estimating its exact time?",
+          "Нақты уақытын бағаламай, бұл ауысуды қалай жіктейсіз?"
+        ],
+        "mechanism": [
+          "При переходе от значения ниже порога к значению выше него сигнал пересекает порог снизу хотя бы один раз. Два отсчёта не показывают, были ли дополнительные пересечения.",
+          "A continuous signal that goes from below to above threshold crosses it upward at least once. The two samples cannot rule out additional crossings.",
+          "Үздіксіз сигнал табалдырықтан төмен мәннен жоғары мәнге ауысқанда оны төменнен кемінде бір рет кесіп өтеді. Екі өлшем қосымша өтулердің болған-болмағанын көрсетпейді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Не менее одного восходящего пересечения",
+              "At least one upward crossing",
+              "Кемінде бір рет төменнен жоғары өту"
+            ],
+            "feedback": [
+              "−54 ниже −50, а −48 выше −50 мВ.",
+              "−54 is below −50 and −48 is above it.",
+              "−54 мәні −50-ден төмен, ал −48 жоғары."
+            ]
+          },
+          {
+            "text": [
+              "Падение ниже порога",
+              "A downward crossing",
+              "Табалдырықтан төмен қарай өту"
+            ],
+            "feedback": [
+              "Напряжение возрастает, а не падает.",
+              "Voltage is rising, not falling.",
+              "Кернеу төмендемейді, артады."
+            ]
+          },
+          {
+            "text": [
+              "Оба отсчёта ниже порога",
+              "Both samples are below threshold",
+              "Екі санақ та табалдырықтан төмен"
+            ],
+            "feedback": [
+              "−48 мВ больше −50 мВ.",
+              "−48 mV exceeds −50 mV.",
+              "−48 мВ −50 мВ-тан үлкен."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "explain",
+        "title": [
+          "Среднее и максимум",
+          "Mean and maximum",
+          "Орташа мен максимум"
+        ],
+        "data": [
+          "Отрезки равной длины, порог остаётся −50 мВ.",
+          "Segments are equal in duration; the threshold remains −50 mV.",
+          "Аралықтардың ұзақтығы бірдей; табалдырық −50 мВ болып қалады."
+        ],
+        "task": [
+          "Какую пару выбрать, чтобы показать недостаточность среднего?",
+          "Which pair shows that the mean is insufficient?",
+          "Ортаның жеткіліксіздігін көрсету үшін қай жұпты таңдайсыз?"
+        ],
+        "mechanism": [
+          "При одинаковом среднем размах и временной ход колебаний могут различаться, что меняет достижение фиксированного порога.",
+          "Equal means can coexist with different fluctuations and timing, changing whether a fixed threshold is reached.",
+          "Орташа бірдей болса да тербелістің ауқымы мен уақыты өзгеше болуы мүмкін, сондықтан тұрақты табалдырыққа жету өзгереді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "B и C: одинаковое число пересечений",
+              "B and C: same crossing count",
+              "B мен C: өтулер саны бірдей"
+            ],
+            "feedback": [
+              "В B три пересечения, в C ни одного.",
+              "B has three crossings; C has none.",
+              "B-де үш өту, C-де жоқ."
+            ]
+          },
+          {
+            "text": [
+              "A и B: среднее одинаковое, число пересечений разное",
+              "A and B: same mean, different crossing count",
+              "A мен B: орташа бірдей, өтулер саны әртүрлі"
+            ],
+            "feedback": [
+              "Среднее проконтролировано в этой паре.",
+              "This pair controls for the mean.",
+              "Бұл жұпта орташа тұрақты."
+            ]
+          },
+          {
+            "text": [
+              "A и C: среднее и число пересечений одинаковые",
+              "A and C: same mean and count",
+              "A мен C: орташа мен өтулер саны бірдей"
+            ],
+            "feedback": [
+              "Средние −60 и −63 мВ различаются.",
+              "The means are different: −60 and −63 mV.",
+              "Орташалар −60 және −63 мВ, яғни әртүрлі."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Отрезок",
+          "Segment",
+          "Аралық"
+        ],
+        [
+          "Среднее, мВ",
+          "Mean, mV",
+          "Орташа, мВ"
+        ],
+        [
+          "Максимум, мВ",
+          "Maximum, mV",
+          "Ең көбі, мВ"
+        ],
+        [
+          "Пересечения снизу",
+          "Upward crossings",
+          "Төменнен өтулер"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          -60,
+          -58,
+          0
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          -60,
+          -49,
+          3
+        ],
+        [
+          [
+            "C",
+            "C",
+            "C"
+          ],
+          -63,
+          -51,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m06-coincidence-delay",
+    "moduleId": 6,
+    "title": [
+      "Совпадение входов во времени",
+      "Timing two converging inputs",
+      "Кірістердің уақыт бойынша қабаттасуы"
+    ],
+    "opening": [
+      "Два входа сходятся на модельной клетке. Меняется только задержка между ними.",
+      "Two inputs converge on a model cell. Only their relative delay changes.",
+      "Модельдік жасушада екі кіріс тоғысады. Тек олардың аралық кідірісі өзгереді."
+    ],
+    "summary": [
+      "Затухание одиночного ответа задаёт временное окно, в котором два входа могут довести клетку до порога.",
+      "Decay of a single response sets a time window for two inputs to bring the cell to threshold.",
+      "Жеке жауаптың бәсеңдеуі екі кіріс жасушаны табалдырыққа жеткізе алатын уақыт терезесін белгілейді."
+    ],
+    "stages": [
+      {
+        "key": "predict",
+        "title": [
+          "Два малых входа",
+          "Two small inputs",
+          "Екі шағын кіріс"
+        ],
+        "data": [
+          "Оба входа дают одинаковые по форме положительные отклонения с пиком 6 мВ; порог на 10 мВ выше покоя. Для прогноза используйте линейное сложение без генерации спайка.",
+          "The two inputs have identical positive voltage waveforms peaking at 6 mV; threshold is 10 mV above rest. For this prediction, use linear summation without spike generation.",
+          "Екі кірістің оң кернеу ауытқулары пішіні бірдей, шыңы 6 мВ; табалдырық тыныштықтан 10 мВ жоғары. Болжам үшін спайк түзілмейтін сызықтық қосындыны қолданыңыз."
+        ],
+        "task": [
+          "Что прогнозируется для двух идеально одновременных входов в линейной модели без сброса?",
+          "What does a linear no-reset model predict for perfectly simultaneous inputs?",
+          "Қайта қалпына келтірусіз сызықтық модельде дәл бір мезгілдегі кірістерге қандай болжам жасалады?"
+        ],
+        "mechanism": [
+          "При совпадении временных профилей вклады 6 и 6 мВ складываются; в реальной активной клетке линейность не гарантирована.",
+          "Matching time courses add 6 and 6 mV; linearity is not guaranteed in a real active cell.",
+          "Уақыттық пішіндері сәйкес болса, 6 және 6 мВ қосылады; нақты белсенді жасушада сызықтылық міндетті емес."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "10 мВ ровно из-за ограничения на пороге",
+              "Exactly 10 mV because threshold clips the trace",
+              "Табалдырық шектейді, дәл 10 мВ"
+            ],
+            "feedback": [
+              "Модель без сброса не обрезает потенциал на пороге.",
+              "The no-reset model does not clip voltage at threshold.",
+              "Қайта қалпына келтірусіз модель кернеуді табалдырықта кеспейді."
+            ]
+          },
+          {
+            "text": [
+              "12 мВ, выше порога",
+              "12 mV, above threshold",
+              "12 мВ, табалдырықтан жоғары"
+            ],
+            "feedback": [
+              "Два совпадающих вклада дают 12 мВ.",
+              "Two coincident inputs give 12 mV.",
+              "Қабаттасқан екі үлес 12 мВ береді."
+            ]
+          },
+          {
+            "text": [
+              "6 мВ, как при одиночном входе",
+              "6 mV, as with one input",
+              "Жеке кірістегідей 6 мВ"
+            ],
+            "feedback": [
+              "В данной модели входные вклады суммируются.",
+              "Input contributions add in this model.",
+              "Осы модельде кіріс үлестері қосылады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "bound",
+        "title": [
+          "Проверка временного окна",
+          "Testing the timing window",
+          "Уақыт терезесін тексеру"
+        ],
+        "data": [
+          "Примите, что порог достигнут при ΔV ≥ 10 мВ. Измерены только интервалы таблицы.",
+          "Treat ΔV ≥ 10 mV as reaching threshold. Only the listed intervals were measured.",
+          "ΔV ≥ 10 мВ болса, табалдырыққа жетті деп есептеңіз. Тек кестедегі аралықтар өлшенген."
+        ],
+        "task": [
+          "Какой из проверенных интервалов был наибольшим среди тех, при которых ответ достиг порога?",
+          "Which of the tested intervals was the largest at which the response reached threshold?",
+          "Жауап табалдырыққа жеткен тексерілген аралықтардың ең ұзағы қайсы?"
+        ],
+        "mechanism": [
+          "Чем позже второй вход, тем меньше остаток первого, но между измеренными точками точный предел неизвестен.",
+          "A later second input leaves less residual response from the first; the precise limit between sampled points is unknown.",
+          "Екінші кіріс кешіккен сайын бірінші жауаптың қалдығы азаяды; өлшенген нүктелер арасындағы нақты шек белгісіз."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Предел точно равен 8 мс",
+              "The precise limit is 8 ms",
+              "Нақты шек 8 мс-қа тең"
+            ],
+            "feedback": [
+              "Интервалы между 8 и 28 мс не измеряли.",
+              "Intervals between 8 and 28 ms were not sampled.",
+              "8 бен 28 мс арасындағы аралықтар өлшенбеген."
+            ]
+          },
+          {
+            "text": [
+              "28 мс достигает порога",
+              "28 ms reaches threshold",
+              "28 мс табалдырыққа жетеді"
+            ],
+            "feedback": [
+              "7 мВ ниже заданных 10 мВ.",
+              "7 mV is below the specified 10 mV.",
+              "7 мВ белгіленген 10 мВ-тан төмен."
+            ]
+          },
+          {
+            "text": [
+              "8 мс — наибольший проверенный интервал с достижением порога",
+              "8 ms is the largest tested interval reaching threshold",
+              "8 мс — табалдырыққа жеткен ең үлкен тексерілген аралық"
+            ],
+            "feedback": [
+              "10 мВ достигает порога; 28 мс даёт только 7 мВ.",
+              "10 mV reaches threshold; 28 ms gives only 7 mV.",
+              "10 мВ табалдырыққа жетеді, 28 мс-та тек 7 мВ."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Интервал, мс",
+          "Interval, ms",
+          "Аралық, мс"
+        ],
+        [
+          "Пиковое ΔV, мВ",
+          "Peak ΔV, mV",
+          "Шыңдық ΔV, мВ"
+        ]
+      ],
+      "rows": [
+        [
+          0,
+          12
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          28,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m07-paired-perturbation",
+    "moduleId": 7,
+    "title": [
+      "Сила или длина?",
+      "Force or length?",
+      "Күш пе, ұзындық па?"
+    ],
+    "opening": [
+      "Учебная модель получает два механических входа: изменение силы и изменение длины. Эти входы можно задавать независимо.",
+      "The teaching model has two mechanical inputs: changes in force and changes in length. The model can set each one independently.",
+      "Оқу моделінің екі механикалық кірісі бар: күштің өзгерісі және ұзындықтың өзгерісі. Модельде екеуін тәуелсіз белгілеуге болады."
+    ],
+    "summary": [
+      "Раздельные изменения силы и длины помогают установить, какая переменная управляет данным ответом.",
+      "Separating force and length perturbations helps identify what drives a response.",
+      "Күш пен ұзындықты бөлек өзгерту осы жауапты қандай шама басқаратынын анықтауға көмектеседі."
+    ],
+    "stages": [
+      {
+        "key": "isolate",
+        "title": [
+          "План проверки",
+          "Designing a check",
+          "Тексеруді жоспарлау"
+        ],
+        "data": [
+          "В первой пробе сила и длина возросли вместе.",
+          "Both force and length rose in the first trial.",
+          "Бірінші сынамада күш пен ұзындық бірге өсті."
+        ],
+        "task": [
+          "Как разъединить возможные причины?",
+          "How can you separate the candidate causes?",
+          "Ықтимал себептерді қалай ажыратасыз?"
+        ],
+        "mechanism": [
+          "Для различения переменных изменяют одну, удерживая другую постоянной.",
+          "To separate two variables, vary one while holding the other fixed.",
+          "Екі шаманы ажырату үшін бірін өзгертіп, екіншісін тұрақты ұстайды."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Ещё сильнее изменить обе сразу",
+              "Change both together by more",
+              "Екеуін бірге көбірек өзгерту"
+            ],
+            "feedback": [
+              "Их эффекты снова смешаются.",
+              "Their effects would still be confounded.",
+              "Әсерлері қайта араласады."
+            ]
+          },
+          {
+            "text": [
+              "Использовать лишь исходную частоту",
+              "Use baseline firing alone",
+              "Тек бастапқы жиілікті қолдану"
+            ],
+            "feedback": [
+              "Исходная частота не измеряет чувствительность.",
+              "Baseline firing does not measure sensitivity.",
+              "Бастапқы жиілік сезімталдықты өлшемейді."
+            ]
+          },
+          {
+            "text": [
+              "Изменить силу при постоянной длине, затем сделать обратное",
+              "Vary force at fixed length, then reverse the roles",
+              "Ұзындық тұрақтыда күшті өзгертіп, кейін керісінше жасау"
+            ],
+            "feedback": [
+              "Получатся независимые возмущения.",
+              "This yields separate perturbations.",
+              "Осылай бөлек әсерлер алынады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "infer",
+        "title": [
+          "Сравнение проб",
+          "Comparing trials",
+          "Сынамаларды салыстыру"
+        ],
+        "data": [
+          "У каждого показания частоты погрешность до ±2 имп/с. Сравнивайте с исходным уровнем: устойчивое изменение должно превышать 4 имп/с.",
+          "Each rate reading has an error of up to ±2 spikes/s. Compare with baseline: a resolvable change must exceed 4 spikes/s.",
+          "Жиіліктің әр өлшемінің қатесі ±2 имп/с-қа дейін. Бастапқы деңгеймен салыстырыңыз: сенімді ажыратылатын өзгеріс 4 имп/с-тан артық болуы керек."
+        ],
+        "task": [
+          "На какую переменную X явно отреагировал в этих пробах?",
+          "Which variable elicited a clear X response here?",
+          "Бұл сынамаларда X қай шамаға анық жауап берді?"
+        ],
+        "mechanism": [
+          "Заметный ответ при постоянной длине связан с изменением силы; это не универсальная идентификация рецептора.",
+          "A clear response with length held fixed tracks force; it is not a universal receptor identification.",
+          "Ұзындық тұрақты кездегі айқын жауап күшке байланысты; бұл рецептор түрін түпкілікті анықтамайды."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "На изменение силы в проверенном диапазоне",
+              "Force change in the tested range",
+              "Тексерілген ауқымдағы күш өзгерісіне"
+            ],
+            "feedback": [
+              "При изменении силы прирост 27 − 10 = 17 имп/с превышает 4 имп/с; при изменении длины прирост 11 − 10 = 1 имп/с не превышает.",
+              "The force trial increases by 27 − 10 = 17 spikes/s, above 4; the length trial increases by 11 − 10 = 1 spike/s, below 4.",
+              "Күш сынамасында өсім 27 − 10 = 17 имп/с, 4-тен артық; ұзындық сынамасында 11 − 10 = 1 имп/с, 4-тен аз."
+            ]
+          },
+          {
+            "text": [
+              "Только на длину",
+              "To length alone",
+              "Тек ұзындыққа"
+            ],
+            "feedback": [
+              "При изменении длины разница укладывается в погрешность.",
+              "The length-trial difference falls within uncertainty.",
+              "Ұзындық сынамасының айырмасы қателік шегінде."
+            ]
+          },
+          {
+            "text": [
+              "На обе переменные одинаково",
+              "Equally to both variables",
+              "Екі шамаға тең"
+            ],
+            "feedback": [
+              "Здесь изменения 17 и 1 имп/с различаются.",
+              "The changes here are 17 versus 1 spikes/s.",
+              "Өзгерістер 17 және 1 имп/с болып ерекшеленеді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Проба",
+          "Trial",
+          "Сынама"
+        ],
+        [
+          "Δ длины, мм",
+          "Length change, mm",
+          "Ұзындық Δ, мм"
+        ],
+        [
+          "Δ силы, Н",
+          "Force change, N",
+          "Күш Δ, Н"
+        ],
+        [
+          "Датчик X, имп/с",
+          "Sensor X, spikes/s",
+          "X датчигі, имп/с"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "База",
+            "Baseline",
+            "Бастапқы"
+          ],
+          0,
+          0,
+          10
+        ],
+        [
+          [
+            "Проба A",
+            "Trial A",
+            "A сынамасы"
+          ],
+          0,
+          3,
+          27
+        ],
+        [
+          [
+            "Проба B",
+            "Trial B",
+            "B сынамасы"
+          ],
+          3,
+          0,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m07-phase-reset",
+    "moduleId": 7,
+    "title": [
+      "Два пика после импульса",
+      "Two peaks after a pulse",
+      "Импульстен кейінгі екі шың"
+    ],
+    "opening": [
+      "Слабый импульс подают модельному генератору на разных фазах.",
+      "A weak pulse is applied to a model oscillator at different phases.",
+      "Модельдік генераторға әлсіз импульс әртүрлі фазада беріледі."
+    ],
+    "summary": [
+      "Сдвиг первого пика и изменение последующего периода описывают разные свойства генератора.",
+      "A shift of the first peak and a change in subsequent period describe different oscillator properties.",
+      "Алғашқы шыңның ығысуы мен кейінгі периодтың өзгеруі генератордың екі бөлек қасиетін сипаттайды."
+    ],
+    "stages": [
+      {
+        "key": "calculate",
+        "title": [
+          "Вес периода",
+          "Estimating the period",
+          "Периодты бағалау"
+        ],
+        "data": [
+          "Без импульса соседние пики в 100 и 200 мс.",
+          "Without a pulse, consecutive peaks are at 100 and 200 ms.",
+          "Импульссіз көршілес шыңдар 100 және 200 мс-та."
+        ],
+        "task": [
+          "Чему равен базовый период?",
+          "What is the baseline period?",
+          "Бастапқы период нешеге тең?"
+        ],
+        "mechanism": [
+          "Период отделяет соседние одинаковые фазы, а не измеряет время от запуска записи.",
+          "Period is elapsed time between matching phases, not elapsed recording time.",
+          "Период — бірдей көршілес фазалар арасы, жазу басталғаннан бергі уақыт емес."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "100 мс",
+              "100 ms",
+              "100 мс"
+            ],
+            "feedback": [
+              "Вычтите 100 из 200.",
+              "Subtract 100 from 200.",
+              "200-ден 100-ді азайтыңыз."
+            ]
+          },
+          {
+            "text": [
+              "200 мс",
+              "200 ms",
+              "200 мс"
+            ],
+            "feedback": [
+              "Это метка второго пика.",
+              "That is the second peak timestamp.",
+              "Бұл екінші шыңның уақыт белгісі."
+            ]
+          },
+          {
+            "text": [
+              "150 мс",
+              "150 ms",
+              "150 мс"
+            ],
+            "feedback": [
+              "Среднее меток не даёт промежуток.",
+              "Averaging timestamps does not give the interval.",
+              "Уақыт белгілерінің орташасы аралықты бермейді."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Две фазы импульса",
+          "Two pulse phases",
+          "Импульстің екі фазасы"
+        ],
+        "data": [
+          "Время пиков отсчитывают от общей метки.",
+          "Peaks are timed from a common marker.",
+          "Шың уақыты ортақ белгіден өлшенеді."
+        ],
+        "task": [
+          "Как изменилось время двух показанных пиков после раннего импульса?",
+          "How did the timing of the two shown peaks change after the early pulse?",
+          "Ерте импульстен кейін көрсетілген екі шыңның уақыты қалай өзгерді?"
+        ],
+        "mechanism": [
+          "Одинаковый сдвиг обоих пиков без изменения интервала между ними совместим со сдвигом фазы. Для вывода о длительном изменении периода нужны дополнительные циклы.",
+          "An equal shift of both peaks with their spacing unchanged is consistent with a phase reset. More cycles are needed to infer any lasting change in period.",
+          "Арасы өзгермей, екі шыңның бірдей ығысуы фаза ығысуына сай келеді. Периодтың ұзаққа өзгергенін анықтау үшін қосымша циклдер қажет."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Оба пика задержались",
+              "Both peaks were delayed",
+              "Екі шың да кешікті"
+            ],
+            "feedback": [
+              "Обе метки раньше контрольных.",
+              "Both timestamps precede their controls.",
+              "Екі белгі де бақылаудан ерте."
+            ]
+          },
+          {
+            "text": [
+              "Пики на 15 мс раньше, интервал тот же",
+              "Peaks 15 ms earlier, unchanged interval",
+              "Шыңдар 15 мс ертерек, аралық сол қалпы"
+            ],
+            "feedback": [
+              "185 − 85 по-прежнему 100 мс.",
+              "185 − 85 is still 100 ms.",
+              "185 − 85 әлі де 100 мс."
+            ]
+          },
+          {
+            "text": [
+              "Период уменьшился до 85 мс",
+              "Period fell to 85 ms",
+              "Период 85 мс-қа азайды"
+            ],
+            "feedback": [
+              "85 — время первого пика, не интервал.",
+              "85 is a peak time, not an interval.",
+              "85 — шың уақыты, аралық емес."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Импульс",
+          "Pulse",
+          "Импульс"
+        ],
+        [
+          "Первый пик, мс",
+          "First peak, ms",
+          "Бірінші шың, мс"
+        ],
+        [
+          "Второй пик, мс",
+          "Second peak, ms",
+          "Екінші шың, мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Нет",
+            "None",
+            "Жоқ"
+          ],
+          100,
+          200
+        ],
+        [
+          [
+            "Рано",
+            "Early",
+            "Ерте"
+          ],
+          85,
+          185
+        ],
+        [
+          [
+            "Поздно",
+            "Late",
+            "Кеш"
+          ],
+          112,
+          212
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m07-prepulse-controls",
+    "moduleId": 7,
+    "title": [
+      "Предсигнал и подавление реакции",
+      "A prepulse and response suppression",
+      "Алдын ала белгі және жауаптың бәсеңдеуі"
+    ],
+    "opening": [
+      "Модель регистрирует защитный моторный ответ с предсигналом и без него.",
+      "A model records a protective motor response with and without a prepulse.",
+      "Модель алдын ала белгі барда және жоқта қорғаныш қозғалыс жауабын жазады."
+    ],
+    "summary": [
+      "Отдельная проба предсигнала проверяет, вызвал ли он собственный заметный моторный ответ.",
+      "A prepulse-alone trial checks whether it produced its own measurable motor response.",
+      "Алдын ала белгіні жеке сынау оның өз өлшенетін қозғалыс жауабы болған-болмағанын тексереді."
+    ],
+    "stages": [
+      {
+        "key": "design",
+        "title": [
+          "Нужный контроль",
+          "Required control",
+          "Қажет бақылау"
+        ],
+        "data": [
+          "Предсигнал слабее основного стимула, но его собственного ответа ещё не измеряли.",
+          "The prepulse is weaker than the main stimulus, but its standalone response is unknown.",
+          "Алдын ала белгі негізгі стимулдан әлсіз, бірақ оның жеке жауабы өлшенбеген."
+        ],
+        "task": [
+          "Какая дополнительная проба проверит собственный ответ на предсигнал?",
+          "Which extra trial measures the prepulse’s standalone response?",
+          "Алдын ала белгінің жеке жауабын қай сынама өлшейді?"
+        ],
+        "mechanism": [
+          "Слабый сигнал может иметь собственный вклад; его измеряют отдельно в тех же условиях.",
+          "A weak stimulus can contribute on its own; measure it separately under matched conditions.",
+          "Әлсіз сигналдың жеке үлесі болуы мүмкін; оны бірдей жағдайда бөлек өлшейді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Ещё один основной без предсигнала",
+              "Another pulse alone",
+              "Алдын ала белгісіз тағы бір негізгі импульс"
+            ],
+            "feedback": [
+              "Это улучшает базу, но не даёт искомый ответ.",
+              "This refines baseline but misses the requested response.",
+              "Бұл бастапқы деңгейді нақтылайды, бірақ қажет жауапты бермейді."
+            ]
+          },
+          {
+            "text": [
+              "Только предсигнал",
+              "Prepulse alone",
+              "Тек алдын ала белгі"
+            ],
+            "feedback": [
+              "Основной стимул при этом исключён.",
+              "The main stimulus is excluded.",
+              "Негізгі стимул берілмейді."
+            ]
+          },
+          {
+            "text": [
+              "Два основных импульса",
+              "Two main pulses",
+              "Екі негізгі импульс"
+            ],
+            "feedback": [
+              "В такой пробе нет изолированного предсигнала.",
+              "That does not isolate the prepulse.",
+              "Ол алдын ала белгіні оқшауламайды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compute",
+        "title": [
+          "Величина подавления",
+          "Magnitude of suppression",
+          "Бәсеңдеу шамасы"
+        ],
+        "data": [
+          "Для процента используйте основной стимул без предсигнала как 100%.",
+          "Use pulse alone as 100% for the calculation.",
+          "Пайызды есептегенде алдын ала белгісіз негізгі импульсті 100% деп алыңыз."
+        ],
+        "task": [
+          "На сколько процентов уменьшился пик в парной пробе?",
+          "What was the percentage reduction in the paired trial?",
+          "Жұп сынамада шың неше пайызға азайды?"
+        ],
+        "mechanism": [
+          "Относительное уменьшение равно (контроль − парная проба) / контроль.",
+          "Relative reduction is (control − paired trial) / control.",
+          "Салыстырмалы төмендеу = (бақылау − жұп сынама) / бақылау."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "55%",
+              "55%",
+              "55%"
+            ],
+            "feedback": [
+              "Это остаток, а не уменьшение.",
+              "That is the remaining fraction, not the reduction.",
+              "Бұл азайған емес, қалған үлес."
+            ]
+          },
+          {
+            "text": [
+              "36%",
+              "36%",
+              "36%"
+            ],
+            "feedback": [
+              "36 — разница в условных единицах.",
+              "36 is the difference in arbitrary units.",
+              "36 — шартты бірліктегі айырма."
+            ]
+          },
+          {
+            "text": [
+              "45%",
+              "45%",
+              "45%"
+            ],
+            "feedback": [
+              "(80 − 44)/80 = 0,45.",
+              "(80 − 44)/80 = 0.45.",
+              "(80 − 44)/80 = 0,45."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Проба",
+          "Trial",
+          "Сынама"
+        ],
+        [
+          "Пик ответа, усл. ед.",
+          "Response peak, arbitrary units",
+          "Жауап шыңы, шартты бірлік"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Основной",
+            "Pulse alone",
+            "Негізгі импульс"
+          ],
+          80
+        ],
+        [
+          [
+            "Предсигнал",
+            "Prepulse alone",
+            "Алдын ала белгі"
+          ],
+          2
+        ],
+        [
+          [
+            "Предсигнал + основной",
+            "Prepulse + pulse",
+            "Алдын ала белгі + негізгі"
+          ],
+          44
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m07-feedback-clamp",
+    "moduleId": 7,
+    "title": [
+      "Разомкнутая дуга",
+      "An opened feedback loop",
+      "Кері байланысы ажыратылған доға"
+    ],
+    "opening": [
+      "Сравните регулятор угла до и после отключения измерительного входа.",
+      "Compare an angle regulator before and after its measurement input is disconnected.",
+      "Өлшеу кірісін ажыратуға дейінгі және кейінгі бұрыш реттегішін салыстырыңыз."
+    ],
+    "summary": [
+      "Возврат после неожиданного возмущения зависит от обратной связи, а не только от команды цели.",
+      "Recovery after an unexpected disturbance depends on feedback, not only the target command.",
+      "Күтпеген әсерден кейін қалпына келу тек мақсат пәрменіне емес, кері байланысқа тәуелді."
+    ],
+    "stages": [
+      {
+        "key": "error",
+        "title": [
+          "Знак ошибки",
+          "Error sign",
+          "Қателік таңбасы"
+        ],
+        "data": [
+          "Контур определяет ошибку как цель минус измерение: цель 30°, измерено 23°.",
+          "The loop defines error as target minus measurement: target 30°, measured 23°.",
+          "Контур қателікті мақсат минус өлшем деп анықтайды: мақсат 30°, өлшем 23°."
+        ],
+        "task": [
+          "Какова ошибка сразу после толчка?",
+          "What is the error immediately after the perturbation?",
+          "Итеруден кейінгі бастапқы қателік қандай?"
+        ],
+        "mechanism": [
+          "Положительная ошибка при данном соглашении означает, что измеренный угол ниже цели.",
+          "Under this convention a positive error means the measured angle is below target.",
+          "Бұл ереже бойынша оң қателік өлшенген бұрыш мақсаттан төмен екенін білдіреді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "−7°",
+              "−7°",
+              "−7°"
+            ],
+            "feedback": [
+              "Это обратный порядок вычитания.",
+              "That reverses the subtraction.",
+              "Бұл азайтудың кері реті."
+            ]
+          },
+          {
+            "text": [
+              "0°",
+              "0°",
+              "0°"
+            ],
+            "feedback": [
+              "Совпадения с целью нет.",
+              "The angle does not equal the target.",
+              "Бұрыш мақсатқа тең емес."
+            ]
+          },
+          {
+            "text": [
+              "+7°",
+              "+7°",
+              "+7°"
+            ],
+            "feedback": [
+              "30 − 23 = 7°.",
+              "30 − 23 = 7°.",
+              "30 − 23 = 7°."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "infer",
+        "title": [
+          "Возврат к цели",
+          "Return to target",
+          "Мақсатқа қайту"
+        ],
+        "data": [
+          "Параметры исполнительного узла одинаковы; отключён только измерительный вход.",
+          "Actuator settings are unchanged; only the measurement input is disconnected.",
+          "Атқарушы түйін баптаулары бірдей; тек өлшеу кірісі ажыратылған."
+        ],
+        "task": [
+          "Как проверить вклад обратной связи по таблице?",
+          "How does the table show the contribution of feedback?",
+          "Кестеден кері байланыстың үлесін қалай байқайсыз?"
+        ],
+        "mechanism": [
+          "Одинаковое начальное нарушение позволяет сравнить способность контура вернуть измеряемую переменную к цели.",
+          "The same initial disturbance lets us compare how well the loop restores the measured variable.",
+          "Бастапқы әсер бірдей болса, контурдың өлшенетін шаманы мақсатқа қайтаруын салыстыруға болады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "С датчиком возврат полон, без датчика — нет",
+              "Recovery is complete with the sensor, not without it",
+              "Датчикпен толық қайтты, датчиксіз қайтпады"
+            ],
+            "feedback": [
+              "Сравнивайте поздние 30° и 24° при одной цели.",
+              "Compare late readings of 30° and 24° at the same target.",
+              "Мақсат бірдей кезде кейінгі 30° пен 24°-ты салыстырыңыз."
+            ]
+          },
+          {
+            "text": [
+              "Датчик предотвратил начальное отклонение",
+              "The sensor prevented the initial deflection",
+              "Датчик бастапқы ауытқуды болдырмады"
+            ],
+            "feedback": [
+              "Сразу после толчка в обеих пробах 23°.",
+              "Both are 23° immediately after the disturbance.",
+              "Итеруден кейін екі сынамада да 23°."
+            ]
+          },
+          {
+            "text": [
+              "Контур изменил цель",
+              "The loop changed the target",
+              "Контур мақсатты өзгертті"
+            ],
+            "feedback": [
+              "Цель была 30° в обеих пробах.",
+              "The target was 30° in both trials.",
+              "Екі сынамада да мақсат 30° болды."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Условие",
+          "Condition",
+          "Жағдай"
+        ],
+        [
+          "Цель, °",
+          "Target, °",
+          "Мақсат, °"
+        ],
+        [
+          "После толчка, °",
+          "After perturbation, °",
+          "Итеруден кейін, °"
+        ],
+        [
+          "Позднее, °",
+          "Later, °",
+          "Кейін, °"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Датчик подключён",
+            "Sensor connected",
+            "Датчик қосулы"
+          ],
+          30,
+          23,
+          30
+        ],
+        [
+          [
+            "Датчик отключён",
+            "Sensor disconnected",
+            "Датчик ажыратылған"
+          ],
+          30,
+          23,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m07-split-central-delay",
+    "moduleId": 7,
+    "title": [
+      "Задержка между двумя записями",
+      "Delay between two recordings",
+      "Екі жазба арасындағы кідіріс"
+    ],
+    "opening": [
+      "Два электрода отмечают вход и выход одной модельной дуги.",
+      "Two electrodes mark input and output of one model loop.",
+      "Екі электрод модельдік доғаның кірісі мен шығысын белгілейді."
+    ],
+    "summary": [
+      "По общей задержке нельзя посчитать синапсы без разделения проводимости, интеграции и неизвестных задержек.",
+      "Total delay alone cannot count synapses without separating conduction, integration, and unknown delays.",
+      "Өткізу, интеграция және белгісіз кідірістерді ажыратпай, жалпы кідірістен синапс санын білу мүмкін емес."
+    ],
+    "stages": [
+      {
+        "key": "anchor",
+        "title": [
+          "Точки отсчёта",
+          "Reference points",
+          "Санақ нүктелері"
+        ],
+        "data": [
+          "Вход реагирует через 8 мс от сигнала, выход через 20 мс.",
+          "Input responds 8 ms after the signal; output, at 20 ms.",
+          "Кіріс сигналдан 8 мс кейін, шығыс 20 мс кейін жауап береді."
+        ],
+        "task": [
+          "Каков интервал от входной метки до выходной?",
+          "What is the interval from the input marker to the output marker?",
+          "Кіріс пен шығыс белгісінің аралығы қандай?"
+        ],
+        "mechanism": [
+          "Парные метки на общей шкале позволяют вычесть время до входной записи.",
+          "Paired markers on one clock let you subtract the time before input recording.",
+          "Ортақ шкаладағы жұп белгілер кіріске дейінгі уақытты алып тастауға мүмкіндік береді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "12 мс",
+              "12 ms",
+              "12 мс"
+            ],
+            "feedback": [
+              "20 − 8 = 12 мс.",
+              "20 − 8 = 12 ms.",
+              "20 − 8 = 12 мс."
+            ]
+          },
+          {
+            "text": [
+              "20 мс",
+              "20 ms",
+              "20 мс"
+            ],
+            "feedback": [
+              "Это задержка от команды, не от входного электрода.",
+              "That is delay from the command, not the input electrode.",
+              "Бұл кіріс электродынан емес, пәрменнен бергі кідіріс."
+            ]
+          },
+          {
+            "text": [
+              "28 мс",
+              "28 ms",
+              "28 мс"
+            ],
+            "feedback": [
+              "Складывать абсолютные метки нельзя.",
+              "Absolute timestamps should not be added.",
+              "Абсолют уақыт белгілерін қоспайды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "localize",
+        "title": [
+          "Разделение задержек",
+          "Separating delays",
+          "Кідірістерді бөлу"
+        ],
+        "data": [
+          "Метки получены одинаковым критерием начала ответа во всех пробах.",
+          "Response onset uses the same criterion in all trials.",
+          "Барлық сынамада жауап басталуы бірдей критериймен белгіленген."
+        ],
+        "task": [
+          "В какой пробе выросла задержка между метками входа и выхода?",
+          "Which trial increased the latency from the input marker to the output marker?",
+          "Қай сынамада кіріс пен шығыс белгілерінің арасындағы кідіріс ұлғайды?"
+        ],
+        "mechanism": [
+          "Сдвиг до входа перемещает обе метки одинаково; изменение между электродами сдвигает их разность.",
+          "A shift before the input moves both markers together; a change between electrodes alters their difference.",
+          "Кіріске дейінгі ығысу екі белгіні бірге жылжытады; электродтар арасындағы өзгеріс олардың айырмасын өзгертеді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Обе манипуляции одинаково",
+              "Both manipulations equally",
+              "Екі өзгеріс те бірдей"
+            ],
+            "feedback": [
+              "Разности 12 и 18 мс не совпадают.",
+              "Intervals of 12 and 18 ms are unequal.",
+              "12 және 18 мс аралықтары тең емес."
+            ]
+          },
+          {
+            "text": [
+              "Изменение центрального узла",
+              "Changing the central node",
+              "Орталық түйінді өзгерту"
+            ],
+            "feedback": [
+              "26 − 8 = 18 мс, исходно 12 мс.",
+              "26 − 8 = 18 ms versus 12 ms at baseline.",
+              "26 − 8 = 18 мс, бастапқыда 12 мс."
+            ]
+          },
+          {
+            "text": [
+              "Удлинение входного пути",
+              "Lengthening the input path",
+              "Кіріс жолын ұзарту"
+            ],
+            "feedback": [
+              "24 − 12 остаётся 12 мс.",
+              "24 − 12 is still 12 ms.",
+              "24 − 12 әлі 12 мс."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Проба",
+          "Trial",
+          "Сынама"
+        ],
+        [
+          "Вход, мс",
+          "Input, ms",
+          "Кіріс, мс"
+        ],
+        [
+          "Выход, мс",
+          "Output, ms",
+          "Шығыс, мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Обычная",
+            "Standard",
+            "Қалыпты"
+          ],
+          8,
+          20
+        ],
+        [
+          [
+            "Удлинён входной путь",
+            "Longer input path",
+            "Кіріс жолы ұзартылған"
+          ],
+          12,
+          24
+        ],
+        [
+          [
+            "Изменён центральный узел",
+            "Central node changed",
+            "Орталық түйін өзгерген"
+          ],
+          8,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m08-dual-site-velocity",
+    "moduleId": 8,
+    "title": [
+      "Скорость без задержки запуска",
+      "Velocity without trigger delay",
+      "Іске қосу кідірісінсіз жылдамдық"
+    ],
+    "opening": [
+      "Один импульс регистрируют в двух точках модельного пути.",
+      "One impulse is recorded at two points along a model pathway.",
+      "Модельдік жолдың екі нүктесінде бір импульс жазылады."
+    ],
+    "summary": [
+      "Разность времён прибытия исключает общую задержку запуска.",
+      "Subtracting arrival times removes a common trigger delay.",
+      "Келу уақыттарының айырмасы ортақ іске қосу кідірісін жояды."
+    ],
+    "stages": [
+      {
+        "key": "choose",
+        "title": [
+          "Общая задержка",
+          "A shared delay",
+          "Ортақ кідіріс"
+        ],
+        "data": [
+          "Электронная задержка запуска одинакова для обоих каналов.",
+          "The electronic trigger delay is common to both channels.",
+          "Электрондық іске қосу кідірісі екі арнаға ортақ."
+        ],
+        "task": [
+          "Какие данные позволяют её исключить?",
+          "Which data cancel that delay?",
+          "Қай деректер сол кідірісті жояды?"
+        ],
+        "mechanism": [
+          "Вычитание двух отметок на одной шкале убирает одинаковое слагаемое.",
+          "Subtracting timestamps on one clock cancels their shared term.",
+          "Ортақ шкаладағы уақыт белгілерін азайту бірдей қосылғышты жояды."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Сумма времён двух датчиков",
+              "Sum of both arrival times",
+              "Екі келу уақытының қосындысы"
+            ],
+            "feedback": [
+              "В сумме общая задержка учтена дважды.",
+              "A sum counts the shared delay twice.",
+              "Қосынды ортақ кідірісті екі рет есептейді."
+            ]
+          },
+          {
+            "text": [
+              "Разность времён прихода",
+              "Difference in arrival times",
+              "Келу уақыттарының айырмасы"
+            ],
+            "feedback": [
+              "Общая задержка вычитается сама из себя.",
+              "The common delay subtracts out.",
+              "Ортақ кідіріс өзінен өзі азаяды."
+            ]
+          },
+          {
+            "text": [
+              "Время дальнего датчика отдельно",
+              "Far sensor time alone",
+              "Алыс датчиктің жеке уақыты"
+            ],
+            "feedback": [
+              "В нём остаётся задержка запуска.",
+              "It still includes the trigger delay.",
+              "Іске қосу кідірісі қалады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "solve",
+        "title": [
+          "Скорость на участке",
+          "Segment velocity",
+          "Бөліктегі жылдамдық"
+        ],
+        "data": [
+          "Оба датчика позволяют опознать один и тот же распространяющийся импульс. Положения отмерены вдоль пути, задержки самих каналов одинаковы.",
+          "Both sensors identify the same propagating impulse. Positions are measured along the path, and recording-channel delays match.",
+          "Екі датчик те бір таралып келе жатқан импульсті таниды. Орындар жол бойымен өлшенген, ал жазу арналарының кідірістері бірдей."
+        ],
+        "task": [
+          "Какова средняя скорость между датчиками?",
+          "What is the mean velocity between the sensors?",
+          "Датчиктер арасындағы орташа жылдамдық қандай?"
+        ],
+        "mechanism": [
+          "Скорость — расстояние между точками, делённое на разность времён; мм/мс = м/с.",
+          "Velocity is separation divided by the arrival-time difference; mm/ms = m/s.",
+          "Жылдамдық — нүктелер арасы келу уақытының айырмасына бөлінген; мм/мс = м/с."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "5,625 м/с",
+              "5.625 m/s",
+              "5,625 м/с"
+            ],
+            "feedback": [
+              "45/8 включает участок до ближней точки и общую задержку.",
+              "45/8 includes travel before the near point and trigger delay.",
+              "45/8 жақын нүктеге дейінгі жол мен ортақ кідірісті қамтиды."
+            ]
+          },
+          {
+            "text": [
+              "22,5 м/с",
+              "22.5 m/s",
+              "22,5 м/с"
+            ],
+            "feedback": [
+              "Нужно взять 30 мм, а не координату 45 мм.",
+              "Use 30 mm, not the 45 mm coordinate.",
+              "45 мм координатасын емес, 30 мм аралықты алыңыз."
+            ]
+          },
+          {
+            "text": [
+              "15 м/с",
+              "15 m/s",
+              "15 м/с"
+            ],
+            "feedback": [
+              "30 мм / 2 мс = 15 м/с.",
+              "30 mm / 2 ms = 15 m/s.",
+              "30 мм / 2 мс = 15 м/с."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Датчик",
+          "Sensor",
+          "Датчик"
+        ],
+        [
+          "Положение, мм",
+          "Position, mm",
+          "Орналасуы, мм"
+        ],
+        [
+          "Приход, мс",
+          "Arrival, ms",
+          "Келу, мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Ближний",
+            "Near",
+            "Жақын"
+          ],
+          15,
+          6
+        ],
+        [
+          [
+            "Дальний",
+            "Far",
+            "Алыс"
+          ],
+          45,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m08-crossed-branches",
+    "moduleId": 8,
+    "title": [
+      "До и после перекрёста",
+      "Before and after a crossing",
+      "Айқасуға дейін және кейін"
+    ],
+    "opening": [
+      "Трассер проходит по учебной модели двух зеркальных путей с одним перекрёстом.",
+      "A tracer travels through a teaching model of two mirrored pathways with one crossing.",
+      "Трассер бір айқасуы бар екі айнадай жолдың оқу моделінен өтеді."
+    ],
+    "summary": [
+      "Уровень относительно перекрёста определяет, на какой стороне проходит отмеченный сигнал.",
+      "The level relative to a crossing determines which side carries the labeled signal.",
+      "Айқасуға қатысты деңгей белгіленген сигналдың қай жақта өтетінін анықтайды."
+    ],
+    "stages": [
+      {
+        "key": "predict",
+        "title": [
+          "Маршрут трассера",
+          "Tracer route",
+          "Трассер бағыты"
+        ],
+        "data": [
+          "В левой нижней линии трассер движется вверх; на перекрёсте он ровно один раз меняет сторону.",
+          "A tracer ascends the left lower line; it changes sides exactly once at the crossing.",
+          "Трассер төменгі сол желімен жоғары көтеріліп, айқасуда бір рет жақ ауыстырады."
+        ],
+        "task": [
+          "Где ожидать трассер выше перекрёста?",
+          "Where should the tracer appear above the crossing?",
+          "Айқасудан жоғары трассерді қай жерден күтесіз?"
+        ],
+        "mechanism": [
+          "Один перекрёст переводит левый нижний путь в правый верхний.",
+          "One crossing transfers the left lower path to the right upper path.",
+          "Бір айқасу төменгі сол жолды жоғарғы оң жолға өткізеді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "В левой линии",
+              "In the left line",
+              "Сол желіде"
+            ],
+            "feedback": [
+              "Это было бы верно без перекрёста.",
+              "That would be true with no crossing.",
+              "Айқасу болмаса ғана дұрыс."
+            ]
+          },
+          {
+            "text": [
+              "В обеих линиях",
+              "In both lines",
+              "Екі желіде де"
+            ],
+            "feedback": [
+              "Модель не имеет разветвления.",
+              "The model has no bifurcation.",
+              "Модельде тармақталу жоқ."
+            ]
+          },
+          {
+            "text": [
+              "В правой линии",
+              "In the right line",
+              "Оң желіде"
+            ],
+            "feedback": [
+              "Одна смена стороны.",
+              "One change of side.",
+              "Жақ бір рет ауысады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "locate",
+        "title": [
+          "Куда поставить метку?",
+          "Where to place a marker?",
+          "Белгіні қай жерге қоясыз?"
+        ],
+        "data": [
+          "В повторной пробе ввод трассера снова слева внизу. Значение 1 означает обнаружение трассера. Сравните запись с предсказанием для пути с одним перекрёстом.",
+          "In a repeat, the tracer again enters on the lower left. A value of 1 means tracer detected. Compare the record with the single-crossing prediction.",
+          "Қайталама сынамада трассер қайтадан төменгі сол жақтан енгізіледі. 1 мәні трассердің анықталғанын білдіреді. Жазбаны бір айқасуы бар жолдың болжамымен салыстырыңыз."
+        ],
+        "task": [
+          "Что следует сделать по результатам записи?",
+          "What should be done in response to this record?",
+          "Бұл жазбаның нәтижесі бойынша не істеу керек?"
+        ],
+        "mechanism": [
+          "При одном перекрёсте ожидался сигнал справа выше перекрёста. Запись слева с обеих сторон уровня перекрёста не подтверждает модель; одной таблицы недостаточно, чтобы отличить ошибку меток каналов от иного маршрута.",
+          "One crossing predicts a right-side signal at the upper level. A left-side signal at both levels fails to verify the model; the table alone cannot distinguish mislabeled channels from a different path.",
+          "Бір айқасу жоғарғы деңгейде оң жақ сигналын болжайды. Екі деңгейдегі сол жақ сигнал модельді растамайды; кестенің өзі арна атауының қатесін басқа жолдан ажыратпайды."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Проверить метки сторон и маршрут: запись не совпала с прогнозом",
+              "Check side labels and routing; the record disagrees with the prediction",
+              "Жақ белгілері мен жолды тексеру: жазба болжамға сәйкес келмейді"
+            ],
+            "feedback": [
+              "На уровне Y обнаружение слева, а прогноз для одного перехода был справа.",
+              "At level Y, detection is on the left, whereas one crossing predicted the right.",
+              "Y деңгейінде трассер сол жақтан анықталды, ал бір айқасу оң жақты болжаған."
+            ]
+          },
+          {
+            "text": [
+              "Подтвердить один перекрёст, потому что сигнал есть на обоих уровнях",
+              "Confirm one crossing because there is a signal at both levels",
+              "Екі деңгейде сигнал бар болғандықтан бір айқасуды растау"
+            ],
+            "feedback": [
+              "Важно не только наличие сигнала, но и смена стороны.",
+              "Presence alone is not enough; a change of side matters.",
+              "Сигналдың бар болуы ғана емес, жақтың ауысуы да маңызды."
+            ]
+          },
+          {
+            "text": [
+              "Считать, что трассер не достиг верхнего уровня",
+              "Conclude that the tracer never reached the upper level",
+              "Трассер жоғарғы деңгейге жетпеді деп тұжырымдау"
+            ],
+            "feedback": [
+              "На верхнем уровне есть сигнал, но не на предсказанной стороне.",
+              "The upper level contains a signal, but on the unexpected side.",
+              "Жоғарғы деңгейде сигнал бар, бірақ болжанған жақта емес."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Метка",
+          "Marker",
+          "Белгі"
+        ],
+        [
+          "Левая линия",
+          "Left line",
+          "Сол желі"
+        ],
+        [
+          "Правая линия",
+          "Right line",
+          "Оң желі"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "X, ниже перекрёста",
+            "X, below crossing",
+            "X, айқасудан төмен"
+          ],
+          1,
+          0
+        ],
+        [
+          [
+            "Y, выше перекрёста",
+            "Y, above crossing",
+            "Y, айқасудан жоғары"
+          ],
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m08-ascending-parallel",
+    "moduleId": 8,
+    "title": [
+      "Параллельные восходящие каналы",
+      "Parallel ascending channels",
+      "Параллель көтерілетін арналар"
+    ],
+    "opening": [
+      "Две модальности поступают в модель по разным восходящим ветвям.",
+      "Two modalities enter a model through separate ascending branches.",
+      "Екі модальдік модельге екі бөлек көтерілетін тармақпен кіреді."
+    ],
+    "summary": [
+      "Селективное отключение ветви выявляет вклад отдельного пути; контроль с другой модальностью проверяет сохранность записи.",
+      "Selective branch removal tests a specific route; the other modality controls for recording integrity.",
+      "Тармақты іріктеп ажырату нақты жолдың үлесін, ал екінші модальдік жазбаның сақталғанын тексереді."
+    ],
+    "stages": [
+      {
+        "key": "control",
+        "title": [
+          "Внутренний контроль",
+          "Internal control",
+          "Ішкі бақылау"
+        ],
+        "data": [
+          "Сигналы A и B пишутся одним электродом по очереди.",
+          "Signals A and B are recorded sequentially with the same electrode.",
+          "A және B сигналдары бір электродпен кезек жазылады."
+        ],
+        "task": [
+          "Как проверить, не исчезла ли чувствительность записи целиком?",
+          "How do you check for loss of recording sensitivity overall?",
+          "Жазу сезімталдығы тұтас жоғалмағанын қалай тексересіз?"
+        ],
+        "mechanism": [
+          "Сохранный ответ на другой вход указывает, что общий тракт записи работает хотя бы для него.",
+          "A preserved response to another input shows the shared setup still records at least that signal.",
+          "Басқа кіріске сақталған жауап ортақ жазу жолы кемінде сол сигналды жазатынын көрсетеді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Измерить B тем же электродом",
+              "Record B using the same electrode",
+              "B-ні сол электродпен жазу"
+            ],
+            "feedback": [
+              "Это внутренний контроль общей системы.",
+              "This is an internal control of the shared setup.",
+              "Бұл ортақ жүйенің ішкі бақылауы."
+            ]
+          },
+          {
+            "text": [
+              "Убрать запись B",
+              "Remove B recordings",
+              "B жазбасын алып тастау"
+            ],
+            "feedback": [
+              "Так исчезнет независимый контроль.",
+              "That removes the independent control.",
+              "Осылай тәуелсіз бақылау жоғалады."
+            ]
+          },
+          {
+            "text": [
+              "Сравнить только названия каналов",
+              "Compare only channel labels",
+              "Арна атауларын ғана салыстыру"
+            ],
+            "feedback": [
+              "Названия ничего не говорят о чувствительности.",
+              "Labels do not test recording sensitivity.",
+              "Атау сезімталдықты тексермейді."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "infer",
+        "title": [
+          "Избирательное изменение",
+          "Selective change",
+          "Іріктелген өзгеріс"
+        ],
+        "data": [
+          "Все числа — отклики на сопоставимые стимулы, шум порядка 2 мкВ.",
+          "All entries are responses to matched stimuli; noise is around 2 µV.",
+          "Барлық мән салыстырмалы стимулдарға жауап; шу шамамен 2 мкВ."
+        ],
+        "task": [
+          "Какой вывод лучше всего подкреплён?",
+          "Which inference is best supported?",
+          "Қай қорытынды ең жақсы негізделген?"
+        ],
+        "mechanism": [
+          "Обратимое исчезновение A при сохранном B указывает на значимый вклад X именно в A в этой модели.",
+          "Reversible loss of A with preserved B implicates X in A in this model.",
+          "B сақталып, A қайтымды жоғалса, осы модельде X-тің A-ға үлесі бар."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "X подавляет A",
+              "X suppresses A",
+              "X A-ны тежейді"
+            ],
+            "feedback": [
+              "При его выключении A уменьшается, а не растёт.",
+              "Disabling X reduces A, rather than increasing it.",
+              "X ажыратылса, A артпай, азаяды."
+            ]
+          },
+          {
+            "text": [
+              "X существенно поддерживает A, но B почти не меняется",
+              "X contributes strongly to A, while B changes little",
+              "X A-ны едәуір қолдайды, ал B аз өзгереді"
+            ],
+            "feedback": [
+              "A падает почти до шума и возвращается.",
+              "A falls near noise and returns.",
+              "A шу деңгейіне түсіп, қайта оралады."
+            ]
+          },
+          {
+            "text": [
+              "Электрод перестал регистрировать всё",
+              "The electrode stopped recording everything",
+              "Электрод ештеңе жазбай қалды"
+            ],
+            "feedback": [
+              "B сохраняется около исходного уровня.",
+              "B remains near baseline.",
+              "B бастапқы деңгей маңында сақталған."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Режим",
+          "Mode",
+          "Режім"
+        ],
+        [
+          "A, мкВ",
+          "A, µV",
+          "A, мкВ"
+        ],
+        [
+          "B, мкВ",
+          "B, µV",
+          "B, мкВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "До",
+            "Before",
+            "Дейін"
+          ],
+          18,
+          20
+        ],
+        [
+          [
+            "После отключения X",
+            "After X disabled",
+            "X ажыратылған соң"
+          ],
+          2,
+          19
+        ],
+        [
+          [
+            "После восстановления X",
+            "After X restored",
+            "X қалпына келген соң"
+          ],
+          17,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m08-tract-dispersion",
+    "moduleId": 8,
+    "title": [
+      "Два компонента и один суммарный пик",
+      "Two components and one compound peak",
+      "Екі құрауыш және бір жиынтық шың"
+    ],
+    "opening": [
+      "Сопоставьте суммарный сигнал двух ненулевых вкладов возле начала и в конце пути.",
+      "Compare the sum of two nonzero contributions near and far along a pathway.",
+      "Жолдың басы мен соңындағы екі нөл емес үлестің қосындысын салыстырыңыз."
+    ],
+    "summary": [
+      "Временное рассеяние раздвигает вклады, поэтому пик суммы может уменьшиться без исчезновения волокон.",
+      "Temporal dispersion separates contributions, reducing the summed peak without fiber loss.",
+      "Уақыттық шашырау үлестерді алшақтатады; талшықтар жойылмаса да жиынтық шың кішіреюі мүмкін."
+    ],
+    "stages": [
+      {
+        "key": "add",
+        "title": [
+          "Совпадение максимумов",
+          "Coincident peaks",
+          "Шыңдардың қабаттасуы"
+        ],
+        "data": [
+          "Два одинаковых положительных импульса имеют пики по 8 мкВ; их пики совпали.",
+          "Two identical positive impulses peak at 8 µV each, at the same time.",
+          "Екі бірдей оң импульстің әр шыңы 8 мкВ; шыңдары қабаттасқан."
+        ],
+        "task": [
+          "Каков пик суммы при линейном сложении?",
+          "What is the peak of the linear sum?",
+          "Сызықтық қосындының шыңы қанша?"
+        ],
+        "mechanism": [
+          "При совпадении максимумов линейная сумма достигает суммы высот.",
+          "When peaks coincide, a linear sum reaches the sum of their heights.",
+          "Шыңдар қабаттасқанда сызықтық қосынды олардың биіктіктерінің қосындысына жетеді."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "0 мкВ",
+              "0 µV",
+              "0 мкВ"
+            ],
+            "feedback": [
+              "Оба вклада положительны.",
+              "Both contributions are positive.",
+              "Екі үлес те оң."
+            ]
+          },
+          {
+            "text": [
+              "16 мкВ",
+              "16 µV",
+              "16 мкВ"
+            ],
+            "feedback": [
+              "В один момент складываются два вклада по 8 мкВ.",
+              "Two 8 µV contributions add at one instant.",
+              "Бір сәтте 8 мкВ-тан екі үлес қосылады."
+            ]
+          },
+          {
+            "text": [
+              "8 мкВ",
+              "8 µV",
+              "8 мкВ"
+            ],
+            "feedback": [
+              "Это высота одного компонента.",
+              "That is one component’s height.",
+              "Бұл бір құрауыштың биіктігі."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "explain",
+        "title": [
+          "Дальний датчик",
+          "The far sensor",
+          "Алыс датчик"
+        ],
+        "data": [
+          "Оба узких компонента отдельно обнаружены; ни один не перекрывает другой на дальнем датчике.",
+          "Both narrow components are detected individually and do not overlap at the far sensor.",
+          "Екі тар құрауыш та жеке анықталады және алыс датчикте қабаттаспайды."
+        ],
+        "task": [
+          "Как объяснить пик 8 мкВ без потери компонента?",
+          "What explains an 8 µV peak without component loss?",
+          "Құрауыш жоғалмай 8 мкВ шыңды қалай түсіндіруге болады?"
+        ],
+        "mechanism": [
+          "Разнесённые по времени короткие компоненты не суммируются максимумами; каждый остаётся в записи.",
+          "Short components separated in time no longer add at their peaks; both remain in the trace.",
+          "Уақытта алшақ қысқа құрауыштардың шыңдары қосылмайды; екеуі де жазбада қалады."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Второй компонент исчез",
+              "The second component vanished",
+              "Екінші құрауыш жоғалды"
+            ],
+            "feedback": [
+              "Он зарегистрирован при 18 мс.",
+              "It is recorded at 18 ms.",
+              "Ол 18 мс-та жазылған."
+            ]
+          },
+          {
+            "text": [
+              "Оба пика по-прежнему совпадают",
+              "Both peaks still coincide",
+              "Екі шың әлі қабаттасады"
+            ],
+            "feedback": [
+              "12 мс и 18 мс — разные отметки.",
+              "12 and 18 ms are distinct timestamps.",
+              "12 және 18 мс — бөлек белгілер."
+            ]
+          },
+          {
+            "text": [
+              "Пики разнесены на 6 мс",
+              "Peaks are 6 ms apart",
+              "Шыңдар 6 мс-қа алшақ"
+            ],
+            "feedback": [
+              "18 − 12 = 6 мс.",
+              "18 − 12 = 6 ms.",
+              "18 − 12 = 6 мс."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Позиция",
+          "Location",
+          "Орын"
+        ],
+        [
+          "Компонент 1, мс",
+          "Component 1, ms",
+          "1-құрауыш, мс"
+        ],
+        [
+          "Компонент 2, мс",
+          "Component 2, ms",
+          "2-құрауыш, мс"
+        ],
+        [
+          "Пик суммы, мкВ",
+          "Summed peak, µV",
+          "Қосынды шыңы, мкВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Ближняя",
+            "Near",
+            "Жақын"
+          ],
+          5,
+          5,
+          16
+        ],
+        [
+          [
+            "Дальняя",
+            "Far",
+            "Алыс"
+          ],
+          12,
+          18,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m08-sampling-map",
+    "moduleId": 8,
+    "title": [
+      "Карта окончаний и плотность отбора",
+      "Terminal maps and sampling density",
+      "Ұштар картасы және іріктеу тығыздығы"
+    ],
+    "opening": [
+      "Две зоны проверяют разным числом проб на модельной карте проводящего пути.",
+      "Two zones are sampled with different trial counts on a model pathway map.",
+      "Модельдік өткізгіш жол картасында екі аймақ әртүрлі сынама санымен тексеріледі."
+    ],
+    "summary": [
+      "Нормирование на число проб защищает от выводов, зависящих только от покрытия карты.",
+      "Normalizing by trials protects against conclusions driven only by map coverage.",
+      "Сынама санына нормалау тек картаның қамтылуына тәуелді қорытындыдан қорғайды."
+    ],
+    "stages": [
+      {
+        "key": "normalize",
+        "title": [
+          "Подходящий знаменатель",
+          "The right denominator",
+          "Дұрыс бөлім"
+        ],
+        "data": [
+          "Зафиксировано 9 ответов из 15 проб в одной зоне.",
+          "One zone gives 9 detections in 15 trials.",
+          "Бір аймақта 15 сынаманың 9-ында жауап болды."
+        ],
+        "task": [
+          "Как записать долю ответа?",
+          "How do you report the response proportion?",
+          "Жауап үлесін қалай жазасыз?"
+        ],
+        "mechanism": [
+          "Доля содержит в знаменателе число попыток, а не число найденных ответов.",
+          "A proportion uses the number of trials as its denominator, not the number detected.",
+          "Үлестің бөлімінде анықталған жауап саны емес, сынама саны тұрады."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "40%",
+              "40%",
+              "40%"
+            ],
+            "feedback": [
+              "Это доля проб без ответа.",
+              "That is the no-response proportion.",
+              "Бұл жауапсыз сынамалардың үлесі."
+            ]
+          },
+          {
+            "text": [
+              "9%",
+              "9%",
+              "9%"
+            ],
+            "feedback": [
+              "9 — количество, не доля на 100 проб.",
+              "9 is a count, not a percentage.",
+              "9 — сан, пайыз емес."
+            ]
+          },
+          {
+            "text": [
+              "60%",
+              "60%",
+              "60%"
+            ],
+            "feedback": [
+              "9/15 = 0,60.",
+              "9/15 = 0.60.",
+              "9/15 = 0,60."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Проверка карты",
+          "Checking the map",
+          "Картаны тексеру"
+        ],
+        "data": [
+          "Критерий ответа в каждой зоне один и тот же. Считайте пробы независимыми и сопоставимыми.",
+          "Both zones use the same detection criterion. Assume that the trials are independent and comparable.",
+          "Екі аймақта анықтау критерийі бірдей. Сынамаларды тәуелсіз әрі салыстыруға жарамды деп есептеңіз."
+        ],
+        "task": [
+          "Как сравнить две зоны без подмены доли числом событий?",
+          "How can the zones be compared without using counts in place of proportions?",
+          "Оқиға санын үлестің орнына қолданбай, аймақтарды қалай салыстырасыз?"
+        ],
+        "mechanism": [
+          "У наблюдаемых долей одинаковая величина. При сопоставимом отборе независимых проб меньшая выборка даёт менее точную оценку.",
+          "The observed proportions are equal. When sampling is comparable and trials are independent, a smaller sample gives a less precise estimate.",
+          "Бақыланған үлестер тең. Іріктеу тәсілі бірдей және сынамалар тәуелсіз болса, шағын іріктеменің бағасы азырақ дәл болады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Доли совпали; точность оценки может различаться",
+              "Observed proportions match; precision can differ",
+              "Бақыланған үлестер тең; бағалау дәлдігі әртүрлі болуы мүмкін"
+            ],
+            "feedback": [
+              "20/40 и 5/10 равны 0,50.",
+              "20/40 and 5/10 both equal 0.50.",
+              "20/40 және 5/10 екеуі де 0,50."
+            ]
+          },
+          {
+            "text": [
+              "Латеральная доля вчетверо выше",
+              "The lateral proportion is fourfold greater",
+              "Бүйірлік аймақ үлесі төрт есе жоғары"
+            ],
+            "feedback": [
+              "20 и 5 — сырые количества при разном числе проб.",
+              "20 and 5 are raw counts with unequal sampling.",
+              "20 мен 5 — сынама саны әртүрлі кездегі бастапқы сандар."
+            ]
+          },
+          {
+            "text": [
+              "Выборки доказывают полное равенство путей",
+              "The samples prove equivalent pathways",
+              "Іріктемелер жолдардың толық теңдігін дәлелдейді"
+            ],
+            "feedback": [
+              "Равенство наблюдённых долей не доказывает эквивалентность.",
+              "Matching sample proportions do not prove equivalence.",
+              "Бақыланған үлестердің теңдігі баламалылықты дәлелдемейді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Зона",
+          "Zone",
+          "Аймақ"
+        ],
+        [
+          "Проб",
+          "Trials",
+          "Сынама"
+        ],
+        [
+          "Зарегистрировано",
+          "Detected",
+          "Анықталды"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Латеральная",
+            "Lateral",
+            "Бүйірлік"
+          ],
+          40,
+          20
+        ],
+        [
+          [
+            "Медиальная",
+            "Medial",
+            "Медиалдық"
+          ],
+          10,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m09-root-side-isolation",
+    "moduleId": 9,
+    "title": [
+      "Разделение входа и выхода корешков",
+      "Separating root input and output",
+      "Түбір кірісі мен шығысын бөлу"
+    ],
+    "opening": [
+      "Учебная модель сегмента записывает вход в спинной мозг и выход к мышце.",
+      "A spinal segment model records inflow and output to muscle.",
+      "Жұлын сегментінің оқу моделі кірісті және бұлшықетке шығатын сигналды жазады."
+    ],
+    "summary": [
+      "Сохранный вход при утрате выхода отличает разрыв выходного звена от утраты чувствительного входа.",
+      "Preserved input with lost output distinguishes an interrupted output limb from loss of the sensory input.",
+      "Кіріс сақталып, шығыс жоғалса, шығыс буынының үзілуін сезімдік кірістің жоғалуынан ажыратуға болады."
+    ],
+    "stages": [
+      {
+        "key": "predict",
+        "title": [
+          "Стимул до корешка",
+          "Stimulus before the root",
+          "Түбір алдындағы стимул"
+        ],
+        "data": [
+          "Внешний стимул действует на периферический рецептор; прямая стимуляция мотонейрона не используется.",
+          "An external stimulus activates a peripheral receptor; motor neurons are not directly stimulated.",
+          "Сыртқы қоздырғыш шеткі рецепторға әсер етеді; мотонейрон тікелей қоздырылмайды."
+        ],
+        "task": [
+          "Какой канал регистрировать до первой передачи в спинном мозге?",
+          "Which channel is recorded before the first spinal synaptic transfer?",
+          "Жұлындағы алғашқы синапстық беріліске дейін қай арна жазылады?"
+        ],
+        "mechanism": [
+          "В базовой модели чувствительная афферентация входит через задний корешок, выход идёт через передний.",
+          "In the basic model sensory input enters via the dorsal root and output leaves through the ventral root.",
+          "Негізгі модельде сезімдік кіріс артқы түбірмен келеді, шығыс алдыңғы түбірмен кетеді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Афферентный вход",
+              "Afferent input",
+              "Афференттік кіріс"
+            ],
+            "feedback": [
+              "Он предшествует передаче внутри сегмента.",
+              "It precedes transfer within the segment.",
+              "Ол сегмент ішіндегі берілістен бұрын болады."
+            ]
+          },
+          {
+            "text": [
+              "Только моторный выход",
+              "Motor output only",
+              "Тек қозғалтқыш шығыс"
+            ],
+            "feedback": [
+              "Выход расположен после центральной передачи.",
+              "Output follows central transfer.",
+              "Шығыс орталық берілістен кейін орналасқан."
+            ]
+          },
+          {
+            "text": [
+              "Только сила мышцы",
+              "Muscle force only",
+              "Тек бұлшықет күші"
+            ],
+            "feedback": [
+              "Сила — более поздний эффект.",
+              "Force is a later effect.",
+              "Күш — кейінгі әсер."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "test",
+        "title": [
+          "Локализация блока",
+          "Locating a block",
+          "Блок орнын анықтау"
+        ],
+        "data": [
+          "Блоки X и Y обратимы. Известно, что один выбран для заднего, другой для переднего корешка модели. Датчик входа расположен после места возможного блока заднего корешка, но до синапса.",
+          "Blocks X and Y are reversible. One is applied to the dorsal and the other to the ventral root in the model. The input sensor is downstream of the possible dorsal-root block but before the synapse.",
+          "X және Y бөгелістері қайтымды. Модельде бірі артқы, екіншісі алдыңғы түбірге қолданылады. Кіріс датчигі артқы түбірдің ықтимал бөгелісінен кейін, бірақ синапсқа дейін орналасқан."
+        ],
+        "task": [
+          "Какая строка соответствует блоку выходного корешка?",
+          "Which row fits an output-root block?",
+          "Қай жол шығыс түбірінің блогына сәйкес келеді?"
+        ],
+        "mechanism": [
+          "При блоке переднего корешка двигательный сигнал не доходит до мышцы; чувствительная запись на входе сохраняется.",
+          "A ventral-root block stops the motor signal from reaching the muscle; the afferent recording at the input remains.",
+          "Алдыңғы түбір бөгелсе, қозғалтқыш сигнал бұлшықетке жетпейді; кірістегі сезімдік жазба сақталады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Проба без блока",
+              "The no-block trial",
+              "Блоксыз сынама"
+            ],
+            "feedback": [
+              "В ней сохраняются оба сигнала.",
+              "Both signals are present there.",
+              "Онда екі сигнал да бар."
+            ]
+          },
+          {
+            "text": [
+              "X",
+              "X",
+              "X"
+            ],
+            "feedback": [
+              "Вход 12, выход 0.",
+              "Input 12, output 0.",
+              "Кіріс 12, шығыс 0."
+            ]
+          },
+          {
+            "text": [
+              "Y",
+              "Y",
+              "Y"
+            ],
+            "feedback": [
+              "Здесь исчез и вход, что соответствует другому звену.",
+              "Here the input is lost too, consistent with the other limb.",
+              "Мұнда кіріс те жоғалған, бұл басқа буынға сай."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Режим модели",
+          "Model condition",
+          "Модель режімі"
+        ],
+        [
+          "Вход, имп.",
+          "Input, spikes",
+          "Кіріс, имп."
+        ],
+        [
+          "Моторный выход, имп.",
+          "Motor output, spikes",
+          "Қозғалтқыш шығыс, имп."
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Без блока",
+            "No block",
+            "Блок жоқ"
+          ],
+          12,
+          8
+        ],
+        [
+          [
+            "Блок X",
+            "Block X",
+            "X блогы"
+          ],
+          12,
+          0
+        ],
+        [
+          [
+            "Блок Y",
+            "Block Y",
+            "Y блогы"
+          ],
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m09-sequential-recruitment",
+    "moduleId": 9,
+    "title": [
+      "Рекрутирование и частота разрядов",
+      "Recruitment versus firing rate",
+      "Қосылу және разряд жиілігі"
+    ],
+    "opening": [
+      "При увеличении возбуждающей команды модель регистрирует две моторные единицы.",
+      "The model records two motor units while excitatory drive increases.",
+      "Қоздырғыш пәрмен ұлғайғанда модель екі қозғалтқыш бірлікті жазады."
+    ],
+    "summary": [
+      "Прирост выхода может включать привлечение новой единицы и изменение частоты уже активной.",
+      "Output can increase through recruitment and through firing-rate changes in an active unit.",
+      "Шығыс жаңа бірліктің қосылуы және белсенді бірлік жиілігінің артуы арқылы өсуі мүмкін."
+    ],
+    "stages": [
+      {
+        "key": "identify",
+        "title": [
+          "Что считать рекрутированием?",
+          "What counts as recruitment?",
+          "Нені қосылу деп есептейміз?"
+        ],
+        "data": [
+          "В отдельной контрольной пробе частота X выросла с 8 до 12 имп/с; ещё одна единица оставалась без разрядов.",
+          "In a separate control X rose from 8 to 12 spikes/s while another unit stayed silent.",
+          "Бөлек бақылауда X 8-ден 12 имп/с-қа өсті, ал екінші бірлік разрядсыз қалды."
+        ],
+        "task": [
+          "Как описать эту пробу?",
+          "How should this trial be described?",
+          "Бұл сынаманы қалай сипаттайсыз?"
+        ],
+        "mechanism": [
+          "Рекрутирование означает переход новой единицы от отсутствия разрядов к активности.",
+          "Recruitment means a newly active unit begins firing.",
+          "Қосылу дегеніміз — бұрын разрядсыз бірліктің белсенді болуы."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Вышедшая единица A заменилась единицей X",
+              "A dropped out and was replaced by X",
+              "A шығып, оны X ауыстырды"
+            ],
+            "feedback": [
+              "Данных о замене нет.",
+              "There is no evidence of replacement.",
+              "Ауысу туралы дерек жоқ."
+            ]
+          },
+          {
+            "text": [
+              "Частота активной единицы выросла; новой единицы нет",
+              "The active unit fires faster; no new unit joins",
+              "Белсенді бірліктің жиілігі артты; жаңа бірлік қосылмады"
+            ],
+            "feedback": [
+              "X уже давала разряды.",
+              "X was already firing.",
+              "X бұрыннан разряд берген."
+            ]
+          },
+          {
+            "text": [
+              "Привлечена вторая единица",
+              "The second unit was recruited",
+              "Екінші бірлік қосылды"
+            ],
+            "feedback": [
+              "Вторая единица осталась без разрядов.",
+              "The second unit was still silent.",
+              "Екінші бірлік разрядсыз қалды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Порог в проверенных условиях",
+          "Threshold within sampled conditions",
+          "Тексерілген жағдайдағы табалдырық"
+        ],
+        "data": [
+          "Ноль означает отсутствие зарегистрированных разрядов.",
+          "Zero means no spikes were detected.",
+          "Нөл разряд анықталмағанын білдіреді."
+        ],
+        "task": [
+          "При каком первом проверенном значении появилась единица B?",
+          "At what first tested drive did unit B appear?",
+          "B бірлігі қай алғашқы тексерілген мәнде пайда болды?"
+        ],
+        "mechanism": [
+          "Первая ненулевая частота указывает первое обнаруженное рекрутирование, но не точный порог между пробами.",
+          "The first nonzero rate indicates the first observed recruitment, not the exact threshold between trials.",
+          "Алғашқы нөл емес жиілік алғашқы байқалған қосылуды көрсетеді, бірақ сынамалар арасындағы нақты табалдырықты бермейді."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "2 условные единицы",
+              "2 arbitrary units",
+              "2 шартты бірлік"
+            ],
+            "feedback": [
+              "На этой строке B ещё равна нулю.",
+              "B is still zero in this row.",
+              "Бұл жолда B әлі нөл."
+            ]
+          },
+          {
+            "text": [
+              "4 условные единицы",
+              "4 arbitrary units",
+              "4 шартты бірлік"
+            ],
+            "feedback": [
+              "B уже обнаружена на предыдущей строке.",
+              "B is already present in the previous row.",
+              "B алдыңғы жолда анықталған."
+            ]
+          },
+          {
+            "text": [
+              "3 условные единицы",
+              "3 arbitrary units",
+              "3 шартты бірлік"
+            ],
+            "feedback": [
+              "B впервые даёт 8 имп/с.",
+              "B first fires at 8 spikes/s.",
+              "B алғаш 8 имп/с береді."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Команда, усл. ед.",
+          "Drive, arbitrary units",
+          "Пәрмен, шартты бірлік"
+        ],
+        [
+          "A, имп/с",
+          "A, spikes/s",
+          "A, имп/с"
+        ],
+        [
+          "B, имп/с",
+          "B, spikes/s",
+          "B, имп/с"
+        ]
+      ],
+      "rows": [
+        [
+          1,
+          7,
+          0
+        ],
+        [
+          2,
+          11,
+          0
+        ],
+        [
+          3,
+          14,
+          8
+        ],
+        [
+          4,
+          17,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m09-cutaneous-state",
+    "moduleId": 9,
+    "title": [
+      "Один вход при двух фазах шага",
+      "One input at two step phases",
+      "Қадамның екі фазасындағы бір кіріс"
+    ],
+    "opening": [
+      "Виртуальная модель сравнивает ответы на кожный стимул в фазах опоры и переноса шага.",
+      "A virtual model compares responses to a cutaneous stimulus during stance and swing.",
+      "Виртуалды модель қадамның тірек және сермеу фазаларында тері стимулына жауаптарды салыстырады."
+    ],
+    "summary": [
+      "Разные ответы на одинаковую афферентацию могут отражать фазовое переключение распределения сигналов.",
+      "Different responses to the same afferent input can reflect phase-dependent routing.",
+      "Бірдей афференттік кіріске әртүрлі жауап сигналдардың фазаға қарай таралуын көрсетуі мүмкін."
+    ],
+    "stages": [
+      {
+        "key": "design",
+        "title": [
+          "Сопоставление стимулов",
+          "Matching stimuli",
+          "Стимулдарды сәйкестендіру"
+        ],
+        "data": [
+          "Одной фазе случайно достался более сильный стимул.",
+          "One phase was accidentally given a stronger stimulus.",
+          "Бір фазаға байқаусызда күштірек стимул берілді."
+        ],
+        "task": [
+          "Как исключить эту альтернативу фазовому эффекту?",
+          "How do you rule out this alternative to a phase effect?",
+          "Фазалық әсердің осы балама түсіндіруін қалай жоққа шығарасыз?"
+        ],
+        "mechanism": [
+          "Сопоставимые входные раздражители и их зарегистрированные ответы разделяют величину входа и состояние сети.",
+          "Matched stimuli and recorded inputs separate input strength from network state.",
+          "Сәйкес стимулдар мен тіркелген кірістер кіріс күшін желі күйінен ажыратады."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Усилить только стимул в опоре",
+              "Increase the stimulus in stance only",
+              "Тек тірек фазасындағы стимулды күшейту"
+            ],
+            "feedback": [
+              "Это сохраняет смешение факторов.",
+              "The confound remains.",
+              "Факторлар араласуы сақталады."
+            ]
+          },
+          {
+            "text": [
+              "Не отмечать фазу",
+              "Do not label the phase",
+              "Фазаны белгілемеу"
+            ],
+            "feedback": [
+              "Без метки фазу нельзя проверить.",
+              "Without phase labels the hypothesis cannot be tested.",
+              "Белгі болмаса, фазаны тексеру мүмкін емес."
+            ]
+          },
+          {
+            "text": [
+              "Повторить с одинаковым стимулом и проверить вход",
+              "Repeat with matched stimulus and check input",
+              "Бірдей стимулмен қайталап, кірісті тексеру"
+            ],
+            "feedback": [
+              "Так сила входа перестаёт различаться между фазами.",
+              "Input strength is then matched between phases.",
+              "Сонда фазалардағы кіріс күші теңестіріледі."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Распределение ответа",
+          "Distribution of response",
+          "Жауаптың таралуы"
+        ],
+        "data": [
+          "Таблица показывает повторные пробы с одинаковым стимулом. Δ — изменение относительно фона без стимула в той же фазе.",
+          "The table shows repeat trials with a matched stimulus. Δ is change from the unstimulated baseline for that phase.",
+          "Кестеде стимулы бірдей қайталама сынамалар көрсетілген. Δ — сол фазадағы стимулсыз фонмен салыстырғандағы өзгеріс."
+        ],
+        "task": [
+          "Какой паттерн наблюдается?",
+          "Which pattern is observed?",
+          "Қай үлгі байқалады?"
+        ],
+        "mechanism": [
+          "При одинаковом входе модель перераспределяет ответ между разгибателем и сгибателем в зависимости от фазы.",
+          "For the same input the model distributes output between extensor and flexor according to phase.",
+          "Бірдей кірісте модель жауапты фазаға қарай жазғыш пен бүккіш арасында бөледі."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "В опоре преобладает ответ разгибателя, в переносе — сгибателя",
+              "Extensor response dominates in stance; flexor in swing",
+              "Тіректе жазғыш, сермеуде бүккіш жауабы басым"
+            ],
+            "feedback": [
+              "Сопоставьте пары 6/0 и 0/5.",
+              "Compare 6/0 with 0/5.",
+              "6/0 мен 0/5-ті салыстырыңыз."
+            ]
+          },
+          {
+            "text": [
+              "Обе фазы дают один выход",
+              "Both phases produce the same output",
+              "Екі фаза бірдей шығыс береді"
+            ],
+            "feedback": [
+              "В каждой фазе отвечает другой столбец.",
+              "A different output column is active in each phase.",
+              "Әр фазада басқа шығыс бағаны белсенді."
+            ]
+          },
+          {
+            "text": [
+              "В фазе переноса вход сильнее",
+              "Input is stronger in swing",
+              "Сермеуде кіріс күштірек"
+            ],
+            "feedback": [
+              "Вход равен 12 в обеих фазах.",
+              "Input is 12 in both phases.",
+              "Екі фазада да кіріс 12."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Фаза",
+          "Phase",
+          "Фаза"
+        ],
+        [
+          "Вход, имп.",
+          "Input, spikes",
+          "Кіріс, имп."
+        ],
+        [
+          "Δ разгибателя, усл. ед.",
+          "Extensor Δ, a.u.",
+          "Жазғыш Δ, ш.б."
+        ],
+        [
+          "Δ сгибателя, усл. ед.",
+          "Flexor Δ, a.u.",
+          "Бүккіш Δ, ш.б."
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Опора",
+            "Stance",
+            "Тірек"
+          ],
+          12,
+          6,
+          0
+        ],
+        [
+          [
+            "Перенос",
+            "Swing",
+            "Сермеу"
+          ],
+          12,
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m09-motor-pool-spread",
+    "moduleId": 9,
+    "title": [
+      "Локальный или межсегментарный выход?",
+      "Local or intersegmental output?",
+      "Жергілікті ме, сегментаралық па?"
+    ],
+    "opening": [
+      "Модель отмечает амплитуду выхода в трёх сегментах после одного входа.",
+      "The model records output amplitude in three segments after one input.",
+      "Модель бір кірістен кейін үш сегменттің шығыс амплитудасын жазады."
+    ],
+    "summary": [
+      "Сохранный локальный выход при исчезновении соседних ответов показывает вклад межсегментарных связей модели.",
+      "Preserving local output while nearby responses vanish shows the model’s intersegmental contribution.",
+      "Жергілікті шығыс сақталып, көршілес жауап жоғалса, модельдегі сегментаралық байланыстардың үлесі көрінеді."
+    ],
+    "stages": [
+      {
+        "key": "baseline",
+        "title": [
+          "Отделить вход от распространения",
+          "Separating drive from spread",
+          "Кірісті таралудан ажырату"
+        ],
+        "data": [
+          "Стимулируется центральный сегмент. Нужно понять, исчез ли сам локальный эффект.",
+          "The central segment is stimulated. You need to know whether the local effect itself disappeared.",
+          "Орталық сегмент қоздырылады. Жергілікті әсердің өзі жоғалғанын білу керек."
+        ],
+        "task": [
+          "Какой канал нужен помимо соседних?",
+          "Which channel is needed in addition to its neighbors?",
+          "Көршілерінен бөлек қай арна қажет?"
+        ],
+        "mechanism": [
+          "Запись в точке входа контролирует достаточность локального возбуждения.",
+          "Recording at the input level checks that local activation is present.",
+          "Кіріс деңгейіндегі жазба жергілікті қозудың барын тексереді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Выход в центральном сегменте",
+              "Output in the central segment",
+              "Орталық сегменттің шығысы"
+            ],
+            "feedback": [
+              "Локальный ответ проверяется непосредственно.",
+              "This checks the local response directly.",
+              "Жергілікті жауап тікелей тексеріледі."
+            ]
+          },
+          {
+            "text": [
+              "Только сегмент выше",
+              "Only the segment above",
+              "Тек жоғары сегмент"
+            ],
+            "feedback": [
+              "Удалённый канал не показывает, сохранился ли центр.",
+              "A remote channel cannot show whether central activity survived.",
+              "Алыс арна орталықтың сақталғанын көрсетпейді."
+            ]
+          },
+          {
+            "text": [
+              "Среднее соседних сигналов без центра",
+              "Mean of neighbors without center",
+              "Орталықсыз көршілердің орташасы"
+            ],
+            "feedback": [
+              "Локальный канал по-прежнему отсутствует.",
+              "The local channel is still missing.",
+              "Жергілікті арна әлі жоқ."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "interpret",
+        "title": [
+          "Три уровня записи",
+          "Three recording levels",
+          "Жазудың үш деңгейі"
+        ],
+        "data": [
+          "Уровень шума около 1 мкВ, вход и датчики одинаковы.",
+          "Noise is around 1 µV; input and sensors are unchanged.",
+          "Шу шамамен 1 мкВ; кіріс пен датчиктер өзгермеген."
+        ],
+        "task": [
+          "Какой результат поддерживает связь между сегментами?",
+          "Which result supports intersegmental connectivity?",
+          "Қай нәтиже сегментаралық байланысты қолдайды?"
+        ],
+        "mechanism": [
+          "Падение соседних сигналов до шума при сохранном центре соответствует выборочному устранению пути распространения.",
+          "Neighboring signals dropping to noise while the center remains fits selective removal of the spread pathway.",
+          "Орталық сақталып, көрші сигналдар шуға дейін төмендесе, таралу жолы іріктеп жойылған болуы ықтимал."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Изменился только центр",
+              "Only the center changed",
+              "Тек орталық өзгерді"
+            ],
+            "feedback": [
+              "Соседние изменения намного больше.",
+              "Neighboring changes are much larger.",
+              "Көрші өзгерістер әлдеқайда үлкен."
+            ]
+          },
+          {
+            "text": [
+              "Соседние ответы почти исчезли, центральный сохранён",
+              "Neighboring responses nearly vanish while the center persists",
+              "Көрші жауаптар дерлік жоғалды, орталық сақталған"
+            ],
+            "feedback": [
+              "В центре 22→21 мкВ, рядом 9/8→1 мкВ.",
+              "The center changes 22→21 µV; neighbors 9/8→1 µV.",
+              "Орталық 22→21 мкВ, көршілер 9/8→1 мкВ."
+            ]
+          },
+          {
+            "text": [
+              "Все три ответа исчезли",
+              "All three responses vanished",
+              "Үш жауап та жоғалды"
+            ],
+            "feedback": [
+              "21 мкВ выше уровня шума.",
+              "21 µV is above noise.",
+              "21 мкВ шу деңгейінен жоғары."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Режим",
+          "Mode",
+          "Режім"
+        ],
+        [
+          "Выше, мкВ",
+          "Above, µV",
+          "Жоғары, мкВ"
+        ],
+        [
+          "Центр, мкВ",
+          "Center, µV",
+          "Орталық, мкВ"
+        ],
+        [
+          "Ниже, мкВ",
+          "Below, µV",
+          "Төмен, мкВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Связи включены",
+            "Links active",
+            "Байланыстар қосулы"
+          ],
+          9,
+          22,
+          8
+        ],
+        [
+          [
+            "Связи отключены",
+            "Links inactive",
+            "Байланыстар өшірулі"
+          ],
+          1,
+          21,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m09-spinal-gain-ratio",
+    "moduleId": 9,
+    "title": [
+      "Сопоставление входа и выхода",
+      "Comparing input and output",
+      "Кіріс пен шығысты салыстыру"
+    ],
+    "opening": [
+      "Модельная установка пишет размер входного залпа и ответа на двух уровнях стимула.",
+      "The model records volley size and output at two stimulus levels.",
+      "Модель екі стимул деңгейінде кіріс разрядының және жауаптың шамасын жазады."
+    ],
+    "summary": [
+      "Сравнение вход–выход при равном входе отделяет усиление передачи от изменения воздействия.",
+      "Matching inputs separates transfer gain from a change in drive.",
+      "Кірісті теңестіру беріліс күшеюін әсер күшінің өзгеруінен ажыратады."
+    ],
+    "stages": [
+      {
+        "key": "ratio",
+        "title": [
+          "Нормировка одной пробы",
+          "Normalizing one trial",
+          "Бір сынаманы нормалау"
+        ],
+        "data": [
+          "В отдельной пробе вход 5 мкВ, выход 10 мкВ.",
+          "In a separate trial input is 5 µV and output is 10 µV.",
+          "Бөлек сынамада кіріс 5 мкВ, шығыс 10 мкВ."
+        ],
+        "task": [
+          "Какое отношение выход/вход получено?",
+          "What output/input ratio is obtained?",
+          "Шығыс/кіріс қатынасы қандай?"
+        ],
+        "mechanism": [
+          "Поскольку обе амплитуды выражены в микровольтах, выход/вход — безразмерное отношение.",
+          "Both amplitudes are in microvolts, so output/input is a dimensionless ratio.",
+          "Екі амплитуда да микровольтпен берілгендіктен, шығыс/кіріс — өлшемсіз қатынас."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "5 мкВ",
+              "5 µV",
+              "5 мкВ"
+            ],
+            "feedback": [
+              "Это разность, не отношение.",
+              "That is a difference, not a ratio.",
+              "Бұл айырма, қатынас емес."
+            ]
+          },
+          {
+            "text": [
+              "2",
+              "2",
+              "2"
+            ],
+            "feedback": [
+              "Деление 10 на 5 даёт 2.",
+              "10 divided by 5 is 2.",
+              "10-ды 5-ке бөлсе 2 шығады."
+            ]
+          },
+          {
+            "text": [
+              "0,5",
+              "0.5",
+              "0,5"
+            ],
+            "feedback": [
+              "Это отношение входа к выходу.",
+              "That is input divided by output.",
+              "Бұл кірістің шығысқа қатынасы."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Подобрать сопоставимые строки",
+          "Selecting matched rows",
+          "Сәйкес жолдарды таңдау"
+        ],
+        "data": [
+          "Стимулы одной силы дают одинаковый зарегистрированный вход при обоих режимах.",
+          "A stimulus level yields the same recorded input in both modes.",
+          "Бір стимул деңгейі екі режімде де бірдей тіркелген кіріс береді."
+        ],
+        "task": [
+          "Что изменилось от A к B при одинаковых входах?",
+          "What changed from A to B at matched inputs?",
+          "Кіріс бірдей болғанда A-дан B-ге не өзгерді?"
+        ],
+        "mechanism": [
+          "В B отношение выхода к входу равно 3 на обеих измеренных точках; в A оно равно 2.",
+          "In mode B output/input is 3 at both measured points; in A it is 2.",
+          "B режімінде екі өлшенген нүктеде шығыс/кіріс 3; A-да 2."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Удвоился вход в режиме B",
+              "Input doubled in mode B",
+              "B режімінде кіріс екі есе өсті"
+            ],
+            "feedback": [
+              "При сопоставимых уровнях вход одинаков.",
+              "At matched levels input is equal.",
+              "Сәйкес деңгейлерде кіріс бірдей."
+            ]
+          },
+          {
+            "text": [
+              "Выход изменился на 4 мкВ в обеих парах",
+              "Output increased by 4 µV in both pairs",
+              "Екі жұпта да шығыс 4 мкВ-қа артты"
+            ],
+            "feedback": [
+              "На сильном уровне прибавка 8 мкВ.",
+              "At high drive the change is 8 µV.",
+              "Күшті пәрменде өсім 8 мкВ."
+            ]
+          },
+          {
+            "text": [
+              "Отношение выхода к входу выросло с 2 до 3",
+              "The output/input ratio rose from 2 to 3",
+              "Шығыс/кіріс қатынасы 2-ден 3-ке өсті"
+            ],
+            "feedback": [
+              "8/4 и 12/4 проверяют это при слабом стимуле.",
+              "8/4 and 12/4 verify it at low drive.",
+              "8/4 және 12/4 оны әлсіз пәрменде растайды."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Режим",
+          "Mode",
+          "Режім"
+        ],
+        [
+          "Вход, мкВ",
+          "Input, µV",
+          "Кіріс, мкВ"
+        ],
+        [
+          "Выход, мкВ",
+          "Output, µV",
+          "Шығыс, мкВ"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A, слабый",
+            "A, low",
+            "A, әлсіз"
+          ],
+          4,
+          8
+        ],
+        [
+          [
+            "A, сильный",
+            "A, high",
+            "A, күшті"
+          ],
+          8,
+          16
+        ],
+        [
+          [
+            "B, слабый",
+            "B, low",
+            "B, әлсіз"
+          ],
+          4,
+          12
+        ],
+        [
+          [
+            "B, сильный",
+            "B, high",
+            "B, күшті"
+          ],
+          8,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m10-auditory-interpeak",
+    "moduleId": 10,
+    "title": [
+      "Слуховой ответ: от метки до метки",
+      "Auditory response: peak to peak",
+      "Есту жауабы: шыңнан шыңға"
+    ],
+    "opening": [
+      "В учебной модели слухового стволового ответа сравнивают раннюю и позднюю метки.",
+      "Compare early and late markers in a teaching model of an auditory brainstem response.",
+      "Есту бағаналық жауабының оқу моделінде ерте және кеш белгілерді салыстырыңыз."
+    ],
+    "summary": [
+      "Межпиковый интервал отделяет общий сдвиг меток от дополнительной задержки между ними.",
+      "Interpeak latency separates a shared shift of landmarks from additional delay between them.",
+      "Шыңаралық кідіріс белгілердің ортақ ығысуын олардың арасындағы қосымша кідірістен ажыратады."
+    ],
+    "stages": [
+      {
+        "key": "pick",
+        "title": [
+          "Абсолютная или относительная задержка?",
+          "Absolute or relative latency?",
+          "Абсолют пе, салыстырмалы кідіріс пе?"
+        ],
+        "data": [
+          "Оба пика отсчитываются от одной метки запуска. Если эта метка ошибочна, обе задержки получают одинаковое добавочное смещение.",
+          "Both peaks use the same trigger timestamp. An error in that marker adds the same offset to both latencies.",
+          "Екі шыңның уақыты бір іске қосу белгісінен есептеледі. Белгі қате болса, екі кідіріске бірдей қосымша ығысу қосылады."
+        ],
+        "task": [
+          "Какую величину сравнить, чтобы убрать общий сдвиг?",
+          "What can be compared to remove a common shift?",
+          "Ортақ ығысуды жою үшін қай шаманы салыстырамыз?"
+        ],
+        "mechanism": [
+          "Вычитание ранней метки из поздней убирает общий сдвиг начала отсчёта.",
+          "Subtracting the early marker from the late one cancels a shared time-zero offset.",
+          "Ерте белгіні кеш белгіден азайту санақ басының ортақ ығысуын жояды."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "Только абсолютное время позднего пика",
+              "Absolute late peak time only",
+              "Тек кеш шыңның абсолют уақыты"
+            ],
+            "feedback": [
+              "Общая задержка остаётся внутри метки.",
+              "The shared shift remains in that timestamp.",
+              "Ортақ ығысу сол белгіде қалады."
+            ]
+          },
+          {
+            "text": [
+              "Сумму двух времён",
+              "Sum of both times",
+              "Екі уақыттың қосындысы"
+            ],
+            "feedback": [
+              "Сумма удваивает влияние общего сдвига.",
+              "The sum doubles the effect of the common shift.",
+              "Қосынды ортақ ығысудың әсерін екі еселейді."
+            ]
+          },
+          {
+            "text": [
+              "Разность поздней и ранней меток",
+              "Late marker minus early marker",
+              "Кеш және ерте белгінің айырмасы"
+            ],
+            "feedback": [
+              "Общий сдвиг входит с противоположными знаками.",
+              "The shared shift enters with opposite signs.",
+              "Ортақ ығысу қарама-қарсы таңбамен енеді."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "discriminate",
+        "title": [
+          "Отличие X от Y",
+          "Distinguishing X and Y",
+          "X пен Y-ді ажырату"
+        ],
+        "data": [
+          "Все пики отмечены одинаковым способом; значения не предназначены для диагностики.",
+          "Peaks use the same labeling rule; values are not diagnostic.",
+          "Шыңдар бірдей ережемен белгіленді; мәндер диагноз қоюға арналмаған."
+        ],
+        "task": [
+          "Где вырос именно межпиковый интервал?",
+          "Where did the interpeak interval itself increase?",
+          "Қай жерде дәл шыңаралық аралық өсті?"
+        ],
+        "mechanism": [
+          "Поздняя метка Y сдвинулась при неизменной ранней; это увеличивает разность. Конкретный генератор по этим данным не установлен.",
+          "Y’s late marker shifted while the early one did not; their difference increases. This does not identify a generator.",
+          "Y-де кеш белгі ығысты, ерте белгі өзгермеді; айырма өсті. Бұл нақты генераторды анықтамайды."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Только Y",
+              "Y only",
+              "Тек Y"
+            ],
+            "feedback": [
+              "В Y 5 мс, тогда как в базе и X 4 мс.",
+              "Y is 5 ms; baseline and X are 4 ms.",
+              "Y-де 5 мс, бастапқыда және X-те 4 мс."
+            ]
+          },
+          {
+            "text": [
+              "Только X",
+              "X only",
+              "Тек X"
+            ],
+            "feedback": [
+              "Обе метки X сдвинулись на 1 мс.",
+              "Both X markers shifted by 1 ms.",
+              "X-тің екі белгісі де 1 мс ығысқан."
+            ]
+          },
+          {
+            "text": [
+              "X и Y одинаково",
+              "Both X and Y equally",
+              "X пен Y бірдей"
+            ],
+            "feedback": [
+              "Разности 4 мс и 5 мс различаются.",
+              "The differences are 4 and 5 ms.",
+              "Айырмалар 4 және 5 мс."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Режим",
+          "Mode",
+          "Режім"
+        ],
+        [
+          "Ранний пик, мс",
+          "Early peak, ms",
+          "Ерте шың, мс"
+        ],
+        [
+          "Поздний пик, мс",
+          "Late peak, ms",
+          "Кеш шың, мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "База",
+            "Baseline",
+            "Бастапқы"
+          ],
+          2,
+          6
+        ],
+        [
+          [
+            "X",
+            "X",
+            "X"
+          ],
+          3,
+          7
+        ],
+        [
+          [
+            "Y",
+            "Y",
+            "Y"
+          ],
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m10-swallow-sequence",
+    "moduleId": 10,
+    "title": [
+      "Порядок событий при глотании",
+      "Swallowing event order",
+      "Жұтыну кезіндегі оқиға реті"
+    ],
+    "opening": [
+      "Учебная запись отмечает три события координированного моторного цикла без манипуляций на участниках.",
+      "A teaching trace marks three events of a coordinated motor cycle without participant procedures.",
+      "Оқу жазбасы қатысушыларға ешқандай әрекет жасамай, үйлескен қозғалыс циклінің үш оқиғасын белгілейді."
+    ],
+    "summary": [
+      "Сопоставление временных меток проверяет согласованность дыхательного окна с другими событиями глотания.",
+      "Aligning timing landmarks tests coordination between the respiratory pause and other swallowing events.",
+      "Уақыт белгілерін сәйкестендіру тыныс үзілісінің жұтынудың өзге оқиғаларымен үйлесуін тексереді."
+    ],
+    "stages": [
+      {
+        "key": "align",
+        "title": [
+          "Единая временная шкала",
+          "A shared time axis",
+          "Ортақ уақыт шкаласы"
+        ],
+        "data": [
+          "Поток и моторная метка записаны разными каналами.",
+          "Airflow and motor marker are on separate channels.",
+          "Ауа ағыны мен қозғалыс белгісі бөлек арнада жазылған."
+        ],
+        "task": [
+          "Что нужно проверить перед сравнением порядка событий?",
+          "What should be checked before comparing event order?",
+          "Оқиғалар ретін салыстырудан бұрын нені тексересіз?"
+        ],
+        "mechanism": [
+          "Общее начало отсчёта и известная задержка каналов нужны для корректного сопоставления сигналов.",
+          "A shared time zero and characterized channel delays are needed to align signals correctly.",
+          "Сигналдарды дұрыс туралау үшін ортақ нөлдік уақыт және арна кідірістерінің белгілі болуы қажет."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "Синхронизацию каналов",
+              "Channel synchronization",
+              "Арналардың синхрондалуын"
+            ],
+            "feedback": [
+              "Иначе задержка аппаратуры выглядит как сдвиг событий.",
+              "Otherwise hardware delay can mimic event timing.",
+              "Әйтпесе құрылғы кідірісі оқиға ығысуындай көрінеді."
+            ]
+          },
+          {
+            "text": [
+              "Одинаковую амплитуду двух каналов",
+              "Equal amplitudes on both channels",
+              "Екі арна амплитудасының теңдігін"
+            ],
+            "feedback": [
+              "Разные сигналы не обязаны иметь равные единицы и амплитуды.",
+              "Different signals need not share units or amplitudes.",
+              "Әртүрлі сигналдардың бірлігі мен амплитудасы міндетті түрде тең емес."
+            ]
+          },
+          {
+            "text": [
+              "Только общую длину файла",
+              "Total file length alone",
+              "Тек файлдың толық ұзақтығын"
+            ],
+            "feedback": [
+              "Равная длина не синхронизирует каналы.",
+              "Equal length does not synchronize channels.",
+              "Тең ұзақтық арналарды синхрондамайды."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "flag",
+        "title": [
+          "Проверить согласованность",
+          "Checking event alignment",
+          "Оқиғалардың сәйкестігін тексеру"
+        ],
+        "data": [
+          "В этой демонстрации контрольная метка сокращения должна попадать между началом паузы и возвратом потока.",
+          "In this demonstration the contraction landmark should lie between pause onset and airflow return.",
+          "Осы көрсетілімде жиырылу белгісі тыныс үзілісінің басы мен ауа ағынының қайтуы арасына түсуі тиіс."
+        ],
+        "task": [
+          "Какую трассу нужно перепроверить первой?",
+          "Which trace should be rechecked first?",
+          "Қай трассаны алдымен қайта тексеру керек?"
+        ],
+        "mechanism": [
+          "Событие за пределами заданного окна требует проверки синхронизации, меток и модели, а не клинического вывода.",
+          "An event outside the stated window calls for checking alignment, labels, and model, not clinical interpretation.",
+          "Берілген терезеден тыс оқиға синхрондау, белгілер мен модельді тексеруді қажет етеді, клиникалық қорытындыны емес."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "C",
+              "C",
+              "C"
+            ],
+            "feedback": [
+              "85 мс находится внутри окна 45–110 мс.",
+              "85 ms lies within 45–110 ms.",
+              "85 мс 45–110 мс терезесіне кіреді."
+            ]
+          },
+          {
+            "text": [
+              "B",
+              "B",
+              "B"
+            ],
+            "feedback": [
+              "Метка 110 мс позже возврата потока в 100 мс.",
+              "The 110 ms mark follows airflow return at 100 ms.",
+              "110 мс белгісі 100 мс-тағы ауа ағыны қайтуынан кеш."
+            ]
+          },
+          {
+            "text": [
+              "A",
+              "A",
+              "A"
+            ],
+            "feedback": [
+              "65 мс лежит между 40 и 100 мс.",
+              "65 ms lies between 40 and 100 ms.",
+              "65 мс 40 пен 100 мс арасында."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Трасса",
+          "Trace",
+          "Трасса"
+        ],
+        [
+          "Пауза дыхания, начало, мс",
+          "Pause start, ms",
+          "Тыныс үзілісінің басы, мс"
+        ],
+        [
+          "Метка сокращения, мс",
+          "Contraction marker, ms",
+          "Жиырылу белгісі, мс"
+        ],
+        [
+          "Возврат потока, мс",
+          "Airflow resumes, ms",
+          "Ауа ағынының қайтуы, мс"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          40,
+          65,
+          100
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          40,
+          110,
+          100
+        ],
+        [
+          [
+            "C",
+            "C",
+            "C"
+          ],
+          45,
+          85,
+          110
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m10-retinal-slip",
+    "moduleId": 10,
+    "title": [
+      "Компенсирующий поворот глаз",
+      "Compensatory eye rotation",
+      "Көздің өтемдік бұрылуы"
+    ],
+    "opening": [
+      "Учебная модель сравнивает стабильность изображения цели, неподвижной в пространстве, при разных движениях головы и глаз.",
+      "The teaching model compares image stability for a target fixed in space with different head and eye movements.",
+      "Оқу моделі бас пен көздің әртүрлі қозғалысы кезінде кеңістікте қозғалмайтын нысана кескінінің тұрақтылығын салыстырады."
+    ],
+    "summary": [
+      "Противоположное вращение глаз компенсирует поворот головы, если скорость по модулю подобрана правильно; слишком большой поворот даёт перекомпенсацию.",
+      "Opposite eye rotation compensates for head rotation when the speed magnitude is appropriate; an excessive rotation overcompensates.",
+      "Көздің қарсы бұрылуы жылдамдық модулі дұрыс таңдалса бас қозғалысын өтейді; шамадан тыс бұрылу артық өтеуге әкеледі."
+    ],
+    "stages": [
+      {
+        "key": "direction",
+        "title": [
+          "Соглашение о знаках",
+          "Sign convention",
+          "Таңба ережесі"
+        ],
+        "data": [
+          "Поворот головы вправо считается положительным. Цель неподвижна.",
+          "Rightward head rotation is positive. The target is stationary.",
+          "Бастың оңға бұрылуы оң деп есептеледі. Нысана қозғалмайды."
+        ],
+        "task": [
+          "Какой знак скорости глаза нужен для компенсации поворота вправо?",
+          "Which eye-velocity sign compensates rightward head rotation?",
+          "Бастың оңға бұрылуын өтеу үшін көз жылдамдығының қай таңбасы қажет?"
+        ],
+        "mechanism": [
+          "Для удержания неподвижной цели глаз поворачивается в противоположную сторону относительно головы.",
+          "For a stationary target, the eye rotates in the opposite direction relative to the head.",
+          "Қозғалмайтын нысананы ұстап тұру үшін көз басқа қатысты қарсы бағытта бұрылады."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Нулевой",
+              "Zero",
+              "Нөл"
+            ],
+            "feedback": [
+              "Тогда взгляд поворачивается вместе с головой.",
+              "Then gaze rotates with the head.",
+              "Сонда көзқарас баспен бірге бұрылады."
+            ]
+          },
+          {
+            "text": [
+              "Отрицательный",
+              "Negative",
+              "Теріс"
+            ],
+            "feedback": [
+              "Это поворот глаза против движения головы.",
+              "This turns the eye against head motion.",
+              "Бұл көзді бас қозғалысына қарсы бұрады."
+            ]
+          },
+          {
+            "text": [
+              "Положительный",
+              "Positive",
+              "Оң"
+            ],
+            "feedback": [
+              "Тогда обе скорости складываются в одну сторону.",
+              "Both velocities would add in the same direction.",
+              "Екі жылдамдық бір бағытта қосылады."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compute",
+        "title": [
+          "Остаточное движение",
+          "Residual motion",
+          "Қалдық қозғалыс"
+        ],
+        "data": [
+          "Определите остаток как скорость головы плюс скорость глаза относительно головы. Выбирайте по модулю остатка.",
+          "Define residual as head velocity plus eye-in-head velocity. Compare absolute residuals.",
+          "Қалдықты бас жылдамдығы мен көздің басқа қатысты жылдамдығының қосындысы деп алыңыз. Қалдықтардың модулін салыстырыңыз."
+        ],
+        "task": [
+          "Какая проба лучше всего удерживает цель?",
+          "Which trial best stabilizes the target?",
+          "Қай сынама нысананы жақсы ұстайды?"
+        ],
+        "mechanism": [
+          "Наименьший модуль суммы соответствует наименьшему движению взгляда в пространстве в этой модели.",
+          "The smallest absolute sum means the least movement of gaze in space in this model.",
+          "Қосынды модулі ең аз болса, осы модельде көзқарастың кеңістіктегі қозғалысы да ең аз."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "B, остаток 38°/с",
+              "B, residual 38°/s",
+              "B, қалдық 38°/с"
+            ],
+            "feedback": [
+              "Сумма велика из-за одинакового знака.",
+              "The sum is large because the signs match.",
+              "Таңбалар бірдей, сондықтан қосынды үлкен."
+            ]
+          },
+          {
+            "text": [
+              "C, остаток −10°/с",
+              "C, residual −10°/s",
+              "C, қалдық −10°/с"
+            ],
+            "feedback": [
+              "Направление правильное, но по модулю остаток 10, не 2.",
+              "Direction is compensatory but the residual magnitude is 10, not 2.",
+              "Бағыты өтемдік, бірақ қалдық модулі 2 емес, 10."
+            ]
+          },
+          {
+            "text": [
+              "A, остаток 2°/с",
+              "A, residual 2°/s",
+              "A, қалдық 2°/с"
+            ],
+            "feedback": [
+              "20 + (−18) = 2°/с.",
+              "20 + (−18) = 2°/s.",
+              "20 + (−18) = 2°/с."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Проба",
+          "Trial",
+          "Сынама"
+        ],
+        [
+          "Скорость головы, °/с",
+          "Head velocity, °/s",
+          "Бас жылдамдығы, °/с"
+        ],
+        [
+          "Скорость глаз в голове, °/с",
+          "Eye-in-head velocity, °/s",
+          "Көздің басқа қатысты жылдамдығы, °/с"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "A",
+            "A",
+            "A"
+          ],
+          20,
+          -18
+        ],
+        [
+          [
+            "B",
+            "B",
+            "B"
+          ],
+          20,
+          18
+        ],
+        [
+          [
+            "C",
+            "C",
+            "C"
+          ],
+          20,
+          -30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m10-arousal-state-control",
+    "moduleId": 10,
+    "title": [
+      "Состояние сети и фоновая активность",
+      "Network state and baseline activity",
+      "Желі күйі және фондық белсенділік"
+    ],
+    "opening": [
+      "Учебная модель ретикулярной активации выдаёт сигналы до и после одинаковой сенсорной метки.",
+      "A reticular-activation teaching model produces signals before and after a matched sensory marker.",
+      "Ретикулярлық белсену оқу моделі бірдей сезімдік белгіге дейін және кейін сигнал береді."
+    ],
+    "summary": [
+      "Изменения фоновой активности не следует принимать за усиление вызванного ответа без сопоставления с исходным уровнем.",
+      "Baseline activity changes should not be mistaken for altered evoked responses without baseline correction.",
+      "Фондық белсенділік өзгерісін бастапқы деңгеймен салыстырмай, шақырылған жауаптың күшеюі деп қабылдауға болмайды."
+    ],
+    "stages": [
+      {
+        "key": "compute",
+        "title": [
+          "Вычесть исходный уровень",
+          "Subtracting baseline",
+          "Бастапқы деңгейді азайту"
+        ],
+        "data": [
+          "В контрольной пробе до стимула 6 имп/с, после 13 имп/с, окна равной длины.",
+          "A control trial gives 6 spikes/s before and 13 after in matched windows.",
+          "Бақылау сынамасында ұзақтығы бірдей терезелерде стимулға дейін 6, кейін 13 имп/с."
+        ],
+        "task": [
+          "Чему равен прирост над фоном?",
+          "What is the increase over baseline?",
+          "Фоннан жоғары өсім қандай?"
+        ],
+        "mechanism": [
+          "Разность средних частот оценивает прирост над исходной активностью при равных окнах.",
+          "Subtracting mean rates estimates the increase over baseline in matched windows.",
+          "Ұзақтығы бірдей терезелердегі орташа жиіліктер айырмасы фон үстіндегі өсімді бағалайды."
+        ],
+        "correct": 2,
+        "options": [
+          {
+            "text": [
+              "13 имп/с",
+              "13 spikes/s",
+              "13 имп/с"
+            ],
+            "feedback": [
+              "Это итоговый уровень без вычитания.",
+              "That is the total post-stimulus rate.",
+              "Бұл бастапқыны азайтпаған соңғы деңгей."
+            ]
+          },
+          {
+            "text": [
+              "19 имп/с",
+              "19 spikes/s",
+              "19 имп/с"
+            ],
+            "feedback": [
+              "Сумма не выделяет прирост.",
+              "A sum does not isolate the increment.",
+              "Қосынды өсімді бөліп көрсетпейді."
+            ]
+          },
+          {
+            "text": [
+              "7 имп/с",
+              "7 spikes/s",
+              "7 имп/с"
+            ],
+            "feedback": [
+              "13 − 6 = 7.",
+              "13 − 6 = 7.",
+              "13 − 6 = 7."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "interpret",
+        "title": [
+          "Фон и вызванный прирост",
+          "Baseline and evoked increment",
+          "Фон және шақырылған өсім"
+        ],
+        "data": [
+          "Сравните состояния X и Y при одном и том же стимуле и окнах подсчёта.",
+          "Compare X and Y with the same stimulus and counting windows.",
+          "Бірдей стимул мен санау терезелерінде X пен Y-ді салыстырыңыз."
+        ],
+        "task": [
+          "Какой вывод сохраняется после поправки на фон?",
+          "What inference holds after baseline correction?",
+          "Фонды есептегеннен кейін қай қорытынды сақталады?"
+        ],
+        "mechanism": [
+          "У X и Y различается исходная частота, но измеренный прирост в этих окнах одинаков. Фоновая поправка не доказывает равенства всех свойств ответа или сенсорных входов.",
+          "X and Y have different baselines but the same measured increment in these windows. Baseline correction does not establish equivalence of all response properties or sensory inputs.",
+          "X пен Y-де бастапқы жиілік әртүрлі, бірақ осы терезелерде өлшенген өсім бірдей. Фонды ескеру жауаптың барлық қасиеті не сезімдік кірістер тең екенін дәлелдемейді."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "В X и Y прирост одинаков: 10 имп/с",
+              "X and Y have the same 10 spikes/s increment",
+              "X пен Y-де өсім бірдей: 10 имп/с"
+            ],
+            "feedback": [
+              "14 − 4 = 22 − 12.",
+              "14 − 4 = 22 − 12.",
+              "14 − 4 = 22 − 12."
+            ]
+          },
+          {
+            "text": [
+              "В Y прирост на 8 имп/с выше",
+              "Y gains 8 spikes/s more",
+              "Y-де өсім 8 имп/с-қа жоғары"
+            ],
+            "feedback": [
+              "На 8 увеличен и фон; сравните разности.",
+              "Its baseline is also 8 higher; compare differences.",
+              "Фон да 8-ге жоғары; айырмаларды салыстырыңыз."
+            ]
+          },
+          {
+            "text": [
+              "У X и Y фоновая частота одинаковая",
+              "X and Y have the same baseline rate",
+              "X пен Y-де фондық жиілік тең"
+            ],
+            "feedback": [
+              "В фоновых окнах 4 и 12 имп/с.",
+              "Baseline windows give 4 and 12 spikes/s.",
+              "Фондық терезелерде 4 және 12 имп/с."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Состояние",
+          "State",
+          "Күй"
+        ],
+        [
+          "До стимула, имп/с",
+          "Before stimulus, spikes/s",
+          "Стимулға дейін, имп/с"
+        ],
+        [
+          "После стимула, имп/с",
+          "After stimulus, spikes/s",
+          "Стимулдан кейін, имп/с"
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "X",
+            "X",
+            "X"
+          ],
+          4,
+          14
+        ],
+        [
+          [
+            "Y",
+            "Y",
+            "Y"
+          ],
+          12,
+          22
+        ],
+        [
+          [
+            "Z",
+            "Z",
+            "Z"
+          ],
+          8,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "exercise-r62-m10-orienting-modalities",
+    "moduleId": 10,
+    "title": [
+      "Два сигнала, одно ориентирование",
+      "Two signals, one orienting response",
+      "Екі сигнал, бір бағдарлау жауабы"
+    ],
+    "opening": [
+      "Модель ориентировочной сети верхних холмиков получает световой и звуковой импульсы.",
+      "A superior-colliculus orienting model receives light and sound pulses.",
+      "Жоғарғы төмпешіктердің бағдарлау моделі жарық және дыбыс импульстерін алады."
+    ],
+    "summary": [
+      "Превосходство над лучшим одиночным ответом не равнозначно превышению суммы обоих ответов.",
+      "Exceeding the best unisensory response is not the same as exceeding the sum of both.",
+      "Ең жақсы дара сезімдік жауаптан асу екі жауаптың қосындысынан асумен бірдей емес."
+    ],
+    "stages": [
+      {
+        "key": "reference",
+        "title": [
+          "Выбор двух критериев",
+          "Choosing two criteria",
+          "Екі критерийді таңдау"
+        ],
+        "data": [
+          "В тренировочной пробе одиночные ответы 5 и 7, совместный 9 импульсов над фоном.",
+          "In a practice trial single responses are 5 and 7, and the joint response is 9 spikes above baseline.",
+          "Жаттығу сынамасында дара жауаптар 5 және 7, бірлескен жауап фоннан жоғары 9 импульс."
+        ],
+        "task": [
+          "Как описать совместный ответ?",
+          "How should the joint response be described?",
+          "Бірлескен жауапты қалай сипаттайсыз?"
+        ],
+        "mechanism": [
+          "Для превосходства над сильнейшим сравнивают с максимумом; для сверхсуммарности сравнивают с суммой.",
+          "Exceeding the stronger input uses the maximum; superadditivity uses the sum.",
+          "Күштірек кірістен асуды максимуммен, қосындыдан асуды екі жауаптың қосындысымен салыстырады."
+        ],
+        "correct": 0,
+        "options": [
+          {
+            "text": [
+              "9 больше 7, но меньше 12",
+              "9 exceeds 7 but is below 12",
+              "9 саны 7-ден үлкен, бірақ 12-ден төмен"
+            ],
+            "feedback": [
+              "Оба критерия применены отдельно.",
+              "Both criteria are kept separate.",
+              "Екі критерий бөлек қолданылды."
+            ]
+          },
+          {
+            "text": [
+              "9 больше суммы",
+              "9 exceeds the sum",
+              "9 қосындыдан үлкен"
+            ],
+            "feedback": [
+              "Сумма равна 12.",
+              "The sum is 12.",
+              "Қосынды 12-ге тең."
+            ]
+          },
+          {
+            "text": [
+              "9 не больше сильнейшего",
+              "9 does not exceed the stronger",
+              "9 ең күшті жауаптан аспайды"
+            ],
+            "feedback": [
+              "9 больше 7.",
+              "9 exceeds 7.",
+              "9 саны 7-ден үлкен."
+            ]
+          }
+        ]
+      },
+      {
+        "key": "compare",
+        "title": [
+          "Зависимость от совпадения",
+          "Dependence on alignment",
+          "Қабаттасуға тәуелділік"
+        ],
+        "data": [
+          "В совместной и разнесённой пробах интенсивности по отдельности одинаковы.",
+          "Individual stimulus strengths are matched in simultaneous and offset trials.",
+          "Бір мезгілдегі және алшақ сынамаларда жеке стимулдардың күші бірдей."
+        ],
+        "task": [
+          "Какой вывод строго следует из таблицы?",
+          "Which conclusion follows strictly from the table?",
+          "Кестеден қандай қорытынды тікелей шығады?"
+        ],
+        "mechanism": [
+          "Усиление относительно сильнейшего в совпадающей пробе не сверхсуммарно: 8 выше 6, но ниже 10.",
+          "Coincident enhancement relative to the strongest input is not superadditive: 8 is above 6 but below 10.",
+          "Қабаттасқан сынамадағы күшею қосындыдан аспайды: 8 саны 6-дан жоғары, бірақ 10-нан төмен."
+        ],
+        "correct": 1,
+        "options": [
+          {
+            "text": [
+              "Совместный ответ выше суммы одиночных",
+              "The aligned response exceeds the sum",
+              "Қабаттасқан жауап даралардың қосындысынан жоғары"
+            ],
+            "feedback": [
+              "8 меньше 6 + 4.",
+              "8 is below 6 + 4.",
+              "8 саны 6 + 4-тен төмен."
+            ]
+          },
+          {
+            "text": [
+              "При совпадении 8 импульсов, при разнесении 6; сумма одиночных ответов равна 10",
+              "Simultaneous: 8 spikes; offset: 6; sum of single responses: 10",
+              "Бір мезгілде 8 импульс, уақыт бойынша бөлек 6; дара жауаптардың қосындысы 10"
+            ],
+            "feedback": [
+              "Сравниваются обе парные пробы и сумма одиночных.",
+              "This compares both paired trials and the sum of singles.",
+              "Екі жұп сынама да, дара жауаптар қосындысы да салыстырылған."
+            ]
+          },
+          {
+            "text": [
+              "Совпадение не меняет ответ",
+              "Alignment makes no difference",
+              "Қабаттасу жауапты өзгертпейді"
+            ],
+            "feedback": [
+              "В двух парных пробах 8 против 6.",
+              "The paired values are 8 versus 6.",
+              "Жұп сынамаларда 8 және 6."
+            ]
+          }
+        ]
+      }
+    ],
+    "visual": {
+      "stage": 1,
+      "columns": [
+        [
+          "Условие",
+          "Condition",
+          "Жағдай"
+        ],
+        [
+          "Ответ над фоном, имп.",
+          "Response above baseline, spikes",
+          "Фон үстіндегі жауап, имп."
+        ]
+      ],
+      "rows": [
+        [
+          [
+            "Свет",
+            "Light",
+            "Жарық"
+          ],
+          6
+        ],
+        [
+          [
+            "Звук",
+            "Sound",
+            "Дыбыс"
+          ],
+          4
+        ],
+        [
+          [
+            "Свет и звук вместе",
+            "Light and sound together",
+            "Жарық пен дыбыс бірге"
+          ],
+          8
+        ],
+        [
+          [
+            "С разнесением",
+            "Temporally offset",
+            "Уақытта алшақ"
+          ],
+          6
+        ]
+      ]
+    }
+  }
+]
