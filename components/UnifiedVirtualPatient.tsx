@@ -206,7 +206,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
     <VirtualPatientPreview key={`${caseId}:${language}`} caseId={caseId} language={language}
-      stageHeadingId={stageHeadingId} published={evidence?.kind === "published-case"} />
+      taskHeadingRef={stageTaskRef} published={evidence?.kind === "published-case"} />
     <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <progress value={state.current + 1} max={6} aria-label={`${c.stage} ${state.current + 1}/6`} />

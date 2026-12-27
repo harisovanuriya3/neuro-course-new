@@ -216,3 +216,20 @@
 
 .stageTaskHeading { scroll-margin-top: 5.5rem; }
 .stageTaskHeading:focus-visible { outline: 2px solid #0a7190; outline-offset: 3px; border-radius: 4px; }
+
+.previewChoices {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto);
+  gap: .55rem; align-items: start; margin: .75rem 0 1.1rem;
+}
+.previewChoices .casePreview { margin: 0; }
+.previewSkip {
+  min-height: 62px; padding: .65rem .85rem; border: 2px solid #075668;
+  border-radius: 12px; background: #fff; color: #064758; font-weight: 750;
+  cursor: pointer; overflow-wrap: anywhere; line-height: 1.25;
+}
+.previewSkip:hover { background: #eaf6f8; }
+.previewSkip:focus-visible { outline: 3px solid #0a7190; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .previewChoices { grid-template-columns: minmax(0, 1fr); }
+  .previewSkip { min-height: 48px; }
+}

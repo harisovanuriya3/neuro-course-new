@@ -210,7 +210,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         : diagnosisCopy[language].note;
   return <article className={styles.patient}>
     <h1>{c.title}</h1><p>{c.intro}</p>
-    <VirtualPatientPreview key={language} caseId="original" language={language} stageHeadingId={stageHeadingId} />
+    <VirtualPatientPreview key={language} caseId="original" language={language} taskHeadingRef={stageTaskRef} />
     <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
     <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} aria-current={i===stage ? "step" : undefined} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={() => {
       if (locked) return;
