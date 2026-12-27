@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "word-ink-conflict",
+  "stageId": "vp-23-word-ink-conflict-neutral",
+  "media": "m23-word-ink-conflict-r33",
+  "draw": "r29-m23",
+  "published": false,
+  "credit": "Stroop (1935) · doi:10.1037/h0054651",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Слово и цвет чернил",
+    "en": "The word and its ink",
+    "kk": "Сөз және сия түсі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "На экране виртуальной лаборатории показаны слова. Правило ответа задаётся отдельно."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual lab displays words and separately specifies the response rule."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды зертханада сөздер көрсетіліп, жауап ережесі бөлек беріледі."
+    ]
+  },
+  "ru": [
+    [
+      "Правило ответа",
+      "Называется цвет чернил, не слово."
+    ],
+    [
+      "Нейтральная опора",
+      "Противоречащие пробы 690 мс, нейтральные 615 мс, совпадающие 580 мс. Числа условные."
+    ],
+    [
+      "Предел",
+      "Разница совместима с конкуренцией ответа; сама по себе она не измеряет отдельную нейронную систему, диагноз или устойчивую черту."
+    ]
+  ],
+  "en": [
+    [
+      "Response rule",
+      "Name the ink, not the word."
+    ],
+    [
+      "A neutral baseline",
+      "Incongruent trials 690 ms, neutral 615 ms, congruent 580 ms. Values are simulated."
+    ],
+    [
+      "Limit",
+      "The contrast fits response competition; it does not by itself identify a neural system, diagnosis, or stable trait."
+    ]
+  ],
+  "kk": [
+    [
+      "Жауап ережесі",
+      "Сөзді емес, сияның түсін атау керек."
+    ],
+    [
+      "Бейтарап тірек",
+      "Сәйкеспейтін сынама 690 мс, бейтарап 615 мс, сәйкес 580 мс. Сандар шартты."
+    ],
+    [
+      "Шектеу",
+      "Айырма жауап бәсекесіне сай, бірақ нейрондық жүйені, диагнозды не тұрақты қасиетті жеке анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

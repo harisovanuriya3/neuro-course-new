@@ -1,0 +1,1462 @@
+{
+  "m1": {
+    "media": "m01-before-the-dot-r33",
+    "published": false,
+    "credit": "Posner, Snyder & Davidson (1980), Attention and the detection of signals · DOI 10.1037/0096-3445.109.2.160 · https://pubmed.ncbi.nlm.nih.gov/7381367/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "До появления точки",
+      "en": "Before the Dot",
+      "kk": "Нүкте шыққанға дейін"
+    },
+    "intro": {
+      "ru": [
+        "До появления точки",
+        "Учебная модель сравнивает ответы на одну и ту же точку в нескольких условиях."
+      ],
+      "en": [
+        "Before the Dot",
+        "A teaching model compares responses to the same dot across several conditions."
+      ],
+      "kk": [
+        "Нүкте шыққанға дейін",
+        "Оқу моделі бір нүктеге әртүрлі жағдайда берілген жауаптарды салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Одна точка",
+        "Та же яркость и та же кнопка."
+      ],
+      [
+        "Контроль ответов",
+        "Без точки: 1 ложное нажатие из 20 в каждом условии."
+      ],
+      [
+        "Три задержки",
+        "Верная подсказка 250, нейтральная 280, неверная 320 мс."
+      ]
+    ],
+    "en": [
+      [
+        "One dot",
+        "Same brightness and same key."
+      ],
+      [
+        "Response control",
+        "No dot: 1 false press per 20 in each condition."
+      ],
+      [
+        "Three latencies",
+        "Valid 250, neutral 280, invalid 320 ms."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір нүкте",
+        "Жарықтық та, батырма да бірдей."
+      ],
+      [
+        "Жауапты бақылау",
+        "Нүктесіз: әр жағдайда 20 сынақта 1 жалған басу."
+      ],
+      [
+        "Үш кідіріс",
+        "Дұрыс белгі 250, бейтарап 280, жаңылыс 320 мс."
+      ]
+    ],
+    "draw": "r29-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-four-quiet-intervals-r33",
+    "published": false,
+    "credit": "Barry et al. (2007), EEG differences between eyes-closed and eyes-open resting conditions · DOI 10.1016/j.clinph.2007.07.028 · https://pubmed.ncbi.nlm.nih.gov/17911042/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Четыре тихих интервала",
+      "en": "Four Quiet Intervals",
+      "kk": "Төрт тыныш аралық"
+    },
+    "intro": {
+      "ru": [
+        "Четыре тихих интервала",
+        "В учебной модели сравнивают четыре короткие записи покоя, сделанные в разных условиях."
+      ],
+      "en": [
+        "Four Quiet Intervals",
+        "A teaching model compares four short resting recordings in different conditions."
+      ],
+      "kk": [
+        "Төрт тыныш аралық",
+        "Оқу моделінде әртүрлі жағдайдағы төрт қысқа тыныштық жазбасы салыстырылады."
+      ]
+    },
+    "ru": [
+      [
+        "Спектр записи",
+        "В двух окнах максимум находится около 10 Гц."
+      ],
+      [
+        "Канал движений",
+        "Всплеск при открывании отделён от стабильного окна."
+      ],
+      [
+        "Мощность в четырёх окнах",
+        "Закрыто → открыто → открыто → закрыто: 18 → 6 → 7 → 17 мкВ²."
+      ]
+    ],
+    "en": [
+      [
+        "Recording spectrum",
+        "Two windows show a peak near 10 Hz."
+      ],
+      [
+        "Movement trace",
+        "The opening transient is separate from the stable window."
+      ],
+      [
+        "Power in four windows",
+        "Closed → open → open → closed: 18 → 6 → 7 → 17 μV²."
+      ]
+    ],
+    "kk": [
+      [
+        "Жазба спектрі",
+        "Екі терезеде шың шамамен 10 Гц."
+      ],
+      [
+        "Қимыл ізі",
+        "Көз ашқандағы өткінші шың тұрақты терезеден бөлек."
+      ],
+      [
+        "Төрт терезедегі қуат",
+        "Жұмық → ашық → ашық → жұмық: 18 → 6 → 7 → 17 мкВ²."
+      ]
+    ],
+    "draw": "r29-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-sections-from-two-fibres-r33",
+    "published": false,
+    "credit": "Michailov et al. (2004), Axonal neuregulin-1 regulates myelin sheath thickness · DOI 10.1126/science.1097851 · https://pubmed.ncbi.nlm.nih.gov/15044753/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Срезы двух волокон",
+      "en": "Sections from Two Fibres",
+      "kk": "Екі талшықтың кесіндісі"
+    },
+    "intro": {
+      "ru": [
+        "Срезы двух волокон",
+        "Виртуальный микроскоп показывает два условных периферических волокна. Нужно сравнить размеры на поперечных срезах."
+      ],
+      "en": [
+        "Sections from Two Fibres",
+        "A virtual microscope displays two fictional peripheral fibres. Compare their dimensions in cross-section."
+      ],
+      "kk": [
+        "Екі талшықтың кесіндісі",
+        "Виртуалды микроскоп екі шартты шеткі талшықты көрсетеді. Көлденең кесіндідегі өлшемдерді салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Две границы",
+        "Внутренний диаметр относится к аксону; наружный включает миелин."
+      ],
+      [
+        "Два условных среза",
+        "Аксон 6 мкм в обоих; наружный диаметр 8 и 10 мкм."
+      ],
+      [
+        "Геометрия оболочки",
+        "A: 1 мкм и g = 0,75; B: 2 мкм и g = 0,60."
+      ]
+    ],
+    "en": [
+      [
+        "Two boundaries",
+        "Inner diameter is the axon; outer includes myelin."
+      ],
+      [
+        "Two model sections",
+        "Axon 6 μm in both; outer diameters 8 and 10 μm."
+      ],
+      [
+        "Sheath geometry",
+        "A: 1 μm and g = 0.75; B: 2 μm and g = 0.60."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі шекара",
+        "Ішкі диаметр аксонға тиесілі; сыртқысы миелинді қамтиды."
+      ],
+      [
+        "Екі шартты кесінді",
+        "Екеуінде де аксон 6 мкм; сыртқы диаметрлері 8 және 10 мкм."
+      ],
+      [
+        "Қабық геометриясы",
+        "A: 1 мкм және g = 0,75; B: 2 мкм және g = 0,60."
+      ]
+    ],
+    "draw": "r29-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-a-bend-in-the-line-r33",
+    "published": false,
+    "credit": "Funahashi et al. (2003), Role of the hyperpolarization-activated cation current (Ih) in pacemaker activity in area postrema neurons of rat brain slices · DOI 10.1113/jphysiol.2003.047191 · https://pubmed.ncbi.nlm.nih.gov/12897173/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Изгиб линии",
+      "en": "A Bend in the Trace",
+      "kk": "Сызықтың иілімі"
+    },
+    "intro": {
+      "ru": [
+        "Изгиб линии",
+        "Цифровая модель показывает напряжение мембраны и отдельную дорожку входного сигнала."
+      ],
+      "en": [
+        "A Bend in the Trace",
+        "A digital model shows membrane voltage alongside a separate input trace."
+      ],
+      "kk": [
+        "Сызықтың иілімі",
+        "Цифрлық модель мембрана кернеуін және кіріс сигналын бөлек көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Две дорожки",
+        "Вход остаётся отрицательным; напряжение меняется от −60 до −82 мВ."
+      ],
+      [
+        "Поздний участок",
+        "Напряжение поднимается от −82 до −72 мВ до конца входного сигнала."
+      ],
+      [
+        "Цифровое сравнение",
+        "Начальный минимум −82 мВ в обоих режимах; позднее −72 с Ih и −81 без Ih."
+      ]
+    ],
+    "en": [
+      [
+        "Two traces",
+        "Input remains negative; voltage moves from −60 to −82 mV."
+      ],
+      [
+        "Late segment",
+        "Voltage rises from −82 to −72 mV before the input ends."
+      ],
+      [
+        "Digital comparison",
+        "Early minimum −82 mV in both modes; later −72 with Ih and −81 without Ih."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі із",
+        "Кіріс теріс күйде; кернеу −60-тан −82 мВ-қа түседі."
+      ],
+      [
+        "Кеш бөлік",
+        "Кіріс аяқталмай тұрып кернеу −82-ден −72 мВ-қа көтеріледі."
+      ],
+      [
+        "Цифрлық салыстыру",
+        "Ерте минимум екеуінде −82 мВ; кеште Ih барда −72, онсыз −81 мВ."
+      ]
+    ],
+    "draw": "r29-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-two-recording-locations-r33",
+    "published": false,
+    "credit": "Asztely, Erdemli & Kullmann (1997) · PMID 9052798",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Две точки регистрации",
+      "en": "Two recording locations",
+      "kk": "Екі тіркеу нүктесі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В учебной программе доступны записи из двух точек около одного синапса."
+      ],
+      "en": [
+        "Opening",
+        "A teaching program shows recordings at two locations near one synapse."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Оқу бағдарламасында бір синапс маңындағы екі нүктенің жазбасы бар."
+      ]
+    },
+    "ru": [
+      [
+        "Первый пик",
+        "При одинаковом выбросе ранние локальные пики в модели одинаковы: 1,00 условной единицы."
+      ],
+      [
+        "Изменение захвата",
+        "При меньшем захвате спад до 0,25 занимает 12 вместо 4 миллисекунд. Пик в соседней точке 0,16 вместо 0,04."
+      ],
+      [
+        "Контроль ответа",
+        "При одинаковом заданном профиле глутамата ток 18 пикоампер в обоих режимах. Цифры не являются нормативами."
+      ]
+    ],
+    "en": [
+      [
+        "The first peak",
+        "Matched release produces equal early local peaks of one arbitrary unit in the model."
+      ],
+      [
+        "Changing uptake",
+        "Reducing uptake lengthens decay to 0.25 from four to twelve milliseconds. The nearby peak rises from 0.04 to 0.16."
+      ],
+      [
+        "Response control",
+        "The same imposed glutamate profile evokes an 18 picoampere peak in both conditions. The numbers are not reference values."
+      ]
+    ],
+    "kk": [
+      [
+        "Алғашқы шың",
+        "Бірдей бөлінуде модельдегі ерте жергілікті шыңдар тең: 1,00 шартты бірлік."
+      ],
+      [
+        "Қайта қармауды өзгерту",
+        "Қайта қармау азайғанда 0,25-ке төмендеу 4 емес, 12 миллисекунд. Көрші шың 0,04 орнына 0,16."
+      ],
+      [
+        "Жауапты бақылау",
+        "Бірдей глутамат бейінінде екі режимде де ток шыңы 18 пикоампер. Мәндер норма емес."
+      ]
+    ],
+    "draw": "r29-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-scale-three-inputs-r33",
+    "published": false,
+    "credit": "Turrigiano et al. (1998) · doi:10.1038/36103",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Три входа клетки",
+      "en": "Three inputs to a cell",
+      "kk": "Жасушаның үш кірісі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сравните начальную и последующую записи."
+      ],
+      "en": [
+        "Opening",
+        "Compare initial and later records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Бастапқы және кейінгі жазбаларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Три входа",
+        "A, B и C"
+      ],
+      [
+        "Исходные пики",
+        "8 · 12 · 20 пА"
+      ],
+      [
+        "Поздние пики",
+        "12 · 18 · 30 пА"
+      ]
+    ],
+    "en": [
+      [
+        "Three inputs",
+        "A, B and C"
+      ],
+      [
+        "Initial peaks",
+        "8 · 12 · 20 pA"
+      ],
+      [
+        "Later peaks",
+        "12 · 18 · 30 pA"
+      ]
+    ],
+    "kk": [
+      [
+        "Үш кіріс",
+        "A, B және C"
+      ],
+      [
+        "Бастапқы шыңдар",
+        "8 · 12 · 20 пА"
+      ],
+      [
+        "Кейінгі шыңдар",
+        "12 · 18 · 30 пА"
+      ]
+    ],
+    "draw": "r29-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-response-after-repetition-r33",
+    "published": false,
+    "credit": "Pinsker et al. (1970) · doi:10.1126/science.167.3926.1740",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Ответ на повторение",
+      "en": "Response to repetition",
+      "kk": "Қайталауға жауап"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сравните ранний и поздний ответ."
+      ],
+      "en": [
+        "Opening",
+        "Compare the early and late response."
+      ],
+      "kk": [
+        "Басталуы",
+        "Ерте және кеш жауапты салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Первый повторяемый вход",
+        "Ответ 8 мм"
+      ],
+      [
+        "Десятый тот же вход",
+        "Ответ 3 мм"
+      ],
+      [
+        "Следующая старая проба после нового события",
+        "Ответ 7 мм"
+      ]
+    ],
+    "en": [
+      [
+        "First repeated input",
+        "Response 8 mm"
+      ],
+      [
+        "Tenth matched input",
+        "Response 3 mm"
+      ],
+      [
+        "Same test after a novel event",
+        "Response 7 mm"
+      ]
+    ],
+    "kk": [
+      [
+        "Алғашқы қайталанатын кіріс",
+        "Жауап 8 мм"
+      ],
+      [
+        "Оныншы бірдей кіріс",
+        "Жауап 3 мм"
+      ],
+      [
+        "Жаңа оқиғадан кейінгі сол сынама",
+        "Жауап 7 мм"
+      ]
+    ],
+    "draw": "r29-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m8": {
+    "media": "m08-two-small-sensory-areas-r33",
+    "published": true,
+    "credit": "Satpute et al. (2013) · doi:10.1097/NRL.0b013e31827c6c0e",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два участка чувствительности",
+      "en": "Two sensory areas",
+      "kk": "Сезімталдықтың екі аймағы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сопоставьте записи осмотра."
+      ],
+      "en": [
+        "Opening",
+        "Compare the examination records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Тексеру жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Кисть слева",
+        "Дистальные участки I–II пальцев"
+      ],
+      [
+        "Ротовая область слева",
+        "Угол рта и язык"
+      ],
+      [
+        "Другие функции",
+        "Сила и походка сохранены"
+      ]
+    ],
+    "en": [
+      [
+        "Left hand",
+        "Distal digits I–II"
+      ],
+      [
+        "Left oral area",
+        "Corner of mouth and tongue"
+      ],
+      [
+        "Other functions",
+        "Normal strength and gait"
+      ]
+    ],
+    "kk": [
+      [
+        "Сол қол",
+        "I–II саусақтардың ұш жағы"
+      ],
+      [
+        "Сол ауыз аймағы",
+        "Ауыз бұрышы мен тіл"
+      ],
+      [
+        "Өзге қызметтер",
+        "Күш пен жүріс қалыпты"
+      ]
+    ],
+    "draw": "r29-m8",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-brief-shoulder-jerks-r33",
+    "published": true,
+    "credit": "Alroughani et al. (2015) · doi:10.1186/s12883-015-0271-y",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Короткие движения плеча",
+      "en": "Brief shoulder movements",
+      "kk": "Иықтың қысқа қимылдары"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сопоставьте наблюдение и записи."
+      ],
+      "en": [
+        "Opening",
+        "Compare the observation and records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Бақылау мен жазбаларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Движение",
+        "Рывки левого плеча и руки"
+      ],
+      [
+        "Нервная проводимость",
+        "В пределах нормы"
+      ],
+      [
+        "ЭМГ",
+        "Пачки 1–3 Гц · группы C3–C6"
+      ]
+    ],
+    "en": [
+      [
+        "Movement",
+        "Left shoulder and arm jerks"
+      ],
+      [
+        "Nerve conduction",
+        "Within normal limits"
+      ],
+      [
+        "EMG",
+        "Bursts at 1–3 Hz · C3–C6 groups"
+      ]
+    ],
+    "kk": [
+      [
+        "Қимыл",
+        "Сол иық пен қолдың жұлқынуы"
+      ],
+      [
+        "Жүйке өткізгіштігі",
+        "Қалыпты"
+      ],
+      [
+        "ЭМГ",
+        "1–3 Гц разряд топтары · C3–C6 топтары"
+      ]
+    ],
+    "draw": "r29-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m10": {
+    "media": "m10-rightward-standing-r33",
+    "published": true,
+    "credit": "Sparaco et al. (2022) · doi:10.4103/bc.bc_39_22",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Запись о равновесии",
+      "en": "A record of balance",
+      "kk": "Тепе-теңдік туралы жазба"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Изучите записи о стойке и ходьбе."
+      ],
+      "en": [
+        "Opening",
+        "Review the standing and walking records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Тұру мен жүру жазбаларын қараңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Стойка и ходьба",
+        "Тенденция отклоняться вправо"
+      ],
+      [
+        "Субъективное ощущение",
+        "Вращение не отмечалось"
+      ],
+      [
+        "Координация",
+        "Лёгкая атаксия справа"
+      ]
+    ],
+    "en": [
+      [
+        "Standing and walking",
+        "Tendency to fall toward the right"
+      ],
+      [
+        "Reported sensation",
+        "No spinning vertigo"
+      ],
+      [
+        "Coordination",
+        "Mild right limb ataxia"
+      ]
+    ],
+    "kk": [
+      [
+        "Тұру және жүру",
+        "Оң жаққа ауытқу"
+      ],
+      [
+        "Субъективті сезім",
+        "Айналмалы бас айналу болмаған"
+      ],
+      [
+        "Үйлесім",
+        "Оң аяқ-қолдың жеңіл атаксиясы"
+      ]
+    ],
+    "draw": "r29-m10",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-grasp-without-transport-r33",
+    "published": true,
+    "credit": "Cavina-Pratesi et al. (2010). Impaired grasping in a patient with optic ataxia. https://pubmed.ncbi.nlm.nih.gov/19766131/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Предмет в двух местах",
+      "en": "An object in two places",
+      "kk": "Екі орындағы зат"
+    },
+    "intro": {
+      "ru": [
+        "Предмет в двух местах",
+        "Сопоставьте, как расположение предмета меняло одно движение руки."
+      ],
+      "en": [
+        "An object in two places",
+        "Compare how an object’s location changed one hand action."
+      ],
+      "kk": [
+        "Екі орындағы зат",
+        "Заттың орны бір қол қимылын қалай өзгерткенін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Далеко",
+        "Для захвата руку надо было перенести к предмету."
+      ],
+      [
+        "Рядом",
+        "Предмет располагался рядом с кистью."
+      ],
+      [
+        "Раскрытие",
+        "Отклонение при близком расположении не выявили."
+      ]
+    ],
+    "en": [
+      [
+        "Far",
+        "Grasping required moving the hand toward the target."
+      ],
+      [
+        "Near",
+        "The object was next to the hand."
+      ],
+      [
+        "Aperture",
+        "The deficit was not found with the nearby object."
+      ]
+    ],
+    "kk": [
+      [
+        "Алыста",
+        "Затты ұстау үшін қолды оған жеткізу қажет болды."
+      ],
+      [
+        "Жақында",
+        "Зат қол басының жанында тұрды."
+      ],
+      [
+        "Ашылу",
+        "Зат жақын тұрғанда ауытқу анықталмады."
+      ]
+    ],
+    "draw": "r29-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "m12-reward-expectation-trace-r33",
+    "published": false,
+    "credit": "Hollerman & Schultz (1998). Dopamine neurons report an error in the temporal prediction of reward during learning. https://doi.org/10.1038/1124",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Одна награда, разные записи",
+      "en": "One reward, different traces",
+      "kk": "Бір сыйақы, әртүрлі жазба"
+    },
+    "intro": {
+      "ru": [
+        "Одна награда, разные записи",
+        "В учебном сценарии сравните виртуальный сигнал при нескольких исходах одной задачи."
+      ],
+      "en": [
+        "One reward, different traces",
+        "In this teaching scenario, compare a virtual signal across outcomes of one task."
+      ],
+      "kk": [
+        "Бір сыйақы, әртүрлі жазба",
+        "Оқу үлгісінде бір тапсырманың бірнеше нәтижесіндегі виртуалды сигналды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Ожидаемая награда",
+        "Сигнал в момент получения — 0 усл. ед."
+      ],
+      [
+        "Неожиданная награда",
+        "Та же награда, сигнал +4 усл. ед."
+      ],
+      [
+        "Виртуальная шкала",
+        "Числа вымышлены."
+      ]
+    ],
+    "en": [
+      [
+        "Expected reward",
+        "Readout at delivery: 0 a.u."
+      ],
+      [
+        "Unexpected reward",
+        "Same reward; signal +4 a.u."
+      ],
+      [
+        "Virtual scale",
+        "Values are fictional."
+      ]
+    ],
+    "kk": [
+      [
+        "Күтілген сыйақы",
+        "Алған сәттегі сигнал: 0 шартты бірлік."
+      ],
+      [
+        "Күтпеген сыйақы",
+        "Сол сыйақы; сигнал +4 шартты бірлік."
+      ],
+      [
+        "Виртуалды шкала",
+        "Мәндер ойдан шығарылған."
+      ]
+    ],
+    "draw": "r29-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-speech-timing-isolated-r33",
+    "published": true,
+    "credit": "Ogawa et al. (2013). Cerebellar dysarthria, Patient 1. https://doi.org/10.2478/s11536-013-0213-2",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Две двигательные записи",
+      "en": "Two motor records",
+      "kk": "Қимылдың екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Две двигательные записи",
+        "Сопоставьте описания речи и других движений одного человека."
+      ],
+      "en": [
+        "Two motor records",
+        "Compare speech and other movement findings from one person."
+      ],
+      "kk": [
+        "Қимылдың екі жазбасы",
+        "Бір адамның сөйлеуі мен басқа қимылдарының сипаттамасын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Речь",
+        "Ритм речи был нарушен."
+      ],
+      [
+        "Руки и ноги",
+        "Двусторонние пробы координации были нормальными."
+      ],
+      [
+        "Ходьба",
+        "Атаксию походки не описали."
+      ]
+    ],
+    "en": [
+      [
+        "Speech",
+        "Speech rhythm was impaired."
+      ],
+      [
+        "Arms and legs",
+        "Bilateral limb coordination tests were normal."
+      ],
+      [
+        "Walking",
+        "No gait ataxia was reported."
+      ]
+    ],
+    "kk": [
+      [
+        "Сөйлеу",
+        "Сөйлеу ырғағы бұзылған."
+      ],
+      [
+        "Қол мен аяқ",
+        "Екі жақтағы аяқ-қол үйлесімі сынақтары қалыпты болды."
+      ],
+      [
+        "Жүру",
+        "Жүріс атаксиясы сипатталмаған."
+      ]
+    ],
+    "draw": "r29-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-thalamic-wake-episodes-r33",
+    "published": true,
+    "credit": "Luigetti et al. (2011). Bilateral thalamic stroke transiently reduces arousals and NREM sleep instability. https://pubmed.ncbi.nlm.nih.gov/21059468/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Состояния на записи",
+      "en": "States on a recording",
+      "kk": "Жазбадағы күйлер"
+    },
+    "intro": {
+      "ru": [
+        "Состояния на записи",
+        "Сопоставьте отметки сна и бодрствования со структурной находкой."
+      ],
+      "en": [
+        "States on a recording",
+        "Compare the sleep and wake labels with the structural finding."
+      ],
+      "kk": [
+        "Жазбадағы күйлер",
+        "Ұйқы мен сергектік белгілерін құрылымдық өзгеріспен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Запись",
+        "Сон и бодрствование различались."
+      ],
+      [
+        "День",
+        "Состояния менялись нерегулярно."
+      ],
+      [
+        "Ночь",
+        "Нерегулярность отмечалась и ночью."
+      ]
+    ],
+    "en": [
+      [
+        "Recording",
+        "Sleep and wake episodes were distinguished."
+      ],
+      [
+        "Day",
+        "States recurred irregularly."
+      ],
+      [
+        "Night",
+        "Irregularity was also present at night."
+      ]
+    ],
+    "kk": [
+      [
+        "Жазба",
+        "Ұйқы мен сергектік эпизодтары ажыратылды."
+      ],
+      [
+        "Күндіз",
+        "Күйлер ретсіз қайталанды."
+      ],
+      [
+        "Түнде",
+        "Ретсіздік түнде де байқалды."
+      ]
+    ],
+    "draw": "r29-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-second-word-window-r33",
+    "published": false,
+    "credit": "Anderson & Phelps (2001). Lesions of the human amygdala impair enhanced perception of emotionally salient events. PMID 11357132",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два слова в потоке",
+      "en": "Two words in a stream",
+      "kk": "Ағындағы екі сөз"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр показывает результаты для двух отмеченных слов в быстром потоке."
+      ],
+      "en": [
+        "Opening",
+        "A simulator shows results for two marked words in a rapid stream."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор жылдам ағындағы екі белгіленген сөздің нәтижесін көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Первое слово",
+        "Обе группы моделей одинаково распознают первое слово."
+      ],
+      [
+        "Короткий интервал",
+        "При коротком интервале в базовой модели второе нейтральное слово замечают реже, чем при длинном."
+      ],
+      [
+        "Два типа слова",
+        "На коротком интервале базовая модель чаще замечает эмоционально значимое второе слово, чем нейтральное; в сравнительной модели преимущества нет."
+      ]
+    ],
+    "en": [
+      [
+        "First word",
+        "Both model groups identify the first word equally well."
+      ],
+      [
+        "Short interval",
+        "In the baseline model, a neutral second word is reported less often at a short interval than at a long one."
+      ],
+      [
+        "Two word types",
+        "At short spacing, the baseline model reports a salient second word more often than a neutral one; the comparison model has no advantage."
+      ]
+    ],
+    "kk": [
+      [
+        "Бірінші сөз",
+        "Модельдердің екі тобы да бірінші сөзді бірдей таниды."
+      ],
+      [
+        "Қысқа аралық",
+        "Бастапқы модельде бейтарап екінші сөз қысқа аралықта ұзақ аралыққа қарағанда сирек байқалады."
+      ],
+      [
+        "Сөздің екі түрі",
+        "Қысқа аралықта бастапқы модель эмоциялық маңызы бар екінші сөзді бейтарап сөзден жиірек байқайды; салыстыру моделінде артықшылық жоқ."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-two-hands-praxis-r33",
+    "published": true,
+    "credit": "Watson & Heilman (1983). Callosal apraxia. PMID 6850274",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Действия правой и левой руки",
+      "en": "Actions with either hand",
+      "kk": "Оң және сол қол әрекеттері"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Опубликованный случай сопоставляет выполнение освоенных действий и данные о межполушарных связях."
+      ],
+      "en": [
+        "Opening",
+        "A published case compares skilled actions and evidence about connections between hemispheres."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған жағдайда меңгерілген әрекеттер мен ми сыңарлары байланысының деректері салыстырылады."
+      ]
+    },
+    "ru": [
+      [
+        "Сторона нарушения",
+        "Авторы описали апраксию, ограниченную левой рукой."
+      ],
+      [
+        "Дополнительное наблюдение",
+        "Апраксическая аграфия также была ограничена левой рукой."
+      ],
+      [
+        "Связи полушарий",
+        "В начале наблюдения авторы описали функционально полное разобщение полушарий через мозолистое тело."
+      ]
+    ],
+    "en": [
+      [
+        "Side of impairment",
+        "The authors reported apraxia confined to the left hand."
+      ],
+      [
+        "Another observation",
+        "Apraxic agraphia was also confined to the left hand."
+      ],
+      [
+        "Interhemispheric connections",
+        "Early in the case, the authors described functionally complete callosal disconnection."
+      ]
+    ],
+    "kk": [
+      [
+        "Бұзылыс жағы",
+        "Авторлар тек сол қолмен шектелген апраксияны сипаттады."
+      ],
+      [
+        "Қосымша бақылау",
+        "Апраксиялық аграфия да сол қолмен шектелген."
+      ],
+      [
+        "Ми сыңарларының байланысы",
+        "Бастапқыда авторлар сүйелді дене арқылы ми сыңарларының қызметтік толық ажырауын сипаттады."
+      ]
+    ],
+    "draw": "r29-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-brush-surround-response-r33",
+    "published": false,
+    "credit": "Torebjörk et al. (1992). Central changes in processing of mechanoreceptive input. PMID 1593489",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две области и два сигнала",
+      "en": "Two zones and two signals",
+      "kk": "Екі аймақ және екі сигнал"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр сопоставляет сенсорные ответы в двух соседних областях."
+      ],
+      "en": [
+        "Opening",
+        "A simulator compares sensory responses in two neighboring zones."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор көршілес екі аймақтың сезімдік жауабын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Исходная проба",
+        "Лёгкое касание до изменения параметров не вызывает боли ни в одной зоне."
+      ],
+      [
+        "Ответ после изменения",
+        "То же лёгкое касание в соседней зоне теперь вызывает модельный сигнал боли."
+      ],
+      [
+        "Механический вход",
+        "Механорецепторный вход в симуляции одинаков до и после изменения параметра обработки."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline probe",
+        "Before the parameter change, light touch is not painful in either zone."
+      ],
+      [
+        "Response after the change",
+        "The same light touch in the neighboring zone now evokes simulated pain."
+      ],
+      [
+        "Mechanical input",
+        "Simulated mechanoreceptive input is unchanged across the processing parameter change."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы сынама",
+        "Параметр өзгермей тұрып жеңіл жанасу еш аймақта ауыртпайды."
+      ],
+      [
+        "Өзгерістен кейінгі жауап",
+        "Көрші аймақтағы сол жеңіл жанасу енді модельдік ауырсыну тудырады."
+      ],
+      [
+        "Механикалық кіріс",
+        "Өңдеу параметрі өзгерсе де, модельдегі механорецепторлық кіріс бірдей."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-word-ink-conflict-r33",
+    "published": false,
+    "credit": "Stroop (1935) · doi:10.1037/h0054651",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Слово и цвет чернил",
+      "en": "The word and its ink",
+      "kk": "Сөз және сия түсі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране виртуальной лаборатории показаны слова. Правило ответа задаётся отдельно."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual lab displays words and separately specifies the response rule."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды зертханада сөздер көрсетіліп, жауап ережесі бөлек беріледі."
+      ]
+    },
+    "ru": [
+      [
+        "Правило ответа",
+        "Называется цвет чернил, не слово."
+      ],
+      [
+        "Нейтральная опора",
+        "Противоречащие пробы 690 мс, нейтральные 615 мс, совпадающие 580 мс. Числа условные."
+      ],
+      [
+        "Предел",
+        "Разница совместима с конкуренцией ответа; сама по себе она не измеряет отдельную нейронную систему, диагноз или устойчивую черту."
+      ]
+    ],
+    "en": [
+      [
+        "Response rule",
+        "Name the ink, not the word."
+      ],
+      [
+        "A neutral baseline",
+        "Incongruent trials 690 ms, neutral 615 ms, congruent 580 ms. Values are simulated."
+      ],
+      [
+        "Limit",
+        "The contrast fits response competition; it does not by itself identify a neural system, diagnosis, or stable trait."
+      ]
+    ],
+    "kk": [
+      [
+        "Жауап ережесі",
+        "Сөзді емес, сияның түсін атау керек."
+      ],
+      [
+        "Бейтарап тірек",
+        "Сәйкеспейтін сынама 690 мс, бейтарап 615 мс, сәйкес 580 мс. Сандар шартты."
+      ],
+      [
+        "Шектеу",
+        "Айырма жауап бәсекесіне сай, бірақ нейрондық жүйені, диагнозды не тұрақты қасиетті жеке анықтамайды."
+      ]
+    ],
+    "draw": "r29-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-rem-coded-reply-r33",
+    "published": true,
+    "credit": "Konkoly et al. (2021), fig. 2 · doi:10.1016/j.cub.2021.01.026",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Сигнал в ночной записи",
+      "en": "A signal in the sleep recording",
+      "kk": "Түнгі жазбадағы белгі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Рассмотрите одну опубликованную ночную запись. В ней сопоставлены несколько независимых каналов."
+      ],
+      "en": [
+        "The opening scene",
+        "Examine one published sleep recording with several independent recording channels."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Бірнеше тәуелсіз арнасы бар бір жарияланған ұйқы жазбасын қарастырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Метка стадии",
+        "В опубликованной записи стадия и движения глаз показаны на отдельных дорожках."
+      ],
+      [
+        "Сообщение и код",
+        "В REM участник ответил на «8 минус 6» двумя циклами движения глаз в согласованном коде."
+      ],
+      [
+        "Одна зарегистрированная попытка",
+        "Сопоставление стимула, стадии и кода поддерживает ограниченный обмен информацией в этом эпизоде, а не полный доступ к содержанию сна."
+      ]
+    ],
+    "en": [
+      [
+        "Stage evidence",
+        "Sleep stage and eye movements appear on separate tracks in the published record."
+      ],
+      [
+        "Prompt and code",
+        "During REM, the participant answered “8 minus 6” with two eye-movement cycles in the agreed code."
+      ],
+      [
+        "One recorded example",
+        "Aligning prompt, stage and code supports limited exchange in this episode, not complete access to dream content."
+      ]
+    ],
+    "kk": [
+      [
+        "Кезең белгісі",
+        "Жарияланған жазбада ұйқы кезеңі мен көз қимылы бөлек жолақтарда көрсетілген."
+      ],
+      [
+        "Сұрақ және код",
+        "REM кезінде қатысушы «8 азайту 6» сұрағына келісілген кодпен екі көз қимылы циклін берген."
+      ],
+      [
+        "Бір тіркелген мысал",
+        "Сұрақ, кезең және код сәйкестігі осы эпизодта шектеулі ақпарат алмасуды қолдайды, түстің толық мазмұнын ашпайды."
+      ]
+    ],
+    "draw": "r29-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-directional-stiffness-r33",
+    "published": false,
+    "credit": "Burdet et al. (2001) · doi:10.1038/35106566",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Цель и боковое отклонение",
+      "en": "A target and lateral deviation",
+      "kk": "Нысана және бүйір ауытқу"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Виртуальная рука перемещается к цели. На экране виден журнал перемещений после кратких условных возмущений."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual arm moves to a target. The display shows displacements following brief simulated perturbations."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды қол нысанаға қозғалады. Экранда қысқа шартты ауытқытудан кейінгі орын ауыстырулар көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "Что сравнивать",
+        "Одинаковое короткое возмущение сравнивается по двум направлениям."
+      ],
+      [
+        "Направленный эффект",
+        "При одинаковом боковом толчке смещение в модели снизилось с 8 до 4 мм; продольное осталось 4 мм."
+      ],
+      [
+        "Предел вывода",
+        "Улучшение устойчивости может быть направленным; одного перемещения недостаточно, чтобы точно разделить упругость, демпфирование и активную коррекцию."
+      ]
+    ],
+    "en": [
+      [
+        "What to compare",
+        "The same brief perturbation is compared across two directions."
+      ],
+      [
+        "Directional effect",
+        "With matched lateral probes, displacement fell from 8 to 4 mm in the model; longitudinal displacement remained 4 mm."
+      ],
+      [
+        "Limit of inference",
+        "Stabilization can be directional; displacement alone does not uniquely separate stiffness, damping, and active correction."
+      ]
+    ],
+    "kk": [
+      [
+        "Нені салыстыру керек",
+        "Бірдей қысқа ауытқыту екі бағытта салыстырылады."
+      ],
+      [
+        "Бағытқа тәуелді әсер",
+        "Бірдей бүйір әсерде модельдегі ығысу 8-ден 4 мм-ге азайды; бойлық ығысу 4 мм қалды."
+      ],
+      [
+        "Қорытынды шегі",
+        "Тұрақтану бағытқа тәуелді болуы мүмкін; бір орын ауыстыру серпімділік, бәсеңдеу және белсенді түзетуді бөлек толық анықтамайды."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

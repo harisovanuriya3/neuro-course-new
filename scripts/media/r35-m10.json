@@ -1,0 +1,76 @@
+{
+  "moduleId": 10,
+  "caseId": "facial-motion-in-context-r35",
+  "stageId": "vp-10-facial-motion-in-context-r35-context",
+  "media": "m10-facial-motion-in-context-r35",
+  "draw": "r29-m10",
+  "published": true,
+  "credit": "Töpper et al. (1995) · doi:10.1136/jnnp.58.6.732",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Движение лица в разных ситуациях",
+    "en": "Facial movement in context",
+    "kk": "Әртүрлі жағдайдағы бет қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сравните записи движения."
+    ],
+    "en": [
+      "Opening",
+      "Compare the movement records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Қимыл жазбаларын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Учебная схема по опубликованному наблюдению; без исходных изображений.",
+    "en": "Teaching diagram based on a published case; no source images.",
+    "kk": "Жарияланған жағдайға негізделген оқу сызбасы; түпнұсқа сурет жоқ."
+  },
+  "ru": [
+    [
+      "Движение по просьбе",
+      "Левый угол рта опускался"
+    ],
+    [
+      "Верхняя часть лица",
+      "Движения относительно сохранены"
+    ],
+    [
+      "Непроизвольное сокращение",
+      "Мышцы рта активировались симметрично"
+    ]
+  ],
+  "en": [
+    [
+      "Movement on request",
+      "Left mouth corner drooped"
+    ],
+    [
+      "Upper face",
+      "Movement relatively spared"
+    ],
+    [
+      "Involuntary contraction",
+      "Symmetric mouth muscle activation"
+    ]
+  ],
+  "kk": [
+    [
+      "Өтініш бойынша қимыл",
+      "Ауыздың сол бұрышы салбырады"
+    ],
+    [
+      "Беттің жоғарғы бөлігі",
+      "Қимыл салыстырмалы сақталды"
+    ],
+    [
+      "Еріксіз жиырылу",
+      "Ауыз бұлшықеттері симметриялы белсенген"
+    ]
+  ]
+}

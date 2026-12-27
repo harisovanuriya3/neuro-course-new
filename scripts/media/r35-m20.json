@@ -1,0 +1,76 @@
+{
+  "moduleId": 20,
+  "caseId": "crowded-letter",
+  "stageId": "vp-20-crowded-letter-spacing",
+  "media": "m20-crowded-letter-r35",
+  "draw": "r29-m20",
+  "published": false,
+  "credit": "Bouma (1970) · doi:10.1038/226177a0",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Буква среди соседей",
+    "en": "A letter among neighbors",
+    "kk": "Көршілер арасындағы әріп"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Виртуальная лаборатория показывает буквы в разных местах экрана. Сравните результаты нескольких условий."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual lab shows letters at different screen positions. Compare performance across several conditions."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды зертхана экранның әр жерінде әріптер көрсетеді. Бірнеше жағдайдың нәтижесін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Буква и место",
+      "Одна и та же цель может появляться отдельно или рядом с другими символами."
+    ],
+    [
+      "Расстояние между символами",
+      "В условных парафовеальных пробах: отдельно 18/20, близкие соседи 9/20, далёкие соседи 17/20."
+    ],
+    [
+      "Контекст и пространственное узнавание",
+      "Близкие соседи могут затруднять распознавание видимой цели. Такой результат не доказывает утрату остроты, один механизм или клинический дефект поля."
+    ]
+  ],
+  "en": [
+    [
+      "Letter and location",
+      "The same target can appear alone or near other symbols."
+    ],
+    [
+      "Spacing between symbols",
+      "In simulated parafoveal trials: isolated 18/20, near flankers 9/20, wide flankers 17/20."
+    ],
+    [
+      "Context and spatial identification",
+      "Near neighbors can impair identification of a visible target. This does not establish reduced acuity, one mechanism, or a clinical field deficit."
+    ]
+  ],
+  "kk": [
+    [
+      "Әріп және орны",
+      "Бір нысана жеке не басқа таңбалардың жанында көрсетілуі мүмкін."
+    ],
+    [
+      "Таңбалар аралығы",
+      "Шартты парафовеалды сынамалар: жалғыз 18/20, жақын көршілер 9/20, алыс көршілер 17/20."
+    ],
+    [
+      "Контекст және кеңістікте тану",
+      "Жақын көршілер көрінетін нысананы тануды қиындатуы мүмкін. Бұл өткірліктің төмендеуін, жалғыз механизмді немесе өріс ақауын дәлелдемейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

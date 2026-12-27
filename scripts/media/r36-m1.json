@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "two-hands-one-zip",
+  "stageId": "vp-1-two-hands-one-zip-emg",
+  "media": "m01-two-hands-one-zip-r36",
+  "draw": "r29-m1",
+  "published": false,
+  "credit": "Cincotta et al. (2003), Separate ipsilateral and contralateral corticospinal projections in congenital mirror movements · DOI 10.1002/mds.10545 · https://pubmed.ncbi.nlm.nih.gov/14639670/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Молния на куртке",
+    "en": "The Jacket Zipper",
+    "kk": "Күртеше сыдырмасы"
+  },
+  "intro": {
+    "ru": [
+      "Молния на куртке",
+      "Вымышленная пациентка, 22 года, с детства с трудом застёгивает молнию: пальцы удерживающей руки двигаются вместе с пальцами другой. Симптом не нарастает."
+    ],
+    "en": [
+      "The Jacket Zipper",
+      "A fictional 22-year-old patient has struggled with zippers since childhood: fingers on the holding hand move with the other hand. The symptom has not progressed."
+    ],
+    "kk": [
+      "Күртеше сыдырмасы",
+      "Ойдан шығарылған 22 жастағы пациент бала кезінен сыдырманы әрең жабады: ұстап тұрған қолының саусақтары екінші қолмен бірге қозғалады. Белгі күшеймеген."
+    ]
+  },
+  "ru": [
+    [
+      "Застёжка",
+      "Трудность сохраняется с детства."
+    ],
+    [
+      "Сила и чувствительность",
+      "В карте: сила и лёгкое касание симметричны."
+    ],
+    [
+      "Две записи",
+      "При правом действии одновременно активируются мышцы обеих кистей, руки не соприкасаются."
+    ]
+  ],
+  "en": [
+    [
+      "The zipper",
+      "The difficulty dates to childhood."
+    ],
+    [
+      "Strength and sensation",
+      "Chart: strength and light touch are symmetric."
+    ],
+    [
+      "Two traces",
+      "During a right-hand action, both hands' muscles activate together without touching."
+    ]
+  ],
+  "kk": [
+    [
+      "Сыдырма",
+      "Қиындық бала кезінен бар."
+    ],
+    [
+      "Күш пен сезімталдық",
+      "Картада күш пен жеңіл жанасу симметриялы."
+    ],
+    [
+      "Екі із",
+      "Оң қол қимылдағанда қолдар жанаспаса да, екі қолдың бұлшықеттері қатар белсенеді."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

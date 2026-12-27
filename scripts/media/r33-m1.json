@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "before-the-dot",
+  "stageId": "vp-1-before-the-dot-trim",
+  "media": "m01-before-the-dot-r33",
+  "draw": "r29-m1",
+  "published": false,
+  "credit": "Posner, Snyder & Davidson (1980), Attention and the detection of signals · DOI 10.1037/0096-3445.109.2.160 · https://pubmed.ncbi.nlm.nih.gov/7381367/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "До появления точки",
+    "en": "Before the Dot",
+    "kk": "Нүкте шыққанға дейін"
+  },
+  "intro": {
+    "ru": [
+      "До появления точки",
+      "Учебная модель сравнивает ответы на одну и ту же точку в нескольких условиях."
+    ],
+    "en": [
+      "Before the Dot",
+      "A teaching model compares responses to the same dot across several conditions."
+    ],
+    "kk": [
+      "Нүкте шыққанға дейін",
+      "Оқу моделі бір нүктеге әртүрлі жағдайда берілген жауаптарды салыстырады."
+    ]
+  },
+  "ru": [
+    [
+      "Одна точка",
+      "Та же яркость и та же кнопка."
+    ],
+    [
+      "Контроль ответов",
+      "Без точки: 1 ложное нажатие из 20 в каждом условии."
+    ],
+    [
+      "Три задержки",
+      "Верная подсказка 250, нейтральная 280, неверная 320 мс."
+    ]
+  ],
+  "en": [
+    [
+      "One dot",
+      "Same brightness and same key."
+    ],
+    [
+      "Response control",
+      "No dot: 1 false press per 20 in each condition."
+    ],
+    [
+      "Three latencies",
+      "Valid 250, neutral 280, invalid 320 ms."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір нүкте",
+      "Жарықтық та, батырма да бірдей."
+    ],
+    [
+      "Жауапты бақылау",
+      "Нүктесіз: әр жағдайда 20 сынақта 1 жалған басу."
+    ],
+    [
+      "Үш кідіріс",
+      "Дұрыс белгі 250, бейтарап 280, жаңылыс 320 мс."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

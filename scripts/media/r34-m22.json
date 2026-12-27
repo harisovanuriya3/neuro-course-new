@@ -1,0 +1,77 @@
+{
+  "moduleId": 22,
+  "caseId": "gustatory-skin-output-r34",
+  "stageId": "vp-22-gustatory-skin-output-r34-side",
+  "media": "m22-gustatory-skin-output-r34",
+  "draw": "r29-m22",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Kobayashi et al. (2024), Internal Medicine 63:2695–2697, PMC11518594",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Контекст кожной реакции",
+    "en": "Context of a skin response",
+    "kk": "Тері жауабының жағдайы"
+  },
+  "intro": {
+    "ru": [
+      "Контекст кожной реакции",
+      "Сопоставьте сведения о кожном ответе из опубликованного наблюдения."
+    ],
+    "en": [
+      "Context of a skin response",
+      "Compare observations about a skin response from a published case."
+    ],
+    "kk": [
+      "Тері жауабының жағдайы",
+      "Жарияланған жағдайдағы тері жауабы туралы деректерді салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Участок",
+      "Пот и покраснение возникали перед левым ухом."
+    ],
+    [
+      "Контекст",
+      "Ответ наблюдали в связи с приёмом пищи."
+    ],
+    [
+      "Сопоставление",
+      "Прежняя операция и отсутствие околоушной железы относятся к левой стороне."
+    ]
+  ],
+  "en": [
+    [
+      "Region",
+      "Sweating and flushing occurred in front of the left ear."
+    ],
+    [
+      "Context",
+      "The response was associated with food consumption."
+    ],
+    [
+      "Side comparison",
+      "The prior operation and absent parotid gland were on the left."
+    ]
+  ],
+  "kk": [
+    [
+      "Аймақ",
+      "Сол құлақ алдында терлеу мен қызару болған."
+    ],
+    [
+      "Жағдай",
+      "Жауап тамақтанумен байланысты байқалған."
+    ],
+    [
+      "Жақты салыстыру",
+      "Бұрынғы операция да, шықшыт безінің болмауы да сол жақта."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

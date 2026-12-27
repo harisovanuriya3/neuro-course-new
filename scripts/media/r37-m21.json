@@ -1,0 +1,77 @@
+{
+  "moduleId": 21,
+  "caseId": "gaze-stability-moving-head-r37",
+  "stageId": "vp-21-gaze-stability-moving-head-r37-stabilization",
+  "media": "m21-gaze-stability-moving-head-r37",
+  "draw": "r29-m21",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Yacovino et al. 2018, doi:10.3389/fneur.2018.00353",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Чёткость изображения и движение",
+    "en": "Image clarity and motion",
+    "kk": "Кескін анықтығы және қимыл"
+  },
+  "intro": {
+    "ru": [
+      "Чёткость изображения и движение",
+      "Пациент обратился из-за резкой неустойчивости: при движении головы изображение окружающих предметов размывалось."
+    ],
+    "en": [
+      "Image clarity and motion",
+      "A patient sought help for marked unsteadiness and reported blurred surroundings when moving his head."
+    ],
+    "kk": [
+      "Кескін анықтығы және қимыл",
+      "Пациент қатты теңселуге шағымданған: басын қозғағанда айналасындағы заттардың бейнесі бұлдыраған."
+    ]
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Изображение размывалось при движении головы."
+    ],
+    [
+      "Измерение",
+      "При горизонтальном движении потеряно 8 строк относительно покоя."
+    ],
+    [
+      "Ответ глаз",
+      "Горизонтальный рефлекс ослаблен с обеих сторон; есть догоняющие саккады."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "The scene blurred with head movement."
+    ],
+    [
+      "Measurement",
+      "Horizontal head movement cost eight lines relative to the static measure."
+    ],
+    [
+      "Eye response",
+      "Horizontal reflexes were reduced on both sides, with catch-up saccades."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Бас қозғалғанда көрініс бұлдыраған."
+    ],
+    [
+      "Өлшем",
+      "Бастың көлденең қимылында тыныш күймен салыстырғанда сегіз жол жоғалған."
+    ],
+    [
+      "Көз жауабы",
+      "Көлденең рефлекс екі жақта әлсіреген, қуып жетуші саккадалар болған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

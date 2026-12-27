@@ -235,3 +235,11 @@
 }
 
 .stageFlowGuide { margin: .15rem 0 .65rem; color: #375765; font-size: .92rem; line-height: 1.5; }
+
+.casePicker { margin: 0 0 16px; padding: 14px; border: 1px solid #c3d9e6; border-radius: 12px; min-width: 0; }
+.pickerGroup { margin-top: 7px; padding: 8px 10px 10px; border: 1px solid #c5dfe9; border-radius: 8px; background: #f3fbfd; }
+.pickerGroup[data-patient-group=simulation] { border-color: #e4d4a3; background: #fffaf0; }
+.pickerGroup h2 { margin: 0 0 7px; font-size: .87rem; font-weight: 800; color: #17536a; }
+.pickerGroup[data-patient-group=simulation] h2 { color: #63501e; }
+.caseChoices { display: flex; gap: 8px; flex-wrap: wrap; }
+.caseChoices button { max-width: 100%; min-height: 44px; white-space: normal; overflow-wrap: anywhere; }

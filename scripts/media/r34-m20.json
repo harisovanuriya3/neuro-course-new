@@ -1,0 +1,76 @@
+{
+  "moduleId": 20,
+  "caseId": "hemifield-size-distortion",
+  "stageId": "vp-20-hemifield-size-distortion-field",
+  "media": "m20-hemifield-size-distortion-r34",
+  "draw": "r29-m20",
+  "published": true,
+  "credit": "Kassubek et al. (1999) · doi:10.1016/S0028-3932(99)00041-X",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Один предмет в разных частях поля",
+    "en": "One object in different parts of the field",
+    "kk": "Бір зат көру өрісінің әр бөлігінде"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В опубликованном наблюдении один человек описал зрительные изменения. Сопоставьте жалобу с результатами проверки поля и изображения мозга."
+    ],
+    "en": [
+      "The opening scene",
+      "A published report describes visual changes in one person. Compare the symptom with field findings and brain imaging."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жарияланған мақалада бір адамның көру өзгерістері сипатталған. Шағымды көру өрісі мен ми бейнелеу деректерімен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Размер и наличие",
+      "Один и тот же зрительный объект может быть виден, но восприниматься уменьшенным."
+    ],
+    [
+      "Левая половина поля",
+      "В одном случае предметы слева казались меньше при отсутствии гемианопсии; также нарушалась оценка расстояния."
+    ],
+    [
+      "Структурная связь, не единственный центр",
+      "В случае искажение размера было связано с правой затылочно-височной ассоциативной областью. Наблюдение не устанавливает универсальный «центр размера»."
+    ]
+  ],
+  "en": [
+    [
+      "Size and presence",
+      "A visible object can nevertheless be perceived as smaller."
+    ],
+    [
+      "Left visual hemifield",
+      "In one case, objects appeared smaller in the left visual hemifield without hemianopia; distance perception was also affected."
+    ],
+    [
+      "Anatomical association, not a unique center",
+      "In this case size distortion was associated with a right occipitotemporal association region. The report does not establish a universal “size center.”"
+    ]
+  ],
+  "kk": [
+    [
+      "Өлшем және көріну",
+      "Көрінетін зат қабылдауда кішірек көрінуі мүмкін."
+    ],
+    [
+      "Көру өрісінің сол жартысы",
+      "Бір жағдайда сол өрістегі заттар кішірек көрінген, гемианопсия болмаған; қашықтықты бағалау да бұзылған."
+    ],
+    [
+      "Анатомиялық байланыс, жалғыз орталық емес",
+      "Осы жағдайда өлшем бұрмалануы оң жақ шүйде-самай ассоциативті аймағымен байланысты. Мақала әмбебап «өлшем орталығын» анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

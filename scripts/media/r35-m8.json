@@ -1,0 +1,76 @@
+{
+  "moduleId": 8,
+  "caseId": "side-of-weakness-r35",
+  "stageId": "vp-08-side-of-weakness-r35-sides",
+  "media": "m08-side-of-weakness-r35",
+  "draw": "r29-m8",
+  "published": true,
+  "credit": "Yamada et al. (2015) · doi:10.1186/s12883-015-0286-4",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Сторона слабости",
+    "en": "Side of weakness",
+    "kk": "Әлсіздік байқалған жақ"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сопоставьте две независимые записи."
+    ],
+    "en": [
+      "Opening",
+      "Compare two independent records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Екі тәуелсіз жазбаны салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Учебная схема по опубликованному наблюдению; без исходных изображений.",
+    "en": "Teaching diagram based on a published case; no source images.",
+    "kk": "Жарияланған жағдайға негізделген оқу сызбасы; түпнұсқа сурет жоқ."
+  },
+  "ru": [
+    [
+      "Клиника",
+      "Слабость слева"
+    ],
+    [
+      "КТ и МРТ",
+      "Кровоизлияние в левую скорлупу"
+    ],
+    [
+      "Сравнение",
+      "Оба результата слева"
+    ]
+  ],
+  "en": [
+    [
+      "Clinical finding",
+      "Weakness on the left"
+    ],
+    [
+      "CT and MRI",
+      "Left putaminal hemorrhage"
+    ],
+    [
+      "Comparison",
+      "Both findings on the left"
+    ]
+  ],
+  "kk": [
+    [
+      "Клиникалық белгі",
+      "Сол жақтағы әлсіздік"
+    ],
+    [
+      "КТ және МРТ",
+      "Сол путаменге қан құйылу"
+    ],
+    [
+      "Салыстыру",
+      "Екі нәтиже де сол жақта"
+    ]
+  ]
+}

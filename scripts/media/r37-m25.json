@@ -1,0 +1,77 @@
+{
+  "moduleId": 25,
+  "caseId": "phantom-motion-feedback-r37",
+  "stageId": "vp-25-phantom-motion-feedback-r37-withdraw",
+  "media": "m25-phantom-motion-feedback-r37",
+  "draw": "r29-m25",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Ramachandran & Rogers-Ramachandran 1996, doi:10.1098/rspb.1996.0058, first individual observation",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Ощущение движения",
+    "en": "An experience of movement",
+    "kk": "Қимылды сезіну"
+  },
+  "intro": {
+    "ru": [
+      "Ощущение движения",
+      "После ампутации руки человек продолжал ощущать её присутствие, но не чувствовал, что может ею двигать."
+    ],
+    "en": [
+      "An experience of movement",
+      "After an arm amputation, a person continued to feel the arm’s presence but did not feel able to move it."
+    ],
+    "kk": [
+      "Қимылды сезіну",
+      "Қол ампутациясынан кейін адам қолы бардай сезінген, бірақ оны қимылдата алмайтындай болған."
+    ]
+  },
+  "ru": [
+    [
+      "Без зрительного образа",
+      "Движение фантома не ощущалось."
+    ],
+    [
+      "При зрительном образе",
+      "Появилось ощущение движения."
+    ],
+    [
+      "После удаления образа",
+      "Ощущение исчезло снова."
+    ]
+  ],
+  "en": [
+    [
+      "Without a visual image",
+      "No phantom motion was felt."
+    ],
+    [
+      "With a visual image",
+      "A feeling of motion emerged."
+    ],
+    [
+      "After image removal",
+      "The feeling disappeared again."
+    ]
+  ],
+  "kk": [
+    [
+      "Көру бейнесінсіз",
+      "Фантом қимылы сезілмеген."
+    ],
+    [
+      "Көру бейнесі барда",
+      "Қимыл сезімі пайда болған."
+    ],
+    [
+      "Бейне алынғанда",
+      "Сезім қайта жоғалған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

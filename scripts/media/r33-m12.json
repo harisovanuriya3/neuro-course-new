@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "reward-expectation-trace-r33",
+  "stageId": "vp-12-reward-expectation-trace-r33-outcome",
+  "media": "m12-reward-expectation-trace-r33",
+  "published": false,
+  "credit": "Hollerman & Schultz (1998). Dopamine neurons report an error in the temporal prediction of reward during learning. https://doi.org/10.1038/1124",
+  "excerptPanel": 1,
+  "draw": "r29-m12",
+  "name": {
+    "ru": "Одна награда, разные записи",
+    "en": "One reward, different traces",
+    "kk": "Бір сыйақы, әртүрлі жазба"
+  },
+  "intro": {
+    "ru": [
+      "Одна награда, разные записи",
+      "В учебном сценарии сравните виртуальный сигнал при нескольких исходах одной задачи."
+    ],
+    "en": [
+      "One reward, different traces",
+      "In this teaching scenario, compare a virtual signal across outcomes of one task."
+    ],
+    "kk": [
+      "Бір сыйақы, әртүрлі жазба",
+      "Оқу үлгісінде бір тапсырманың бірнеше нәтижесіндегі виртуалды сигналды салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Учебные числа и персонаж вымышлены. Пробы не воспроизводятся.",
+    "en": "Teaching numbers and person are fictional. No procedures are reenacted.",
+    "kk": "Оқу сандары мен кейіпкер ойдан шығарылған. Сынақтар қайталанбайды."
+  },
+  "ru": [
+    [
+      "Ожидаемая награда",
+      "Сигнал в момент получения — 0 усл. ед."
+    ],
+    [
+      "Неожиданная награда",
+      "Та же награда, сигнал +4 усл. ед."
+    ],
+    [
+      "Виртуальная шкала",
+      "Числа вымышлены."
+    ]
+  ],
+  "en": [
+    [
+      "Expected reward",
+      "Readout at delivery: 0 a.u."
+    ],
+    [
+      "Unexpected reward",
+      "Same reward; signal +4 a.u."
+    ],
+    [
+      "Virtual scale",
+      "Values are fictional."
+    ]
+  ],
+  "kk": [
+    [
+      "Күтілген сыйақы",
+      "Алған сәттегі сигнал: 0 шартты бірлік."
+    ],
+    [
+      "Күтпеген сыйақы",
+      "Сол сыйақы; сигнал +4 шартты бірлік."
+    ],
+    [
+      "Виртуалды шкала",
+      "Мәндер ойдан шығарылған."
+    ]
+  ]
+}

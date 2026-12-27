@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.534
+Both model groups identify the first word
+equally well.
+
+00:00:05.736 --> 00:00:12.521
+In the baseline model, a neutral second
+word is reported less often at a short
+interval than at a long one.
+
+00:00:13.736 --> 00:00:23.332
+At short spacing, the baseline model
+reports a salient second word more often
+than a neutral one; the comparison model
+has no advantage.

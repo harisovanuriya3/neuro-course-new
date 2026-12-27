@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "reaching-with-trunk",
+  "stageId": "vp-25-reaching-with-trunk-paired",
+  "media": "m25-reaching-with-trunk-r36",
+  "draw": "r29-m25",
+  "published": false,
+  "credit": "Roby-Brami et al. (2003) · doi:10.1034/j.1600-0404.2003.00021.x",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Дотянуться до чашки",
+    "en": "Reaching for a cup",
+    "kk": "Шыныаяққа қол жеткізу"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "После инсульта пациент отмечает, что чаще может достать чашку. Сопоставьте рассказ с записями двух визитов."
+    ],
+    "en": [
+      "The opening scene",
+      "After a stroke the patient reports reaching a cup more often. Compare the report with notes from two visits."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Инсульттен кейін пациент шыныаяққа қолы жиірек жететінін айтады. Осы хабарды екі қабылдау жазбасымен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два результата",
+      "Важны и достижение цели, и способ действия."
+    ],
+    [
+      "Два визита",
+      "Успех 4/10 → 9/10; локоть 24° → 25°; туловище 3 → 10 см. Значения вымышлены."
+    ],
+    [
+      "Успех и способ",
+      "Действие улучшилось; большее участие туловища согласуется с компенсацией. Полное восстановление прежней координации не доказано."
+    ]
+  ],
+  "en": [
+    [
+      "Two outcomes",
+      "Both task success and movement strategy matter."
+    ],
+    [
+      "Two visits",
+      "Success 4/10 → 9/10; elbow 24° → 25°; trunk 3 → 10 cm. Values are fictional."
+    ],
+    [
+      "Success and strategy",
+      "The task improved and added trunk involvement fits compensation. Full restoration of the former joint pattern is unproven."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі нәтиже",
+      "Нысанаға жету де, әрекет тәсілі де маңызды."
+    ],
+    [
+      "Екі қабылдау",
+      "Табыс 4/10 → 9/10; шынтақ 24° → 25°; тұлға 3 → 10 см. Мәндер шартты."
+    ],
+    [
+      "Табыс және тәсіл",
+      "Әрекет жақсарды; тұлға үлесінің өсуі өтемге сай. Бұрынғы үлгінің толық қалпына келуі дәлелденбеген."
+    ]
+  ],
+  "note": {
+    "ru": "Виртуальный пациент: история и измерения вымышлены. Статья обосновывает механизм, но не описывает этого пациента.",
+    "en": "Virtual patient: the history and measurements are fictional. The source supports the mechanism, not this patient’s records.",
+    "kk": "Виртуалды пациент: тарих пен өлшемдер ойдан шығарылған. Мақала механизмді негіздейді, осы пациенттің деректері емес."
+  }
+}

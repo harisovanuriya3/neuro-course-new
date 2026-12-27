@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "scale-three-inputs-r33",
+  "stageId": "vp-06-scale-three-inputs-r33-ratios",
+  "media": "m06-scale-three-inputs-r33",
+  "draw": "r29-m6",
+  "published": false,
+  "credit": "Turrigiano et al. (1998) · doi:10.1038/36103",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Три входа клетки",
+    "en": "Three inputs to a cell",
+    "kk": "Жасушаның үш кірісі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сравните начальную и последующую записи."
+    ],
+    "en": [
+      "Opening",
+      "Compare initial and later records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Бастапқы және кейінгі жазбаларды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Три входа",
+      "A, B и C"
+    ],
+    [
+      "Исходные пики",
+      "8 · 12 · 20 пА"
+    ],
+    [
+      "Поздние пики",
+      "12 · 18 · 30 пА"
+    ]
+  ],
+  "en": [
+    [
+      "Three inputs",
+      "A, B and C"
+    ],
+    [
+      "Initial peaks",
+      "8 · 12 · 20 pA"
+    ],
+    [
+      "Later peaks",
+      "12 · 18 · 30 pA"
+    ]
+  ],
+  "kk": [
+    [
+      "Үш кіріс",
+      "A, B және C"
+    ],
+    [
+      "Бастапқы шыңдар",
+      "8 · 12 · 20 пА"
+    ],
+    [
+      "Кейінгі шыңдар",
+      "12 · 18 · 30 пА"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная модель. Все значения условны.",
+    "en": "Teaching model. All values are simulated.",
+    "kk": "Оқу моделі. Барлық мән шартты."
+  }
+}

@@ -1,0 +1,1097 @@
+{
+  "m1": {
+    "media": "m01-two-hands-one-zip-r36",
+    "published": false,
+    "credit": "Cincotta et al. (2003), Separate ipsilateral and contralateral corticospinal projections in congenital mirror movements · DOI 10.1002/mds.10545 · https://pubmed.ncbi.nlm.nih.gov/14639670/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Молния на куртке",
+      "en": "The Jacket Zipper",
+      "kk": "Күртеше сыдырмасы"
+    },
+    "intro": {
+      "ru": [
+        "Молния на куртке",
+        "Вымышленная пациентка, 22 года, с детства с трудом застёгивает молнию: пальцы удерживающей руки двигаются вместе с пальцами другой. Симптом не нарастает."
+      ],
+      "en": [
+        "The Jacket Zipper",
+        "A fictional 22-year-old patient has struggled with zippers since childhood: fingers on the holding hand move with the other hand. The symptom has not progressed."
+      ],
+      "kk": [
+        "Күртеше сыдырмасы",
+        "Ойдан шығарылған 22 жастағы пациент бала кезінен сыдырманы әрең жабады: ұстап тұрған қолының саусақтары екінші қолмен бірге қозғалады. Белгі күшеймеген."
+      ]
+    },
+    "ru": [
+      [
+        "Застёжка",
+        "Трудность сохраняется с детства."
+      ],
+      [
+        "Сила и чувствительность",
+        "В карте: сила и лёгкое касание симметричны."
+      ],
+      [
+        "Две записи",
+        "При правом действии одновременно активируются мышцы обеих кистей, руки не соприкасаются."
+      ]
+    ],
+    "en": [
+      [
+        "The zipper",
+        "The difficulty dates to childhood."
+      ],
+      [
+        "Strength and sensation",
+        "Chart: strength and light touch are symmetric."
+      ],
+      [
+        "Two traces",
+        "During a right-hand action, both hands' muscles activate together without touching."
+      ]
+    ],
+    "kk": [
+      [
+        "Сыдырма",
+        "Қиындық бала кезінен бар."
+      ],
+      [
+        "Күш пен сезімталдық",
+        "Картада күш пен жеңіл жанасу симметриялы."
+      ],
+      [
+        "Екі із",
+        "Оң қол қимылдағанда қолдар жанаспаса да, екі қолдың бұлшықеттері қатар белсенеді."
+      ]
+    ],
+    "draw": "r29-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-a-note-in-the-eeg-r36",
+    "published": false,
+    "credit": "Cobb, Guiloff & Cast (1979), Breach rhythm: the EEG related to skull defects · DOI 10.1016/0013-4694(79)90278-5 · https://pubmed.ncbi.nlm.nih.gov/90597/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Пометка в записи",
+      "en": "A Note in the Recording",
+      "kk": "Жазбадағы белгі"
+    },
+    "intro": {
+      "ru": [
+        "Пометка в записи",
+        "Вымышленный мужчина, 46 лет, сообщает о коротких эпизодах головокружения. После давней травмы у него остался послеоперационный дефект кости; в карте есть ЭЭГ между эпизодами."
+      ],
+      "en": [
+        "A Note in the Recording",
+        "A fictional 46-year-old man reports brief dizzy spells. A skull defect remains from surgery after an old injury; his chart includes an EEG recorded between spells."
+      ],
+      "kk": [
+        "Жазбадағы белгі",
+        "Ойдан шығарылған 46 жастағы ер адам қысқа бас айналу эпизодтарын айтады. Бұрын жарақаттан кейін жасалған операциядан сүйек ақауы қалған; картада эпизодтар арасындағы ЭЭГ бар."
+      ]
+    },
+    "ru": [
+      [
+        "Между жалобами",
+        "Головокружение при записи не отмечено."
+      ],
+      [
+        "Форма записи",
+        "Ритмичный фон с более острым контуром слева."
+      ],
+      [
+        "Сопоставление с изображением",
+        "Участок изменённого фона совпадает с зоной давнего костного дефекта."
+      ]
+    ],
+    "en": [
+      [
+        "Between spells",
+        "No dizziness was noted during recording."
+      ],
+      [
+        "Trace contour",
+        "Rhythmic background with a sharper contour on the left."
+      ],
+      [
+        "Comparison with imaging",
+        "The altered background overlies the longstanding skull defect."
+      ]
+    ],
+    "kk": [
+      [
+        "Эпизодтар арасында",
+        "Жазба кезінде бас айналу белгіленбеген."
+      ],
+      [
+        "Жазба пішіні",
+        "Сол жақтағы ырғақты фонның пішіні өткірлеу."
+      ],
+      [
+        "Кескінмен салыстыру",
+        "Фон өзгерген аймақ бұрынғы сүйек ақауымен сәйкес."
+      ]
+    ],
+    "draw": "r29-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-the-toe-on-the-step-r36",
+    "published": false,
+    "credit": "Katirji & Wilbourn (1988), Common peroneal mononeuropathy: a clinical and electrophysiologic study of 116 lesions · DOI 10.1212/wnl.38.11.1723 · https://pubmed.ncbi.nlm.nih.gov/2847078/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Носок на ступени",
+      "en": "A Toe on the Step",
+      "kk": "Баспалдақтағы аяқ ұшы"
+    },
+    "intro": {
+      "ru": [
+        "Носок на ступени",
+        "Вымышленная пациентка, 35 лет, заметила, что правый носок цепляется за ступени. Это началось после долгой поездки, во время которой она часто сидела, скрестив ноги."
+      ],
+      "en": [
+        "A Toe on the Step",
+        "A fictional 35-year-old patient notices her right toe catching on steps. It began after a long trip during which she often sat with her legs crossed."
+      ],
+      "kk": [
+        "Баспалдақтағы аяқ ұшы",
+        "Ойдан шығарылған 35 жастағы пациент оң аяғының ұшы баспалдаққа ілінетінін байқады. Бұл аяқтарын айқастырып ұзақ отырған сапардан кейін басталған."
+      ]
+    },
+    "ru": [
+      [
+        "Шаг",
+        "Правый носок цепляется за ступень."
+      ],
+      [
+        "Движения стопы",
+        "Подъём и поворот наружу слабее; поворот внутрь сохранён."
+      ],
+      [
+        "Два ответа мышцы",
+        "Ответ ниже участка 5,0 мВ; выше — 1,8 мВ; длительность изменилась на 7%."
+      ]
+    ],
+    "en": [
+      [
+        "A step",
+        "The right toe catches a step."
+      ],
+      [
+        "Foot movements",
+        "Lifting and eversion are weak; inversion is preserved."
+      ],
+      [
+        "Two muscle responses",
+        "Response below segment 5.0 mV; above 1.8 mV; duration changed 7%."
+      ]
+    ],
+    "kk": [
+      [
+        "Қадам",
+        "Оң аяқ ұшы баспалдаққа ілінеді."
+      ],
+      [
+        "Табан қимылдары",
+        "Көтеру мен сыртқа бұру әлсіз, ішке бұру сақталған."
+      ],
+      [
+        "Екі бұлшықет жауабы",
+        "Бөліктен төмен жауап 5,0 мВ; жоғары 1,8 мВ; ұзақтығы 7% өзгерген."
+      ]
+    ],
+    "draw": "r29-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-the-bag-handle-r36",
+    "published": false,
+    "credit": "Weiss & Mayer (1997), Temperature-sensitive repetitive discharges in paramyotonia congenita · DOI 10.1002/(SICI)1097-4598(199702)20:2<195::AID-MUS9>3.0.CO;2-7 · https://pubmed.ncbi.nlm.nih.gov/9040658/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Ручка сумки",
+      "en": "The Bag Handle",
+      "kk": "Сөмке тұтқасы"
+    },
+    "intro": {
+      "ru": [
+        "Ручка сумки",
+        "Вымышленная пациентка, 29 лет, зимой с трудом разжимает кисть после того, как держала сумку. В помещении это бывает редко; между эпизодами руки работают обычно."
+      ],
+      "en": [
+        "The Bag Handle",
+        "A fictional 29-year-old patient has difficulty opening her hand after holding a bag outdoors in winter. It rarely happens indoors; her hands usually work normally between episodes."
+      ],
+      "kk": [
+        "Сөмке тұтқасы",
+        "Ойдан шығарылған 29 жастағы пациент қыста далада сөмке ұстаған соң қолын ашуға қиналады. Үй ішінде сирек болады; эпизодтар арасында қолдары әдеттегідей жұмыс істейді."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба зимой",
+        "После удержания сумки кисть открывается не сразу."
+      ],
+      [
+        "Два состояния",
+        "Между эпизодами кисть движется свободно."
+      ],
+      [
+        "Активность после отпускания",
+        "В прохладном эпизоде разряды продолжаются 1,6 с; в комфортном окне длинной серии нет."
+      ]
+    ],
+    "en": [
+      [
+        "A winter complaint",
+        "After holding a bag, the hand does not open immediately."
+      ],
+      [
+        "Two conditions",
+        "Between episodes the hand moves freely."
+      ],
+      [
+        "Activity after release",
+        "In the cool episode discharges last 1.6 s; no prolonged run in the comfortable window."
+      ]
+    ],
+    "kk": [
+      [
+        "Қысқы шағым",
+        "Сөмке ұстағаннан кейін қол бірден ашылмайды."
+      ],
+      [
+        "Екі жағдай",
+        "Эпизодтар арасында қол еркін қозғалады."
+      ],
+      [
+        "Босатқаннан кейінгі белсенділік",
+        "Салқын эпизодта разрядтар 1,6 с созылады; жайлы жағдайда ұзақ топтама жоқ."
+      ]
+    ],
+    "draw": "r29-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-eyelid-through-the-day-r36",
+    "published": true,
+    "credit": "Al-Hashel et al. (2014) · doi:10.1155/2014/372769",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Зрение в течение дня",
+      "en": "Vision through the day",
+      "kk": "Күн ішіндегі көру"
+    },
+    "intro": {
+      "ru": [
+        "Жалоба",
+        "Двоение и изменение положения века"
+      ],
+      "en": [
+        "Complaint",
+        "Double vision and altered eyelid position"
+      ],
+      "kk": [
+        "Шағым",
+        "Қосарланып көру және қабақ қалпының өзгеруі"
+      ]
+    },
+    "ru": [
+      [
+        "Течение",
+        "К вечеру хуже"
+      ],
+      [
+        "При осмотре",
+        "Утомляемость обоих век"
+      ],
+      [
+        "Мышцы глаз",
+        "Распределение слабости меняется"
+      ]
+    ],
+    "en": [
+      [
+        "Timing",
+        "Worse by evening"
+      ],
+      [
+        "Examination",
+        "Both eyelids show fatigability"
+      ],
+      [
+        "Eye muscles",
+        "Weakness varies in distribution"
+      ]
+    ],
+    "kk": [
+      [
+        "Уақыты",
+        "Кешке күшейеді"
+      ],
+      [
+        "Тексеру",
+        "Екі қабақ та қажиды"
+      ],
+      [
+        "Көз бұлшықеттері",
+        "Әлсіздік таралуы өзгереді"
+      ]
+    ],
+    "draw": "r29-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-arm-stops-moving-r36",
+    "published": true,
+    "credit": "Matsumoto et al. (2000) · doi:10.1212/WNL.55.3.429",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Эпизод слабости руки",
+      "en": "An episode of arm weakness",
+      "kk": "Қол әлсіздігінің бір көрінісі"
+    },
+    "intro": {
+      "ru": [
+        "Наблюдение",
+        "Запись отдельного эпизода"
+      ],
+      "en": [
+        "Observation",
+        "Record of one event"
+      ],
+      "kk": [
+        "Бақылау",
+        "Бір эпизод жазбасы"
+      ]
+    },
+    "ru": [
+      [
+        "Рука",
+        "Слабость слева"
+      ],
+      [
+        "Корковая запись",
+        "Эпилептические разряды"
+      ],
+      [
+        "Сопоставление",
+        "Разряды во время слабости"
+      ]
+    ],
+    "en": [
+      [
+        "Arm",
+        "Left-sided weakness"
+      ],
+      [
+        "Cortical recording",
+        "Epileptic discharges"
+      ],
+      [
+        "Timing",
+        "Discharges during weakness"
+      ]
+    ],
+    "kk": [
+      [
+        "Қол",
+        "Сол жақтағы әлсіздік"
+      ],
+      [
+        "Қыртыстық жазба",
+        "Эпилепсиялық разрядтар"
+      ],
+      [
+        "Уақыт",
+        "Әлсіздік кезіндегі разрядтар"
+      ]
+    ],
+    "draw": "r29-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-knee-gives-way-r36",
+    "published": true,
+    "credit": "Desmarais & Descarreaux (2007) · PMC2077874",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Трудно подниматься по лестнице",
+      "en": "Difficulty on the stairs",
+      "kk": "Баспалдақпен көтерілу қиындығы"
+    },
+    "intro": {
+      "ru": [
+        "Жалоба",
+        "Боль и слабость на лестнице"
+      ],
+      "en": [
+        "Complaint",
+        "Pain and weakness on the stairs"
+      ],
+      "kk": [
+        "Шағым",
+        "Баспалдақтағы ауырсыну мен әлсіздік"
+      ]
+    },
+    "ru": [
+      [
+        "Разгибание колена",
+        "Справа 4/5"
+      ],
+      [
+        "Коленный рефлекс",
+        "Слева +2"
+      ],
+      [
+        "Коленный рефлекс",
+        "Справа +1"
+      ]
+    ],
+    "en": [
+      [
+        "Knee extension",
+        "Right: 4/5"
+      ],
+      [
+        "Knee reflex",
+        "Left: +2"
+      ],
+      [
+        "Knee reflex",
+        "Right: +1"
+      ]
+    ],
+    "kk": [
+      [
+        "Тізені жазу",
+        "Оң жақ: 4/5"
+      ],
+      [
+        "Тізе рефлексі",
+        "Сол жақ: +2"
+      ],
+      [
+        "Тізе рефлексі",
+        "Оң жақ: +1"
+      ]
+    ],
+    "draw": "r29-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "m12-daily-initiative-r36",
+    "published": true,
+    "credit": "Adam et al. (2013) · doi:10.1016/j.cortex.2012.04.013",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Перемены в повседневной активности",
+      "en": "A change in daily activity",
+      "kk": "Күнделікті белсенділіктің өзгеруі"
+    },
+    "intro": {
+      "ru": [
+        "Жалоба",
+        "Изменилась привычная активность"
+      ],
+      "en": [
+        "Complaint",
+        "Usual activity changed"
+      ],
+      "kk": [
+        "Шағым",
+        "Үйреншікті белсенділік өзгерген"
+      ]
+    },
+    "ru": [
+      [
+        "В беседе",
+        "Отвечал, но не начинал темы"
+      ],
+      [
+        "Осмотр",
+        "Сила и координация сохранены"
+      ],
+      [
+        "Ходьба",
+        "Отклонений не описано"
+      ]
+    ],
+    "en": [
+      [
+        "Conversation",
+        "Answered without initiating topics"
+      ],
+      [
+        "Examination",
+        "Normal strength and coordination"
+      ],
+      [
+        "Gait",
+        "No abnormality reported"
+      ]
+    ],
+    "kk": [
+      [
+        "Әңгіме",
+        "Жауап берді, жаңа тақырып бастамады"
+      ],
+      [
+        "Тексеру",
+        "Күш пен үйлесім сақталған"
+      ],
+      [
+        "Жүріс",
+        "Ауытқу сипатталмаған"
+      ]
+    ],
+    "draw": "r29-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-listening-and-feeling-r36",
+    "published": true,
+    "credit": "Liégeois-Chauvel et al. (2014). How functional coupling between the auditory cortex and the amygdala induces musical emotion: a single case study. https://doi.org/10.1016/j.cortex.2014.06.002",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Когда звук вызывает чувство",
+      "en": "When sound evokes a feeling",
+      "kk": "Дыбыс сезім туғызғанда"
+    },
+    "intro": {
+      "ru": [
+        "Когда звук вызывает чувство",
+        "Пациентка с фокальными приступами, сохранявшимися на фоне лечения, проходила клиническое обследование. Во время мониторинга отдельно записали её ответы на звуки и электрическую активность."
+      ],
+      "en": [
+        "When sound evokes a feeling",
+        "A patient with focal seizures persisting despite treatment underwent clinical assessment. The monitoring session included separate records of her responses to sound and of brain activity."
+      ],
+      "kk": [
+        "Дыбыс сезім туғызғанда",
+        "Емге қарамастан ошақты ұстамалары сақталған пациент клиникалық тексеруден өтті. Мониторинг кезінде дыбысқа берген жауаптары мен мидың электр белсенділігі бөлек тіркелді."
+      ]
+    },
+    "ru": [
+      [
+        "Категория",
+        "Отметки совпали с референсом в 37 из 40 случаев."
+      ],
+      [
+        "Предпочтение",
+        "Фрагменты, обозначенные как гневные, ей не нравились."
+      ],
+      [
+        "Два ответа",
+        "Оценка категории и оценка приятности записаны отдельно."
+      ]
+    ],
+    "en": [
+      [
+        "Category",
+        "Labels matched the reference in 37 of 40 cases."
+      ],
+      [
+        "Preference",
+        "She disliked the excerpts labeled angry."
+      ],
+      [
+        "Two responses",
+        "Category and liking were recorded separately."
+      ]
+    ],
+    "kk": [
+      [
+        "Санат",
+        "40 үзіндінің 37-сінде санат салыстыру нәтижесіне сәйкес болды."
+      ],
+      [
+        "Ұнату",
+        "Ашу сезімін білдіреді деп белгіленген үзінділерді ұнатпаған."
+      ],
+      [
+        "Екі жауап",
+        "Санат пен ұнату бөлек тіркелді."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-shape-and-object-r36",
+    "published": true,
+    "credit": "Kubota et al. (2017). Pure Amorphagnosia without Tactile Object Agnosia. https://doi.org/10.1159/000466684",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Ощущения одной руки",
+      "en": "Sensation in one hand",
+      "kk": "Бір қолдағы сезім"
+    },
+    "intro": {
+      "ru": [
+        "Ощущения одной руки",
+        "После эпизодов преходящих симптомов слева пациентка пришла на восстановительное обследование. В карте есть результаты разных сенсорных задач."
+      ],
+      "en": [
+        "Sensation in one hand",
+        "Following episodes of transient left-sided symptoms, a patient attended rehabilitation assessment. Her chart contains results of several sensory tasks."
+      ],
+      "kk": [
+        "Бір қолдағы сезім",
+        "Сол жақтағы өткінші белгілерден кейін пациент оңалту тексеруіне келді. Картасында бірнеше сезім сынағының нәтижесі бар."
+      ]
+    },
+    "ru": [
+      [
+        "Плоские формы",
+        "Слева 3/10, справа 10/10."
+      ],
+      [
+        "Бытовые предметы",
+        "Обеими руками: 15/15."
+      ],
+      [
+        "Время",
+        "Левой рукой предметы узнавались медленнее."
+      ]
+    ],
+    "en": [
+      [
+        "Flat shapes",
+        "Left 3/10; right 10/10."
+      ],
+      [
+        "Everyday objects",
+        "15/15 with either hand."
+      ],
+      [
+        "Timing",
+        "Object recognition was slower with the left hand."
+      ]
+    ],
+    "kk": [
+      [
+        "Жазық пішіндер",
+        "Сол жақ 3/10; оң жақ 10/10."
+      ],
+      [
+        "Тұрмыстық заттар",
+        "Екі қолмен де 15/15."
+      ],
+      [
+        "Уақыт",
+        "Заттар сол қолмен баяуырақ танылды."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-face-presentation-r36",
+    "published": true,
+    "credit": "Mello et al. (2024). Visualising facial distortions in prosopometamorphopsia. https://doi.org/10.1016/S0140-6736(24)00136-3",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Лицо в разных условиях",
+      "en": "A face in different settings",
+      "kk": "Әртүрлі жағдайдағы бет"
+    },
+    "intro": {
+      "ru": [
+        "Лицо в разных условиях",
+        "Пациент обратился из-за длительного необычного изменения вида лиц. В карте есть его описания, результаты зрительных задач и МРТ."
+      ],
+      "en": [
+        "A face in different settings",
+        "A patient sought assessment for a persistent change in how faces looked. The chart contains his reports, visual task results, and MRI findings."
+      ],
+      "kk": [
+        "Әртүрлі жағдайдағы бет",
+        "Пациент беттердің көрінісі ұзақ уақыт бойы өзгеше болғандықтан тексеруге келді. Картасында оның сипаттамасы, көру сынақтары және МРТ деректері бар."
+      ]
+    },
+    "ru": [
+      [
+        "Лицом к лицу",
+        "Черты лица казались искажёнными."
+      ],
+      [
+        "Изображение",
+        "На экране и на бумаге искажений не отмечал."
+      ],
+      [
+        "Предметы",
+        "Обычные предметы не казались искажёнными."
+      ]
+    ],
+    "en": [
+      [
+        "In person",
+        "Facial features looked distorted."
+      ],
+      [
+        "Image",
+        "No distortion reported on screen or paper."
+      ],
+      [
+        "Objects",
+        "Ordinary objects did not look distorted."
+      ]
+    ],
+    "kk": [
+      [
+        "Бетпе-бет",
+        "Бет әлпеті бұрмаланып көрінген."
+      ],
+      [
+        "Сурет",
+        "Экран мен қағаздан бұрмалану байқамаған."
+      ],
+      [
+        "Заттар",
+        "Кәдімгі заттар бұрмаланып көрінбеген."
+      ]
+    ],
+    "draw": "r29-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-odor-quality-change-r36",
+    "published": false,
+    "credit": "Parker et al. (2022). Insights into the molecular triggers of parosmia. PMID 35647609",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Изменение привычных запахов",
+      "en": "A change in familiar smells",
+      "kk": "Таныс иістердің өзгеруі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Пациента беспокоит, что после недавней респираторной инфекции привычные запахи вернулись, но кофе теперь пахнет иначе."
+      ],
+      "en": [
+        "Opening",
+        "The patient is concerned that familiar smells returned after a recent respiratory illness, but coffee now smells different."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Пациентті жақындағы тыныс жолы ауруынан кейін иістер қайта сезілгенімен, кофенің иісі өзгергені мазалайды."
+      ]
+    },
+    "ru": [
+      [
+        "Рассказ пациента",
+        "Кофе пахнет неприятно при наличии источника; в пустой комнате такой запах пациент не отмечает."
+      ],
+      [
+        "Сравнение запахов",
+        "Аромат кофе изменён, а запах апельсиновой кожуры воспринимается привычно."
+      ],
+      [
+        "Вкус отдельно",
+        "В учебной карте сладкое и солёное распознаются, но аромат кофе остаётся искажённым."
+      ]
+    ],
+    "en": [
+      [
+        "Patient history",
+        "Coffee smells unpleasant when present; the patient does not report this odor in an empty room."
+      ],
+      [
+        "Comparing odors",
+        "Coffee smells altered while orange peel smells familiar."
+      ],
+      [
+        "Taste separately",
+        "In the teaching chart, sweet and salty tastes are recognized, but coffee aroma remains distorted."
+      ]
+    ],
+    "kk": [
+      [
+        "Пациент анамнезі",
+        "Кофе барда иісі жағымсыз; бос бөлмеде пациент мұндай иісті байқамайды."
+      ],
+      [
+        "Иістерді салыстыру",
+        "Кофе иісі өзгерген, ал апельсин қабығының иісі таныс күйінде."
+      ],
+      [
+        "Дәмді бөлек бағалау",
+        "Оқу картасында тәтті мен тұзды ажырату сақталған, бірақ кофе хош иісі бұрмаланған."
+      ]
+    ],
+    "draw": "r29-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-words-and-meaning-course-r36",
+    "published": true,
+    "credit": "Very Early Semantic Dementia With Progressive Left≫Right Temporal Lobe Atrophy (2008), PMC2902001",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Слова в разговоре",
+      "en": "Words in conversation",
+      "kk": "Әңгімедегі сөздер"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Пациентку беспокоили изменения памяти. В опубликованном случае наблюдение продолжалось несколько лет."
+      ],
+      "en": [
+        "Opening",
+        "The patient was concerned about changes in memory. The published case was followed over several years."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Пациентті жадтағы өзгерістер алаңдатқан. Жарияланған бақылау бірнеше жыл жалғасқан."
+      ]
+    },
+    "ru": [
+      [
+        "Первая оценка",
+        "При первой оценке стандартные нейропсихологические показатели были нормальными."
+      ],
+      [
+        "Поиск названия",
+        "Позднее развилась выраженная аномия."
+      ],
+      [
+        "Значение слова",
+        "Авторы отмечали утрату значения слов наряду с аномией."
+      ]
+    ],
+    "en": [
+      [
+        "Initial assessment",
+        "Standard neuropsychological measures were initially normal."
+      ],
+      [
+        "Finding a name",
+        "Marked anomia developed later."
+      ],
+      [
+        "Word meaning",
+        "The authors noted loss of word meaning in addition to anomia."
+      ]
+    ],
+    "kk": [
+      [
+        "Алғашқы бағалау",
+        "Алғашқы стандартты нейропсихологиялық көрсеткіштер қалыпты болған."
+      ],
+      [
+        "Атауды табу",
+        "Кейін айқын аномия дамыған."
+      ],
+      [
+        "Сөз мағынасы",
+        "Авторлар аномиямен қатар сөз мағынасының жоғалғанын байқаған."
+      ]
+    ],
+    "draw": "r29-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-night-arousal-record-r36",
+    "published": true,
+    "credit": "A Case of Complex and Abnormal Behaviors at Night (2020), PMC7011724",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Эпизоды ночью",
+      "en": "Episodes at night",
+      "kk": "Түнгі эпизодтар"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Пациентку беспокоили повторные необычные ночные эпизоды. Ранее отмечались разговоры и хождение во сне."
+      ],
+      "en": [
+        "Opening",
+        "The patient was concerned about recurring unusual episodes at night. Her history included sleep talking and sleepwalking."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Пациентті қайталанатын әдеттен тыс түнгі эпизодтар мазалаған. Анамнезде ұйқыда сөйлеу мен жүру болған."
+      ]
+    },
+    "ru": [
+      [
+        "Анамнез",
+        "Описаны повторные сложные ночные действия."
+      ],
+      [
+        "Стадия",
+        "Оба показанных в статье эпизода начались из стадии N3."
+      ],
+      [
+        "ЭЭГ",
+        "При начале показанных событий эпилептиформных разрядов не выявлялось."
+      ]
+    ],
+    "en": [
+      [
+        "History",
+        "Repeated complex nighttime behaviors were described."
+      ],
+      [
+        "Sleep stage",
+        "Both illustrated events began from N3."
+      ],
+      [
+        "EEG",
+        "No epileptiform discharges were seen at onset of the illustrated events."
+      ]
+    ],
+    "kk": [
+      [
+        "Анамнез",
+        "Қайталанатын күрделі түнгі әрекеттер сипатталған."
+      ],
+      [
+        "Ұйқы сатысы",
+        "Мақаладағы екі эпизод та N3 сатысынан басталған."
+      ],
+      [
+        "ЭЭГ",
+        "Көрсетілген оқиғалар басталғанда эпилептиформалық разряд анықталмады."
+      ]
+    ],
+    "draw": "r29-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-reaching-with-trunk-r36",
+    "published": false,
+    "credit": "Roby-Brami et al. (2003) · doi:10.1034/j.1600-0404.2003.00021.x",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Дотянуться до чашки",
+      "en": "Reaching for a cup",
+      "kk": "Шыныаяққа қол жеткізу"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "После инсульта пациент отмечает, что чаще может достать чашку. Сопоставьте рассказ с записями двух визитов."
+      ],
+      "en": [
+        "The opening scene",
+        "After a stroke the patient reports reaching a cup more often. Compare the report with notes from two visits."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Инсульттен кейін пациент шыныаяққа қолы жиірек жететінін айтады. Осы хабарды екі қабылдау жазбасымен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Два результата",
+        "Важны и достижение цели, и способ действия."
+      ],
+      [
+        "Два визита",
+        "Успех 4/10 → 9/10; локоть 24° → 25°; туловище 3 → 10 см. Значения вымышлены."
+      ],
+      [
+        "Успех и способ",
+        "Действие улучшилось; большее участие туловища согласуется с компенсацией. Полное восстановление прежней координации не доказано."
+      ]
+    ],
+    "en": [
+      [
+        "Two outcomes",
+        "Both task success and movement strategy matter."
+      ],
+      [
+        "Two visits",
+        "Success 4/10 → 9/10; elbow 24° → 25°; trunk 3 → 10 cm. Values are fictional."
+      ],
+      [
+        "Success and strategy",
+        "The task improved and added trunk involvement fits compensation. Full restoration of the former joint pattern is unproven."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі нәтиже",
+        "Нысанаға жету де, әрекет тәсілі де маңызды."
+      ],
+      [
+        "Екі қабылдау",
+        "Табыс 4/10 → 9/10; шынтақ 24° → 25°; тұлға 3 → 10 см. Мәндер шартты."
+      ],
+      [
+        "Табыс және тәсіл",
+        "Әрекет жақсарды; тұлға үлесінің өсуі өтемге сай. Бұрынғы үлгінің толық қалпына келуі дәлелденбеген."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

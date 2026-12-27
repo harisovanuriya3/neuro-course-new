@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "listening-and-feeling-r36",
+  "stageId": "vp-17-listening-and-feeling-r36-ratings",
+  "media": "m17-listening-and-feeling-r36",
+  "published": true,
+  "credit": "Liégeois-Chauvel et al. (2014). How functional coupling between the auditory cortex and the amygdala induces musical emotion: a single case study. https://doi.org/10.1016/j.cortex.2014.06.002",
+  "excerptPanel": 1,
+  "draw": "r29-m17",
+  "name": {
+    "ru": "Когда звук вызывает чувство",
+    "en": "When sound evokes a feeling",
+    "kk": "Дыбыс сезім туғызғанда"
+  },
+  "intro": {
+    "ru": [
+      "Когда звук вызывает чувство",
+      "Пациентка с фокальными приступами, сохранявшимися на фоне лечения, проходила клиническое обследование. Во время мониторинга отдельно записали её ответы на звуки и электрическую активность."
+    ],
+    "en": [
+      "When sound evokes a feeling",
+      "A patient with focal seizures persisting despite treatment underwent clinical assessment. The monitoring session included separate records of her responses to sound and of brain activity."
+    ],
+    "kk": [
+      "Дыбыс сезім туғызғанда",
+      "Емге қарамастан ошақты ұстамалары сақталған пациент клиникалық тексеруден өтті. Мониторинг кезінде дыбысқа берген жауаптары мен мидың электр белсенділігі бөлек тіркелді."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Категория",
+      "Отметки совпали с референсом в 37 из 40 случаев."
+    ],
+    [
+      "Предпочтение",
+      "Фрагменты, обозначенные как гневные, ей не нравились."
+    ],
+    [
+      "Два ответа",
+      "Оценка категории и оценка приятности записаны отдельно."
+    ]
+  ],
+  "en": [
+    [
+      "Category",
+      "Labels matched the reference in 37 of 40 cases."
+    ],
+    [
+      "Preference",
+      "She disliked the excerpts labeled angry."
+    ],
+    [
+      "Two responses",
+      "Category and liking were recorded separately."
+    ]
+  ],
+  "kk": [
+    [
+      "Санат",
+      "40 үзіндінің 37-сінде санат салыстыру нәтижесіне сәйкес болды."
+    ],
+    [
+      "Ұнату",
+      "Ашу сезімін білдіреді деп белгіленген үзінділерді ұнатпаған."
+    ],
+    [
+      "Екі жауап",
+      "Санат пен ұнату бөлек тіркелді."
+    ]
+  ]
+}

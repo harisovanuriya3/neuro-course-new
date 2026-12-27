@@ -1,0 +1,13 @@
+.guide { margin: 12px 0; padding: 12px; border: 1px solid #8bbfbd; border-radius: 12px; background: #f2fbfa; color: #193b48; }
+.guide summary { color: #075451; font-weight: 800; cursor: pointer; }
+.guide p { margin: 8px 0 0; color: #294d55; }
+.plots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 8px; margin: 10px 0 5px; }
+.plots figure { margin: 0; min-width: 0; padding: 8px; background: white; border: 1px solid #d5e6e4; border-radius: 8px; }
+.plots figcaption { font-size: .84rem; font-weight: 800; }
+.plots svg { display: block; width: 100%; max-height: 74px; }
+.axisName, .horizontalAxis, .guide small { color: #456168; font-size: .75rem; }
+.horizontalAxis { text-align: right; }
+.axis, .trace, .second { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.axis { stroke: #78949d; stroke-width: 1.4; }
+.trace { stroke: #08716e; stroke-width: 2.4; }
+.second { stroke: #5c438b; stroke-width: 2.4; stroke-dasharray: 5 3; }

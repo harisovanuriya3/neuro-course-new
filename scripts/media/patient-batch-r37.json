@@ -1,0 +1,367 @@
+{
+  "m17": {
+    "media": "m17-knowing-without-conditioning-r37",
+    "published": true,
+    "credit": "Bechara et al. (1995) · doi:10.1126/science.7652558",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Правило и реакция на сигнал",
+      "en": "A cue rule and its response",
+      "kk": "Белгі ережесі мен жауап"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "У пациента с известным поражением лимбических структур сопоставили ответы о значении сигналов и динамику автономных показателей."
+      ],
+      "en": [
+        "The opening scene",
+        "Clinicians compared answers about cues and recorded autonomic responses in a patient with known limbic damage."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Лимбиялық аймақ зақымы белгілі пациентте белгілер туралы жауаптар мен автономдық көрсеткіштер салыстырылды."
+      ]
+    },
+    "ru": [
+      [
+        "Сигнал и отчёт",
+        "Знание пары сигналов и условную автономную реакцию оценивают по-разному."
+      ],
+      [
+        "Неодинаковый результат",
+        "Пациент усвоил сведения о сочетании зрительных и звуковых сигналов, но измеренная условная автономная реакция не выработалась."
+      ],
+      [
+        "Вывод одного случая",
+        "Знание связи может сохраняться при отсутствии измеренного условного ответа. Это не означает отсутствия всех эмоциональных и автономных реакций."
+      ]
+    ],
+    "en": [
+      [
+        "Cue and report",
+        "Knowledge about cue pairings and autonomic conditioning are measured separately."
+      ],
+      [
+        "Diverging outcomes",
+        "The patient acquired factual knowledge of visual and auditory cue pairings, but the measured conditioned autonomic response did not develop."
+      ],
+      [
+        "Single-case inference",
+        "Cue knowledge can survive in the absence of the measured conditioned response. This does not imply absence of all emotional or autonomic responses."
+      ]
+    ],
+    "kk": [
+      [
+        "Белгі және есеп",
+        "Белгі жұптары туралы білім мен шартты автономдық жауап бөлек бағаланады."
+      ],
+      [
+        "Әртүрлі нәтиже",
+        "Пациент көру және есту белгілерінің жұптары туралы деректі меңгерді, бірақ өлшенген шартты автономдық жауап қалыптасқан жоқ."
+      ],
+      [
+        "Бір жағдайдың қорытындысы",
+        "Белгі байланысын білу өлшенген шартты жауапсыз сақтала алады. Бұл барлық эмоциялық және автономдық жауаптың жоғалуын білдірмейді."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-itch-with-sensory-loss-r37",
+    "published": true,
+    "credit": "Oaklander, Cohen & Raju (2002) · doi:10.1016/S0304-3959(01)00400-6",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Зуд и ослабленное ощущение",
+      "en": "Itch and reduced sensation",
+      "kk": "Қышу және сезімталдықтың төмендеуі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "После перенесённого опоясывающего лишая один пациент сообщил о сильном зуде в ранее поражённой области. Сопоставьте жалобу с опубликованными сенсорными находками."
+      ],
+      "en": [
+        "The opening scene",
+        "After shingles, one patient reported intense itching in the previously affected region. Compare the complaint with documented sensory findings."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Белдемелі теміреткіден кейін бір пациент бұрын зақымданған аймақтың қатты қышуын айтқан. Шағымды жарияланған сезім деректерімен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Две группы признаков",
+        "Жалоба на зуд и результаты других сенсорных оценок — отдельные наблюдения."
+      ],
+      [
+        "Зуд при снижении входа",
+        "Сильный зуд сочетался с выраженным снижением большинства других чувствительных функций и примерно 96% потерей эпидермальной иннервации в зудящей зоне."
+      ],
+      [
+        "Несколько возможных объяснений",
+        "В этом случае сильная положительная сенсация сопровождала утрату части периферического входа. Данные не выбирают единственный нейронный механизм."
+      ]
+    ],
+    "en": [
+      [
+        "Two groups of findings",
+        "Reported itch and other sensory findings are separate observations."
+      ],
+      [
+        "Itch with reduced sensory input",
+        "Severe itch coexisted with marked impairment of most other sensory modalities and approximately 96% loss of epidermal innervation in the itchy area."
+      ],
+      [
+        "Several possible explanations",
+        "In this case, a strong positive sensation coexisted with loss of peripheral input. The findings do not isolate a unique neural mechanism."
+      ]
+    ],
+    "kk": [
+      [
+        "Белгілердің екі тобы",
+        "Қышу шағымы мен басқа сезімталдық нәтижелері — бөлек бақылаулар."
+      ],
+      [
+        "Сезімдік кіріс азайғанда қышу",
+        "Қатты қышу басқа сезімталдық түрлерінің көбі төмендеуімен және қышыған аймақта эпидермис жүйкеленуінің шамамен 96%-ға азаюымен қатар байқалған."
+      ],
+      [
+        "Бірнеше ықтимал түсіндірме",
+        "Осы жағдайда айқын оң сезім шеткі кірістің азаюымен қатар жүрді. Деректер жалғыз нейрондық механизмді анықтамайды."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-gaze-stability-moving-head-r37",
+    "published": true,
+    "credit": "Yacovino et al. 2018, doi:10.3389/fneur.2018.00353",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Чёткость изображения и движение",
+      "en": "Image clarity and motion",
+      "kk": "Кескін анықтығы және қимыл"
+    },
+    "intro": {
+      "ru": [
+        "Чёткость изображения и движение",
+        "Пациент обратился из-за резкой неустойчивости: при движении головы изображение окружающих предметов размывалось."
+      ],
+      "en": [
+        "Image clarity and motion",
+        "A patient sought help for marked unsteadiness and reported blurred surroundings when moving his head."
+      ],
+      "kk": [
+        "Кескін анықтығы және қимыл",
+        "Пациент қатты теңселуге шағымданған: басын қозғағанда айналасындағы заттардың бейнесі бұлдыраған."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба",
+        "Изображение размывалось при движении головы."
+      ],
+      [
+        "Измерение",
+        "При горизонтальном движении потеряно 8 строк относительно покоя."
+      ],
+      [
+        "Ответ глаз",
+        "Горизонтальный рефлекс ослаблен с обеих сторон; есть догоняющие саккады."
+      ]
+    ],
+    "en": [
+      [
+        "Complaint",
+        "The scene blurred with head movement."
+      ],
+      [
+        "Measurement",
+        "Horizontal head movement cost eight lines relative to the static measure."
+      ],
+      [
+        "Eye response",
+        "Horizontal reflexes were reduced on both sides, with catch-up saccades."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым",
+        "Бас қозғалғанда көрініс бұлдыраған."
+      ],
+      [
+        "Өлшем",
+        "Бастың көлденең қимылында тыныш күймен салыстырғанда сегіз жол жоғалған."
+      ],
+      [
+        "Көз жауабы",
+        "Көлденең рефлекс екі жақта әлсіреген, қуып жетуші саккадалар болған."
+      ]
+    ],
+    "draw": "r29-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-awake-before-moving-r37",
+    "published": false,
+    "credit": "Takeuchi et al. (1992), Isolated sleep paralysis elicited by sleep interruption · DOI 10.1093/sleep/15.3.217 · https://pubmed.ncbi.nlm.nih.gov/1621022/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Первые секунды утра",
+      "en": "The First Seconds of Morning",
+      "kk": "Таңның алғашқы секундтары"
+    },
+    "intro": {
+      "ru": [
+        "Первые секунды утра",
+        "Вымышленная пациентка, 26 лет, несколько раз за два месяца просыпалась, узнавала спальню, но ненадолго не могла пошевелиться. Между эпизодами движения обычные."
+      ],
+      "en": [
+        "The First Seconds of Morning",
+        "A fictional 26-year-old patient has woken several times over two months, recognized her bedroom, and briefly been unable to move. Movement is normal between episodes."
+      ],
+      "kk": [
+        "Таңның алғашқы секундтары",
+        "Ойдан шығарылған 26 жастағы пациент екі айда бірнеше рет оянып, жатын бөлмесін таныған, бірақ қысқа уақыт қимылдай алмаған. Эпизодтар арасында қимылы әдеттегідей."
+      ]
+    },
+    "ru": [
+      [
+        "Утро",
+        "Пациентка узнавала комнату до возвращения движений."
+      ],
+      [
+        "Снимок истории",
+        "Эпизоды описаны на пробуждении, не во время дневных занятий."
+      ],
+      [
+        "Две временные отметки",
+        "После REM рисунок ЭЭГ изменился; тонус подбородка восстановился на 18 с позже."
+      ]
+    ],
+    "en": [
+      [
+        "Morning",
+        "She recognized the room before movement returned."
+      ],
+      [
+        "The episode history",
+        "Episodes were described at awakening, not during daytime activity."
+      ],
+      [
+        "Two time points",
+        "After REM the EEG pattern changed; chin tone recovered 18 s later."
+      ]
+    ],
+    "kk": [
+      [
+        "Таң",
+        "Пациент қимылы қайтпай тұрып бөлмені таныған."
+      ],
+      [
+        "Эпизод тарихы",
+        "Эпизодтар күндізгі әрекетте емес, оянғанда сипатталған."
+      ],
+      [
+        "Екі уақыт белгісі",
+        "REM-нен кейін ЭЭГ өрнегі өзгерді; иек тонусы 18 с кейін қалпына келді."
+      ]
+    ],
+    "draw": "r29-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-phantom-motion-feedback-r37",
+    "published": true,
+    "credit": "Ramachandran & Rogers-Ramachandran 1996, doi:10.1098/rspb.1996.0058, first individual observation",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Ощущение движения",
+      "en": "An experience of movement",
+      "kk": "Қимылды сезіну"
+    },
+    "intro": {
+      "ru": [
+        "Ощущение движения",
+        "После ампутации руки человек продолжал ощущать её присутствие, но не чувствовал, что может ею двигать."
+      ],
+      "en": [
+        "An experience of movement",
+        "After an arm amputation, a person continued to feel the arm’s presence but did not feel able to move it."
+      ],
+      "kk": [
+        "Қимылды сезіну",
+        "Қол ампутациясынан кейін адам қолы бардай сезінген, бірақ оны қимылдата алмайтындай болған."
+      ]
+    },
+    "ru": [
+      [
+        "Без зрительного образа",
+        "Движение фантома не ощущалось."
+      ],
+      [
+        "При зрительном образе",
+        "Появилось ощущение движения."
+      ],
+      [
+        "После удаления образа",
+        "Ощущение исчезло снова."
+      ]
+    ],
+    "en": [
+      [
+        "Without a visual image",
+        "No phantom motion was felt."
+      ],
+      [
+        "With a visual image",
+        "A feeling of motion emerged."
+      ],
+      [
+        "After image removal",
+        "The feeling disappeared again."
+      ]
+    ],
+    "kk": [
+      [
+        "Көру бейнесінсіз",
+        "Фантом қимылы сезілмеген."
+      ],
+      [
+        "Көру бейнесі барда",
+        "Қимыл сезімі пайда болған."
+      ],
+      [
+        "Бейне алынғанда",
+        "Сезім қайта жоғалған."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

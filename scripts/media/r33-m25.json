@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "directional-stiffness",
+  "stageId": "vp-25-directional-stiffness-probe",
+  "media": "m25-directional-stiffness-r33",
+  "draw": "r29-m25",
+  "published": false,
+  "credit": "Burdet et al. (2001) · doi:10.1038/35106566",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Цель и боковое отклонение",
+    "en": "A target and lateral deviation",
+    "kk": "Нысана және бүйір ауытқу"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Виртуальная рука перемещается к цели. На экране виден журнал перемещений после кратких условных возмущений."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual arm moves to a target. The display shows displacements following brief simulated perturbations."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды қол нысанаға қозғалады. Экранда қысқа шартты ауытқытудан кейінгі орын ауыстырулар көрсетілген."
+    ]
+  },
+  "ru": [
+    [
+      "Что сравнивать",
+      "Одинаковое короткое возмущение сравнивается по двум направлениям."
+    ],
+    [
+      "Направленный эффект",
+      "При одинаковом боковом толчке смещение в модели снизилось с 8 до 4 мм; продольное осталось 4 мм."
+    ],
+    [
+      "Предел вывода",
+      "Улучшение устойчивости может быть направленным; одного перемещения недостаточно, чтобы точно разделить упругость, демпфирование и активную коррекцию."
+    ]
+  ],
+  "en": [
+    [
+      "What to compare",
+      "The same brief perturbation is compared across two directions."
+    ],
+    [
+      "Directional effect",
+      "With matched lateral probes, displacement fell from 8 to 4 mm in the model; longitudinal displacement remained 4 mm."
+    ],
+    [
+      "Limit of inference",
+      "Stabilization can be directional; displacement alone does not uniquely separate stiffness, damping, and active correction."
+    ]
+  ],
+  "kk": [
+    [
+      "Нені салыстыру керек",
+      "Бірдей қысқа ауытқыту екі бағытта салыстырылады."
+    ],
+    [
+      "Бағытқа тәуелді әсер",
+      "Бірдей бүйір әсерде модельдегі ығысу 8-ден 4 мм-ге азайды; бойлық ығысу 4 мм қалды."
+    ],
+    [
+      "Қорытынды шегі",
+      "Тұрақтану бағытқа тәуелді болуы мүмкін; бір орын ауыстыру серпімділік, бәсеңдеу және белсенді түзетуді бөлек толық анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

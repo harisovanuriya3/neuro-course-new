@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "response-after-repetition-r33",
+  "stageId": "vp-07-response-after-repetition-r33-novel",
+  "media": "m07-response-after-repetition-r33",
+  "draw": "r29-m7",
+  "published": false,
+  "credit": "Pinsker et al. (1970) · doi:10.1126/science.167.3926.1740",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Ответ на повторение",
+    "en": "Response to repetition",
+    "kk": "Қайталауға жауап"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сравните ранний и поздний ответ."
+    ],
+    "en": [
+      "Opening",
+      "Compare the early and late response."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ерте және кеш жауапты салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Первый повторяемый вход",
+      "Ответ 8 мм"
+    ],
+    [
+      "Десятый тот же вход",
+      "Ответ 3 мм"
+    ],
+    [
+      "Следующая старая проба после нового события",
+      "Ответ 7 мм"
+    ]
+  ],
+  "en": [
+    [
+      "First repeated input",
+      "Response 8 mm"
+    ],
+    [
+      "Tenth matched input",
+      "Response 3 mm"
+    ],
+    [
+      "Same test after a novel event",
+      "Response 7 mm"
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы қайталанатын кіріс",
+      "Жауап 8 мм"
+    ],
+    [
+      "Оныншы бірдей кіріс",
+      "Жауап 3 мм"
+    ],
+    [
+      "Жаңа оқиғадан кейінгі сол сынама",
+      "Жауап 7 мм"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная модель. Все значения условны.",
+    "en": "Teaching model. All values are simulated.",
+    "kk": "Оқу моделі. Барлық мән шартты."
+  }
+}

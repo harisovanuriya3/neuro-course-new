@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "sections-from-two-fibres",
+  "stageId": "vp-3-sections-from-two-fibres-ratio",
+  "media": "m03-sections-from-two-fibres-r33",
+  "draw": "r29-m3",
+  "published": false,
+  "credit": "Michailov et al. (2004), Axonal neuregulin-1 regulates myelin sheath thickness · DOI 10.1126/science.1097851 · https://pubmed.ncbi.nlm.nih.gov/15044753/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Срезы двух волокон",
+    "en": "Sections from Two Fibres",
+    "kk": "Екі талшықтың кесіндісі"
+  },
+  "intro": {
+    "ru": [
+      "Срезы двух волокон",
+      "Виртуальный микроскоп показывает два условных периферических волокна. Нужно сравнить размеры на поперечных срезах."
+    ],
+    "en": [
+      "Sections from Two Fibres",
+      "A virtual microscope displays two fictional peripheral fibres. Compare their dimensions in cross-section."
+    ],
+    "kk": [
+      "Екі талшықтың кесіндісі",
+      "Виртуалды микроскоп екі шартты шеткі талшықты көрсетеді. Көлденең кесіндідегі өлшемдерді салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Две границы",
+      "Внутренний диаметр относится к аксону; наружный включает миелин."
+    ],
+    [
+      "Два условных среза",
+      "Аксон 6 мкм в обоих; наружный диаметр 8 и 10 мкм."
+    ],
+    [
+      "Геометрия оболочки",
+      "A: 1 мкм и g = 0,75; B: 2 мкм и g = 0,60."
+    ]
+  ],
+  "en": [
+    [
+      "Two boundaries",
+      "Inner diameter is the axon; outer includes myelin."
+    ],
+    [
+      "Two model sections",
+      "Axon 6 μm in both; outer diameters 8 and 10 μm."
+    ],
+    [
+      "Sheath geometry",
+      "A: 1 μm and g = 0.75; B: 2 μm and g = 0.60."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі шекара",
+      "Ішкі диаметр аксонға тиесілі; сыртқысы миелинді қамтиды."
+    ],
+    [
+      "Екі шартты кесінді",
+      "Екеуінде де аксон 6 мкм; сыртқы диаметрлері 8 және 10 мкм."
+    ],
+    [
+      "Қабық геометриясы",
+      "A: 1 мкм және g = 0,75; B: 2 мкм және g = 0,60."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

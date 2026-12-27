@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "arm-stops-moving-r36",
+  "stageId": "vp-06-arm-stops-moving-r36-event",
+  "media": "m06-arm-stops-moving-r36",
+  "draw": "r29-m6",
+  "published": true,
+  "credit": "Matsumoto et al. (2000) · doi:10.1212/WNL.55.3.429",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Эпизод слабости руки",
+    "en": "An episode of arm weakness",
+    "kk": "Қол әлсіздігінің бір көрінісі"
+  },
+  "intro": {
+    "ru": [
+      "Наблюдение",
+      "Запись отдельного эпизода"
+    ],
+    "en": [
+      "Observation",
+      "Record of one event"
+    ],
+    "kk": [
+      "Бақылау",
+      "Бір эпизод жазбасы"
+    ]
+  },
+  "ru": [
+    [
+      "Рука",
+      "Слабость слева"
+    ],
+    [
+      "Корковая запись",
+      "Эпилептические разряды"
+    ],
+    [
+      "Сопоставление",
+      "Разряды во время слабости"
+    ]
+  ],
+  "en": [
+    [
+      "Arm",
+      "Left-sided weakness"
+    ],
+    [
+      "Cortical recording",
+      "Epileptic discharges"
+    ],
+    [
+      "Timing",
+      "Discharges during weakness"
+    ]
+  ],
+  "kk": [
+    [
+      "Қол",
+      "Сол жақтағы әлсіздік"
+    ],
+    [
+      "Қыртыстық жазба",
+      "Эпилепсиялық разрядтар"
+    ],
+    [
+      "Уақыт",
+      "Әлсіздік кезіндегі разрядтар"
+    ]
+  ],
+  "note": {
+    "ru": "Схема по опубликованному наблюдению, не оригинальная запись.",
+    "en": "Diagram based on the published observation, not the original recording.",
+    "kk": "Жарияланған бақылау бойынша сызба, түпнұсқа жазба емес."
+  }
+}

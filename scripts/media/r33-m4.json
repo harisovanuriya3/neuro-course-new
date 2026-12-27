@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "a-bend-in-the-line",
+  "stageId": "vp-4-a-bend-in-the-line-switch",
+  "media": "m04-a-bend-in-the-line-r33",
+  "draw": "r29-m4",
+  "published": false,
+  "credit": "Funahashi et al. (2003), Role of the hyperpolarization-activated cation current (Ih) in pacemaker activity in area postrema neurons of rat brain slices · DOI 10.1113/jphysiol.2003.047191 · https://pubmed.ncbi.nlm.nih.gov/12897173/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изгиб линии",
+    "en": "A Bend in the Trace",
+    "kk": "Сызықтың иілімі"
+  },
+  "intro": {
+    "ru": [
+      "Изгиб линии",
+      "Цифровая модель показывает напряжение мембраны и отдельную дорожку входного сигнала."
+    ],
+    "en": [
+      "A Bend in the Trace",
+      "A digital model shows membrane voltage alongside a separate input trace."
+    ],
+    "kk": [
+      "Сызықтың иілімі",
+      "Цифрлық модель мембрана кернеуін және кіріс сигналын бөлек көрсетеді."
+    ]
+  },
+  "ru": [
+    [
+      "Две дорожки",
+      "Вход остаётся отрицательным; напряжение меняется от −60 до −82 мВ."
+    ],
+    [
+      "Поздний участок",
+      "Напряжение поднимается от −82 до −72 мВ до конца входного сигнала."
+    ],
+    [
+      "Цифровое сравнение",
+      "Начальный минимум −82 мВ в обоих режимах; позднее −72 с Ih и −81 без Ih."
+    ]
+  ],
+  "en": [
+    [
+      "Two traces",
+      "Input remains negative; voltage moves from −60 to −82 mV."
+    ],
+    [
+      "Late segment",
+      "Voltage rises from −82 to −72 mV before the input ends."
+    ],
+    [
+      "Digital comparison",
+      "Early minimum −82 mV in both modes; later −72 with Ih and −81 without Ih."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі із",
+      "Кіріс теріс күйде; кернеу −60-тан −82 мВ-қа түседі."
+    ],
+    [
+      "Кеш бөлік",
+      "Кіріс аяқталмай тұрып кернеу −82-ден −72 мВ-қа көтеріледі."
+    ],
+    [
+      "Цифрлық салыстыру",
+      "Ерте минимум екеуінде −82 мВ; кеште Ih барда −72, онсыз −81 мВ."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

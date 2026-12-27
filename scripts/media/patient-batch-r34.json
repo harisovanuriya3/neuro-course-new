@@ -1,0 +1,732 @@
+{
+  "m15": {
+    "media": "m15-spontaneous-temperature-episodes-r34",
+    "published": true,
+    "credit": "Attout, Amichi & Belkheir (2020). Spontaneous Periodic Hypothermia in the Elderly: A Rare or Under-Recognised Syndrome. https://doi.org/10.12890/2020_001874",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Температура в нескольких записях",
+      "en": "Temperature across several records",
+      "kk": "Бірнеше жазбадағы температура"
+    },
+    "intro": {
+      "ru": [
+        "Температура в нескольких записях",
+        "Сопоставьте измерения и признаки в разные периоды у одного человека."
+      ],
+      "en": [
+        "Temperature across several records",
+        "Compare measurements and signs across different periods in one person."
+      ],
+      "kk": [
+        "Бірнеше жазбадағы температура",
+        "Бір адамның әр кезеңдегі өлшемдері мен белгілерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Точка измерения",
+        "В отчёте температура названа периферической."
+      ],
+      [
+        "Диапазон",
+        "При поступлениях: 30–34 °C."
+      ],
+      [
+        "Сопутствующий признак",
+        "Отмечалась спутанность сознания."
+      ]
+    ],
+    "en": [
+      [
+        "Measurement site",
+        "The report labels it peripheral temperature."
+      ],
+      [
+        "Range",
+        "At admissions: 30–34 °C."
+      ],
+      [
+        "Associated sign",
+        "Confusion was also reported."
+      ]
+    ],
+    "kk": [
+      [
+        "Өлшеу орны",
+        "Есепте температура шеткі деп аталған."
+      ],
+      [
+        "Ауқым",
+        "Ауруханаға түскенде: 30–34 °C."
+      ],
+      [
+        "Қатарлас белгі",
+        "Сана шатасуы да байқалған."
+      ]
+    ],
+    "draw": "r29-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-recent-event-tract-r34",
+    "published": true,
+    "credit": "Takano et al. Isolated Fornix Infarction with Damage to the Limbic System as a Cause of Persistent Amnesia (2018)",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Наблюдения в разные сроки",
+      "en": "Observations at different times",
+      "kk": "Әртүрлі уақыттағы бақылаулар"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В опубликованном наблюдении сопоставлены память и результаты обследований в разные сроки."
+      ],
+      "en": [
+        "Opening",
+        "A published case compares memory and examinations at different times."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған жағдайда жад пен әртүрлі мерзімдегі тексерулер салыстырылған."
+      ]
+    },
+    "ru": [
+      [
+        "Повторные вопросы",
+        "Пациент несколько раз спрашивал дату и события дня, хотя только что слышал ответы."
+      ],
+      [
+        "Недавние события",
+        "Пациент не помнил часть событий предыдущего дня, но вспоминал другие недавние события."
+      ],
+      [
+        "Первое изображение",
+        "Ранняя МРТ выявила небольшую область ограничения диффузии в обеих колоннах переднего свода."
+      ]
+    ],
+    "en": [
+      [
+        "Repeated questions",
+        "The patient repeatedly asked the date and what had happened that day despite just hearing the answers."
+      ],
+      [
+        "Recent events",
+        "The patient could not recall part of the previous day but remembered other recent events."
+      ],
+      [
+        "Initial imaging",
+        "Early MRI showed a small focus of restricted diffusion involving both columns of the anterior fornix."
+      ]
+    ],
+    "kk": [
+      [
+        "Қайталанған сұрақтар",
+        "Пациент жауапты жаңа ғана естісе де, күнді және сол күнгі оқиғаларды бірнеше рет сұрады."
+      ],
+      [
+        "Жуырдағы оқиғалар",
+        "Пациент алдыңғы күннің бір бөлігін есіне түсіре алмай, басқа жуырдағы оқиғаларды есіне алды."
+      ],
+      [
+        "Алғашқы бейнелеу",
+        "Ерте МРТ алдыңғы күмбездің екі бағанында диффузия шектеуінің шағын ошағын көрсетті."
+      ]
+    ],
+    "draw": "r29-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-odor-taste-learning-r34",
+    "published": false,
+    "credit": "Basolateral amygdala NMDA receptors are selectively involved in the acquisition of taste-potentiated odor aversion in the rat (2000). PMID 11085616",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Сигналы по отдельности и вместе",
+      "en": "Cues alone and together",
+      "kk": "Белгілер жеке және бірге"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр показывает результаты учебных серий с запахом и вкусом."
+      ],
+      "en": [
+        "Opening",
+        "A simulator shows teaching trials involving odor and taste."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор иіс пен дәмге қатысты оқу серияларының нәтижелерін көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Один запах",
+        "После связи запаха с условным неприятным исходом избегание в этой серии слабое."
+      ],
+      [
+        "Совместный сигнал",
+        "При совместном предъявлении запаха и вкуса последующий тест запаха показывает выраженное избегание."
+      ],
+      [
+        "Контроль связи",
+        "При раздельном предъявлении сочетания сигналов и условного неприятного исхода устойчивого избегания нет."
+      ]
+    ],
+    "en": [
+      [
+        "Odor alone",
+        "In this series, pairing odor alone with an abstract adverse outcome yields weak avoidance."
+      ],
+      [
+        "Combined cue",
+        "When taste and odor are presented together, the later odor-only test shows stronger avoidance."
+      ],
+      [
+        "Association control",
+        "With cue compound and abstract adverse outcome unpaired, lasting avoidance is absent."
+      ]
+    ],
+    "kk": [
+      [
+        "Тек иіс",
+        "Бұл серияда иіс шартты жағымсыз нәтижемен байланысқанда, одан қашу әлсіз болды."
+      ],
+      [
+        "Біріккен белгі",
+        "Иіс пен дәм бірге берілгеннен кейін тек иіс сынамасында одан қашу күштірек."
+      ],
+      [
+        "Байланысты бақылау",
+        "Біріккен белгі мен шартты жағымсыз нәтиже байланыстырылмаса, тұрақты қашу болмайды."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-spoken-signal-access-r34",
+    "published": true,
+    "credit": "Takahashi et al. 1992, doi:10.1016/S0010-9452(13)80056-1",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два вида звучания",
+      "en": "Two kinds of sound",
+      "kk": "Дыбыстың екі түрі"
+    },
+    "intro": {
+      "ru": [
+        "Два вида звучания",
+        "Сравните результаты разных проб из опубликованного наблюдения."
+      ],
+      "en": [
+        "Two kinds of sound",
+        "Compare results of several tasks from a published case."
+      ],
+      "kk": [
+        "Дыбыстың екі түрі",
+        "Жарияланған жағдайдағы бірнеше сынама нәтижесін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Речь",
+        "Слуховое распознавание слов нарушено."
+      ],
+      [
+        "Другие звуки",
+        "Музыка и звуки окружения узнавались."
+      ],
+      [
+        "Предел",
+        "Различие относится к распознаванию, а не к полному отсутствию слуха."
+      ]
+    ],
+    "en": [
+      [
+        "Speech",
+        "Auditory word recognition was impaired."
+      ],
+      [
+        "Other sounds",
+        "Music and environmental sounds were recognized."
+      ],
+      [
+        "Limit",
+        "The contrast concerns recognition, not total hearing loss."
+      ]
+    ],
+    "kk": [
+      [
+        "Сөйлеу",
+        "Сөздерді естіп тану бұзылған."
+      ],
+      [
+        "Басқа дыбыстар",
+        "Музыка мен қоршаған орта дыбыстары танылған."
+      ],
+      [
+        "Шек",
+        "Айырма толық естімеуге емес, тануға қатысты."
+      ]
+    ],
+    "draw": "r29-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-texture-speed-code-r34",
+    "published": false,
+    "credit": "Weber et al. 2013, doi:10.1073/pnas.1305509110; fictional",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Поверхности и сигнал",
+      "en": "Surfaces and signals",
+      "kk": "Беткей мен сигнал"
+    },
+    "intro": {
+      "ru": [
+        "Поверхности и сигнал",
+        "Сравните, как учебная модель записывает контакт с разными поверхностями."
+      ],
+      "en": [
+        "Surfaces and signals",
+        "Compare how a teaching model records contact with different surfaces."
+      ],
+      "kk": [
+        "Беткей мен сигнал",
+        "Оқу моделінің әртүрлі беткеймен жанасуды қалай жазатынын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Крупный рисунок",
+        "Пространственный профиль различим."
+      ],
+      [
+        "Мелкая текстура",
+        "Скольжение создаёт колебания кожи."
+      ],
+      [
+        "Более быстрое скольжение",
+        "Временной рисунок сжимается."
+      ]
+    ],
+    "en": [
+      [
+        "Coarse pattern",
+        "Its spatial pattern can be distinguished."
+      ],
+      [
+        "Fine texture",
+        "Scanning produces skin vibrations."
+      ],
+      [
+        "Faster scanning",
+        "The temporal pattern compresses."
+      ]
+    ],
+    "kk": [
+      [
+        "Ірі өрнек",
+        "Кеңістіктік үлгі ажыратылады."
+      ],
+      [
+        "Ұсақ текстура",
+        "Сырғу тері тербелісін тудырады."
+      ],
+      [
+        "Жылдам сырғу",
+        "Уақыттық үлгі сығылады."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-hemifield-size-distortion-r34",
+    "published": true,
+    "credit": "Kassubek et al. (1999) · doi:10.1016/S0028-3932(99)00041-X",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Один предмет в разных частях поля",
+      "en": "One object in different parts of the field",
+      "kk": "Бір зат көру өрісінің әр бөлігінде"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В опубликованном наблюдении один человек описал зрительные изменения. Сопоставьте жалобу с результатами проверки поля и изображения мозга."
+      ],
+      "en": [
+        "The opening scene",
+        "A published report describes visual changes in one person. Compare the symptom with field findings and brain imaging."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған мақалада бір адамның көру өзгерістері сипатталған. Шағымды көру өрісі мен ми бейнелеу деректерімен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Размер и наличие",
+        "Один и тот же зрительный объект может быть виден, но восприниматься уменьшенным."
+      ],
+      [
+        "Левая половина поля",
+        "В одном случае предметы слева казались меньше при отсутствии гемианопсии; также нарушалась оценка расстояния."
+      ],
+      [
+        "Структурная связь, не единственный центр",
+        "В случае искажение размера было связано с правой затылочно-височной ассоциативной областью. Наблюдение не устанавливает универсальный «центр размера»."
+      ]
+    ],
+    "en": [
+      [
+        "Size and presence",
+        "A visible object can nevertheless be perceived as smaller."
+      ],
+      [
+        "Left visual hemifield",
+        "In one case, objects appeared smaller in the left visual hemifield without hemianopia; distance perception was also affected."
+      ],
+      [
+        "Anatomical association, not a unique center",
+        "In this case size distortion was associated with a right occipitotemporal association region. The report does not establish a universal “size center.”"
+      ]
+    ],
+    "kk": [
+      [
+        "Өлшем және көріну",
+        "Көрінетін зат қабылдауда кішірек көрінуі мүмкін."
+      ],
+      [
+        "Көру өрісінің сол жартысы",
+        "Бір жағдайда сол өрістегі заттар кішірек көрінген, гемианопсия болмаған; қашықтықты бағалау да бұзылған."
+      ],
+      [
+        "Анатомиялық байланыс, жалғыз орталық емес",
+        "Осы жағдайда өлшем бұрмалануы оң жақ шүйде-самай ассоциативті аймағымен байланысты. Мақала әмбебап «өлшем орталығын» анықтамайды."
+      ]
+    ],
+    "draw": "r29-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-elevation-cue-relearning-r34",
+    "published": false,
+    "credit": "Hofman, van Riswick & van Opstal (1998) · doi:10.1038/1633",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Где находится звук?",
+      "en": "Where does the sound come from?",
+      "kk": "Дыбыс қай жерден шығады?"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране условный журнал пространственных ответов на звуки. Сравните высоту источника с тем, что отметил виртуальный участник."
+      ],
+      "en": [
+        "The opening scene",
+        "A simulated log shows spatial responses to sounds. Compare sound-source elevation with the virtual listener’s response."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Экранда дыбысқа кеңістіктік жауаптардың шартты журналы бар. Дыбыс көзі биіктігін виртуалды тыңдаушы жауабымен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Звук и положение",
+        "Высота источника может менять спектр, который достигает уха."
+      ],
+      [
+        "Первые и поздние ответы",
+        "В модели ошибка по высоте при новом спектральном профиле сначала 22°, затем 10°; обнаружение звука осталось 9 из 10."
+      ],
+      [
+        "Перенастройка, а не диагноз",
+        "Локализация может улучшиться при прежней слышимости. Этот модельный результат не устанавливает место перенастройки и не доказывает перенос на каждый новый профиль."
+      ]
+    ],
+    "en": [
+      [
+        "Sound and position",
+        "Sound-source elevation can change the spectrum arriving at the ear."
+      ],
+      [
+        "Early and later responses",
+        "In the model, elevation error with a novel spectral profile falls from 22° to 10°; detection stays at 9 of 10."
+      ],
+      [
+        "Recalibration, not diagnosis",
+        "Localization can improve with unchanged detectability. The model does not locate recalibration or establish transfer to every new profile."
+      ]
+    ],
+    "kk": [
+      [
+        "Дыбыс және орны",
+        "Дыбыс көзінің биіктігі құлаққа жететін спектрді өзгерте алады."
+      ],
+      [
+        "Алғашқы және кейінгі жауаптар",
+        "Модельде жаңа спектрлік бейінде биіктік қатесі 22°-тан 10°-қа азайды; дыбысты байқау 10-ның 9-ы болып қалды."
+      ],
+      [
+        "Қайта бапталу, диагноз емес",
+        "Дыбыс бұрынғыдай естілсе де, орнын анықтау жақсаруы мүмкін. Модель қайта бапталу орнын немесе барлық жаңа бейінге тасымалды дәлелдемейді."
+      ]
+    ],
+    "draw": "r29-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-gustatory-skin-output-r34",
+    "published": true,
+    "credit": "Kobayashi et al. (2024), Internal Medicine 63:2695–2697, PMC11518594",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Контекст кожной реакции",
+      "en": "Context of a skin response",
+      "kk": "Тері жауабының жағдайы"
+    },
+    "intro": {
+      "ru": [
+        "Контекст кожной реакции",
+        "Сопоставьте сведения о кожном ответе из опубликованного наблюдения."
+      ],
+      "en": [
+        "Context of a skin response",
+        "Compare observations about a skin response from a published case."
+      ],
+      "kk": [
+        "Тері жауабының жағдайы",
+        "Жарияланған жағдайдағы тері жауабы туралы деректерді салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Участок",
+        "Пот и покраснение возникали перед левым ухом."
+      ],
+      [
+        "Контекст",
+        "Ответ наблюдали в связи с приёмом пищи."
+      ],
+      [
+        "Сопоставление",
+        "Прежняя операция и отсутствие околоушной железы относятся к левой стороне."
+      ]
+    ],
+    "en": [
+      [
+        "Region",
+        "Sweating and flushing occurred in front of the left ear."
+      ],
+      [
+        "Context",
+        "The response was associated with food consumption."
+      ],
+      [
+        "Side comparison",
+        "The prior operation and absent parotid gland were on the left."
+      ]
+    ],
+    "kk": [
+      [
+        "Аймақ",
+        "Сол құлақ алдында терлеу мен қызару болған."
+      ],
+      [
+        "Жағдай",
+        "Жауап тамақтанумен байланысты байқалған."
+      ],
+      [
+        "Жақты салыстыру",
+        "Бұрынғы операция да, шықшыт безінің болмауы да сол жақта."
+      ]
+    ],
+    "draw": "r29-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-landmark-and-heading-r34",
+    "published": true,
+    "credit": "Chee & Ong (2019), BMJ Neurology Open e000009",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Знакомые ориентиры",
+      "en": "Familiar landmarks",
+      "kk": "Таныс бағдарлар"
+    },
+    "intro": {
+      "ru": [
+        "Знакомые ориентиры",
+        "Сопоставьте наблюдение в знакомом месте с отдельными заданиями опубликованного исследования."
+      ],
+      "en": [
+        "Familiar landmarks",
+        "Compare an observation in a familiar area with separate tasks in a published case."
+      ],
+      "kk": [
+        "Таныс бағдарлар",
+        "Таныс жердегі бақылауды жарияланған жағдайдағы бөлек тапсырмалармен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Узнавание",
+        "Знакомые ориентиры распознавались."
+      ],
+      [
+        "Без поворота",
+        "Размещение карточек: 29 из 30."
+      ],
+      [
+        "С поворотом",
+        "При смене направления тела: 4 из 30."
+      ]
+    ],
+    "en": [
+      [
+        "Recognition",
+        "Familiar landmarks were recognized."
+      ],
+      [
+        "Without turning",
+        "Card placement: 29 of 30."
+      ],
+      [
+        "With turning",
+        "After changes in body direction: 4 of 30."
+      ]
+    ],
+    "kk": [
+      [
+        "Тану",
+        "Таныс бағдарлар танылған."
+      ],
+      [
+        "Бұрылмай",
+        "Карточка орналастыру: 30-дан 29."
+      ],
+      [
+        "Бұрылғанда",
+        "Дене бағыты өзгергенде: 30-дан 4."
+      ]
+    ],
+    "draw": "r29-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-first-night-network-asymmetry-r34",
+    "published": false,
+    "credit": "Tamaki et al. 2016, doi:10.1016/j.cub.2016.02.063; fictional",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Две ночные записи",
+      "en": "Two overnight recordings",
+      "kk": "Екі түнгі жазба"
+    },
+    "intro": {
+      "ru": [
+        "Две ночные записи",
+        "Сопоставьте ночные записи в нескольких условиях учебной модели."
+      ],
+      "en": [
+        "Two overnight recordings",
+        "Compare overnight recordings across conditions in a teaching model."
+      ],
+      "kk": [
+        "Екі түнгі жазба",
+        "Оқу моделінің бірнеше шартындағы түнгі жазбаларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Первая ночь",
+        "В двух гомологичных сетевых областях разная медленная активность."
+      ],
+      [
+        "Редкий сигнал",
+        "В модели отклик сильнее на стороне с меньшей медленной активностью."
+      ],
+      [
+        "Повторная ночь",
+        "Различие выражено слабее."
+      ]
+    ],
+    "en": [
+      [
+        "First night",
+        "Slow activity differs across homologous network regions."
+      ],
+      [
+        "Deviant cue",
+        "Modeled response is stronger on the side with lower slow activity."
+      ],
+      [
+        "Repeat night",
+        "The difference is smaller."
+      ]
+    ],
+    "kk": [
+      [
+        "Алғашқы түн",
+        "Ұқсас желілік аймақтардағы баяу белсенділік бөлек."
+      ],
+      [
+        "Сирек белгі",
+        "Баяу белсенділігі төмен жақтағы модельдік жауап күштірек."
+      ],
+      [
+        "Кейінгі түн",
+        "Айырма азырақ."
+      ]
+    ],
+    "draw": "r29-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

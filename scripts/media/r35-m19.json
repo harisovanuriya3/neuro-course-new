@@ -1,0 +1,77 @@
+{
+  "moduleId": 19,
+  "caseId": "weight-and-feedback-r35",
+  "stageId": "vp-19-weight-and-feedback-r35-vision",
+  "media": "m19-weight-and-feedback-r35",
+  "draw": "r29-m19",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Cole & Sedgwick (1992), J Physiol 449:503–515, doi:10.1113/jphysiol.1992.sp019099",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Сравнение двух условий",
+    "en": "Comparing two conditions",
+    "kk": "Екі шартты салыстыру"
+  },
+  "intro": {
+    "ru": [
+      "Сравнение двух условий",
+      "Сопоставьте сенсорные находки и результаты двух условий из опубликованного наблюдения."
+    ],
+    "en": [
+      "Comparing two conditions",
+      "Compare sensory findings and results from two conditions in a published case."
+    ],
+    "kk": [
+      "Екі шартты салыстыру",
+      "Жарияланған жағдайдағы сезімталдық деректері мен екі шарттың нәтижесін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Профиль",
+      "Проприоцепция нарушена, ощущение тепла и холода сохранено."
+    ],
+    [
+      "Со зрением",
+      "Различалась разница порядка 20 г при 200 г в описанном условии."
+    ],
+    [
+      "Без зрения",
+      "Различались 200 и 400 г, более тонкое различение не показано."
+    ]
+  ],
+  "en": [
+    [
+      "Sensory profile",
+      "Proprioception was lost; warmth and cold remained perceptible."
+    ],
+    [
+      "With vision",
+      "A difference around 20 g at 200 g was discriminated in the reported condition."
+    ],
+    [
+      "Without vision",
+      "200 and 400 g were distinguished; finer performance was not shown."
+    ]
+  ],
+  "kk": [
+    [
+      "Сезімталдық",
+      "Проприоцепция жоғалған, жылу мен суықты сезу сақталған."
+    ],
+    [
+      "Көрумен",
+      "Сипатталған шартта 200 г маңында шамамен 20 г айырманы ажыратқан."
+    ],
+    [
+      "Көрусіз",
+      "200 және 400 г ажыратылған, кіші айырма көрсетілмеген."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

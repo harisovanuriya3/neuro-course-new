@@ -1,0 +1,77 @@
+{
+  "moduleId": 18,
+  "caseId": "spoken-signal-access-r34",
+  "stageId": "vp-18-spoken-signal-access-r34-contrast",
+  "media": "m18-spoken-signal-access-r34",
+  "draw": "r29-m18",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Takahashi et al. 1992, doi:10.1016/S0010-9452(13)80056-1",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два вида звучания",
+    "en": "Two kinds of sound",
+    "kk": "Дыбыстың екі түрі"
+  },
+  "intro": {
+    "ru": [
+      "Два вида звучания",
+      "Сравните результаты разных проб из опубликованного наблюдения."
+    ],
+    "en": [
+      "Two kinds of sound",
+      "Compare results of several tasks from a published case."
+    ],
+    "kk": [
+      "Дыбыстың екі түрі",
+      "Жарияланған жағдайдағы бірнеше сынама нәтижесін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Речь",
+      "Слуховое распознавание слов нарушено."
+    ],
+    [
+      "Другие звуки",
+      "Музыка и звуки окружения узнавались."
+    ],
+    [
+      "Предел",
+      "Различие относится к распознаванию, а не к полному отсутствию слуха."
+    ]
+  ],
+  "en": [
+    [
+      "Speech",
+      "Auditory word recognition was impaired."
+    ],
+    [
+      "Other sounds",
+      "Music and environmental sounds were recognized."
+    ],
+    [
+      "Limit",
+      "The contrast concerns recognition, not total hearing loss."
+    ]
+  ],
+  "kk": [
+    [
+      "Сөйлеу",
+      "Сөздерді естіп тану бұзылған."
+    ],
+    [
+      "Басқа дыбыстар",
+      "Музыка мен қоршаған орта дыбыстары танылған."
+    ],
+    [
+      "Шек",
+      "Айырма толық естімеуге емес, тануға қатысты."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

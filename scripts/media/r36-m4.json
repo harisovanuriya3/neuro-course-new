@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "the-bag-handle",
+  "stageId": "vp-4-the-bag-handle-discharge",
+  "media": "m04-the-bag-handle-r36",
+  "draw": "r29-m4",
+  "published": false,
+  "credit": "Weiss & Mayer (1997), Temperature-sensitive repetitive discharges in paramyotonia congenita · DOI 10.1002/(SICI)1097-4598(199702)20:2<195::AID-MUS9>3.0.CO;2-7 · https://pubmed.ncbi.nlm.nih.gov/9040658/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Ручка сумки",
+    "en": "The Bag Handle",
+    "kk": "Сөмке тұтқасы"
+  },
+  "intro": {
+    "ru": [
+      "Ручка сумки",
+      "Вымышленная пациентка, 29 лет, зимой с трудом разжимает кисть после того, как держала сумку. В помещении это бывает редко; между эпизодами руки работают обычно."
+    ],
+    "en": [
+      "The Bag Handle",
+      "A fictional 29-year-old patient has difficulty opening her hand after holding a bag outdoors in winter. It rarely happens indoors; her hands usually work normally between episodes."
+    ],
+    "kk": [
+      "Сөмке тұтқасы",
+      "Ойдан шығарылған 29 жастағы пациент қыста далада сөмке ұстаған соң қолын ашуға қиналады. Үй ішінде сирек болады; эпизодтар арасында қолдары әдеттегідей жұмыс істейді."
+    ]
+  },
+  "ru": [
+    [
+      "Жалоба зимой",
+      "После удержания сумки кисть открывается не сразу."
+    ],
+    [
+      "Два состояния",
+      "Между эпизодами кисть движется свободно."
+    ],
+    [
+      "Активность после отпускания",
+      "В прохладном эпизоде разряды продолжаются 1,6 с; в комфортном окне длинной серии нет."
+    ]
+  ],
+  "en": [
+    [
+      "A winter complaint",
+      "After holding a bag, the hand does not open immediately."
+    ],
+    [
+      "Two conditions",
+      "Between episodes the hand moves freely."
+    ],
+    [
+      "Activity after release",
+      "In the cool episode discharges last 1.6 s; no prolonged run in the comfortable window."
+    ]
+  ],
+  "kk": [
+    [
+      "Қысқы шағым",
+      "Сөмке ұстағаннан кейін қол бірден ашылмайды."
+    ],
+    [
+      "Екі жағдай",
+      "Эпизодтар арасында қол еркін қозғалады."
+    ],
+    [
+      "Босатқаннан кейінгі белсенділік",
+      "Салқын эпизодта разрядтар 1,6 с созылады; жайлы жағдайда ұзақ топтама жоқ."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

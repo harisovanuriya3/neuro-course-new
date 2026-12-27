@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "eyelid-through-the-day-r36",
+  "stageId": "vp-05-eyelid-through-the-day-r36-exams",
+  "media": "m05-eyelid-through-the-day-r36",
+  "draw": "r29-m5",
+  "published": true,
+  "credit": "Al-Hashel et al. (2014) · doi:10.1155/2014/372769",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Зрение в течение дня",
+    "en": "Vision through the day",
+    "kk": "Күн ішіндегі көру"
+  },
+  "intro": {
+    "ru": [
+      "Жалоба",
+      "Двоение и изменение положения века"
+    ],
+    "en": [
+      "Complaint",
+      "Double vision and altered eyelid position"
+    ],
+    "kk": [
+      "Шағым",
+      "Қосарланып көру және қабақ қалпының өзгеруі"
+    ]
+  },
+  "ru": [
+    [
+      "Течение",
+      "К вечеру хуже"
+    ],
+    [
+      "При осмотре",
+      "Утомляемость обоих век"
+    ],
+    [
+      "Мышцы глаз",
+      "Распределение слабости меняется"
+    ]
+  ],
+  "en": [
+    [
+      "Timing",
+      "Worse by evening"
+    ],
+    [
+      "Examination",
+      "Both eyelids show fatigability"
+    ],
+    [
+      "Eye muscles",
+      "Weakness varies in distribution"
+    ]
+  ],
+  "kk": [
+    [
+      "Уақыты",
+      "Кешке күшейеді"
+    ],
+    [
+      "Тексеру",
+      "Екі қабақ та қажиды"
+    ],
+    [
+      "Көз бұлшықеттері",
+      "Әлсіздік таралуы өзгереді"
+    ]
+  ],
+  "note": {
+    "ru": "Схема по опубликованному случаю, без исходных изображений.",
+    "en": "Diagram based on the published case; no source images.",
+    "kk": "Жарияланған жағдай бойынша сызба; түпнұсқа сурет жоқ."
+  }
+}

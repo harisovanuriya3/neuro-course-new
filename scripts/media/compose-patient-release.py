@@ -18,6 +18,12 @@ if len(cards)!=len({c["moduleId"] for c in cards}):
 p=Path("content/virtual-patients.ts"); registry=p.read_text()
 p=Path("scripts/audit-course.cjs"); audit=p.read_text()
 p=Path("content/virtual-patient-batch-media.ts"); media=p.read_text()
+categories=Path("content/virtual-patient-categories.ts")
+supplemental=[]
+if categories.exists():
+    match=re.search(r"export const supplementalPatientExercises = (\[[\s\S]*?\]) as const;",categories.read_text())
+    if match:
+        supplemental=json.loads(match.group(1))
 manifest={}
 reg_add=[];audit_add=[];media_add=[]
 for c in cards:
@@ -26,8 +32,10 @@ for c in cards:
         raise ValueError("Invalid case identifiers")
     if case in audit or '"'+case+'"' in media:
         raise ValueError(f"Case already exists: {case}")
-    if len(re.findall(r"\bid:",re.search(rf"(?m)^  {m}: \[(.*)\],$",registry).group(1)))>=9:
-        raise ValueError(f"Module {m} already contains 10 cases")
+    recorded=len(re.findall(r"\bid:",re.search(rf"(?m)^  {m}: \[(.*)\],$",registry).group(1)))
+    recorded-=sum(1 for e in supplemental if e['moduleId']==m and json.dumps(e['caseId']) in audit)
+    if recorded>=9:
+        raise ValueError(f"Module {m} already contains 10 main cases")
     if not gate.startswith((f"vp-{m}-"+case+"-",f"vp-{m:02}-"+case+"-")) or c["excerptPanel"] not in (1,2,3):
         raise ValueError(f"Invalid gate or panel: {case}")
     def lines(k,n):

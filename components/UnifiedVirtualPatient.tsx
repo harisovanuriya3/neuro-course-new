@@ -14,6 +14,8 @@ import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
 import VirtualPatientPreview, { VirtualPatientStagesHeading, focusPatientTask } from "./VirtualPatientPreview";
 import VirtualPatientVisual from "./VirtualPatientVisual";
+import PatientGraphGuide from "./PatientGraphGuide";
+import { isSupplementalPatientExercise, patientMaterialKind, virtualPatientCategories } from "../content/virtual-patient-categories";
 import styles from "./UnifiedVirtualPatient.module.css";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { recordOutcome } from "../lib/courseProgress";
@@ -62,26 +64,36 @@ function PatientCasePicker({ moduleId, language }: Props) {
         const stored=localStorage.getItem(key);
         if(valid(stored)){setSelectedCase(stored);return;}
       } catch { /* Local storage is optional. */ }
-      setSelectedCase(defaultVirtualPatientId);
+      setSelectedCase(cases.find(item => patientMaterialKind(item.id,item.origin,moduleId) === "clinical")?.id ?? defaultVirtualPatientId);
     };
     refresh();
     window.addEventListener("popstate",refresh);
     return ()=>window.removeEventListener("popstate",refresh);
-  },[key,cases]);
+  },[key,cases,moduleId]);
   const title={RU:"Выберите учебный случай",EN:"Choose a teaching case",KZ:"Оқу жағдайын таңдаңыз"}[language];
   const scope={RU:"Ответы и последний результат каждого случая сохраняются отдельно в этом браузере. Дополнительные случаи не меняют оценку основного.",EN:"Each case retains separate answers and its last result in this browser. Extra cases do not change the main case score.",KZ:"Әр жағдайдың жауаптары мен соңғы нәтижесі осы браузерде бөлек сақталады. Қосымша жағдайлар негізгі жағдайдың бағасын өзгертпейді."}[language];
   const caseId=cases.length<2 ? defaultVirtualPatientId : selectedCase;
+  const categories = virtualPatientCategories[language];
+  const groups = (["clinical","simulation"] as const).map(kind => ({
+    kind,
+    cases: cases.filter(item => patientMaterialKind(item.id,item.origin,moduleId) === kind),
+  })).filter(group => group.cases.length);
+
   return <>
-    {cases.length>1 && <fieldset data-testid="vp-case-picker" style={{margin:"0 0 16px",padding:14,borderRadius:12,border:"1px solid #c3d9e6",minWidth:0}}>
-      <legend>{title}</legend><div style={{display:"flex",gap:12,flexWrap:"wrap"}}>
-        {cases.map(item=><button key={item.id} type="button" data-case-id={item.id} aria-pressed={selectedCase===item.id} disabled={selectedCase===null} onClick={()=>{
+    {cases.length>1 && <fieldset data-testid="vp-case-picker" className={styles.casePicker}>
+      <legend>{title}</legend>
+      {groups.map(group => <section key={group.kind} className={styles.pickerGroup} data-patient-group={group.kind} aria-label={categories[group.kind]}>
+        <h2>{categories[group.kind]}</h2>
+        <div className={styles.caseChoices}>
+        {group.cases.map(item=><button key={item.id} type="button" data-case-id={item.id} aria-pressed={selectedCase===item.id} disabled={selectedCase===null} onClick={()=>{
           setSelectedCase(item.id);
           try { localStorage.setItem(key,item.id); } catch { /* Local storage is optional. */ }
           const url=new URL(window.location.href);
           url.searchParams.set("case",item.id);
           if(url.href!==window.location.href)window.history.replaceState(null,"",url);
-        }}>{item.title}<small style={{display:"block"}}>{item.origin==="published-case" ? provenanceCopy[language].published : provenanceCopy[language].simulation}</small></button>)}
-      </div><p>{scope}</p>
+        }}>{item.title}<small style={{display:"block"}}>{isSupplementalPatientExercise(item.id) ? categories.extra : item.origin==="published-case" ? provenanceCopy[language].published : group.kind==="clinical" ? categories.fictional : provenanceCopy[language].simulation}</small></button>)}
+        </div>
+      </section>)}<p>{scope}</p>
       <Link href={`/modules/virtual-patient?lang=${language}`}>{({RU:"Все виртуальные пациенты",EN:"All virtual patients",KZ:"Барлық виртуалды пациенттер"})[language]}</Link>
     </fieldset>}
     {caseId && (moduleId === 1 && caseId === defaultVirtualPatientId
@@ -200,7 +212,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
     <header className={styles.header}>
       <div>
         <h1>{scenario.title}</h1>
-        <strong data-testid="vp-origin" data-origin={evidence?.kind ?? "simulation"}>{evidence?.kind === "published-case" ? pc.published : pc.simulation}</strong>
+        <strong data-testid="vp-origin" data-origin={evidence?.kind ?? "simulation"}>{isSupplementalPatientExercise(caseId) ? virtualPatientCategories[language].extra : evidence?.kind === "published-case" ? pc.published : patientMaterialKind(caseId, evidence?.kind ?? "simulation", moduleId) === "clinical" ? virtualPatientCategories[language].fictional : pc.simulation}</strong>
         <p>{scenario.syntheticNote}</p>
         {evidence && !allStagesCompleted && <p>{pc.pending}</p>}
       </div>
@@ -237,6 +249,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         {previousOption && <div className={styles.response} data-testid="branch-consequence"><h3>{c.history}</h3><p>{previousOption.response}</p></div>}
         <section className={styles.situationCard}><h3>{c.situation}</h3><p>{stage.situation}</p></section>
         <section className={styles.dataCard}><h3>{c.newData}</h3><p>{stage.newData}</p></section>
+        {!decisionCommitted && state.current === 0 && <PatientGraphGuide caseId={caseId} language={language} />}
         <section className={styles.taskCard}><h3>{c.task}</h3><p>{stage.task}</p></section>
         <fieldset disabled={!ready || decisionCommitted}><legend>{c.choose}</legend>
           {stage.options.map((option, index) => <label key={option.id} className={selected === index ? styles.selected : undefined}><input type="radio" name={`vp-${moduleId}-${caseId}-${state.current}`} checked={selected === index} onChange={() => choose(index)} /> {option.text}</label>)}

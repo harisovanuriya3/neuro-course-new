@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "awake-before-moving",
+  "stageId": "vp-24-awake-before-moving-window",
+  "media": "m24-awake-before-moving-r37",
+  "draw": "r29-m24",
+  "published": false,
+  "credit": "Takeuchi et al. (1992), Isolated sleep paralysis elicited by sleep interruption · DOI 10.1093/sleep/15.3.217 · https://pubmed.ncbi.nlm.nih.gov/1621022/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Первые секунды утра",
+    "en": "The First Seconds of Morning",
+    "kk": "Таңның алғашқы секундтары"
+  },
+  "intro": {
+    "ru": [
+      "Первые секунды утра",
+      "Вымышленная пациентка, 26 лет, несколько раз за два месяца просыпалась, узнавала спальню, но ненадолго не могла пошевелиться. Между эпизодами движения обычные."
+    ],
+    "en": [
+      "The First Seconds of Morning",
+      "A fictional 26-year-old patient has woken several times over two months, recognized her bedroom, and briefly been unable to move. Movement is normal between episodes."
+    ],
+    "kk": [
+      "Таңның алғашқы секундтары",
+      "Ойдан шығарылған 26 жастағы пациент екі айда бірнеше рет оянып, жатын бөлмесін таныған, бірақ қысқа уақыт қимылдай алмаған. Эпизодтар арасында қимылы әдеттегідей."
+    ]
+  },
+  "ru": [
+    [
+      "Утро",
+      "Пациентка узнавала комнату до возвращения движений."
+    ],
+    [
+      "Снимок истории",
+      "Эпизоды описаны на пробуждении, не во время дневных занятий."
+    ],
+    [
+      "Две временные отметки",
+      "После REM рисунок ЭЭГ изменился; тонус подбородка восстановился на 18 с позже."
+    ]
+  ],
+  "en": [
+    [
+      "Morning",
+      "She recognized the room before movement returned."
+    ],
+    [
+      "The episode history",
+      "Episodes were described at awakening, not during daytime activity."
+    ],
+    [
+      "Two time points",
+      "After REM the EEG pattern changed; chin tone recovered 18 s later."
+    ]
+  ],
+  "kk": [
+    [
+      "Таң",
+      "Пациент қимылы қайтпай тұрып бөлмені таныған."
+    ],
+    [
+      "Эпизод тарихы",
+      "Эпизодтар күндізгі әрекетте емес, оянғанда сипатталған."
+    ],
+    [
+      "Екі уақыт белгісі",
+      "REM-нен кейін ЭЭГ өрнегі өзгерді; иек тонусы 18 с кейін қалпына келді."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

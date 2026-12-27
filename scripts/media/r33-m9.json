@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "brief-shoulder-jerks-r33",
+  "stageId": "vp-09-brief-shoulder-jerks-r33-record",
+  "media": "m09-brief-shoulder-jerks-r33",
+  "draw": "r29-m9",
+  "published": true,
+  "credit": "Alroughani et al. (2015) · doi:10.1186/s12883-015-0271-y",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Короткие движения плеча",
+    "en": "Brief shoulder movements",
+    "kk": "Иықтың қысқа қимылдары"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сопоставьте наблюдение и записи."
+    ],
+    "en": [
+      "Opening",
+      "Compare the observation and records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Бақылау мен жазбаларды салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Схема по опубликованному наблюдению; нет снимков и личных данных.",
+    "en": "Diagram based on a published observation; no scans or identifying information.",
+    "kk": "Жарияланған бақылау бойынша сызба; түпнұсқа сурет пен жеке дерек жоқ."
+  },
+  "ru": [
+    [
+      "Движение",
+      "Рывки левого плеча и руки"
+    ],
+    [
+      "Нервная проводимость",
+      "В пределах нормы"
+    ],
+    [
+      "ЭМГ",
+      "Пачки 1–3 Гц · группы C3–C6"
+    ]
+  ],
+  "en": [
+    [
+      "Movement",
+      "Left shoulder and arm jerks"
+    ],
+    [
+      "Nerve conduction",
+      "Within normal limits"
+    ],
+    [
+      "EMG",
+      "Bursts at 1–3 Hz · C3–C6 groups"
+    ]
+  ],
+  "kk": [
+    [
+      "Қимыл",
+      "Сол иық пен қолдың жұлқынуы"
+    ],
+    [
+      "Жүйке өткізгіштігі",
+      "Қалыпты"
+    ],
+    [
+      "ЭМГ",
+      "1–3 Гц разряд топтары · C3–C6 топтары"
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 21,
+  "caseId": "elevation-cue-relearning",
+  "stageId": "vp-21-elevation-cue-relearning-calibrate",
+  "media": "m21-elevation-cue-relearning-r34",
+  "draw": "r29-m21",
+  "published": false,
+  "credit": "Hofman, van Riswick & van Opstal (1998) · doi:10.1038/1633",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Где находится звук?",
+    "en": "Where does the sound come from?",
+    "kk": "Дыбыс қай жерден шығады?"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "На экране условный журнал пространственных ответов на звуки. Сравните высоту источника с тем, что отметил виртуальный участник."
+    ],
+    "en": [
+      "The opening scene",
+      "A simulated log shows spatial responses to sounds. Compare sound-source elevation with the virtual listener’s response."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Экранда дыбысқа кеңістіктік жауаптардың шартты журналы бар. Дыбыс көзі биіктігін виртуалды тыңдаушы жауабымен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Звук и положение",
+      "Высота источника может менять спектр, который достигает уха."
+    ],
+    [
+      "Первые и поздние ответы",
+      "В модели ошибка по высоте при новом спектральном профиле сначала 22°, затем 10°; обнаружение звука осталось 9 из 10."
+    ],
+    [
+      "Перенастройка, а не диагноз",
+      "Локализация может улучшиться при прежней слышимости. Этот модельный результат не устанавливает место перенастройки и не доказывает перенос на каждый новый профиль."
+    ]
+  ],
+  "en": [
+    [
+      "Sound and position",
+      "Sound-source elevation can change the spectrum arriving at the ear."
+    ],
+    [
+      "Early and later responses",
+      "In the model, elevation error with a novel spectral profile falls from 22° to 10°; detection stays at 9 of 10."
+    ],
+    [
+      "Recalibration, not diagnosis",
+      "Localization can improve with unchanged detectability. The model does not locate recalibration or establish transfer to every new profile."
+    ]
+  ],
+  "kk": [
+    [
+      "Дыбыс және орны",
+      "Дыбыс көзінің биіктігі құлаққа жететін спектрді өзгерте алады."
+    ],
+    [
+      "Алғашқы және кейінгі жауаптар",
+      "Модельде жаңа спектрлік бейінде биіктік қатесі 22°-тан 10°-қа азайды; дыбысты байқау 10-ның 9-ы болып қалды."
+    ],
+    [
+      "Қайта бапталу, диагноз емес",
+      "Дыбыс бұрынғыдай естілсе де, орнын анықтау жақсаруы мүмкін. Модель қайта бапталу орнын немесе барлық жаңа бейінге тасымалды дәлелдемейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

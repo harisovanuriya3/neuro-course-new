@@ -1,0 +1,76 @@
+{
+  "moduleId": 10,
+  "caseId": "rightward-standing-r33",
+  "stageId": "vp-10-rightward-standing-r33-coordination",
+  "media": "m10-rightward-standing-r33",
+  "draw": "r29-m10",
+  "published": true,
+  "credit": "Sparaco et al. (2022) · doi:10.4103/bc.bc_39_22",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Запись о равновесии",
+    "en": "A record of balance",
+    "kk": "Тепе-теңдік туралы жазба"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Изучите записи о стойке и ходьбе."
+    ],
+    "en": [
+      "Opening",
+      "Review the standing and walking records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Тұру мен жүру жазбаларын қараңыз."
+    ]
+  },
+  "note": {
+    "ru": "Схема по опубликованному наблюдению; нет снимков и личных данных.",
+    "en": "Diagram based on a published observation; no scans or identifying information.",
+    "kk": "Жарияланған бақылау бойынша сызба; түпнұсқа сурет пен жеке дерек жоқ."
+  },
+  "ru": [
+    [
+      "Стойка и ходьба",
+      "Тенденция отклоняться вправо"
+    ],
+    [
+      "Субъективное ощущение",
+      "Вращение не отмечалось"
+    ],
+    [
+      "Координация",
+      "Лёгкая атаксия справа"
+    ]
+  ],
+  "en": [
+    [
+      "Standing and walking",
+      "Tendency to fall toward the right"
+    ],
+    [
+      "Reported sensation",
+      "No spinning vertigo"
+    ],
+    [
+      "Coordination",
+      "Mild right limb ataxia"
+    ]
+  ],
+  "kk": [
+    [
+      "Тұру және жүру",
+      "Оң жаққа ауытқу"
+    ],
+    [
+      "Субъективті сезім",
+      "Айналмалы бас айналу болмаған"
+    ],
+    [
+      "Үйлесім",
+      "Оң аяқ-қолдың жеңіл атаксиясы"
+    ]
+  ]
+}

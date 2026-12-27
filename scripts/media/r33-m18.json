@@ -1,0 +1,77 @@
+{
+  "moduleId": 18,
+  "caseId": "two-hands-praxis",
+  "expectedKind": "published-case",
+  "stageId": "vp-18-two-hands-praxis-disconnect",
+  "media": "m18-two-hands-praxis-r33",
+  "draw": "r29-m18",
+  "published": true,
+  "credit": "Watson & Heilman (1983). Callosal apraxia. PMID 6850274",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Действия правой и левой руки",
+    "en": "Actions with either hand",
+    "kk": "Оң және сол қол әрекеттері"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Опубликованный случай сопоставляет выполнение освоенных действий и данные о межполушарных связях."
+    ],
+    "en": [
+      "Opening",
+      "A published case compares skilled actions and evidence about connections between hemispheres."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған жағдайда меңгерілген әрекеттер мен ми сыңарлары байланысының деректері салыстырылады."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Сторона нарушения",
+      "Авторы описали апраксию, ограниченную левой рукой."
+    ],
+    [
+      "Дополнительное наблюдение",
+      "Апраксическая аграфия также была ограничена левой рукой."
+    ],
+    [
+      "Связи полушарий",
+      "В начале наблюдения авторы описали функционально полное разобщение полушарий через мозолистое тело."
+    ]
+  ],
+  "en": [
+    [
+      "Side of impairment",
+      "The authors reported apraxia confined to the left hand."
+    ],
+    [
+      "Another observation",
+      "Apraxic agraphia was also confined to the left hand."
+    ],
+    [
+      "Interhemispheric connections",
+      "Early in the case, the authors described functionally complete callosal disconnection."
+    ]
+  ],
+  "kk": [
+    [
+      "Бұзылыс жағы",
+      "Авторлар тек сол қолмен шектелген апраксияны сипаттады."
+    ],
+    [
+      "Қосымша бақылау",
+      "Апраксиялық аграфия да сол қолмен шектелген."
+    ],
+    [
+      "Ми сыңарларының байланысы",
+      "Бастапқыда авторлар сүйелді дене арқылы ми сыңарларының қызметтік толық ажырауын сипаттады."
+    ]
+  ]
+}

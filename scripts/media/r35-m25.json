@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "same-keys-new-order",
+  "stageId": "vp-25-same-keys-new-order-switch",
+  "media": "m25-same-keys-new-order-r35",
+  "draw": "r29-m25",
+  "published": false,
+  "credit": "Willingham, Nissen & Bullemer (1989), On the development of procedural knowledge · DOI 10.1037/0278-7393.15.6.1047 · https://pubmed.ncbi.nlm.nih.gov/2530305/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Четыре одинаковые клавиши",
+    "en": "Four Identical Keys",
+    "kk": "Бірдей төрт перне"
+  },
+  "intro": {
+    "ru": [
+      "Четыре одинаковые клавиши",
+      "Учебная симуляция показывает результаты нескольких блоков одной задачи с четырьмя клавишами."
+    ],
+    "en": [
+      "Four Identical Keys",
+      "A teaching simulation displays results from several blocks of one four-key task."
+    ],
+    "kk": [
+      "Бірдей төрт перне",
+      "Оқу симуляциясы төрт пернелі бір тапсырманың бірнеше блогының нәтижесін көрсетеді."
+    ]
+  },
+  "ru": [
+    [
+      "Начало и практика",
+      "Знакомый порядок: медиана уменьшается с 390 до 295 мс."
+    ],
+    [
+      "Уравненные условия",
+      "Клавиши, частота каждой позиции и доля ошибок сопоставимы."
+    ],
+    [
+      "Смена и возврат",
+      "Знакомый → новый → знакомый: 295 → 345 → 300 мс."
+    ]
+  ],
+  "en": [
+    [
+      "Start and practice",
+      "Familiar order: median falls from 390 to 295 ms."
+    ],
+    [
+      "Matched conditions",
+      "Keys, location frequency and error rates are comparable."
+    ],
+    [
+      "Switch and return",
+      "Familiar → new → familiar: 295 → 345 → 300 ms."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы және жаттығу",
+      "Таныс ретте медиана 390-нан 295 мс-қа төмендейді."
+    ],
+    [
+      "Теңестірілген жағдайлар",
+      "Пернелер, әр орынның жиілігі және қате үлесі салыстырмалы."
+    ],
+    [
+      "Ауыстыру және қайтару",
+      "Таныс → жаңа → таныс: 295 → 345 → 300 мс."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

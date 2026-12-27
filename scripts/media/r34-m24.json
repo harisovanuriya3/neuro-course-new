@@ -1,0 +1,77 @@
+{
+  "moduleId": 24,
+  "caseId": "first-night-network-asymmetry-r34",
+  "stageId": "vp-24-first-night-network-asymmetry-r34-repeat",
+  "media": "m24-first-night-network-asymmetry-r34",
+  "draw": "r29-m24",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Tamaki et al. 2016, doi:10.1016/j.cub.2016.02.063; fictional",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Две ночные записи",
+    "en": "Two overnight recordings",
+    "kk": "Екі түнгі жазба"
+  },
+  "intro": {
+    "ru": [
+      "Две ночные записи",
+      "Сопоставьте ночные записи в нескольких условиях учебной модели."
+    ],
+    "en": [
+      "Two overnight recordings",
+      "Compare overnight recordings across conditions in a teaching model."
+    ],
+    "kk": [
+      "Екі түнгі жазба",
+      "Оқу моделінің бірнеше шартындағы түнгі жазбаларды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Первая ночь",
+      "В двух гомологичных сетевых областях разная медленная активность."
+    ],
+    [
+      "Редкий сигнал",
+      "В модели отклик сильнее на стороне с меньшей медленной активностью."
+    ],
+    [
+      "Повторная ночь",
+      "Различие выражено слабее."
+    ]
+  ],
+  "en": [
+    [
+      "First night",
+      "Slow activity differs across homologous network regions."
+    ],
+    [
+      "Deviant cue",
+      "Modeled response is stronger on the side with lower slow activity."
+    ],
+    [
+      "Repeat night",
+      "The difference is smaller."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы түн",
+      "Ұқсас желілік аймақтардағы баяу белсенділік бөлек."
+    ],
+    [
+      "Сирек белгі",
+      "Баяу белсенділігі төмен жақтағы модельдік жауап күштірек."
+    ],
+    [
+      "Кейінгі түн",
+      "Айырма азырақ."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

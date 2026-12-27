@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "daily-initiative-r36",
+  "stageId": "vp-12-daily-initiative-r36-motor",
+  "media": "m12-daily-initiative-r36",
+  "draw": "r29-m12",
+  "published": true,
+  "credit": "Adam et al. (2013) · doi:10.1016/j.cortex.2012.04.013",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Перемены в повседневной активности",
+    "en": "A change in daily activity",
+    "kk": "Күнделікті белсенділіктің өзгеруі"
+  },
+  "intro": {
+    "ru": [
+      "Жалоба",
+      "Изменилась привычная активность"
+    ],
+    "en": [
+      "Complaint",
+      "Usual activity changed"
+    ],
+    "kk": [
+      "Шағым",
+      "Үйреншікті белсенділік өзгерген"
+    ]
+  },
+  "note": {
+    "ru": "Схема по опубликованному наблюдению, без исходных изображений.",
+    "en": "Diagram based on the published observation; no source images.",
+    "kk": "Жарияланған бақылау бойынша сызба; түпнұсқа сурет жоқ."
+  },
+  "ru": [
+    [
+      "В беседе",
+      "Отвечал, но не начинал темы"
+    ],
+    [
+      "Осмотр",
+      "Сила и координация сохранены"
+    ],
+    [
+      "Ходьба",
+      "Отклонений не описано"
+    ]
+  ],
+  "en": [
+    [
+      "Conversation",
+      "Answered without initiating topics"
+    ],
+    [
+      "Examination",
+      "Normal strength and coordination"
+    ],
+    [
+      "Gait",
+      "No abnormality reported"
+    ]
+  ],
+  "kk": [
+    [
+      "Әңгіме",
+      "Жауап берді, жаңа тақырып бастамады"
+    ],
+    [
+      "Тексеру",
+      "Күш пен үйлесім сақталған"
+    ],
+    [
+      "Жүріс",
+      "Ауытқу сипатталмаған"
+    ]
+  ]
+}
