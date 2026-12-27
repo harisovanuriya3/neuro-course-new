@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "sudden-silence-with-paraparesis",
+  "stageId": "vp-16-sudden-silence-with-paraparesis-s4",
+  "media": "m16-sudden-silence-with-paraparesis-r42",
+  "draw": "clinic-m16",
+  "published": true,
+  "credit": "Forsberg et al. Bilateral anterior cerebral artery infarction presenting with acute paraparesis and parkinsonism. · https://pmc.ncbi.nlm.nih.gov/articles/PMC6927436/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Внезапная слабость и молчание",
+    "en": "Sudden weakness and silence",
+    "kk": "Кенет әлсіздік пен үнсіздік"
+  },
+  "intro": {
+    "ru": [
+      "Внезапная слабость и молчание",
+      "У мужчины 77 лет внезапно ослабли обе ноги. В записи при поступлении отдельно отмечено изменение речи и поведения."
+    ],
+    "en": [
+      "Sudden weakness and silence",
+      "A 77-year-old man abruptly lost strength in both legs. The admission report also notes changes in speech and behavior."
+    ],
+    "kk": [
+      "Кенет әлсіздік пен үнсіздік",
+      "77 жастағы ер адамның екі аяғы кенет әлсіреді. Қабылдау жазбасында сөйлеу мен мінез-құлқының өзгерісі де бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного случая. Клинические данные сведены; варианты ответа добавлены авторами.",
+    "en": "Teaching adaptation of a published case. Clinical findings are summarized; learner choices are editorial.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Клиникалық деректер ықшамдалған; жауап нұсқаларын авторлар қосқан."
+  },
+  "ru": [
+    [
+      "Поступление",
+      "Внезапная выраженная слабость обеих ног."
+    ],
+    [
+      "Беседа",
+      "Сонливость, дезориентация и мало речи."
+    ],
+    [
+      "Ангиография",
+      "Единственный левый A1 оказался перекрыт."
+    ]
+  ],
+  "en": [
+    [
+      "Admission",
+      "Abrupt, marked weakness of both legs."
+    ],
+    [
+      "Interview",
+      "Drowsiness, disorientation and sparse speech."
+    ],
+    [
+      "Angiography",
+      "The single left A1 was occluded."
+    ]
+  ],
+  "kk": [
+    [
+      "Қабылдау",
+      "Екі аяқтың кенет айқын әлсіреуі."
+    ],
+    [
+      "Әңгімелесу",
+      "Ұйқышылдық, бағдарсыздық және аз сөйлеу."
+    ],
+    [
+      "Ангиография",
+      "Жалғыз сол A1 бітелген."
+    ]
+  ]
+}

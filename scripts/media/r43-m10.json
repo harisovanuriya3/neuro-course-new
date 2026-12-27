@@ -1,0 +1,76 @@
+{
+  "moduleId": 10,
+  "caseId": "vp42plus-m10-02",
+  "stageId": "vp-10-vp42plus-m10-02-compare",
+  "media": "m10-vp42plus-m10-02-r43",
+  "draw": "clinic-m10",
+  "published": false,
+  "credit": "Hoehn et al. (2017), Children with dorsal midbrain syndrome as a result of pineal tumors. DOI 10.1016/j.jaapos.2016.09.024 · https://pubmed.ncbi.nlm.nih.gov/28069468/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Трудно посмотреть вверх",
+    "en": "Difficulty looking up",
+    "kk": "Жоғары қарау қиындады"
+  },
+  "intro": {
+    "ru": [
+      "Трудно посмотреть вверх",
+      "Шестнадцатилетний пациент несколько недель замечает двоение и затруднение, когда пытается прочитать верхнюю строку на доске."
+    ],
+    "en": [
+      "Difficulty looking up",
+      "A fictional 16-year-old has noticed double vision and difficulty reading the top line on the board over several weeks."
+    ],
+    "kk": [
+      "Жоғары қарау қиындады",
+      "Ойдан шығарылған 16 жастағы жасөспірім бірнеше аптадан бері тақтаның жоғарғы жолын оқығанда көзі қос көріп, жоғары қарауға қиналады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Направление жалобы",
+      "При чтении нижней строки симптомы слабее, чем при взгляде вверх."
+    ],
+    [
+      "Две реакции зрачка",
+      "Оба зрачка слабо сужаются на свет, но заметно сужаются при приближении мишени."
+    ],
+    [
+      "Объединить признаки",
+      "Оба глаза ограничены вверх; световая реакция слабее ближней."
+    ]
+  ],
+  "en": [
+    [
+      "Direction of symptoms",
+      "Symptoms are milder reading the lower line than looking up."
+    ],
+    [
+      "Two pupillary responses",
+      "Both pupils constrict poorly to light but clearly during near fixation."
+    ],
+    [
+      "Combining the signs",
+      "Upgaze is limited bilaterally; the light response is weaker than the near response."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым бағыты",
+      "Төменгі жолды оқығанда белгі жоғары қарағаннан әлсіз."
+    ],
+    [
+      "Қарашықтың екі жауабы",
+      "Екі қарашық жарықта нашар, ал жақын нысанаға қарағанда айқын тарылады."
+    ],
+    [
+      "Белгілерді біріктіру",
+      "Екі көздің жоғары қозғалысы шектеулі; жарық жауабы жақын жауаптан әлсіз."
+    ]
+  ]
+}

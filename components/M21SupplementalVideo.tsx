@@ -34,7 +34,7 @@ export default function M21SupplementalVideo({ caseId, language, title, summary,
  const path="/media/patients/"+name+(previewIntro?"-intro":stageExcerpt?"-excerpt":"")+"-"+code;
  const player = <video key={code} className={styles.m21WideVideo} aria-label={label} controls playsInline poster={previewIntro ? "/media/patients/"+name+"-intro-poster.webp" : undefined} preload="none" width={960} height={540} onError={()=>setFailed(true)} onPlay={previewIntro ? ()=>setStarted(true) : undefined}>
      <source src={path+".mp4"} type="video/mp4" onError={()=>setFailed(true)} />
-     <track kind="captions" srcLang={code} label={copy[audioLanguage].caption} src={path+".vtt"} default />
+     {!batch?.burnedCaptions && <track kind="captions" srcLang={code} label={copy[audioLanguage].caption} src={path+".vtt"} default />}
    </video>;
  return <section data-testid={previewIntro ? "vp-preview-player" : stageExcerpt ? "vp-case-clip" : "vp-case-video"} aria-label={label} className={styles.caseVideo}>
    <h4>{label}</h4><p>{c.narration}</p>
@@ -51,6 +51,6 @@ export default function M21SupplementalVideo({ caseId, language, title, summary,
      {player}
    </div> : player}
    {failed&&<p role="status">{previewIntro ? c.previewFailed : c.failed}</p>}
-   <details><summary>{previewIntro ? c.previewTranscript : c.transcript}</summary><p lang={previewIntro ? code : undefined}>{transcript}</p></details>
+   <details><summary>{previewIntro ? c.previewTranscript : c.transcript}</summary><p lang={previewIntro ? code : undefined} style={batch?.burnedCaptions ? {whiteSpace:"pre-line"} : undefined}>{transcript}</p></details>
  </section>;
 }

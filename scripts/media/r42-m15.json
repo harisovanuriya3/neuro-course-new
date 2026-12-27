@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "weight-curve-after-operation",
+  "stageId": "vp-15-weight-curve-after-operation-exam",
+  "media": "m15-weight-curve-after-operation-r42",
+  "draw": "clinic-m15",
+  "published": true,
+  "credit": "Shoemaker & Tamaroff. Approach to the Patient With Hypothalamic Obesity; case vignette. · https://pmc.ncbi.nlm.nih.gov/articles/PMC10306088/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Кривая веса изменилась",
+    "en": "A changing weight curve",
+    "kk": "Дене салмағы өзгерді"
+  },
+  "intro": {
+    "ru": [
+      "Кривая веса изменилась",
+      "На контрольном визите семьи беспокоит ускорившаяся прибавка веса у ребёнка после операции."
+    ],
+    "en": [
+      "A changing weight curve",
+      "At follow-up, a family reports accelerated weight gain after a child’s surgery."
+    ],
+    "kk": [
+      "Дене салмағы өзгерді",
+      "Бақылауда отбасы баланың операциядан кейін тез салмақ қосқанына алаңдайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Первое обращение",
+      "До операции были головные боли и сонливость; КТ выявила супраселлярное образование."
+    ],
+    [
+      "Траектория",
+      "Через две недели после выписки масса поднялась с 37 до 40,1 кг."
+    ],
+    [
+      "Семейное наблюдение",
+      "Семья не отмечала поиска еды, но сообщала о больших порциях и снижении активности."
+    ]
+  ],
+  "en": [
+    [
+      "Initial presentation",
+      "Before surgery there were headaches and somnolence; CT found a suprasellar mass."
+    ],
+    [
+      "Trajectory",
+      "At follow-up two weeks after discharge, weight rose from 37 to 40.1 kg."
+    ],
+    [
+      "Family observations",
+      "No food-seeking behavior was reported, but portions increased and activity declined."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы шағым",
+      "Операцияға дейін басы ауырып, ұйқышыл болған; КТ супраселлярлық түзілісті тапқан."
+    ],
+    [
+      "Динамика",
+      "Шығарылғаннан екі аптадан кейін салмақ 37-ден 40,1 кг-ға өскен."
+    ],
+    [
+      "Отбасы бақылауы",
+      "Тамақ іздеу болмаған, бірақ порция көбейіп, белсенділік азайған."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "speech-and-mouth-movements",
+  "stageId": "vp-5-speech-and-mouth-movements-exam",
+  "media": "m05-speech-and-mouth-movements-r43",
+  "draw": "clinic-m5",
+  "published": false,
+  "credit": "Dalmau et al. Anti-NMDA-receptor encephalitis: case series and analysis of the effects of antibodies. · https://pubmed.ncbi.nlm.nih.gov/18851928/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слова и движения рта",
+    "en": "Speech and mouth movements",
+    "kk": "Сөз және ауыз қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Слова и движения рта",
+      "Вымышленная пациентка всё реже отвечает близким; они также заметили новые непроизвольные движения рта."
+    ],
+    "en": [
+      "Speech and mouth movements",
+      "A fictional patient responds less often to relatives, who also notice new involuntary mouth movements."
+    ],
+    "kk": [
+      "Сөз және ауыз қимылы",
+      "Ойдан шығарылған пациент жақындарына сирек жауап береді; олар ауыздың еріксіз жаңа қимылдарын байқаған."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Две линии жалоб",
+      "Близкие отмечают сокращение ответов и повторные движения губ в покое."
+    ],
+    [
+      "Развитие за дни",
+      "За неделю появились нарушения сна и необычное поведение, затем уменьшилась речевая активность."
+    ],
+    [
+      "Наблюдение у постели",
+      "Ответы колеблются, однообразные движения рта не связаны с инструкцией."
+    ]
+  ],
+  "en": [
+    [
+      "Two groups of symptoms",
+      "Relatives report fewer answers and recurring lip movements at rest."
+    ],
+    [
+      "Course over days",
+      "Sleep and behavior changed over a week, followed by reduced speech."
+    ],
+    [
+      "Bedside observation",
+      "Responses fluctuate; repetitive mouth movements occur independently of instructions."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағымның екі тобы",
+      "Жақындары жауаптың азаюын және тыныштықтағы ерін қимылын байқаған."
+    ],
+    [
+      "Бірнеше күндік өзгеріс",
+      "Бір аптада ұйқы мен мінез өзгеріп, кейін сөйлеу азайған."
+    ],
+    [
+      "Төсек жанындағы бақылау",
+      "Жауап өзгеріп тұрады; ауыз қимылы нұсқауға тәуелсіз қайталанады."
+    ]
+  ]
+}

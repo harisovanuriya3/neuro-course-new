@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-03",
+  "stageId": "vp-4-vp42plus-m04-03-compare",
+  "media": "m04-vp42plus-m04-03-r44",
+  "draw": "clinic-m4",
+  "published": true,
+  "credit": "Lucchiari et al. (2013), Clinical evaluation and cellular electrophysiology of a recessive CLCN1 patient. J Physiol Pharmacol 64(5):669–678 · https://pubmed.ncbi.nlm.nih.gov/24304580/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Первые шаги самые трудные",
+    "en": "The first steps are hardest",
+    "kk": "Алғашқы қадамдар ең қиын"
+  },
+  "intro": {
+    "ru": [
+      "Первые шаги самые трудные",
+      "У 32-летней пациентки с детства нарастала мышечная скованность. Особенно трудно начать движение после покоя."
+    ],
+    "en": [
+      "The first steps are hardest",
+      "A published case describes a 32-year-old woman with gradually increasing muscle stiffness since childhood. Starting movement after rest is especially difficult."
+    ],
+    "kk": [
+      "Алғашқы қадамдар ең қиын",
+      "Жарияланған жағдайдағы 32 жастағы әйелдің бала кезінен бұлшықеті біртіндеп сірескен. Тыныштықтан кейін қимылды бастау әсіресе қиын."
+    ]
+  },
+  "note": {
+    "ru": "Адаптация описанного случая: стадии и вопросы добавлены для обучения.",
+    "en": "Adapted from the published case; stages and questions are teaching additions.",
+    "kk": "Жарияланған жағдайға бейімделген; кезеңдер мен сұрақтар оқу үшін қосылған."
+  },
+  "ru": [
+    [
+      "Начало движения",
+      "Генерализованная скованность и спазмы особенно затрагивали ноги."
+    ],
+    [
+      "Генетическое наблюдение",
+      "Обнаружены p.Phe167Leu и p.Val536Leu в гене CLCN1."
+    ],
+    [
+      "Потенциалы активации",
+      "Для обоих вариантов авторы описали изменения воротной кинетики, более выраженные у p.Val536Leu."
+    ]
+  ],
+  "en": [
+    [
+      "Starting to move",
+      "Generalized stiffness and cramps particularly affected the legs."
+    ],
+    [
+      "Genetic observation",
+      "p.Phe167Leu and p.Val536Leu were found in CLCN1."
+    ],
+    [
+      "Activation voltage dependence",
+      "The authors described altered gating in both variants, with more marked changes for p.Val536Leu."
+    ]
+  ],
+  "kk": [
+    [
+      "Қимылдың басталуы",
+      "Жалпы сіресу мен түйілу әсіресе аяққа әсер еткен."
+    ],
+    [
+      "Генетикалық дерек",
+      "CLCN1 генінде p.Phe167Leu және p.Val536Leu табылды."
+    ],
+    [
+      "Активация потенциалы",
+      "Авторлар екі нұсқаның қақпа қызметі өзгергенін, p.Val536Leu нұсқасында өзгеріс айқынырақ болғанын көрсетті."
+    ]
+  ]
+}

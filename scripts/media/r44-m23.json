@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "paper-and-keyboard",
+  "stageId": "vp-23-paper-and-keyboard-typing",
+  "media": "m23-paper-and-keyboard-r44",
+  "draw": "clinic-m23",
+  "published": true,
+  "credit": "Vandenborre et al. (2015), Apraxic agraphia following bithalamic damage · https://pubmed.ncbi.nlm.nih.gov/25682350/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Бумага и клавиатура",
+    "en": "Paper and keyboard",
+    "kk": "Қағаз және пернетақта"
+  },
+  "intro": {
+    "ru": [
+      "Бумага и клавиатура",
+      "В опубликованном наблюдении 32-летнего пациента оценивали до и после второго заболевания мозга."
+    ],
+    "en": [
+      "Paper and keyboard",
+      "In a published report a 32-year-old patient was assessed on either side of a second brain event."
+    ],
+    "kk": [
+      "Қағаз және пернетақта",
+      "Жарияланған жағдайдағы 32 жастағы пациент екінші ми оқиғасына дейін және кейін бағаланды."
+    ]
+  },
+  "note": {
+    "ru": "Краткий учебный разбор опубликованного наблюдения.",
+    "en": "A brief teaching adaptation of a published case.",
+    "kk": "Жарияланған жағдайдың қысқа оқу талдауы."
+  },
+  "ru": [
+    [
+      "Хронология наблюдений",
+      "После удаления обширной левой лобной опухоли проводилось стандартизованное обследование."
+    ],
+    [
+      "Два результата первой оценки",
+      "После операции языковые оценки были нормальными, но нейрокогнитивные тесты выявили исполнительные трудности."
+    ],
+    [
+      "Два способа письма",
+      "Письмо от руки было нарушено; письменные навыки без почерка, включая набор, оставались нормальными."
+    ]
+  ],
+  "en": [
+    [
+      "Order of observations",
+      "Standardized assessment followed resection of an extensive left frontal tumor."
+    ],
+    [
+      "Two results of the first assessment",
+      "After surgery language scores were unremarkable, but neurocognitive testing showed executive difficulty."
+    ],
+    [
+      "Two ways of writing",
+      "Handwriting was impaired; non-handwriting skills, including typing, remained normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Бақылау реті",
+      "Сол жақтағы көлемді маңдай ісігі алынғаннан кейін стандартталған бағалау өткізілді."
+    ],
+    [
+      "Бірінші бағалаудың екі нәтижесі",
+      "Операциядан кейін тіл бағасы қалыпты, бірақ нейрокогнитивтік сынақтар атқарушы қызмет қиындығын көрсетті."
+    ],
+    [
+      "Жазудың екі тәсілі",
+      "Қолжазба бұзылды; қолмен жазуға қатыссыз дағдылар, соның ішінде теру, қалыпты қалды."
+    ]
+  ]
+}

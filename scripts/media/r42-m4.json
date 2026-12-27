@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-01",
+  "stageId": "vp-4-vp42plus-m04-01-compare",
+  "media": "m04-vp42plus-m04-01-r42",
+  "draw": "clinic-m4",
+  "published": true,
+  "credit": "Wilson et al. (2009), Hyperkalemia-induced paralysis. DOI 10.1592/phco.29.10.1270 · https://pubmed.ncbi.nlm.nih.gov/19792996/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Внезапно ослабли руки и ноги",
+    "en": "Sudden weakness in all four limbs",
+    "kk": "Қол мен аяқ кенет әлсіреді"
+  },
+  "intro": {
+    "ru": [
+      "Внезапно ослабли руки и ноги",
+      "Пациент, 60 лет, поступил с выраженной слабостью рук и ног. В приёмном отделении взяли кровь и записали ЭКГ."
+    ],
+    "en": [
+      "Sudden weakness in all four limbs",
+      "A 60-year-old man presented with severe weakness in his arms and legs. Blood tests and an ECG were obtained in the emergency department."
+    ],
+    "kk": [
+      "Қол мен аяқ кенет әлсіреді",
+      "60 жастағы ер адам қол-аяғы айқын әлсіреп түсті. Қабылдау бөлімінде қан талдауы мен ЭКГ жасалды."
+    ]
+  },
+  "note": {
+    "ru": "Адаптация описанного случая: стадии и вопросы добавлены для обучения.",
+    "en": "Adapted from the published case; stages and questions are teaching additions.",
+    "kk": "Жарияланған жағдайға бейімделген; кезеңдер мен сұрақтар оқу үшін қосылған."
+  },
+  "ru": [
+    [
+      "Распределение слабости",
+      "Выраженная слабость охватывает и верхние, и нижние конечности."
+    ],
+    [
+      "Градиент и потенциал",
+      "В учебной модели меняется только внеклеточная концентрация калия."
+    ],
+    [
+      "Длительная деполяризация",
+      "ЭКГ была изменена; одновременно отмечалась выраженная мышечная слабость."
+    ]
+  ],
+  "en": [
+    [
+      "Distribution of weakness",
+      "Severe weakness involves both the upper and lower limbs."
+    ],
+    [
+      "Gradient and voltage",
+      "Only extracellular potassium changes in the teaching model."
+    ],
+    [
+      "Sustained depolarization",
+      "The ECG was abnormal while marked muscle weakness was present."
+    ]
+  ],
+  "kk": [
+    [
+      "Әлсіздіктің таралуы",
+      "Айқын әлсіздік қолдар мен аяқтарды қамтыды."
+    ],
+    [
+      "Градиент пен потенциал",
+      "Оқу моделінде тек жасушадан тыс калий концентрациясы өзгереді."
+    ],
+    [
+      "Ұзақ деполяризация",
+      "Айқын бұлшықет әлсіздігімен қатар ЭКГ өзгерген."
+    ]
+  ]
+}

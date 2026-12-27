@@ -88,6 +88,9 @@ expectedCases.push([17, "laugh-without-joy-r38"]);
 expectedCases.push([1, "the-unmoved-sleeve"],[2, "the-repeating-mark"],[3, "both-boots"],[4, "warm-feet-burning-r39"],[5, "weakness-and-dry-mouth-r39"],[6, "stiffness-and-sudden-spasms-r39"],[7, "jaw-and-blink-r39"],[8, "the-faded-red-sign"],[9, "reflexes-across-days-r39"],[10, "mouth-and-jaw-change-r39"],[11, "gesture-command-copy-r39"],[12, "tremor-with-position-r39"],[13, "axial-limb-exam"],[14, "thalamic-formed-images"],[15, "cortisol-signal-pair"],[16, "oral-exploration-after-illness"],[22, "one-sided-heat-response"],[23, "numbers-across-codes"],[24, "rem-breathing-effort"],[25, "braille-cortical-recruitment-r39"]);
 expectedCases.push([1, "objects-on-the-desk"],[2, "two-spells-one-chart"],[3, "burning-through-the-socks"],[4, "weakness-in-episodes-r40"],[5, "weakness-since-childhood-r40"],[6, "left-leg-jerks-r40"],[7, "ankle-rhythm-record-r40"],[9, "breathing-output-cervical-r40"],[11, "hand-when-addressed-r40"],[13, "gait-between-spells"],[15, "cycle-and-central-signals"],[16, "memory-around-a-spell"],[17, "tone-expression-gap"],[18, "scene-integration-posterior-r40"],[19, "exertional-throat-sensation-r40"],[20, "monocular-static-retinal-r40"],[21, "pitch-between-ears-r40"],[22, "meal-pressure-fall"],[23, "kanji-kana-reading"],[24, "cycling-insomnia-phase"]);
 expectedCases.push([25, "reach-history-two-biases-r41"]);
+expectedCases.push([1, "mirror-finger-records"],[2, "cool-fingers-nerve-test"],[3, "better-then-worse-ods"],[4, "vp42plus-m04-01"],[5, "dry-skin-normal-sample"],[6, "fingers-on-the-pen"],[7, "two-movements-of-the-foot"],[8, "foot-drop-without-clonus"],[9, "when-walking-shortens"],[10, "vp42plus-m10-01"],[11, "first-step-floor-mark"],[12, "standing-spell-fang"],[13, "eyes-open-stance"],[14, "fingertips-and-mouth"],[15, "weight-curve-after-operation"],[16, "sudden-silence-with-paraparesis"],[17, "after-the-angry-face"],[18, "voice-pitch-and-words"],[19, "vp42plus-m19-01"],[20, "seeing-after-lights-dim"]);
+expectedCases.push([1, "speech-effort-writing-spared"],[2, "before-the-jerk"],[3, "many-sites-after-fever"],[4, "vp42plus-m04-02"],[5, "speech-and-mouth-movements"],[6, "paused-at-the-screen"],[7, "the-return-of-the-heel"],[9, "balance-with-eyes-closed"],[10, "vp42plus-m10-02"],[11, "the-pen-hand-spasms"],[12, "upward-gaze-after-med-change"],[13, "past-the-next-word"],[14, "missed-one-side"],[15, "normal-tsh-low-thyroxine"],[16, "her-face-without-familiarity"],[21, "muffled-school-day"],[22, "bladder-pressure-and-sacral-roots"],[23, "the-dog-and-the-boy"],[24, "vp42plus-m24-01"],[25, "vp42plus-m25-01"]);
+expectedCases.push([1, "breathless-after-shoulder-pain"],[2, "two-bright-mri-spots"],[3, "hiccups-with-a-medullary-lesion"],[4, "vp42plus-m04-03"],[5, "startled-by-a-small-noise"],[6, "drifting-bright-edge"],[7, "which-eye-receives-light"],[9, "one-shoulder-sensory-map"],[17, "the-expression-and-the-noise"],[19, "vp42plus-m19-02"],[22, "dry-feet-in-a-warm-room"],[23, "paper-and-keyboard"],[24, "vp42plus-m24-02"],[25, "vp42plus-m25-02"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
@@ -146,8 +149,14 @@ for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
     const stem="public/media/patients/"+asset.file+"-"+code;
     if (asset.intro) {
       const intro="public/media/patients/"+asset.file+"-intro-"+code;
-      if (!asset.intro[language] || !fs.existsSync(path.join(root,"public/media/patients/"+asset.file+"-intro-poster.webp")) || !fs.existsSync(path.join(root,intro+".mp4")) ||
-          !fs.existsSync(path.join(root,intro+".vtt")) || !read(intro+".vtt").includes(asset.intro[language].slice(0,25))) {
+      const captionText=fs.existsSync(path.join(root,intro+".vtt")) ? read(intro+".vtt") : "";
+      const openingText=asset.intro[language] || "";
+      const cues=captionText.split(/\r?\n\r?\n/).slice(1).map(block=>block.split(/\r?\n/).slice(1).join(" ").trim());
+      const turns=openingText.split("\n");
+      const validCaptions=asset.burnedCaptions
+        ? captionText.startsWith("WEBVTT") && turns.length===4 && cues.length===4 && turns.every((turn,index)=>turn===cues[index])
+        : Boolean(openingText) && captionText.includes(openingText.slice(0,25));
+      if (!fs.existsSync(path.join(root,"public/media/patients/"+asset.file+"-intro-poster.webp")) || !fs.existsSync(path.join(root,intro+".mp4")) || !validCaptions) {
         fail("missing localized neutral opening clip: "+caseId+"/"+language);
       }
     }

@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "before-the-jerk",
+  "stageId": "vp-2-before-the-jerk-shift",
+  "media": "m02-before-the-jerk-r43",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Shibasaki et al. (1978), Electroencephalographic studies myoclonus · https://pubmed.ncbi.nlm.nih.gov/101279/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Короткое движение кисти",
+    "en": "The brief hand jerk",
+    "kk": "Қол басының қысқа селк етуі"
+  },
+  "intro": {
+    "ru": [
+      "Короткое движение кисти",
+      "Вымышленный пациент, 24 года, роняет ложку при внезапных коротких движениях правой кисти."
+    ],
+    "en": [
+      "The brief hand jerk",
+      "A fictional 24-year-old drops his spoon during brief right-hand jerks."
+    ],
+    "kk": [
+      "Қол басының қысқа селк етуі",
+      "Ойдан шығарылған 24 жастағы пациент оң қолы кенет селк еткенде қасық түсіріп алады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Краткие события",
+      "Одиночные рывки случаются при удержании предметов; пациент их замечает, разговор не прерывается."
+    ],
+    [
+      "Начало мышечного всплеска",
+      "ЭМГ даёт резкий короткий всплеск; по обычному просмотру ЭЭГ перед ним ясной волны нет."
+    ],
+    [
+      "Результат усреднения",
+      "Около 12 мс до ЭМГ слева в центральных отведениях появляется повторяемое отклонение."
+    ]
+  ],
+  "en": [
+    [
+      "Brief events",
+      "Single jerks occur when holding objects; the patient notices them and keeps talking."
+    ],
+    [
+      "Onset of the muscle burst",
+      "EMG gives a brief burst; routine EEG viewing shows no obvious preceding waveform."
+    ],
+    [
+      "Averaging result",
+      "A repeatable left-central deflection appears about 12 ms before EMG onset."
+    ]
+  ],
+  "kk": [
+    [
+      "Қысқа оқиғалар",
+      "Зат ұстағанда жеке селк етулер болады; пациент байқайды, әңгіме үзілмейді."
+    ],
+    [
+      "Бұлшықет серпінінің басталуы",
+      "ЭМГ-де қысқа белсенділік бар; ЭЭГ-ні әдетте қарағанда алдындағы айқын толқын жоқ."
+    ],
+    [
+      "Орташалау нәтижесі",
+      "ЭМГ алдында шамамен 12 мс бұрын сол орталық тіркеулерде қайталанатын ауытқу бар."
+    ]
+  ]
+}

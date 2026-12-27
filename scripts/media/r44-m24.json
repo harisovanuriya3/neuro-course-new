@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "vp42plus-m24-02",
+  "stageId": "vp-24-vp42plus-m24-02-compare",
+  "media": "m24-vp42plus-m24-02-r44",
+  "draw": "clinic-m24",
+  "published": false,
+  "credit": "Hening et al. (1999), Circadian rhythm of motor restlessness and sensory symptoms in the idiopathic restless legs syndrome. DOI 10.1093/sleep/22.7.901 · https://pubmed.ncbi.nlm.nih.gov/10566908/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Трудно сидеть вечером",
+    "en": "Hard to sit still in the evening",
+    "kk": "Кешке тыныш отыру қиын"
+  },
+  "intro": {
+    "ru": [
+      "Трудно сидеть вечером",
+      "Пятидесятидвухлетняя женщина вечером не может досмотреть фильм: неприятное ощущение в ногах заставляет её встать. У неё есть дневник нескольких дней."
+    ],
+    "en": [
+      "Hard to sit still in the evening",
+      "A fictional 52-year-old woman cannot sit through an evening film because uncomfortable leg sensations make her get up. She brings a diary from several days."
+    ],
+    "kk": [
+      "Кешке тыныш отыру қиын",
+      "Ойдан шығарылған 52 жастағы әйел кешкі фильмді аяқтай алмайды: аяғындағы жайсыздық орнынан тұруға мәжбүр етеді. Ол бірнеше күннің күнделігін алып келді."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Что заставляет встать",
+      "Неприятное тянущее ощущение сопровождается сильным желанием двигать обеими ногами."
+    ],
+    [
+      "Утро и вечер",
+      "После одинаковых 20 минут сидения в 09:00 симптомы слабы, в 21:00 выражены."
+    ],
+    [
+      "Проверка другой причины",
+      "Пальпируемого сокращения икры во время дискомфорта нет; сила сохранена."
+    ]
+  ],
+  "en": [
+    [
+      "Why she gets up",
+      "An unpleasant pulling sensation is accompanied by a strong urge to move both legs."
+    ],
+    [
+      "Morning versus evening",
+      "After matched 20-minute sitting periods, symptoms are milder at 09:00 than at 21:00."
+    ],
+    [
+      "Checking an alternative explanation",
+      "There is no palpable calf contraction during discomfort; strength is intact."
+    ]
+  ],
+  "kk": [
+    [
+      "Неге орнынан тұрады?",
+      "Жағымсыз тартылу сезімі екі аяғын қимылдатуға күшті құштарлықпен бірге жүреді."
+    ],
+    [
+      "Таң мен кеш",
+      "Бірдей 20 минут отырған соң белгі 09:00-де әлсіз, 21:00-де айқын."
+    ],
+    [
+      "Басқа себепті тексеру",
+      "Жайсыздық кезінде балтырдың анық жиырылуы жоқ; күш сақталған."
+    ]
+  ]
+}

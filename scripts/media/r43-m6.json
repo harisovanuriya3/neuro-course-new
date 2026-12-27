@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "paused-at-the-screen",
+  "stageId": "vp-6-paused-at-the-screen-recording",
+  "media": "m06-paused-at-the-screen-r43",
+  "draw": "clinic-m6",
+  "published": false,
+  "credit": "Ferrie et al., Video game induced seizures (1994) · https://pubmed.ncbi.nlm.nih.gov/8057115/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Паузы у экрана",
+    "en": "Pauses at a screen",
+    "kk": "Экран алдындағы кідірістер"
+  },
+  "intro": {
+    "ru": [
+      "Паузы у экрана",
+      "У 16-летнего подростка близкие заметили короткие остановки действия во время игры. Врач сопоставляет рассказ и уже имеющуюся ЭЭГ."
+    ],
+    "en": [
+      "Pauses at a screen",
+      "A 16-year-old has brief behavioral pauses during gaming. The clinician compares the history with an existing EEG."
+    ],
+    "kk": [
+      "Экран алдындағы кідірістер",
+      "16 жастағы жасөспірім ойын кезінде қысқа уақыт қимылын тоқтатады. Дәрігер анамнез бен бұрын жазылған ЭЭГ-ні салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Что видит близкий",
+      "В двух эпизодах игра прерывается, взгляд застывает, затем действие продолжается."
+    ],
+    [
+      "Обычная запись",
+      "Между эпизодами доступная короткая ЭЭГ не показала разрядов."
+    ],
+    [
+      "Другая часть ЭЭГ",
+      "В архивном лабораторном протоколе после светового стимула наблюдался краткий генерализованный эпилептиформный разряд; привычной паузы в этот момент не было."
+    ]
+  ],
+  "en": [
+    [
+      "What the observer sees",
+      "In two episodes gameplay stops, gaze fixes, then action resumes."
+    ],
+    [
+      "Routine recording",
+      "The brief EEG outside an event showed no discharges."
+    ],
+    [
+      "Another EEG segment",
+      "The archived laboratory segment showed a brief generalized epileptiform discharge after a visual stimulus, without the habitual behavioral pause."
+    ]
+  ],
+  "kk": [
+    [
+      "Жақыны нені көреді",
+      "Екі эпизодта ойын тоқтап, көзқарас қатып, кейін әрекет жалғасқан."
+    ],
+    [
+      "Қалыпты жазба",
+      "Эпизод арасындағы қысқа ЭЭГ разряд көрсетпеген."
+    ],
+    [
+      "ЭЭГ-нің басқа бөлігі",
+      "Мұрағаттағы зертханалық жазбада жарық әсерінен кейін қысқа жайылған эпилептиформдық разряд болған, бірақ әдеттегі кідіріс болмаған."
+    ]
+  ]
+}

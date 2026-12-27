@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "past-the-next-word",
+  "stageId": "vp-13-past-the-next-word-correction",
+  "media": "m13-past-the-next-word-r43",
+  "draw": "clinic-m13",
+  "published": false,
+  "credit": "Selhorst et al. (1976), Disorders in cerebellar ocular motor control. I. Saccadic overshoot dysmetria · https://pubmed.ncbi.nlm.nih.gov/1000283/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Взгляд проскальзывает строку",
+    "en": "The gaze passes the word",
+    "kk": "Көзқарас сөзден асып кетеді"
+  },
+  "intro": {
+    "ru": [
+      "Взгляд проскальзывает строку",
+      "Вымышленная пациентка, 41 год, теряет место при быстром переводе взгляда между словами."
+    ],
+    "en": [
+      "The gaze passes the word",
+      "A fictional 41-year-old loses her place when quickly moving her gaze between words."
+    ],
+    "kk": [
+      "Көзқарас сөзден асып кетеді",
+      "Ойдан шығарылған 41 жастағы пациент көзін сөзден сөзге тез ауыстырғанда орнын жоғалтады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Когда теряется слово?",
+      "При неподвижном взгляде текст чёткий; трудность появляется при смене выбранного слова."
+    ],
+    [
+      "Скачок на метку",
+      "Когда цель сдвигают на 10°, первый скачок часто достигает 13° в ту же сторону."
+    ],
+    [
+      "Поправка на метку",
+      "За большим первым скачком следуют меньшие движения; взгляд возвращается к цели."
+    ]
+  ],
+  "en": [
+    [
+      "When is the word lost?",
+      "Text looks clear during fixation; difficulty begins when switching target words."
+    ],
+    [
+      "Saccade to a marker",
+      "When the target steps 10°, the first saccade often reaches 13° in that direction."
+    ],
+    [
+      "Correction toward the marker",
+      "Smaller movements follow the large first saccade; gaze returns to the target."
+    ]
+  ],
+  "kk": [
+    [
+      "Сөз қашан жоғалады?",
+      "Көз бір нүктеде тұрғанда мәтін анық; сөз ауысқанда қиындық басталады."
+    ],
+    [
+      "Белгіге секірмелі қимыл",
+      "Нысана 10° жылжыса, алғашқы көз қимылы сол бағытта жиі 13° жетеді."
+    ],
+    [
+      "Белгіге бағытталған түзету",
+      "Үлкен алғашқы қозғалыстан кейін кішірек қимылдар болып, көз нысанаға келеді."
+    ]
+  ]
+}

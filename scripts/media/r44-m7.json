@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "which-eye-receives-light",
+  "stageId": "vp-7-which-eye-receives-light-paired",
+  "media": "m07-which-eye-receives-light-r44",
+  "draw": "clinic-m7",
+  "published": false,
+  "credit": "Ellis, The afferent pupillary defect in acute optic neuritis (1979) · https://pubmed.ncbi.nlm.nih.gov/501365/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Какой глаз получает свет",
+    "en": "Which eye receives the light",
+    "kk": "Жарық қай көзге түседі"
+  },
+  "intro": {
+    "ru": [
+      "Какой глаз получает свет",
+      "32-летней женщине кажется, что красная папка бледнее при взгляде одним глазом. Врач наблюдает оба зрачка при разном направлении света."
+    ],
+    "en": [
+      "Which eye receives the light",
+      "A 32-year-old woman notices that a red folder appears paler through one eye. The clinician watches both pupils while changing the light input."
+    ],
+    "kk": [
+      "Жарық қай көзге түседі",
+      "32 жастағы әйел бір көзбен қарағанда қызыл папка солғынырақ көрінетінін байқайды. Дәрігер жарық бағытын өзгертіп, екі қарашықты бақылайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Сравнение одним глазом",
+      "Красный цвет кажется тусклее справа; пациентка также сообщает о боли при движении правого глаза."
+    ],
+    [
+      "Покой",
+      "Зрачки одинаковы в покое; при свете слева оба сужаются."
+    ],
+    [
+      "Смена входа",
+      "При переносе одинакового света слева направо оба зрачка расширяются относительно предыдущего состояния; при возврате налево оба сужаются."
+    ]
+  ],
+  "en": [
+    [
+      "Monocular comparison",
+      "Red looks paler on the right; she also reports pain with right-eye movement."
+    ],
+    [
+      "At rest",
+      "Pupils are equal at rest; light entering the left eye constricts both."
+    ],
+    [
+      "Switching the input",
+      "Moving equal light from left to right makes both pupils dilate relative to before; switching back narrows both."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір көзбен салыстыру",
+      "Оң көзге қызыл түс солғын; оң көз қимылында ауырсыну да бар."
+    ],
+    [
+      "Тыныштықта",
+      "Тыныштықта қарашықтар бірдей; жарық сол көзге түскенде екеуі тарылады."
+    ],
+    [
+      "Кірісті ауыстыру",
+      "Бірдей жарықты солдан оңға көшіргенде екі қарашық алдыңғыдан кеңейеді; солға қайтарса екеуі тарылады."
+    ]
+  ]
+}

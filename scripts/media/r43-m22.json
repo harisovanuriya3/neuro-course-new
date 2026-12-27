@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "bladder-pressure-and-sacral-roots",
+  "stageId": "vp-22-bladder-pressure-and-sacral-roots-s4",
+  "media": "m22-bladder-pressure-and-sacral-roots-r43",
+  "draw": "clinic-m22",
+  "published": false,
+  "credit": "Light, Beric & Petronic. Detrusor function with lesions of the cauda equina, with special emphasis on the bladder neck. · https://pubmed.ncbi.nlm.nih.gov/8437259/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Трудное опорожнение мочевого пузыря",
+    "en": "Difficulty emptying the bladder",
+    "kk": "Қуықты босатудың қиындауы"
+  },
+  "intro": {
+    "ru": [
+      "Трудное опорожнение мочевого пузыря",
+      "У 47-летнего пациента после поясничного эпизода изменились позывы, струя мочи и ощущение кожи при сидении."
+    ],
+    "en": [
+      "Difficulty emptying the bladder",
+      "After a lumbar episode, a 47-year-old noticed changes in bladder urge, urine stream and skin sensation while seated."
+    ],
+    "kk": [
+      "Қуықты босатудың қиындауы",
+      "Бел аймағындағы оқиғадан кейін 47 жастағы пациенттің зәрге шақыруы, зәр ағысы және отырғанда тері сезімі өзгерді."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Позыв",
+      "Позыв стал слабым и поздним."
+    ],
+    [
+      "После мочеиспускания",
+      "УЗИ показывает остаточную мочу."
+    ],
+    [
+      "Поток и давление",
+      "Поток слабый без подъёма давления детрузора."
+    ]
+  ],
+  "en": [
+    [
+      "Urge",
+      "Urge became weak and delayed."
+    ],
+    [
+      "After voiding",
+      "Ultrasound shows residual urine."
+    ],
+    [
+      "Flow and pressure",
+      "Flow is low without a detrusor pressure rise."
+    ]
+  ],
+  "kk": [
+    [
+      "Шақыру",
+      "Шақыру әлсіреп, кешікті."
+    ],
+    [
+      "Зәрден кейін",
+      "УДЗ қалдық зәрді көрсетеді."
+    ],
+    [
+      "Ағыс пен қысым",
+      "Детрузор қысымы көтерілмей ағыс әлсіз."
+    ]
+  ]
+}

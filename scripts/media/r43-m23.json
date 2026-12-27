@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "the-dog-and-the-boy",
+  "stageId": "vp-23-the-dog-and-the-boy-match",
+  "media": "m23-the-dog-and-the-boy-r43",
+  "draw": "clinic-m23",
+  "published": false,
+  "credit": "Syntactic comprehension deficits in agrammatism (2000), primary aphasia study · https://pubmed.ncbi.nlm.nih.gov/10857717/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Кто кого догнал?",
+    "en": "Who chased whom?",
+    "kk": "Кім кімді қуып жетті?"
+  },
+  "intro": {
+    "ru": [
+      "Кто кого догнал?",
+      "Вымышленный пациент, 62 года, после инсульта иногда путает действующих лиц в услышанном рассказе."
+    ],
+    "en": [
+      "Who chased whom?",
+      "A fictional 62-year-old sometimes confuses actors in a spoken story after stroke."
+    ],
+    "kk": [
+      "Кім кімді қуып жетті?",
+      "Ойдан шығарылған 62 жастағы пациент инсульттен кейін кейде естіген әңгімедегі әрекет иелерін шатастырады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Слова и смысл рассказа",
+      "Пациент узнаёт слова, но родные замечают обмен ролями в предложениях."
+    ],
+    [
+      "Выбор изображения",
+      "Для одиночных слов выбор изображения почти безошибочен."
+    ],
+    [
+      "Сравнимые пары фраз",
+      "В активных и пассивных парах одинаковые существительные и глаголы; ответы даются указанием на картинку."
+    ]
+  ],
+  "en": [
+    [
+      "Words and story meaning",
+      "He knows the words, but relatives notice reversed roles in sentences."
+    ],
+    [
+      "Picture choice",
+      "Single words are matched to pictures almost without error."
+    ],
+    [
+      "Matched sentence pairs",
+      "Active and passive pairs share nouns and verbs; answers are given by pointing to a picture."
+    ]
+  ],
+  "kk": [
+    [
+      "Сөздер мен әңгіме мағынасы",
+      "Пациент сөздерді таниды, бірақ жақындары сөйлем рөлдерін керісінше түсінетінін байқаған."
+    ],
+    [
+      "Сурет таңдау",
+      "Жеке сөзге суретті қатесіз дерлік таңдайды."
+    ],
+    [
+      "Салыстырмалы сөйлем жұптары",
+      "Белсенді және ырықсыз жұпта зат есім мен етістік бірдей; жауап суретті нұсқаумен беріледі."
+    ]
+  ]
+}

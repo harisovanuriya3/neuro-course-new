@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "fingers-on-the-pen",
+  "stageId": "vp-6-fingers-on-the-pen-paired",
+  "media": "m06-fingers-on-the-pen-r42",
+  "draw": "clinic-m6",
+  "published": false,
+  "credit": "Ridding et al., Changes in the balance between motor cortical excitation and inhibition in focal task specific dystonia (1995) · https://pubmed.ncbi.nlm.nih.gov/8530933/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Когда пальцы держат ручку",
+    "en": "When the fingers grip the pen",
+    "kk": "Саусақтар қалам ұстағанда"
+  },
+  "intro": {
+    "ru": [
+      "Когда пальцы держат ручку",
+      "43-летняя бухгалтерка замечает, что при заполнении бланка правая кисть принимает неудобное положение. С ложкой и ключами она справляется."
+    ],
+    "en": [
+      "When the fingers grip the pen",
+      "A 43-year-old accountant notices that her right hand adopts an awkward posture while filling out forms. She manages cutlery and keys."
+    ],
+    "kk": [
+      "Саусақтар қалам ұстағанда",
+      "43 жастағы есепші бланк толтырғанда оң қол басы ыңғайсыз қалыпқа түсетінін байқаған. Қасық пен кілтті қолдана алады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Что меняется у стола",
+      "Шесть месяцев кисть сводит спустя несколько строк, но она спокойно перелистывает страницы, застёгивает пальто и не роняет предметы."
+    ],
+    [
+      "Запись движущих мышц",
+      "При сравнении движений одинакового направления разгибатели и сгибатели дольше активны одновременно в пробе письма. Простое открывание кисти сопровождается меньшим перекрытием."
+    ],
+    [
+      "Ответ на два импульса",
+      "В исследовательской записи одиночный тестовый ответ сопоставим между условиями. После короткого кондиционирующего импульса ответ у пациентки снижается меньше, чем в контрольной записи."
+    ]
+  ],
+  "en": [
+    [
+      "What changes at the desk",
+      "For six months the hand has cramped after a few lines, but she turns pages, fastens a coat and does not drop objects."
+    ],
+    [
+      "Recordings from moving muscles",
+      "When movement direction is matched, extensor and flexor activity overlaps longer during writing. Simple hand opening shows less overlap."
+    ],
+    [
+      "Response to paired pulses",
+      "In the research recording the single test response is matched across conditions. After a short conditioning pulse, the response is less suppressed than in the comparison record."
+    ]
+  ],
+  "kk": [
+    [
+      "Үстел басында не өзгереді",
+      "Алты айдан бері бірнеше жол жазғанда қол басы тартылады, бірақ парақ аударады, пальтосын түймелейді және заттарды түсіріп алмайды."
+    ],
+    [
+      "Қозғалатын бұлшықеттердің жазбасы",
+      "Қимыл бағыты бірдей болғанда жазу кезінде жазғыш пен бүккіш белсенділігі ұзақ қабаттасады. Қол басын жай ашқанда қабаттасу аз."
+    ],
+    [
+      "Екі импульске жауап",
+      "Зерттеу жазбасында жалғыз сынақ жауабы жағдайлар арасында шамалас. Қысқа шарттаушы импульстен кейін пациенттің жауабы салыстыру жазбасындағыдан аз тежеледі."
+    ]
+  ]
+}

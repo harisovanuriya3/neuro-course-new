@@ -32,10 +32,7 @@ for c in cards:
         raise ValueError("Invalid case identifiers")
     if case in audit or '"'+case+'"' in media:
         raise ValueError(f"Case already exists: {case}")
-    recorded=len(re.findall(r"\bid:",re.search(rf"(?m)^  {m}: \[(.*)\],$",registry).group(1)))
-    recorded-=sum(1 for e in supplemental if e['moduleId']==m and json.dumps(e['caseId']) in audit)
-    if recorded>=9:
-        raise ValueError(f"Module {m} already contains 10 main cases")
+    # The clinical-only module cap is checked against actual types in the release gate.
     if not gate.startswith((f"vp-{m}-"+case+"-",f"vp-{m:02}-"+case+"-")) or c["excerptPanel"] not in (1,2,3):
         raise ValueError(f"Invalid gate or panel: {case}")
     def lines(k,n):

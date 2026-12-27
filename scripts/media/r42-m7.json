@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "two-movements-of-the-foot",
+  "stageId": "vp-7-two-movements-of-the-foot-emg",
+  "media": "m07-two-movements-of-the-foot-r42",
+  "draw": "clinic-m7",
+  "published": false,
+  "credit": "Van Gijn, Babinski response: stimulus and effector (1975) · https://pmc.ncbi.nlm.nih.gov/articles/PMC491883/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Стопа отдёрнулась дважды",
+    "en": "The foot moved twice",
+    "kk": "Аяқ басы екі рет қозғалды"
+  },
+  "intro": {
+    "ru": [
+      "Стопа отдёрнулась дважды",
+      "Мужчина 63 лет восстанавливается после инсульта. В двух записях осмотра правой стопы описаны разные движения."
+    ],
+    "en": [
+      "The foot moved twice",
+      "A 63-year-old man is recovering from stroke. Two examinations describe different right-foot movements."
+    ],
+    "kk": [
+      "Аяқ басы екі рет қозғалды",
+      "63 жастағы ер адам инсульттен кейін оңалуда. Екі қарауда оң аяқ басының әртүрлі қимылы сипатталған."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Первая запись",
+      "Правая стопа двигается медленнее. При раздражении подошвы «нога отдёрнулась»."
+    ],
+    [
+      "Очередность",
+      "На повторной записи большой палец справа поднимается до сгибания колена; слева пальцы слегка сгибаются."
+    ],
+    [
+      "Два мышечных канала",
+      "Перед подъёмом пальца справа активен длинный разгибатель; у сгибателя соответствующего пика нет."
+    ]
+  ],
+  "en": [
+    [
+      "The first record",
+      "The right foot moves more slowly. On plantar stimulation the “leg withdrew.”"
+    ],
+    [
+      "Sequence",
+      "On repeat, the right great toe elevates before the knee bends; left toes flex slightly."
+    ],
+    [
+      "Two muscle channels",
+      "The long extensor activates before right toe elevation; the flexor has no matching peak."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы жазба",
+      "Оң аяқ басы баяу қозғалады. Табан тітіркенгенде «аяқ тартылды»."
+    ],
+    [
+      "Рет",
+      "Қайталауда тізе бүгілмей оң бас бақай көтеріледі; сол бақайлар сәл бүгіледі."
+    ],
+    [
+      "Екі бұлшықет арнасы",
+      "Оң бақай көтерілмей тұрып ұзын жазғыш белсенді; бүккіште сәйкес шың жоқ."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "when-walking-shortens",
+  "stageId": "vp-9-when-walking-shortens-imaging",
+  "media": "m09-when-walking-shortens-r42",
+  "draw": "clinic-m9",
+  "published": true,
+  "credit": "Ishizuka & Ohira, Spinal Dural Arteriovenous Fistula (2023) · https://pmc.ncbi.nlm.nih.gov/articles/PMC10406995/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Когда приходится присесть",
+    "en": "When he has to sit down",
+    "kk": "Отыруға тура келгенде"
+  },
+  "intro": {
+    "ru": [
+      "Когда приходится присесть",
+      "У 71-летнего мужчины уже шесть лет распространяется вверх онемение обеих ног. Стояние и ходьба усиливают жалобы."
+    ],
+    "en": [
+      "When he has to sit down",
+      "A 71-year-old man has six years of ascending numbness in both legs. Standing and walking worsen his symptoms."
+    ],
+    "kk": [
+      "Отыруға тура келгенде",
+      "71 жастағы ер адамның екі аяғындағы ұю алты жылдан бері жоғары тарайды. Тұрғанда және жүргенде шағымдары күшейеді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "Рассказ о ходьбе",
+      "Из-за жалоб при стоянии и ходьбе пациент чаще сидел."
+    ],
+    [
+      "Рефлексы обеих ног",
+      "Сухожильные ответы усилены, разгибательные подошвенные ответы двусторонние."
+    ],
+    [
+      "Снимок грудного отдела",
+      "Т2-сигнал спинного мозга повышен на T9/10, рядом видны извитые сосудистые структуры."
+    ]
+  ],
+  "en": [
+    [
+      "History of walking symptoms",
+      "Because of symptoms during standing and walking, the patient usually sat."
+    ],
+    [
+      "Reflexes in both legs",
+      "Tendon responses are brisk; extensor plantar responses are bilateral."
+    ],
+    [
+      "Thoracic imaging",
+      "Cord T2 signal is high at T9/10, with adjacent tortuous vascular structures."
+    ]
+  ],
+  "kk": [
+    [
+      "Жүріс туралы анамнез",
+      "Тұрғанда және жүргенде белгі күшейгендіктен пациент жиі отырған."
+    ],
+    [
+      "Екі аяқ рефлекстері",
+      "Сіңір жауаптары күшейген, табанның жазылу жауабы екіжақты."
+    ],
+    [
+      "Кеуде бөлімінің кескіні",
+      "T9/10 деңгейінде жұлынның T2 сигналы жоғары, жанында ирек тамырлық құрылымдар көрінеді."
+    ]
+  ]
+}

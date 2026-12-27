@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "one-shoulder-sensory-map",
+  "stageId": "vp-9-one-shoulder-sensory-map-imaging",
+  "media": "m09-one-shoulder-sensory-map-r44",
+  "draw": "clinic-m9",
+  "published": true,
+  "credit": "Lodhi et al., An Atypical Clinical Presentation of Post-traumatic Syringomyelia (2017) · https://pmc.ncbi.nlm.nih.gov/articles/PMC5769987/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Одна сторона карты",
+    "en": "One side of the map",
+    "kk": "Картаның бір жағы"
+  },
+  "intro": {
+    "ru": [
+      "Одна сторона карты",
+      "64-летний мужчина сообщает о многолетней жгучей боли в шее и плечах, после которой заметил изменение ощущений в левой руке."
+    ],
+    "en": [
+      "One side of the map",
+      "A 64-year-old man reports longstanding burning neck and shoulder pain, followed by altered sensation in his left arm."
+    ],
+    "kk": [
+      "Картаның бір жағы",
+      "64 жастағы ер адам бірнеше жыл мойын мен иығы күйдіріп ауырғанын, кейін сол қолының сезімі өзгергенін айтты."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "Давняя травма",
+      "Боль и парестезии постепенно усиливались спустя годы после травмы."
+    ],
+    [
+      "Модальности слева",
+      "Тонкое осязание, боль и температура уменьшены на левой верхней конечности; грубое прикосновение и давление сохранены."
+    ],
+    [
+      "КТ и МРТ",
+      "КТ не выявила изменения. МРТ показала продольную полость от C2 до T1, больше всего расширенную в сегменте C2–C7."
+    ]
+  ],
+  "en": [
+    [
+      "Remote injury",
+      "Pain and paresthesias gradually worsened years after the injury."
+    ],
+    [
+      "Left-sided modalities",
+      "Fine touch, pain and temperature are reduced in the left upper limb; crude touch and pressure are preserved."
+    ],
+    [
+      "CT and MRI",
+      "CT was unrevealing. MRI showed a longitudinal C2–T1 cavity with greatest dilation at C2–C7."
+    ]
+  ],
+  "kk": [
+    [
+      "Бұрынғы жарақат",
+      "Ауырсыну мен парестезия жарақаттан бірнеше жыл өткен соң біртіндеп күшейген."
+    ],
+    [
+      "Сол жақ сезім түрлері",
+      "Сол қолда нәзік жанасу, ауырсыну және температура төмен; дөрекі жанасу мен қысым сақталған."
+    ],
+    [
+      "КТ және МРТ",
+      "КТ өзгеріс таппады. МРТ C2–T1 бойымен созылған, C2–C7 тұсында ең кең қуысты көрсетті."
+    ]
+  ]
+}

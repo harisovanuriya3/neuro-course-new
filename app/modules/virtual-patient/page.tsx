@@ -1,5 +1,6 @@
 import Link from "next/link";
 import DocumentLanguage from "../../../components/DocumentLanguage";
+import ExerciseVideoShelf from "../../../components/ExerciseVideoShelf";
 import { modules, type Language } from "../../../content/course";
 import { listVirtualPatientCases } from "../../../content/virtual-patients";
 import { isSupplementalPatientExercise, patientMaterialKind, virtualPatientCategories, type VirtualPatientCategory } from "../../../content/virtual-patient-categories";
@@ -47,8 +48,8 @@ export default async function VirtualPatientIndex({ searchParams }: {
       <h1>{t.title}</h1>
       <p>{t.note}</p>
       <p>{labels.description}</p>
-      <strong data-testid="vp-index-count">{t.count}: {count}</strong>
-      {extra > 0 && <div className={styles.countDetails}>
+      <strong data-testid="vp-index-count">{view === "all" ? t.count : labels[view]}: {counts[view]}</strong>
+      {view === "all" && extra > 0 && <div className={styles.countDetails}>
         <span data-testid="vp-index-main-count">{t.core}: {count - extra}</span>
         <span data-testid="vp-index-extra-count">{t.added} {extra}</span>
       </div>}
@@ -59,6 +60,7 @@ export default async function VirtualPatientIndex({ searchParams }: {
         </Link>)}
       </nav>
     </header>
+    {view === "simulation" && <ExerciseVideoShelf language={lang} />}
     <nav aria-label={t.jump} className={styles.jump}>
       {filtered.map(m => <a key={m.id} href={`#module-${m.id}`} aria-label={`${t.module} ${m.id}`}>{m.id}</a>)}
     </nav>

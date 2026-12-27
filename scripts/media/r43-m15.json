@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "normal-tsh-low-thyroxine",
+  "stageId": "vp-15-normal-tsh-low-thyroxine-exam",
+  "media": "m15-normal-tsh-low-thyroxine-r43",
+  "draw": "clinic-m15",
+  "published": false,
+  "credit": "Prieto-Tenreiro et al. Isolated idiopathic central hypothyroidism in an adult, possibly caused by TRH deficiency. · https://pubmed.ncbi.nlm.nih.gov/20687402/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две строки гормонального анализа",
+    "en": "Two lines in a hormone report",
+    "kk": "Гормон талдауының екі жолы"
+  },
+  "intro": {
+    "ru": [
+      "Две строки гормонального анализа",
+      "Вымышленная пациентка жалуется на утомляемость и зябкость. В карте есть повторные измерения гормонов."
+    ],
+    "en": [
+      "Two lines in a hormone report",
+      "A fictional patient reports fatigue and feeling cold. Her chart contains repeat hormone tests."
+    ],
+    "kk": [
+      "Гормон талдауының екі жолы",
+      "Ойдан шығарылған пациент шаршау мен тоңуды айтады. Картада қайталанған гормон өлшемдері бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Неспецифические жалобы",
+      "За месяцы появились утомляемость, зябкость и замедленность."
+    ],
+    [
+      "История анализа",
+      "Раньше пациентке сказали, что ТТГ находится в интервале лаборатории."
+    ],
+    [
+      "Парные результаты",
+      "Свободный Т4 ниже интервала в двух пробах, ТТГ не повышен."
+    ]
+  ],
+  "en": [
+    [
+      "Nonspecific symptoms",
+      "Fatigue, cold intolerance and slowness developed over months."
+    ],
+    [
+      "Laboratory history",
+      "She was previously told TSH was inside the laboratory interval."
+    ],
+    [
+      "Paired tests",
+      "Free T4 is below range twice; TSH is not raised."
+    ]
+  ],
+  "kk": [
+    [
+      "Бейспецификалық шағым",
+      "Бірнеше айда шаршау, тоңғыштық және баяулық дамыды."
+    ],
+    [
+      "Талдау анамнезі",
+      "Бұрын ТТГ зертхана аралығында деп айтылған."
+    ],
+    [
+      "Жұп өлшем",
+      "Бос Т4 екі сынамада төмен, ТТГ жоғары емес."
+    ]
+  ]
+}

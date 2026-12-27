@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "upward-gaze-after-med-change",
+  "stageId": "vp-12-upward-gaze-after-med-change-exam",
+  "media": "m12-upward-gaze-after-med-change-r43",
+  "draw": "clinic-m12",
+  "published": true,
+  "credit": "Oculogyric Crisis after Initiation of Aripiprazole: A Case Report of an Active Duty Service Member. · https://pmc.ncbi.nlm.nih.gov/articles/PMC9845035/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Трудно смотреть прямо",
+    "en": "Trouble looking straight ahead",
+    "kk": "Тура қарау қиындады"
+  },
+  "intro": {
+    "ru": [
+      "Трудно смотреть прямо",
+      "У пациента возник новый эпизод непроизвольного изменения взгляда."
+    ],
+    "en": [
+      "Trouble looking straight ahead",
+      "A patient develops a new spell of involuntary gaze change."
+    ],
+    "kk": [
+      "Тура қарау қиындады",
+      "Пациентте көз бағыты еріксіз өзгеретін жаңа эпизод пайда болды."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Описание взгляда",
+      "Взгляд непроизвольно поднимался сразу в обоих глазах."
+    ],
+    [
+      "Анамнез лекарства",
+      "Публикация описывает начало симптомов после назначения арипипразола."
+    ],
+    [
+      "Осмотр",
+      "Врач видел эпизоды закатывания и устойчивого взгляда вверх с ограничением взгляда вниз."
+    ]
+  ],
+  "en": [
+    [
+      "Direction of gaze",
+      "Both eyes involuntarily deviated upward together."
+    ],
+    [
+      "Medication history",
+      "Symptoms followed initiation of aripiprazole in the published case."
+    ],
+    [
+      "Examination",
+      "Examination found upward rolling and sustained upward gaze with limited downward gaze."
+    ]
+  ],
+  "kk": [
+    [
+      "Көз бағыты",
+      "Екі көз еріксіз бірге жоғары ауған."
+    ],
+    [
+      "Дәрілік анамнез",
+      "Жарияланған жағдайда белгілер арипипразол басталғаннан кейін пайда болды."
+    ],
+    [
+      "Тексеру",
+      "Тексеруде көздің жоғары бұрылуы, жоғарыда тұрақтауы және төмен қараудың шектелуі байқалған."
+    ]
+  ]
+}

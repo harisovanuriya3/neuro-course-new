@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "two-bright-mri-spots",
+  "stageId": "vp-2-two-bright-mri-spots-adc",
+  "media": "m02-two-bright-mri-spots-r44",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Eastwood et al. (2003), Quantitative Assessment of the Time Course of Infarct Signal Intensity on Diffusion-Weighted Images · https://pmc.ncbi.nlm.nih.gov/articles/PMC8148666/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два ярких участка на МРТ",
+    "en": "Two bright areas on MRI",
+    "kk": "МРТ-дағы екі ашық аймақ"
+  },
+  "intro": {
+    "ru": [
+      "Два ярких участка на МРТ",
+      "Вымышленному пациенту, 71 год, разбирают МРТ после внезапной слабости правой кисти."
+    ],
+    "en": [
+      "Two bright areas on MRI",
+      "A fictional 71-year-old has MRI reviewed after sudden right-hand weakness."
+    ],
+    "kk": [
+      "МРТ-дағы екі ашық аймақ",
+      "Ойдан шығарылған 71 жастағы пациенттің оң қолы кенет әлсізденгеннен кейін МРТ-сы талданады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Время и сторона",
+      "Правая кисть ослабла внезапно; более ранняя запись осмотра такой слабости не описывает."
+    ],
+    [
+      "Одна яркая серия",
+      "Участок около левой моторной зоны и старый задний участок яркие на DWI."
+    ],
+    [
+      "Карта диффузии",
+      "ADC снижен только в переднем участке. Задний участок яркий и на T2."
+    ]
+  ],
+  "en": [
+    [
+      "Time and side",
+      "The right hand became weak abruptly; an earlier examination did not record that weakness."
+    ],
+    [
+      "One bright sequence",
+      "An area near left motor cortex and an older posterior area are bright on DWI."
+    ],
+    [
+      "Diffusion map",
+      "ADC is reduced only anteriorly. The posterior area is also bright on T2."
+    ]
+  ],
+  "kk": [
+    [
+      "Уақыт пен жақ",
+      "Оң қол кенет әлсіреді; ертерек тексеруде мұндай әлсіздік жазылмаған."
+    ],
+    [
+      "Бір ашық серия",
+      "Сол қозғалыс аймағы маңы және артқы бұрынғы аймақ DWI-да ашық."
+    ],
+    [
+      "Диффузия картасы",
+      "ADC тек алдыңғы аймақта төмен. Артқы аймақ T2-де де ашық."
+    ]
+  ]
+}

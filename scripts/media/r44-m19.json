@@ -1,0 +1,76 @@
+{
+  "moduleId": 19,
+  "caseId": "vp42plus-m19-02",
+  "stageId": "vp-19-vp42plus-m19-02-compare",
+  "media": "m19-vp42plus-m19-02-r44",
+  "draw": "clinic-m19",
+  "published": false,
+  "credit": "Tampin et al. (2021), Disentangling sciatica to understand and characterise somatosensory profiles and potential pain mechanisms · https://pubmed.ncbi.nlm.nih.gov/34333881/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Боль спускается к стопе",
+    "en": "Pain travels toward the foot",
+    "kk": "Ауырсыну табанға қарай таралады"
+  },
+  "intro": {
+    "ru": [
+      "Боль спускается к стопе",
+      "После подъёма коробки 46-летний мужчина почувствовал боль, идущую от поясницы по задней стороне правой ноги. Позже он заметил слабость при подъёме на носок."
+    ],
+    "en": [
+      "Pain travels toward the foot",
+      "After lifting a box, a fictional 46-year-old man felt pain from his lower back down the right leg. Later he noticed weakness rising onto his toes."
+    ],
+    "kk": [
+      "Ауырсыну табанға қарай таралады",
+      "Ойдан шығарылған 46 жастағы ер адам қорап көтергеннен кейін белінен оң аяғының артқы жағына тараған ауырсынуды сезді. Кейін аяқ ұшына көтерілгенде әлсіздік байқады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Путь боли",
+      "Боль идёт из поясницы через голень к наружному краю правой стопы."
+    ],
+    [
+      "Моторная проверка",
+      "Справа одиночные подъёмы слабее; ахиллов рефлекс справа снижен."
+    ],
+    [
+      "Тот же уровень на снимке",
+      "Правая парамедианная грыжа L5–S1 касается проходящего корешка S1."
+    ]
+  ],
+  "en": [
+    [
+      "Pain distribution",
+      "Pain runs from the lower back down the calf to the outer right foot."
+    ],
+    [
+      "Motor check",
+      "Single-leg heel raises are weaker on the right, with a reduced right Achilles reflex."
+    ],
+    [
+      "Matching level on imaging",
+      "A right paracentral L5–S1 herniation contacts the traversing S1 root."
+    ]
+  ],
+  "kk": [
+    [
+      "Ауырсыну жолы",
+      "Ауырсыну белден балтыр арқылы оң табанның сыртқы қырына жетеді."
+    ],
+    [
+      "Қимылды тексеру",
+      "Оң аяқпен көтерілудің күші аз, оң Ахилл рефлексі төмендеген."
+    ],
+    [
+      "Суреттегі сәйкес деңгей",
+      "L5–S1 деңгейіндегі оң парамедиандық жарық өтетін S1 түбіріне жанасады."
+    ]
+  ]
+}

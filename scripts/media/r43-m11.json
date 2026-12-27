@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "the-pen-hand-spasms",
+  "stageId": "vp-11-the-pen-hand-spasms-s4",
+  "media": "m11-the-pen-hand-spasms-r43",
+  "draw": "clinic-m11",
+  "published": false,
+  "credit": "Cohen et al. Hand cramps: clinical features and electromyographic patterns in a focal dystonia. · https://pubmed.ncbi.nlm.nih.gov/3386815/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Рука меняется с ручкой",
+    "en": "The hand changes with a pen",
+    "kk": "Қалам ұстағанда қол өзгереді"
+  },
+  "intro": {
+    "ru": [
+      "Рука меняется с ручкой",
+      "У 39-летней женщины пальцы непроизвольно напрягаются, когда она пишет. Она без труда застёгивает пуговицы."
+    ],
+    "en": [
+      "The hand changes with a pen",
+      "A 39-year-old develops involuntary finger tightening while writing but buttons clothing easily."
+    ],
+    "kk": [
+      "Қалам ұстағанда қол өзгереді",
+      "39 жастағы әйел жазғанда саусақтары еріксіз ширығады, ал түймені оңай тағады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Задача",
+      "Спазм при письме, но не при застёгивании пуговиц."
+    ],
+    [
+      "Поза",
+      "При письме пальцы сгибаются сильнее обычного."
+    ],
+    [
+      "ЭМГ",
+      "Сгибатели и разгибатели включаются одновременно."
+    ]
+  ],
+  "en": [
+    [
+      "Task",
+      "Spasm during writing but not buttoning."
+    ],
+    [
+      "Posture",
+      "Fingers flex excessively during writing."
+    ],
+    [
+      "EMG",
+      "Flexors and extensors activate together."
+    ]
+  ],
+  "kk": [
+    [
+      "Тапсырма",
+      "Жазғанда спазм, түйме таққанда жоқ."
+    ],
+    [
+      "Қалып",
+      "Жазғанда саусақтар шамадан тыс бүгіледі."
+    ],
+    [
+      "ЭМГ",
+      "Бүккіштер мен жазғыштар бірге белсенеді."
+    ]
+  ]
+}

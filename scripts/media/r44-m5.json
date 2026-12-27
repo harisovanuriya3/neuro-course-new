@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "startled-by-a-small-noise",
+  "stageId": "vp-5-startled-by-a-small-noise-exam",
+  "media": "m05-startled-by-a-small-noise-r44",
+  "draw": "clinic-m5",
+  "published": false,
+  "credit": "Glycine receptor antibody mediated progressive encephalomyelitis with rigidity and myoclonus. · https://pubmed.ncbi.nlm.nih.gov/23564494/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Резкий ответ на тихий звук",
+    "en": "A strong response to a quiet sound",
+    "kk": "Ақырын дыбысқа қатты жауап"
+  },
+  "intro": {
+    "ru": [
+      "Резкий ответ на тихий звук",
+      "Вымышленный пациент стал скованным; близкие заметили короткие резкие вздрагивания от обычных звуков."
+    ],
+    "en": [
+      "A strong response to a quiet sound",
+      "A fictional patient becomes stiff and briefly jerks at ordinary sounds."
+    ],
+    "kk": [
+      "Ақырын дыбысқа қатты жауап",
+      "Ойдан шығарылған пациенттің денесі сіресіп, үйреншікті дыбыстан қысқа селк етеді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Два двигательных признака",
+      "Скованность держится между короткими вздрагиваниями."
+    ],
+    [
+      "Старт реакции",
+      "Обычный неожиданный звук вызывает короткий рывок."
+    ],
+    [
+      "Неврологический осмотр",
+      "В учебной карте наряду с ригидностью замедлены движения глаз."
+    ]
+  ],
+  "en": [
+    [
+      "Two motor signs",
+      "Stiffness persists between brief jerks."
+    ],
+    [
+      "Triggering context",
+      "An ordinary unexpected sound elicits a brief jerk."
+    ],
+    [
+      "Neurological examination",
+      "The teaching chart shows slowed eye movements alongside rigidity."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі қимыл белгісі",
+      "Қысқа селк етулер арасында сіресу сақталады."
+    ],
+    [
+      "Жауап түрткісі",
+      "Кәдімгі күтпеген дыбыс қысқа селк етуді туғызады."
+    ],
+    [
+      "Неврологиялық тексеру",
+      "Оқу картасында сіресумен бірге көз қимылы баяулаған."
+    ]
+  ]
+}

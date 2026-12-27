@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "dry-skin-normal-sample",
+  "stageId": "vp-5-dry-skin-normal-sample-exam",
+  "media": "m05-dry-skin-normal-sample-r42",
+  "draw": "clinic-m5",
+  "published": true,
+  "credit": "Yoshifuku et al. Case of autoimmune autonomic ganglionopathy manifesting anhidrosis. · https://pubmed.ncbi.nlm.nih.gov/28620980/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Кожа не потеет",
+    "en": "Skin that does not sweat",
+    "kk": "Тер шықпайтын тері"
+  },
+  "intro": {
+    "ru": [
+      "Кожа не потеет",
+      "Мужчина сообщает, что почти перестал потеть и плохо переносит жару; также меняется самочувствие при вставании."
+    ],
+    "en": [
+      "Skin that does not sweat",
+      "A man reports almost no sweating, poor heat tolerance and symptoms on standing."
+    ],
+    "kk": [
+      "Тер шықпайтын тері",
+      "Ер адам тердің жоғалуын, ыстыққа шыдамауды және орнынан тұрғанда жайсыздықты айтады."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Связанные жалобы",
+      "У пациента выраженный ангидроз, затруднение терморегуляции и ортостатическая гипотензия."
+    ],
+    [
+      "Другие системы",
+      "В статье также описаны нарушения моторики ЖКТ, тонические зрачки и птоз."
+    ],
+    [
+      "Кожный образец",
+      "Образец из участка без потоотделения выглядел нормально при гистологическом исследовании."
+    ]
+  ],
+  "en": [
+    [
+      "Linked complaints",
+      "The patient has severe anhidrosis, trouble regulating temperature and orthostatic hypotension."
+    ],
+    [
+      "Other systems",
+      "The paper also describes gastrointestinal dysmotility, tonic pupils and ptosis."
+    ],
+    [
+      "Skin sample",
+      "Histology from nonsweating skin was normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Байланысты шағымдар",
+      "Пациентте айқын ангидроз, температура реттелуінің қиындауы және ортостаздық гипотензия бар."
+    ],
+    [
+      "Басқа жүйелер",
+      "Мақалада асқорыту жолы моторикасының бұзылысы, тоникалық қарашықтар және птоз да бар."
+    ],
+    [
+      "Тері сынамасы",
+      "Терлемейтін аймақтан алынған тері гистологиясы қалыпты болды."
+    ]
+  ]
+}

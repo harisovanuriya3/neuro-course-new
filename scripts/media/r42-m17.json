@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "after-the-angry-face",
+  "stageId": "vp-17-after-the-angry-face-long",
+  "media": "m17-after-the-angry-face-r42",
+  "draw": "clinic-m17",
+  "published": false,
+  "credit": "Schönenberg & Abdelrahman (2013), In the face of danger: exploring the attentional blink to emotional facial expressions in PTSD · https://pubmed.ncbi.nlm.nih.gov/23218894/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Что было после лица?",
+    "en": "What came after the face?",
+    "kk": "Бет әлпетінен кейін не болды?"
+  },
+  "intro": {
+    "ru": [
+      "Что было после лица?",
+      "Вымышленная пациентка, 36 лет, после пережитого тяжёлого события стала терять нить беседы, замечая сердитое лицо."
+    ],
+    "en": [
+      "What came after the face?",
+      "A fictional 36-year-old began losing track of conversations when noticing an angry face after a distressing event."
+    ],
+    "kk": [
+      "Бет әлпетінен кейін не болды?",
+      "Ойдан шығарылған 36 жастағы пациент ауыр оқиғадан кейін ашулы жүзді байқаса, әңгіменің желісін жоғалта бастады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Две части жалобы",
+      "Пациентка правильно замечает выражение, но иногда не помнит следующее предложение."
+    ],
+    [
+      "Проверки по одному объекту",
+      "При раздельном показе точность и для нейтральных, и для сердитых лиц высокая; отдельную букву пациентка тоже видит хорошо."
+    ],
+    [
+      "Возвращение к букве",
+      "При более длинном интервале разница уменьшается; распознавание лица не улучшается после сердитого выражения."
+    ]
+  ],
+  "en": [
+    [
+      "Two parts of the complaint",
+      "She notices the expression correctly but sometimes misses the next sentence."
+    ],
+    [
+      "Single-item checks",
+      "When shown separately, angry and neutral faces are identified well; letters presented alone are also recognized."
+    ],
+    [
+      "Return to the letter",
+      "At a longer interval the gap shrinks; there is no recognition advantage for angry expressions."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағымның екі бөлігі",
+      "Пациент бет әлпетін дұрыс байқайды, бірақ кейде келесі сөйлемді есіне түсірмейді."
+    ],
+    [
+      "Бір нысанды тексеру",
+      "Жеке көрсетілген ашулы және бейтарап жүздерді жақсы таниды; бөлек әріпті де дұрыс көреді."
+    ],
+    [
+      "Әріпке қайта оралу",
+      "Ұзағырақ аралықта айырма азаяды; ашулы жүзді тану артықшылығы жоқ."
+    ]
+  ]
+}

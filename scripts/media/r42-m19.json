@@ -1,0 +1,76 @@
+{
+  "moduleId": 19,
+  "caseId": "vp42plus-m19-01",
+  "stageId": "vp-19-vp42plus-m19-01-compare",
+  "media": "m19-vp42plus-m19-01-r42",
+  "draw": "clinic-m19",
+  "published": false,
+  "credit": "Rowbotham and Fields (1996), The relationship of pain, allodynia and thermal sensation in post-herpetic neuralgia. DOI 10.1093/brain/119.2.347 · https://pubmed.ncbi.nlm.nih.gov/8800931/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Когда больно от рубашки",
+    "en": "When a shirt hurts",
+    "kk": "Көйлек жанасқанда ауырса"
+  },
+  "intro": {
+    "ru": [
+      "Когда больно от рубашки",
+      "Через несколько месяцев после заживления сыпи 67-летняя пациентка говорит, что ткань рубашки причиняет боль на одном участке грудной клетки."
+    ],
+    "en": [
+      "When a shirt hurts",
+      "Several months after a rash healed, a fictional 67-year-old woman says that her shirt hurts one area of her chest."
+    ],
+    "kk": [
+      "Көйлек жанасқанда ауырса",
+      "Бөртпе жазылғаннан бірнеше ай өткенде ойдан шығарылған 67 жастағы әйел кеудесінің бір жеріне көйлек тисе ауыратынын айтады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "История после сыпи",
+      "В выписке отмечен опоясывающий лишай на той же стороне грудной клетки."
+    ],
+    [
+      "Температурная проба",
+      "Слабое охлаждение замечается позднее на болезненной стороне."
+    ],
+    [
+      "Отдельные контрольные точки",
+      "Вне прежней полосы сыпи кисточка не вызывает боль, а различение холода близко к контрольному."
+    ]
+  ],
+  "en": [
+    [
+      "History after the rash",
+      "The discharge note records herpes zoster on the same side of the chest."
+    ],
+    [
+      "Temperature detection",
+      "Mild cooling is detected later on the painful side."
+    ],
+    [
+      "Separate control sites",
+      "Outside the old rash band, brushing does not hurt and cooling detection resembles the control side."
+    ]
+  ],
+  "kk": [
+    [
+      "Бөртпеден кейінгі тарих",
+      "Шығару құжатында кеуденің сол жағында белдемелі теміреткі болғаны жазылған."
+    ],
+    [
+      "Температураны анықтау",
+      "Жеңіл салқындату ауырған жақта кешірек сезіледі."
+    ],
+    [
+      "Бөлек бақылау нүктелері",
+      "Бұрынғы бөртпе жолағынан тыс қылқалам ауыртпайды, салқынды сезу бақылау жағына ұқсас."
+    ]
+  ]
+}
