@@ -51,6 +51,16 @@ import { m1R26, m1R26Id } from "./virtual-patient-m1-r26";
 import { m5R26, m5R26Id } from "./virtual-patient-m5-r26";
 import { m7R26, m7R26Id } from "./virtual-patient-m7-r26";
 import { m20R26, m20R26Id } from "./virtual-patient-m20-r26";
+import { m2R27, m2R27Id } from "./virtual-patient-m2-r27";
+import { m3R27, m3R27Id } from "./virtual-patient-m3-r27";
+import { m4R27, m4R27Id } from "./virtual-patient-m4-r27";
+import { m6R27, m6R27Id } from "./virtual-patient-m6-r27";
+import { m9R27, m9R27Id } from "./virtual-patient-m9-r27";
+import { m10R27, m10R27Id } from "./virtual-patient-m10-r27";
+import { m14R27, m14R27Id } from "./virtual-patient-m14-r27";
+import { m22R27, m22R27Id } from "./virtual-patient-m22-r27";
+import { m23R27, m23R27Id } from "./virtual-patient-m23-r27";
+import { m24R27, m24R27Id } from "./virtual-patient-m24-r27";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -556,30 +566,30 @@ export const defaultVirtualPatientId = "original";
 
 const supplementalPatientCases: Record<number, { id:string; scenario:(language:Language)=>VirtualPatientScenario }[]> = {
   1: [{ id:m1PublishedId, scenario:m1Published }, { id:m1R26Id, scenario:m1R26 }],
-  2: [{ id:m2BatchId, scenario:m2Batch }, { id:m2R24Id, scenario:m2R24 }],
+  2: [{ id:m2BatchId, scenario:m2Batch }, { id:m2R24Id, scenario:m2R24 }, { id:m2R27Id, scenario:m2R27 }],
   12: [{ id:m12BatchId, scenario:m12Batch }, { id:m12R24Id, scenario:m12R24 }],
   18: [{ id:m18BatchId, scenario:m18Batch }, { id:m18R24Id, scenario:m18R24 }],
   16: [{ id:m16R19Id, scenario:m16R19 }, { id:m16R25Id, scenario:m16R25 }],
   19: [{ id:m19R19Id, scenario:m19R19 }, { id:m19R25Id, scenario:m19R25 }],
   25: [{ id:m25BatchId, scenario:m25Batch }, { id:m25R23Id, scenario:m25R23 }],
-  3: [{ id:m3CaseId, scenario:m3Case }, { id:m3R21Id, scenario:m3R21 }],
-  4: [{ id:m4CaseId, scenario:m4Case }, { id:m4R22Id, scenario:m4R22 }],
+  3: [{ id:m3CaseId, scenario:m3Case }, { id:m3R21Id, scenario:m3R21 }, { id:m3R27Id, scenario:m3R27 }],
+  4: [{ id:m4CaseId, scenario:m4Case }, { id:m4R22Id, scenario:m4R22 }, { id:m4R27Id, scenario:m4R27 }],
   5: [{ id:m5CaseId, scenario:m5Case }, { id:m5R19Id, scenario:m5R19 }, { id:m5R26Id, scenario:m5R26 }],
   7: [{ id:m7CaseId, scenario:m7Case }, { id:m7R21Id, scenario:m7R21 }, { id:m7R26Id, scenario:m7R26 }],
   8: [{ id:m8CaseId, scenario:m8Case }, { id:m8R21Id, scenario:m8R21 }],
-  9: [{ id:m9CaseId, scenario:m9Case }, { id:m9R22Id, scenario:m9R22 }],
-  10: [{ id:pontineCaseId, scenario:pontineCase }, { id:m10R23Id, scenario:m10R23 }],
+  9: [{ id:m9CaseId, scenario:m9Case }, { id:m9R22Id, scenario:m9R22 }, { id:m9R27Id, scenario:m9R27 }],
+  10: [{ id:pontineCaseId, scenario:pontineCase }, { id:m10R23Id, scenario:m10R23 }, { id:m10R27Id, scenario:m10R27 }],
   11: [{ id:m11BatchId, scenario:m11Batch }, { id:m11R24Id, scenario:m11R24 }],
   15: [{ id:m15BatchId, scenario:m15Batch }, { id:m15R25Id, scenario:m15R25 }],
   17: [{ id:m17BatchId, scenario:m17Batch }, { id:m17R25Id, scenario:m17R25 }],
   20: [{ id:visualCaseId, scenario:visualCase }, { id:m20BatchId, scenario:m20Batch }, { id:m20R26Id, scenario:m20R26 }],
-  22: [{ id:autonomicCaseId, scenario:autonomicCase }, { id:m22R22Id, scenario:m22R22 }],
-  6: [{ id:m6SimulationId, scenario:m6Simulation }, { id:m6R23Id, scenario:m6R23 }],
+  22: [{ id:autonomicCaseId, scenario:autonomicCase }, { id:m22R22Id, scenario:m22R22 }, { id:m22R27Id, scenario:m22R27 }],
+  6: [{ id:m6SimulationId, scenario:m6Simulation }, { id:m6R23Id, scenario:m6R23 }, { id:m6R27Id, scenario:m6R27 }],
   13: [{ id:m13RecordedId, scenario:m13Recorded }, { id:m13R22Id, scenario:m13R22 }],
-  14: [{ id:m14SimulationId, scenario:m14Simulation }, { id:m14R23Id, scenario:m14R23 }],
+  14: [{ id:m14SimulationId, scenario:m14Simulation }, { id:m14R23Id, scenario:m14R23 }, { id:m14R27Id, scenario:m14R27 }],
   21: [{ id:m21RecordedId, scenario:m21Recorded }, { id:m21SmellSimulationId, scenario:m21SmellSimulation }, { id:m21VestibularRecordedId, scenario:m21VestibularRecorded }],
-  23: [{ id:m23SimulationId, scenario:m23Simulation }, { id:m23R19Id, scenario:m23R19 }],
-  24: [{ id:m24RecordedId, scenario:m24Recorded }, { id:m24R21Id, scenario:m24R21 }],
+  23: [{ id:m23SimulationId, scenario:m23Simulation }, { id:m23R19Id, scenario:m23R19 }, { id:m23R27Id, scenario:m23R27 }],
+  24: [{ id:m24RecordedId, scenario:m24Recorded }, { id:m24R21Id, scenario:m24R21 }, { id:m24R27Id, scenario:m24R27 }],
 };
 
 export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string; origin?: VirtualPatientProvenance["kind"]}[] {

@@ -1,0 +1,19 @@
+{
+  "moduleId": 9,
+  "caseId": "afferent-gate-r27",
+  "stageId": "vp-09-afferent-gate-r27-bypass",
+  "media": "m09-afferent-gate-r27",
+  "published": false,
+  "credit": "Sensory-derived glutamate regulates presynaptic inhibitory terminals in mouse spinal cord (2016) · PMC4912012",
+  "excerptPanel": 3,
+  "name": {"ru":"Сигнал через спинальный контур","en":"Through a spinal circuit","kk":"Жұлын тізбегіндегі сигнал"},
+  "intro": {
+    "ru":["Два состояния","Сравните записи входа и выхода одной модели спинального контура."],
+    "en":["Two states","Compare input and output records from one simulated spinal circuit."],
+    "kk":["Екі күй","Бір жұлын тізбегі моделінің кіріс және шығыс жазбаларын салыстырыңыз."]
+  },
+  "ru":[["Импульсы Ia","Одинаковый пакет достиг окончания"],["Ток от входа Ia","Модуль пика: 120 → 72 пА"],["Прямой вход в обход Ia","Выход: 8 из 10 → 8 из 10 мотонейронов"]],
+  "en":[["Ia spikes","The same volley reached the terminal"],["Ia input current","Peak magnitude: 120 → 72 pA"],["Direct input bypassing Ia","Output: 8 of 10 → 8 of 10 motoneurons"]],
+  "kk":[["Ia импульстері","Бірдей импульс шоғы ұшқа жетті"],["Ia кіріс тогы","Шың модулі: 120 → 72 пА"],["Ia жолын айналып өтетін кіріс","Шығыс: 10-ның 8-і → 10-ның 8-і іске қосылды"]],
+  "note":{"ru":"Учебная модель. Токи и число виртуальных мотонейронов условны.","en":"Teaching simulation. Currents and virtual motoneuron counts are invented.","kk":"Оқу моделі. Токтар мен виртуалды мотонейрондар саны шартты."}
+}

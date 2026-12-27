@@ -1,0 +1,75 @@
+{
+  "moduleId": 2,
+  "caseId": "sampling-frequency-fold",
+  "stageId": "vp-2-sampling-frequency-fold-limits",
+  "media": "m02-sampling-frequency-fold-r27",
+  "published": false,
+  "credit": "Shannon CE (1949). Communication in the Presence of Noise. Proc IRE 37:10–21. IEEE 1697831.",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Что стало с частотой?",
+    "en": "What happened to frequency?",
+    "kk": "Жиілікке не болды?"
+  },
+  "intro": {
+    "ru": [
+      "Условная запись",
+      "Сравните отсчёты и полосу."
+    ],
+    "en": [
+      "Simulated recording",
+      "Compare samples and bandwidth."
+    ],
+    "kk": [
+      "Шартты жазба",
+      "Санақ пен жиілік жолағын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Числа заданы в тренажёре.",
+    "en": "Numbers are simulator settings.",
+    "kk": "Сандар симуляторда берілген."
+  },
+  "ru": [
+    [
+      "Совпадение",
+      "При 100 отсчётах/с косинусы 70 и 30 Гц с нулевой начальной фазой дают одинаковые отсчёты."
+    ],
+    [
+      "Различение",
+      "При 200 отсчётах/с тот же исходный косинус виден как 70 Гц; предел Найквиста равен 100 Гц."
+    ],
+    [
+      "Предварительная фильтрация",
+      "Идеальный фильтр 0–45 Гц перед выборкой удаляет 70 Гц: ложной линии 30 Гц нет."
+    ]
+  ],
+  "en": [
+    [
+      "Matching samples",
+      "At 100 samples/s, zero-phase 70 Hz and 30 Hz cosines give identical samples."
+    ],
+    [
+      "Distinguishing the source",
+      "At 200 samples/s, the same source cosine appears at 70 Hz; the Nyquist limit is 100 Hz."
+    ],
+    [
+      "Filtering before sampling",
+      "An ideal 0–45 Hz filter before sampling removes 70 Hz: no false 30 Hz line appears."
+    ]
+  ],
+  "kk": [
+    [
+      "Сәйкестік",
+      "Секундына 100 санақта бастапқы фазасы нөл болатын 70 және 30 Гц косинустары бірдей санақ береді."
+    ],
+    [
+      "Ажырату",
+      "Секундына 200 санақта сол бастапқы косинус 70 Гц болып көрінеді; Найквист шегі 100 Гц."
+    ],
+    [
+      "Алдын ала сүзгілеу",
+      "Санаққа дейінгі идеал 0–45 Гц сүзгі 70 Гц-ті жояды: жалған 30 Гц сызығы жоқ."
+    ]
+  ]
+}

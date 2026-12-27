@@ -73,6 +73,7 @@ expectedCases.push([6, "same-inputs-different-branches"],[10, "brainstem-output-
 expectedCases.push([2, "averages-and-event-timing"],[11, "walk-tone-priority-r24"],[12, "gaze-neck-coupling-published"],[18, "letter-word-dissociation-r24"]);
 expectedCases.push([15, "same-reading-different-tonicity"],[16, "effort-points-choice-r25"],[17, "emotional-memory-delay-published"],[19, "pain-response-dissociation-r25"]);
 expectedCases.push([1, "before-and-after-muscle-onset"],[5, "same-input-receptor-r26"],[7, "startle-emg-sequence-r26"],[20, "visual-motion-selectivity-published"]);
+expectedCases.push([2, "sampling-frequency-fold"],[3, "same-myelin-different-energy"],[4, "same-pulse-different-recovery"],[6, "brake-on-brake-r27"],[9, "afferent-gate-r27"],[10, "gaze-versus-convergence-r27"],[14, "thalamic-semantic-selection-published"],[22, "upright-pulse-wave-r27"],[23, "medial-temporal-new-events-published"],[24, "sleepiness-and-vigilance"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {

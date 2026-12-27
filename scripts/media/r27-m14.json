@@ -1,0 +1,75 @@
+{
+  "moduleId": 14,
+  "caseId": "thalamic-semantic-selection-published",
+  "stageId": "vp-14-thalamic-semantic-selection-published-competition",
+  "media": "m14-semantic-selection-r27",
+  "published": true,
+  "credit": "Takahashi et al. (2026), Cureus e102437, doi:10.7759/cureus.102437",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Когда правильное слово не приходит",
+    "en": "When the word does not come",
+    "kk": "Дұрыс сөз табылмаған кезде"
+  },
+  "intro": {
+    "ru": [
+      "Когда правильное слово не приходит",
+      "Сопоставьте данные беседы и отдельных заданий из опубликованного наблюдения."
+    ],
+    "en": [
+      "When the word does not come",
+      "Compare conversational observations and individual test findings from a published case."
+    ],
+    "kk": [
+      "Дұрыс сөз табылмаған кезде",
+      "Жарияланған жағдайдағы әңгіме мен жеке тапсырма нәтижелерін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Повторение",
+      "Однословное повторение сохранено."
+    ],
+    [
+      "Называние и понимание",
+      "Результаты зависели от категории и знакомости."
+    ],
+    [
+      "Невербальный выбор",
+      "Близкие по смыслу варианты создавали трудность."
+    ]
+  ],
+  "en": [
+    [
+      "Repetition",
+      "Single-word repetition was preserved."
+    ],
+    [
+      "Naming and comprehension",
+      "Performance varied with category and familiarity."
+    ],
+    [
+      "Nonverbal selection",
+      "Closely related alternatives were difficult."
+    ]
+  ],
+  "kk": [
+    [
+      "Қайталау",
+      "Жеке сөздерді қайталау сақталған."
+    ],
+    [
+      "Атау және түсіну",
+      "Нәтиже санат пен таныстыққа тәуелді болған."
+    ],
+    [
+      "Сөзсіз таңдау",
+      "Мағынасы жақын нұсқалар қиындық туғызған."
+    ]
+  ],
+  "note": {
+    "ru": "Схема учебная; изображения пациента и исходные стимулы не воспроизводятся.",
+    "en": "Teaching illustration; no patient images or original stimuli are reproduced.",
+    "kk": "Бұл оқу сызбасы; пациент кескіндері мен түпнұсқа стимулдар көшірілмеген."
+  }
+}

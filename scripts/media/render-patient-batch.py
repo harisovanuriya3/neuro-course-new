@@ -1,6 +1,7 @@
 from PIL import Image,ImageDraw,ImageFont
 from pathlib import Path
 from patient_opening_art import draw_opening, poster
+from patient_review_art import review_art
 import argparse, subprocess, os, math, wave, textwrap, tempfile, json, shutil
 a=argparse.ArgumentParser()
 a.add_argument('spec');a.add_argument('case');a.add_argument('lang');a.add_argument('output')
@@ -33,11 +34,12 @@ if es_data:
  env["LD_LIBRARY_PATH"]=es_data+(":"+env["LD_LIBRARY_PATH"] if env.get("LD_LIBRARY_PATH") else "")
 path_args=["--path="+es_data] if es_data else []
 voice={'ru':'ru','en':'en-us','kk':'kk'}[l]
-def lines(text, width):
+def lines(text, width, target_font=None):
+   target_font=target_font or ft
    out=[];buf=''
    for word in text.split():
      q=(buf+' '+word).strip()
-     if ft.getlength(q)>width and buf: out.append(buf);buf=word
+     if target_font.getlength(q)>width and buf: out.append(buf);buf=word
      else:buf=q
    if buf:out.append(buf)
    return out
@@ -56,6 +58,8 @@ def picture(i,p):
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
    draw_opening(d, draw, m["published"], p)
+  elif draw.startswith("r27-m"):
+   review_art(d,draw,i,p,l)
   elif draw=="response-time":
    starts=(180,) if i==0 else ((240,) if i==1 else (180,240))
    yvals=(121,) if len(starts)==1 else (101,143)
@@ -417,8 +421,16 @@ def picture(i,p):
     arr(d,144,y,144+225*ease,y,c)
     d.ellipse((375,y-10,395,y+10),outline=c,width=3)
   title, text=preview[i]
-  d.text((19,199),title,fill=(14,50,63),font=fb)
-  for j,line in enumerate(lines(text,517)): d.text((19,233+j*20),line,fill=(30,56,63),font=ft)
+  if draw.startswith("r27-m"):
+   title_font=fb if fb.getlength(title)<=517 else bold(17)
+   body_font=ft
+   wrapped=lines(text,517,body_font)
+   if len(wrapped)>3: body_font=font(14);wrapped=lines(text,517,body_font)
+   d.text((19,199),title,fill=(14,50,63),font=title_font)
+   for j,line in enumerate(wrapped): d.text((19,224+j*(18 if body_font==ft else 15)),line,fill=(30,56,63),font=body_font)
+  else:
+   d.text((19,199),title,fill=(14,50,63),font=fb)
+   for j,line in enumerate(lines(text,517)): d.text((19,233+j*20),line,fill=(30,56,63),font=ft)
   if not args.panel and not args.intro: d.text((19,298),m['credit'],fill=(65,91,96),font=fs)
   d.line((18,292,542,292),fill=(166,184,189),width=1)
   return im

@@ -1,0 +1,15 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:08.826
+At 100 samples/s, zero-phase 70 Hz and 30
+Hz cosines give identical samples.
+
+00:00:10.093 --> 00:00:19.274
+At 200 samples/s, the same source cosine
+appears at 70 Hz; the Nyquist limit is 100
+Hz.
+
+00:00:20.521 --> 00:00:29.097
+An ideal 0–45 Hz filter before sampling
+removes 70 Hz: no false 30 Hz line
+appears.

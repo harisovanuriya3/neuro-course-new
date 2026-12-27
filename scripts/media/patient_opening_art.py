@@ -9,6 +9,11 @@ GOLD="#e7ac59"
 
 def draw_opening(d, kind, published, phase):
     """Wide illustrated vignette with low-amplitude motion, never clinical data."""
+    if kind.startswith("r27-m"):
+        kind={"r27-m2":"response-time","r27-m3":"dendrite-pair","r27-m4":"voltage",
+              "r27-m6":"synapse-repeat","r27-m9":"effort-choice","r27-m10":"column",
+              "r27-m14":"opening","r27-m22":"pressure-pulse","r27-m23":"story-memory",
+              "r27-m24":"response-time"}.get(kind,"opening")
     room = kind in {"column","pressure-pulse","response-timeline","face-relay","reading-actions","neck-gaze"} or (kind=="opening" and published)
     wall = "#e5eeea" if room else "#e7eff3"
     d.rounded_rectangle((16,64,544,189),11,fill=wall)

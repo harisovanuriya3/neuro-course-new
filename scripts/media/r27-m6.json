@@ -1,0 +1,19 @@
+{
+  "moduleId": 6,
+  "caseId": "brake-on-brake-r27",
+  "stageId": "vp-06-brake-on-brake-r27-inputs",
+  "media": "m06-brake-on-brake-r27",
+  "published": false,
+  "credit": "Pfeffer et al. (2013) · doi:10.1038/nn.3446 · PMID 23817549",
+  "excerptPanel": 3,
+  "name": {"ru":"Входы и выход клетки","en":"Inputs and output","kk":"Жасушаның кірісі мен шығысы"},
+  "intro": {
+    "ru":["Две записи","Сравните, что поступало на клетку и что изменилось на выходе."],
+    "en":["Two recordings","Compare what reached the cell and what changed in its output."],
+    "kk":["Екі жазба","Жасушаға не түскенін және шығысында не өзгергенін салыстырыңыз."]
+  },
+  "ru":[["Выход P","5 → 13 импульсов за 200 мс"],["Возбуждающий ток","Модуль пика: 100 → 100 пА"],["Тормозный ток","Модуль пика: 80 → 32 пА"]],
+  "en":[["P output","5 → 13 spikes per 200 ms"],["Excitatory current","Peak magnitude: 100 → 100 pA"],["Inhibitory current","Peak magnitude: 80 → 32 pA"]],
+  "kk":[["P шығысы","200 мс-та 5 → 13 импульс"],["Қоздырғыш ток","Шың модулі: 100 → 100 пА"],["Тежегіш ток","Шың модулі: 80 → 32 пА"]],
+  "note":{"ru":"Учебная модель. Токи измерены раздельно, все значения условны.","en":"Teaching simulation. Currents were measured separately; all values are invented.","kk":"Оқу моделі. Токтар бөлек өлшенді, барлық мән шартты."}
+}
