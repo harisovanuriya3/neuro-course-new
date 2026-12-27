@@ -233,3 +233,5 @@
   .previewChoices { grid-template-columns: minmax(0, 1fr); }
   .previewSkip { min-height: 48px; }
 }
+
+.stageFlowGuide { margin: .15rem 0 .65rem; color: #375765; font-size: .92rem; line-height: 1.5; }

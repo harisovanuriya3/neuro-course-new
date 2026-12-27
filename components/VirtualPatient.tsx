@@ -1,6 +1,6 @@
 "use client";
 
-import VirtualPatientPreview, { VirtualPatientStagesHeading } from "./VirtualPatientPreview";
+import VirtualPatientPreview, { VirtualPatientStagesHeading, focusPatientTask } from "./VirtualPatientPreview";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
@@ -215,12 +215,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
     <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} aria-current={i===stage ? "step" : undefined} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={() => {
       if (locked) return;
       setStage(i);
-      requestAnimationFrame(() => {
-        const target = stageTaskRef.current;
-        if (!target) return;
-        target.focus({ preventScroll: true });
-        target.scrollIntoView({ block: "start" });
-      });
+      focusPatientTask(stageTaskRef.current);
     }}><span>{i+1}</span><b>{name}</b>{locked&&<i aria-hidden="true">🔒</i>}</button>})}</nav><p className={styles.stageHelp}>{language==="RU"?"Этапы открываются по порядку. Завершите текущий этап, чтобы открыть следующий.":language==="KZ"?"Кезеңдер ретімен ашылады. Келесі кезеңді ашу үшін ағымдағы кезеңді аяқтаңыз.":"Stages open in order. Complete the current stage to unlock the next one."}</p>
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <details className={styles.voiceMixer}>
@@ -285,8 +280,8 @@ export default function VirtualPatient({ language }: { language: Language }) {
           <h3>{c.explanation}</h3>{stage > 0 && stage < 3 && <p>{c.optionFeedback[stage][selected]}</p>}<p>{stage < 3 ? c.feedback[stage] : teacherNow}</p>
         </div>}
         <div className={styles.actions}>
-          <button type="button" onClick={() => setStage(value => value - 1)} disabled={stage === 0}>{c.previous}</button>
-          {stage < 5 ? <button type="button" data-testid="vp-m1-next" onClick={() => setStage(value => value < 5 && progress.answers[value] !== null ? value + 1 : value)} disabled={selected === null}>{c.next}</button> : answered === 6 ? <Link href={`/modules/1/progress?lang=${language}`}>{c.result}</Link> : null}
+          <button type="button" data-testid="vp-m1-previous" onClick={() => { setStage(value => Math.max(0, value - 1)); focusPatientTask(stageTaskRef.current); }} disabled={stage === 0}>{c.previous}</button>
+          {stage < 5 ? <button type="button" data-testid="vp-m1-next" onClick={() => { setStage(value => value < 5 && progress.answers[value] !== null ? value + 1 : value); focusPatientTask(stageTaskRef.current); }} disabled={selected === null}>{c.next}</button> : answered === 6 ? <Link href={`/modules/1/progress?lang=${language}`}>{c.result}</Link> : null}
         </div>
       </div>
       <aside className={styles.teacherPanel} aria-live="polite">

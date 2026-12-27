@@ -11,10 +11,28 @@ const copy = {
   KZ: { label: "Қысқа бейнені көру", note: "Ишаралар мен жауаптар жоқ", title: "Жағдай басталмас бұрын", stages: "Пациентпен жұмыс кезеңдері", skip: "Бірден тапсырмаға өту", go: "Тапсырмаға өту" },
 } as const;
 
+const stageGuide = {
+  RU: "Выполните задание этапа, прочитайте пояснение и нажмите «Дальше». Неверный ответ не останавливает прохождение.",
+  EN: "Complete the stage task, read the feedback, then select Continue. A wrong answer does not stop you from progressing.",
+  KZ: "Кезең тапсырмасын орындап, түсіндірмені оқыңыз да, «Әрі қарай» түймесін басыңыз. Қате жауап келесі кезеңге өтуге кедергі болмайды.",
+} as const;
+
+export function focusPatientTask(heading: HTMLHeadingElement | null) {
+  if (!heading) return;
+  requestAnimationFrame(() => {
+    if (!heading.isConnected) return;
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: "start" });
+  });
+}
+
 export function VirtualPatientStagesHeading({ language, id }: { language: Language; id: string }) {
-  return <h2 id={id} tabIndex={-1} className={styles.patientStagesHeading} data-testid="vp-stages-heading">
-    {copy[language].stages}
-  </h2>;
+  return <>
+    <h2 id={id} tabIndex={-1} className={styles.patientStagesHeading} data-testid="vp-stages-heading">
+      {copy[language].stages}
+    </h2>
+    <p className={styles.stageFlowGuide} data-testid="vp-stage-flow-guide">{stageGuide[language]}</p>
+  </>;
 }
 
 export default function VirtualPatientPreview({ caseId, language, taskHeadingRef, published = false }: {
@@ -31,8 +49,7 @@ export default function VirtualPatientPreview({ caseId, language, taskHeadingRef
     if (!heading) return;
     if (disclosure.current) disclosure.current.open = false;
     setOpen(false);
-    heading.focus({ preventScroll: true });
-    heading.scrollIntoView({ block: "start" });
+    focusPatientTask(heading);
   };
   return <div className={styles.previewChoices} data-testid="vp-entry-options">
     <details ref={disclosure} data-testid="vp-case-preview" className={styles.casePreview}

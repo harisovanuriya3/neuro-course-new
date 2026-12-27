@@ -12,7 +12,7 @@ import { PatientBatchFigure } from "./PatientBatchFigure";
 import {batchPatientMedia} from "../content/virtual-patient-batch-media";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
-import VirtualPatientPreview, { VirtualPatientStagesHeading } from "./VirtualPatientPreview";
+import VirtualPatientPreview, { VirtualPatientStagesHeading, focusPatientTask } from "./VirtualPatientPreview";
 import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
@@ -216,12 +216,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         return <button key={item.id} type="button" className={index === state.current ? styles.activeStage : undefined} data-locked={locked || undefined} aria-disabled={locked} aria-current={index === state.current ? "step" : undefined} title={locked ? c.locked : undefined} onClick={() => {
           if (locked) return;
           setState((value) => value.current === index ? value : ({ ...value, current: index }));
-          requestAnimationFrame(() => {
-            const target = stageTaskRef.current;
-            if (!target) return;
-            target.focus({ preventScroll: true });
-            target.scrollIntoView({ block: "start" });
-          });
+          focusPatientTask(stageTaskRef.current);
         }}><span>{index + 1}</span><b>{item.title}</b>{locked && <i aria-hidden="true">🔒</i>}</button>;
       })}
     </nav>
@@ -255,9 +250,9 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         </p>
         <p className={styles.saved}>{c.saved}</p>
         {!decisionCommitted && <button type="button" data-testid="vp-submit" disabled={!ready || !complete || !reasoningComplete} onClick={() => setState(commitUnifiedStage)}>{submitCopy.check}</button>}
-        {decisionCommitted && <div className={styles.actions}><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button>{state.current < 5 && <button type="button" data-testid="vp-next" onClick={() => setState(advanceUnifiedStage)}>{c.next}</button>}<p className={styles.saved}>{submitCopy.warning}</p></div>}
         {selectedOption && decisionCommitted && <div className={styles.response} role="status" aria-live="polite"><div className={styles.responseHeaderControls}><h3>{c.patient}</h3><AudioControls value={selectedOption.response} role="patient" /></div><div className={styles.audioText}><p>{selectedOption.response}</p></div></div>}
         {selectedOption && decisionCommitted && <div className={selected === stage.correctOption ? styles.feedbackGood : styles.feedbackReview}><h3>{c.feedback}</h3><strong>{selected === stage.correctOption ? c.correct : c.revise}</strong><p>{selectedOption.feedback}</p><h3>{c.why}</h3><p>{stage.mechanism}</p></div>}
+        {decisionCommitted && <div className={styles.actions}><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button>{state.current < 5 && <button type="button" data-testid="vp-next" onClick={() => { setState(advanceUnifiedStage); focusPatientTask(stageTaskRef.current); }}>{c.next}</button>}<p className={styles.saved}>{submitCopy.warning}</p></div>}
         {moduleId === 21 && ready && selectedOption && decisionCommitted && <M21PatientVisual stageId={stage.id} language={language} />}
         {ready && selectedOption && decisionCommitted && <PatientBatchFigure caseId={caseId} stageId={stage.id} language={language} />}
         {state.current === 5 && allStagesCompleted && <section className={styles.final} data-testid="virtual-patient-review">
@@ -295,7 +290,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
             })}
           </ol>
         </section>}
-        <div className={styles.actions}><button type="button" disabled={state.current === 0} onClick={() => setState((value) => ({ ...value, current: value.current - 1 }))}>{c.previous}</button></div>
+        <div className={styles.actions}><button type="button" data-testid="vp-previous" disabled={state.current === 0} onClick={() => { setState((value) => ({ ...value, current: Math.max(0, value.current - 1) })); focusPatientTask(stageTaskRef.current); }}>{c.previous}</button></div>
       </section>
       <aside className={styles.mentorCard} aria-live="polite">
         <Image src="/images/module1/virtual-mentor-clinic.png" width={1456} height={1024} sizes="(max-width: 700px) 100vw, 270px" alt={c.mentor} />
