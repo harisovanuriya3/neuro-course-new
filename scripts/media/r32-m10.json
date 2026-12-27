@@ -1,0 +1,76 @@
+{
+  "moduleId": 10,
+  "caseId": "paired-rhythmic-findings-r32",
+  "stageId": "vp-10-paired-rhythmic-findings-r32-pair",
+  "media": "m10-two-examination-notes-r32",
+  "published": true,
+  "credit": "Wilks et al. (2019) · PMC6739662",
+  "excerptPanel": 3,
+  "draw": "r29-m10",
+  "name": {
+    "ru": "Записи двух осмотров",
+    "en": "Notes from two examinations",
+    "kk": "Екі қараудың жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Изучите два наблюдения из одной опубликованной истории."
+    ],
+    "en": [
+      "Opening",
+      "Review observations from one published case."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған бір жағдайдың бақылауларын қараңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Ранняя запись",
+      "В исходной истории описано кровоизлияние в мост."
+    ],
+    [
+      "Глаз",
+      "Позднее наблюдали маятникообразное движение правого глаза, которое сохранялось при фиксации."
+    ],
+    [
+      "Нёбо",
+      "На том же осмотре нёбо ритмически поднималось. Был слышен щелчок."
+    ]
+  ],
+  "en": [
+    [
+      "The earlier record",
+      "The earlier report describes a pontine hemorrhage."
+    ],
+    [
+      "Eye movement",
+      "At the later examination a pendular movement of the right eye persisted during fixation."
+    ],
+    [
+      "Palatal movement",
+      "At the same examination the palate rose rhythmically. A click was audible."
+    ]
+  ],
+  "kk": [
+    [
+      "Бұрынғы жазба",
+      "Бұрынғы жазбада ми көпіріне қан құйылу сипатталған."
+    ],
+    [
+      "Көз қозғалысы",
+      "Кейінгі қарауда оң көздің маятник тәрізді қозғалысы фиксация кезінде де сақталған."
+    ],
+    [
+      "Таңдай қозғалысы",
+      "Сол қарауда таңдай ырғақты көтерілген. Сыртыл естілген."
+    ]
+  ],
+  "note": {
+    "ru": "Схема к опубликованному случаю, не запись пациента.",
+    "en": "Schematic for a published case, not a patient recording.",
+    "kk": "Жарияланған жағдайдың сызбасы, пациенттің жазбасы емес."
+  }
+}

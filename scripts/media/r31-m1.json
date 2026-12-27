@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "two-signals-one-response",
+  "stageId": "vp-1-two-signals-one-response-compare",
+  "media": "m01-two-signals-one-response-r31",
+  "draw": "r29-m1",
+  "published": false,
+  "credit": "Logan, Cowan & Davis (1984). On the ability to inhibit simple and choice reaction time responses · DOI 10.1037/0096-1523.10.2.276 · https://pubmed.ncbi.nlm.nih.gov/6232345/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два сигнала",
+    "en": "Two signals",
+    "kk": "Екі белгі"
+  },
+  "intro": {
+    "ru": [
+      "Два сигнала",
+      "На панели условные пробы с двумя сигналами. Сравните метки и ответы."
+    ],
+    "en": [
+      "Two signals",
+      "Compare timing and responses in simulated two-signal trials."
+    ],
+    "kk": [
+      "Екі белгі",
+      "Екі белгісі бар шартты сынамалардың уақыты мен жауаптарын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Пробы без отмены",
+      "20/20 нажатий при первом сигнале."
+    ],
+    [
+      "Ранняя отмена",
+      "Через 100 мс: 16/20 проб без нажатия."
+    ],
+    [
+      "Поздняя отмена",
+      "Через 220 мс: 6/20 проб без нажатия."
+    ]
+  ],
+  "en": [
+    [
+      "No-stop trials",
+      "20/20 presses to the go cue."
+    ],
+    [
+      "Early stop cue",
+      "At 100 ms: 16/20 trials without a press."
+    ],
+    [
+      "Late stop cue",
+      "At 220 ms: 6/20 trials without a press."
+    ]
+  ],
+  "kk": [
+    [
+      "Тоқтатусыз сынамалар",
+      "Алғашқы белгіде 20/20 басу."
+    ],
+    [
+      "Ерте тоқтату белгісі",
+      "100 мс-та: 20 сынаманың 16-сында басу жоқ."
+    ],
+    [
+      "Кеш тоқтату белгісі",
+      "220 мс-та: 20 сынаманың 6-ында басу жоқ."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.317
+The study tested color identity and
+boundary detection separately.
+
+00:00:06.521 --> 00:00:14.769
+A border between abutting fields could be
+detected even at matched luminance,
+despite failure to identify individual
+colors.
+
+00:00:16.021 --> 00:00:24.496
+A border can carry visual information
+without full hue perception; one case
+cannot establish a unique anatomical
+pathway.

@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "hands-without-sensory-loss-r31",
+  "stageId": "vp-09-hands-without-sensory-loss-r31-profile",
+  "media": "m09-hands-without-sensory-loss-r31",
+  "draw": "r29-m9",
+  "published": true,
+  "credit": "Kim et al. (2014) · doi:10.3988/jcn.2014.10.2.171",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Движения кистей",
+    "en": "Hand movements",
+    "kk": "Қол басының қимылдары"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сопоставьте записи о движении и ощущениях."
+    ],
+    "en": [
+      "Opening",
+      "Compare the movement and sensation records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Қимыл мен сезім жазбаларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Движения кистей",
+      "Слабость с обеих сторон на первом осмотре"
+    ],
+    [
+      "Боль и температура",
+      "Снижение не отмечалось"
+    ],
+    [
+      "Положение и вибрация",
+      "Снижение не отмечалось"
+    ]
+  ],
+  "en": [
+    [
+      "Hand movements",
+      "Bilateral weakness at initial examination"
+    ],
+    [
+      "Pain and temperature",
+      "No reduction reported"
+    ],
+    [
+      "Position and vibration",
+      "No reduction reported"
+    ]
+  ],
+  "kk": [
+    [
+      "Қол басының қимылдары",
+      "Алғашқы тексеруде екіжақты әлсіздік"
+    ],
+    [
+      "Ауырсыну мен температура",
+      "Сезімінің төмендеуі айтылмаған"
+    ],
+    [
+      "Қалып пен діріл",
+      "Сезімінің төмендеуі айтылмаған"
+    ]
+  ],
+  "note": {
+    "ru": "Публикация описывает один случай; рисунок схематический.",
+    "en": "Published single-case findings; schematic graphics.",
+    "kk": "Жарияланған бір жағдайдың дерегі; бейне сызбалық."
+  }
+}

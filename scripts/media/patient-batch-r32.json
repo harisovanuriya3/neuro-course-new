@@ -1,0 +1,732 @@
+{
+  "m10": {
+    "media": "m10-two-examination-notes-r32",
+    "published": true,
+    "credit": "Wilks et al. (2019) · PMC6739662",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Записи двух осмотров",
+      "en": "Notes from two examinations",
+      "kk": "Екі қараудың жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Изучите два наблюдения из одной опубликованной истории."
+      ],
+      "en": [
+        "Opening",
+        "Review observations from one published case."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған бір жағдайдың бақылауларын қараңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Ранняя запись",
+        "В исходной истории описано кровоизлияние в мост."
+      ],
+      [
+        "Глаз",
+        "Позднее наблюдали маятникообразное движение правого глаза, которое сохранялось при фиксации."
+      ],
+      [
+        "Нёбо",
+        "На том же осмотре нёбо ритмически поднималось. Был слышен щелчок."
+      ]
+    ],
+    "en": [
+      [
+        "The earlier record",
+        "The earlier report describes a pontine hemorrhage."
+      ],
+      [
+        "Eye movement",
+        "At the later examination a pendular movement of the right eye persisted during fixation."
+      ],
+      [
+        "Palatal movement",
+        "At the same examination the palate rose rhythmically. A click was audible."
+      ]
+    ],
+    "kk": [
+      [
+        "Бұрынғы жазба",
+        "Бұрынғы жазбада ми көпіріне қан құйылу сипатталған."
+      ],
+      [
+        "Көз қозғалысы",
+        "Кейінгі қарауда оң көздің маятник тәрізді қозғалысы фиксация кезінде де сақталған."
+      ],
+      [
+        "Таңдай қозғалысы",
+        "Сол қарауда таңдай ырғақты көтерілген. Сыртыл естілген."
+      ]
+    ],
+    "draw": "r29-m10",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-posture-before-arm-r32",
+    "published": false,
+    "credit": "Bouisset & Zattara (1981). A sequence of postural movements precedes voluntary movement. DOI 10.1016/0304-3940(81)90117-8",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две дорожки движения",
+      "en": "Two movement traces",
+      "kk": "Қимылдың екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр показывает записи руки и опоры на общей шкале времени."
+      ],
+      "en": [
+        "Opening",
+        "A simulator shows arm and support traces on one time axis."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор қол мен тірек жазбаларын бір уақыт шкаласында көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Сравнение времени",
+        "При подъёме руки изменение опорного сигнала начинается в −70 мс, разгон руки — в 0 мс."
+      ],
+      [
+        "Упреждение или ответ",
+        "Сдвиг опоры начинается до разгона руки; механическое возмущение от её ускорения ещё не наступило."
+      ],
+      [
+        "Два направления",
+        "В противоположных движениях руки знак раннего изменения опоры в модели меняется."
+      ]
+    ],
+    "en": [
+      [
+        "Timing comparison",
+        "During arm lifting, the support trace changes at −70 ms; arm acceleration begins at 0 ms."
+      ],
+      [
+        "Anticipation or reaction",
+        "The support shift starts before arm acceleration, so the modeled disturbance from acceleration has not yet occurred."
+      ],
+      [
+        "Two directions",
+        "In opposite arm movements, the early support shift changes sign in the model."
+      ]
+    ],
+    "kk": [
+      [
+        "Уақытты салыстыру",
+        "Қол көтерілген кезде тірек сигналы −70 мс-та өзгереді, қол үдеуі 0 мс-та басталады."
+      ],
+      [
+        "Алдын ала ма, кейін бе?",
+        "Тірек ығысуы қол үдеуіне дейін басталады, үдеуден болатын модельдік әсер әлі болған жоқ."
+      ],
+      [
+        "Екі бағыт",
+        "Қолдың қарама-қарсы қимылдарында модельдегі ерте тірек ығысуының таңбасы ауысады."
+      ]
+    ],
+    "draw": "r29-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "m12-mirror-movement-selection-r32",
+    "published": false,
+    "credit": "Mirror movements in patients with Parkinson’s disease, PMID 17999432; fictional model",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Две руки на экране",
+      "en": "Two hands on the display",
+      "kk": "Экрандағы екі қол"
+    },
+    "intro": {
+      "ru": [
+        "Две руки на экране",
+        "Сопоставьте движения в разных строках учебной симуляции."
+      ],
+      "en": [
+        "Two hands on the display",
+        "Compare movements across rows of a teaching simulation."
+      ],
+      "kk": [
+        "Экрандағы екі қол",
+        "Оқу симуляциясының әр жолындағы қимылды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Задание",
+        "Двигаться должна одна рука."
+      ],
+      [
+        "Вторая рука",
+        "Появляется малое синхронное движение."
+      ],
+      [
+        "Пауза",
+        "Без намеренного действия сопутствующее движение исчезает."
+      ]
+    ],
+    "en": [
+      [
+        "Task",
+        "Only one hand is asked to move."
+      ],
+      [
+        "Other hand",
+        "A small concurrent movement appears."
+      ],
+      [
+        "Pause",
+        "Without the intended action, the accompanying movement stops."
+      ]
+    ],
+    "kk": [
+      [
+        "Міндет",
+        "Бір қол ғана қозғалуы керек."
+      ],
+      [
+        "Екінші қол",
+        "Шағын қатар қимыл байқалады."
+      ],
+      [
+        "Үзіліс",
+        "Ерікті қимылсыз қатар қимыл тоқтайды."
+      ]
+    ],
+    "draw": "r29-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-split-belt-reactive-predictive-r32",
+    "published": false,
+    "credit": "Morton & Bastian (2006), PMID 16957067; fictional model",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два ряда шагов",
+      "en": "Two rows of steps",
+      "kk": "Екі қадам қатары"
+    },
+    "intro": {
+      "ru": [
+        "Два ряда шагов",
+        "Проследите, как меняются несколько показателей шага в учебной модели."
+      ],
+      "en": [
+        "Two rows of steps",
+        "Track several stepping measures as conditions change in a teaching model."
+      ],
+      "kk": [
+        "Екі қадам қатары",
+        "Оқу моделінде қадам көрсеткіштерінің өзгерісін бақылаңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Сразу",
+        "Опорная фаза быстро меняется."
+      ],
+      [
+        "Повторение",
+        "Асимметрия длины шагов уменьшается постепенно."
+      ],
+      [
+        "Равные скорости",
+        "Возникает временная обратная асимметрия."
+      ]
+    ],
+    "en": [
+      [
+        "Immediately",
+        "Stance timing changes rapidly."
+      ],
+      [
+        "Practice",
+        "Step-length asymmetry gradually shrinks."
+      ],
+      [
+        "Equal speeds",
+        "A transient opposite asymmetry appears."
+      ]
+    ],
+    "kk": [
+      [
+        "Бірден",
+        "Тірек фазасы жылдам өзгереді."
+      ],
+      [
+        "Қайталау",
+        "Қадам ұзындығының теңсіздігі біртіндеп азаяды."
+      ],
+      [
+        "Бірдей жылдамдық",
+        "Қарама-қарсы уақытша асимметрия пайда болады."
+      ]
+    ],
+    "draw": "r29-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-thalamic-memory-formats-r32",
+    "published": true,
+    "credit": "Grulich et al. (2025). Unique amnestic syndrome after isolated left anterolateral thalamic stroke: a case report. https://doi.org/10.1186/s12883-025-04085-9",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Один список, две задачи",
+      "en": "One list, two tasks",
+      "kk": "Бір тізім, екі тапсырма"
+    },
+    "intro": {
+      "ru": [
+        "Один список, две задачи",
+        "Сопоставьте результаты нескольких заданий и снимок из одного наблюдения."
+      ],
+      "en": [
+        "One list, two tasks",
+        "Compare several task results and the imaging from one observation."
+      ],
+      "kk": [
+        "Бір тізім, екі тапсырма",
+        "Бір бақылаудағы бірнеше тапсырма нәтижесін және суретті салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Без подсказки",
+        "Через 10 минут вспомнено 1 из 10 слов."
+      ],
+      [
+        "При выборе",
+        "Узнаны 8 из 10 ранее предъявленных слов."
+      ],
+      [
+        "Новые слова",
+        "Все 10 новых слов определены как новые."
+      ]
+    ],
+    "en": [
+      [
+        "Without choices",
+        "After 10 minutes, 1 of 10 words was recalled."
+      ],
+      [
+        "With choices",
+        "8 of 10 studied words were recognized."
+      ],
+      [
+        "New words",
+        "All 10 foils were correctly identified as new."
+      ]
+    ],
+    "kk": [
+      [
+        "Нұсқаларсыз",
+        "10 минуттан кейін 10 сөздің 1-еуі еске түсті."
+      ],
+      [
+        "Нұсқалар берілгенде",
+        "Бұрын көрсетілген 10 сөздің 8-і танылды."
+      ],
+      [
+        "Жаңа сөздер",
+        "Бөгде 10 сөздің бәрі жаңа деп дұрыс белгіленді."
+      ]
+    ],
+    "draw": "r29-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-hypothalamic-energy-balance-r32",
+    "published": false,
+    "credit": "Reduced energy expenditure and impaired feeding-related signals in hypothalamic obesity, PMID 20826582; fictional model",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Две строки энергетического учёта",
+      "en": "Two entries in an energy ledger",
+      "kk": "Энергия есебінің екі жолы"
+    },
+    "intro": {
+      "ru": [
+        "Две строки энергетического учёта",
+        "Сопоставьте условные показатели при двух режимах учебной модели."
+      ],
+      "en": [
+        "Two entries in an energy ledger",
+        "Compare simulated measures in two settings of a teaching model."
+      ],
+      "kk": [
+        "Энергия есебінің екі жолы",
+        "Оқу моделінің екі режиміндегі шартты көрсеткіштерді салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Поступление",
+        "Условное поступление энергии одинаково."
+      ],
+      [
+        "Расход",
+        "Расход в покое снижается."
+      ],
+      [
+        "Баланс",
+        "При неизменных прочих условиях разность растёт."
+      ]
+    ],
+    "en": [
+      [
+        "Intake",
+        "Modeled energy intake is unchanged."
+      ],
+      [
+        "Expenditure",
+        "Resting expenditure falls."
+      ],
+      [
+        "Balance",
+        "The difference rises with other components fixed."
+      ]
+    ],
+    "kk": [
+      [
+        "Түсуі",
+        "Модельдегі энергия түсімі өзгермейді."
+      ],
+      [
+        "Шығын",
+        "Тыныштықтағы шығын азаяды."
+      ],
+      [
+        "Теңгерім",
+        "Басқа шарттар тұрақты болса, айырма өседі."
+      ]
+    ],
+    "draw": "r29-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-social-distance-preference-r32",
+    "published": true,
+    "credit": "Kennedy et al. 2009, doi:10.1038/nn.2381",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Выбор расстояния",
+      "en": "Choosing a distance",
+      "kk": "Арақашықтық таңдау"
+    },
+    "intro": {
+      "ru": [
+        "Выбор расстояния",
+        "Сопоставьте наблюдения из опубликованного исследования взаимодействия между людьми."
+      ],
+      "en": [
+        "Choosing a distance",
+        "Compare findings from a published study of social interaction."
+      ],
+      "kk": [
+        "Арақашықтық таңдау",
+        "Адамдар арасындағы өзара әрекет туралы жарияланған зерттеу деректерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Своё расстояние",
+        "Предпочтительное расстояние составило 0,34 м."
+      ],
+      [
+        "Комфорт",
+        "Даже в непосредственной близости оценка дискомфорта была минимальной."
+      ],
+      [
+        "Для других",
+        "Предположенное предпочтение другого человека было больше: 0,47 м."
+      ]
+    ],
+    "en": [
+      [
+        "Own distance",
+        "Preferred distance was 0.34 m."
+      ],
+      [
+        "Comfort",
+        "Reported discomfort remained minimal even very close."
+      ],
+      [
+        "For others",
+        "Estimated preference for others was larger: 0.47 m."
+      ]
+    ],
+    "kk": [
+      [
+        "Өз аралығы",
+        "Қалаған арақашықтық 0,34 м болған."
+      ],
+      [
+        "Жайлылық",
+        "Өте жақын болғанда да жайсыздық бағасы ең аз болған."
+      ],
+      [
+        "Басқа адам үшін",
+        "Өзге адамға болжанған аралық үлкенірек: 0,47 м."
+      ]
+    ],
+    "draw": "r29-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-chromatic-edge-r32",
+    "published": true,
+    "credit": "Heywood, Cowey & Newcombe (1991) · doi:10.1111/j.1460-9568.1991.tb01676.x",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Цвет поверхности и её граница",
+      "en": "Surface color and its edge",
+      "kk": "Бет түсі және оның шекарасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В опубликованном наблюдении один человек решал несколько задач со зрительными образцами."
+      ],
+      "en": [
+        "The opening scene",
+        "In a published report, one person completed several tasks with visual samples."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған мақалада бір адам көру үлгілерімен бірнеше тапсырма орындаған."
+      ]
+    },
+    "ru": [
+      [
+        "Два зрительных задания",
+        "В исследовании отдельно проверяли идентификацию цвета и обнаружение границы."
+      ],
+      [
+        "Соприкасающиеся поля",
+        "Границу между соприкасающимися полями находили даже при одинаковой яркости, хотя отдельные цвета не идентифицировались."
+      ],
+      [
+        "Граница вывода",
+        "Граница несёт зрительную информацию без полноценного восприятия оттенка; по этому случаю нельзя установить единственный анатомический путь."
+      ]
+    ],
+    "en": [
+      [
+        "Two visual tasks",
+        "The study tested color identity and boundary detection separately."
+      ],
+      [
+        "Abutting fields",
+        "A border between abutting fields could be detected even at matched luminance, despite failure to identify individual colors."
+      ],
+      [
+        "Limit of inference",
+        "A border can carry visual information without full hue perception; one case cannot establish a unique anatomical pathway."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі көру тапсырмасы",
+        "Зерттеу түсті анықтау мен шекараны табуды бөлек тексерді."
+      ],
+      [
+        "Түйіскен өрістер",
+        "Түйіскен өрістердің шекарасы жарықтығы тең болса да байқалған, ал жеке түстер анықталмаған."
+      ],
+      [
+        "Қорытынды шегі",
+        "Шекара реңкті толық қабылдамай-ақ көру ақпаратын таси алады; бір жағдай жалғыз анатомиялық жолды анықтамайды."
+      ]
+    ],
+    "draw": "r29-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-regional-taste-map-r32",
+    "published": false,
+    "credit": "Kveton & Bartoshuk (1994) · doi:10.1288/00005537-199401000-00006",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Вкус языка и вкус во рту",
+      "en": "Regional taste and whole-mouth taste",
+      "kk": "Тіл аймағындағы және бүкіл ауыздағы дәм"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В условной лаборатории сравнивают ответы из разных участков рта и оценку вкуса в целом."
+      ],
+      "en": [
+        "The opening scene",
+        "A simulated laboratory compares responses at different oral sites with whole-mouth taste ratings."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Шартты зертхана ауыздың әртүрлі аймағындағы жауаптар мен жалпы дәм бағасын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Два масштаба",
+        "Общая оценка вкуса и сравнение отдельных участков отвечают на разные вопросы."
+      ],
+      [
+        "Сравнение участков",
+        "В модели передние оценки слева и справа 2 и 6; задние 6 и 6; общая оценка 6. Шкала условная."
+      ],
+      [
+        "Ограничение",
+        "Общая оценка вкуса может скрыть локальное снижение; отдельное сравнение участков не доказывает конкретный очаг или механизм компенсации."
+      ]
+    ],
+    "en": [
+      [
+        "Two scales of testing",
+        "Whole-mouth and local taste ratings answer different questions."
+      ],
+      [
+        "Compare regions",
+        "In the model anterior left and right ratings are 2 and 6; posterior ratings are 6 and 6; whole-mouth rating is 6. The scale is fictional."
+      ],
+      [
+        "Limit",
+        "A whole-mouth rating can hide a local reduction; regional differences do not establish a lesion site or compensatory mechanism."
+      ]
+    ],
+    "kk": [
+      [
+        "Өлшеудің екі ауқымы",
+        "Жалпы дәм бағасы мен жеке аймақтарды салыстыру әртүрлі сұрақтарға жауап береді."
+      ],
+      [
+        "Аймақтарды салыстыру",
+        "Модельде алдыңғы сол және оң бағалар 2 және 6, артқы бағалар 6 және 6, жалпы баға 6. Шкала шартты."
+      ],
+      [
+        "Шектеу",
+        "Жалпы дәм бағасы жергілікті төмендеуді жасыруы мүмкін; аймақ айырмасы зақым орнын не өтем механизмін дәлелдемейді."
+      ]
+    ],
+    "draw": "r29-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-spinal-pressure-pulse-r32",
+    "published": true,
+    "credit": "Autonomic hyperreflexia after spinal cord injury (2016), PMC4793543",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два показателя одного эпизода",
+      "en": "Two measures in one episode",
+      "kk": "Бір эпизодтың екі көрсеткіші"
+    },
+    "intro": {
+      "ru": [
+        "Два показателя одного эпизода",
+        "Сопоставьте записи давления и пульса из опубликованного наблюдения."
+      ],
+      "en": [
+        "Two measures in one episode",
+        "Compare pressure and pulse observations from a published case."
+      ],
+      "kk": [
+        "Бір эпизодтың екі көрсеткіші",
+        "Жарияланған жағдайдағы қысым мен пульс деректерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходно",
+        "131/76 мм рт. ст., 78 уд/мин."
+      ],
+      [
+        "Первое изменение",
+        "194/125 мм рт. ст. при пульсе 30 уд/мин."
+      ],
+      [
+        "Направления",
+        "Давление повысилось, а пульс замедлился."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline",
+        "131/76 mm Hg, 78 bpm."
+      ],
+      [
+        "First change",
+        "194/125 mm Hg with heart rate 30 bpm."
+      ],
+      [
+        "Directions",
+        "Pressure rose while heart rate slowed."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы",
+        "131/76 мм сын. бағ., минутына 78 соғу."
+      ],
+      [
+        "Алғашқы өзгеріс",
+        "194/125 мм сын. бағ., пульс минутына 30."
+      ],
+      [
+        "Бағыттар",
+        "Қысым өскенде пульс баяулаған."
+      ]
+    ],
+    "draw": "r29-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

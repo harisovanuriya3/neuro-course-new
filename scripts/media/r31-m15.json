@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "thirst-and-avp-r31",
+  "stageId": "vp-15-thirst-and-avp-r31-thirst",
+  "media": "m15-thirst-and-avp-r31",
+  "published": true,
+  "credit": "Kang et al. (2001). Hypodipsic Hypernatremia with Intact AVP Response to Non-Osmotic Stimuli. https://doi.org/10.3346/jkms.2001.16.5.677",
+  "excerptPanel": 1,
+  "draw": "r29-m15",
+  "name": {
+    "ru": "Две линии регуляции",
+    "en": "Two lines of regulation",
+    "kk": "Реттелудің екі желісі"
+  },
+  "intro": {
+    "ru": [
+      "Две линии регуляции",
+      "Сопоставьте ощущения и лабораторные записи одного человека."
+    ],
+    "en": [
+      "Two lines of regulation",
+      "Compare one person’s reported sensation and laboratory records."
+    ],
+    "kk": [
+      "Реттелудің екі желісі",
+      "Бір адамның сезімі мен зертханалық жазбаларын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Кровь",
+      "Осмоляльность была повышена."
+    ],
+    [
+      "Ощущение",
+      "Человек не ощущал жажды."
+    ],
+    [
+      "Сравнение",
+      "Показатель и ощущение разошлись."
+    ]
+  ],
+  "en": [
+    [
+      "Blood",
+      "Osmolality was elevated."
+    ],
+    [
+      "Sensation",
+      "The person did not feel thirsty."
+    ],
+    [
+      "Comparison",
+      "Measurement and sensation diverged."
+    ]
+  ],
+  "kk": [
+    [
+      "Қан",
+      "Осмоляльдық жоғары болды."
+    ],
+    [
+      "Сезім",
+      "Адам шөл сезбеді."
+    ],
+    [
+      "Салыстыру",
+      "Өлшем мен сезім сәйкес келмеді."
+    ]
+  ]
+}

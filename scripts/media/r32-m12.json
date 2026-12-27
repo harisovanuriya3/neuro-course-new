@@ -1,0 +1,77 @@
+{
+  "moduleId": 12,
+  "caseId": "mirror-movement-selection-r32",
+  "stageId": "vp-12-mirror-movement-selection-r32-rest",
+  "media": "m12-mirror-movement-selection-r32",
+  "draw": "r29-m12",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Mirror movements in patients with Parkinson’s disease, PMID 17999432; fictional model",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Две руки на экране",
+    "en": "Two hands on the display",
+    "kk": "Экрандағы екі қол"
+  },
+  "intro": {
+    "ru": [
+      "Две руки на экране",
+      "Сопоставьте движения в разных строках учебной симуляции."
+    ],
+    "en": [
+      "Two hands on the display",
+      "Compare movements across rows of a teaching simulation."
+    ],
+    "kk": [
+      "Экрандағы екі қол",
+      "Оқу симуляциясының әр жолындағы қимылды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Задание",
+      "Двигаться должна одна рука."
+    ],
+    [
+      "Вторая рука",
+      "Появляется малое синхронное движение."
+    ],
+    [
+      "Пауза",
+      "Без намеренного действия сопутствующее движение исчезает."
+    ]
+  ],
+  "en": [
+    [
+      "Task",
+      "Only one hand is asked to move."
+    ],
+    [
+      "Other hand",
+      "A small concurrent movement appears."
+    ],
+    [
+      "Pause",
+      "Without the intended action, the accompanying movement stops."
+    ]
+  ],
+  "kk": [
+    [
+      "Міндет",
+      "Бір қол ғана қозғалуы керек."
+    ],
+    [
+      "Екінші қол",
+      "Шағын қатар қимыл байқалады."
+    ],
+    [
+      "Үзіліс",
+      "Ерікті қимылсыз қатар қимыл тоқтайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

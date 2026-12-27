@@ -1,0 +1,77 @@
+{
+  "moduleId": 22,
+  "caseId": "spinal-pressure-pulse-r32",
+  "stageId": "vp-22-spinal-pressure-pulse-r32-paired",
+  "media": "m22-spinal-pressure-pulse-r32",
+  "draw": "r29-m22",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Autonomic hyperreflexia after spinal cord injury (2016), PMC4793543",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два показателя одного эпизода",
+    "en": "Two measures in one episode",
+    "kk": "Бір эпизодтың екі көрсеткіші"
+  },
+  "intro": {
+    "ru": [
+      "Два показателя одного эпизода",
+      "Сопоставьте записи давления и пульса из опубликованного наблюдения."
+    ],
+    "en": [
+      "Two measures in one episode",
+      "Compare pressure and pulse observations from a published case."
+    ],
+    "kk": [
+      "Бір эпизодтың екі көрсеткіші",
+      "Жарияланған жағдайдағы қысым мен пульс деректерін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Исходно",
+      "131/76 мм рт. ст., 78 уд/мин."
+    ],
+    [
+      "Первое изменение",
+      "194/125 мм рт. ст. при пульсе 30 уд/мин."
+    ],
+    [
+      "Направления",
+      "Давление повысилось, а пульс замедлился."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline",
+      "131/76 mm Hg, 78 bpm."
+    ],
+    [
+      "First change",
+      "194/125 mm Hg with heart rate 30 bpm."
+    ],
+    [
+      "Directions",
+      "Pressure rose while heart rate slowed."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы",
+      "131/76 мм сын. бағ., минутына 78 соғу."
+    ],
+    [
+      "Алғашқы өзгеріс",
+      "194/125 мм сын. бағ., пульс минутына 30."
+    ],
+    [
+      "Бағыттар",
+      "Қысым өскенде пульс баяулаған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

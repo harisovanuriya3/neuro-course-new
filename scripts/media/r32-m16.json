@@ -1,0 +1,77 @@
+{
+  "moduleId": 16,
+  "caseId": "social-distance-preference-r32",
+  "stageId": "vp-16-social-distance-preference-r32-other",
+  "media": "m16-social-distance-preference-r32",
+  "draw": "r29-m16",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Kennedy et al. 2009, doi:10.1038/nn.2381",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Выбор расстояния",
+    "en": "Choosing a distance",
+    "kk": "Арақашықтық таңдау"
+  },
+  "intro": {
+    "ru": [
+      "Выбор расстояния",
+      "Сопоставьте наблюдения из опубликованного исследования взаимодействия между людьми."
+    ],
+    "en": [
+      "Choosing a distance",
+      "Compare findings from a published study of social interaction."
+    ],
+    "kk": [
+      "Арақашықтық таңдау",
+      "Адамдар арасындағы өзара әрекет туралы жарияланған зерттеу деректерін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Своё расстояние",
+      "Предпочтительное расстояние составило 0,34 м."
+    ],
+    [
+      "Комфорт",
+      "Даже в непосредственной близости оценка дискомфорта была минимальной."
+    ],
+    [
+      "Для других",
+      "Предположенное предпочтение другого человека было больше: 0,47 м."
+    ]
+  ],
+  "en": [
+    [
+      "Own distance",
+      "Preferred distance was 0.34 m."
+    ],
+    [
+      "Comfort",
+      "Reported discomfort remained minimal even very close."
+    ],
+    [
+      "For others",
+      "Estimated preference for others was larger: 0.47 m."
+    ]
+  ],
+  "kk": [
+    [
+      "Өз аралығы",
+      "Қалаған арақашықтық 0,34 м болған."
+    ],
+    [
+      "Жайлылық",
+      "Өте жақын болғанда да жайсыздық бағасы ең аз болған."
+    ],
+    [
+      "Басқа адам үшін",
+      "Өзге адамға болжанған аралық үлкенірек: 0,47 м."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

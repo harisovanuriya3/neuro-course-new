@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "size-weight-recalibration",
+  "stageId": "vp-25-size-weight-recalibration-late",
+  "media": "m25-size-weight-recalibration-r31",
+  "draw": "r29-m25",
+  "published": false,
+  "credit": "Flanagan & Beltzner (2000) · doi:10.1038/76701",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Размер, ощущение и настройка усилия",
+    "en": "Size, sensation and force recalibration",
+    "kk": "Өлшем, сезім және күшті қайта баптау"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Виртуальный участник поочерёдно поднимает два предмета. Датчики показывают усилие отдельно от словесного ответа."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual participant alternately lifts two objects. Sensors record force separately from the verbal response."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды қатысушы екі затты кезекпен көтереді. Датчик күшті ауызша жауаптан бөлек жазады."
+    ]
+  },
+  "ru": [
+    [
+      "Размер и масса",
+      "Предметы различны по размеру, но равны по массе."
+    ],
+    [
+      "Поздние пробы",
+      "В модели раннее усилие сближается для обоих предметов, но малый всё ещё чаще называют более тяжёлым."
+    ],
+    [
+      "Раздельная настройка",
+      "Моторная настройка может измениться без исчезновения ощущения. Нарушение или место конкретного нейронного механизма из модели не следуют."
+    ]
+  ],
+  "en": [
+    [
+      "Size and mass",
+      "The objects differ in size but have the same mass."
+    ],
+    [
+      "Late trials",
+      "In the model early force becomes similar for both objects, yet the small one is still more often judged heavier."
+    ],
+    [
+      "Separate updating",
+      "Motor calibration can change without eliminating a perceptual effect. The simulation establishes neither impairment nor a unique neural locus."
+    ]
+  ],
+  "kk": [
+    [
+      "Өлшем және масса",
+      "Заттар өлшемі бөлек, массасы бірдей."
+    ],
+    [
+      "Кейінгі сынамалар",
+      "Модельде ерте күш екі затта жуықтасады, бірақ кішісін әлі жиірек ауыр деп бағалайды."
+    ],
+    [
+      "Бөлек бапталу",
+      "Қимыл бапталуы сезімдік әсер жойылмай-ақ өзгеруі мүмкін. Симуляция бұзылыс не нақты нейрондық орын туралы қорытынды бермейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

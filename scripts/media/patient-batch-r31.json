@@ -1,0 +1,1462 @@
+{
+  "m1": {
+    "media": "m01-two-signals-one-response-r31",
+    "published": false,
+    "credit": "Logan, Cowan & Davis (1984). On the ability to inhibit simple and choice reaction time responses · DOI 10.1037/0096-1523.10.2.276 · https://pubmed.ncbi.nlm.nih.gov/6232345/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два сигнала",
+      "en": "Two signals",
+      "kk": "Екі белгі"
+    },
+    "intro": {
+      "ru": [
+        "Два сигнала",
+        "На панели условные пробы с двумя сигналами. Сравните метки и ответы."
+      ],
+      "en": [
+        "Two signals",
+        "Compare timing and responses in simulated two-signal trials."
+      ],
+      "kk": [
+        "Екі белгі",
+        "Екі белгісі бар шартты сынамалардың уақыты мен жауаптарын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Пробы без отмены",
+        "20/20 нажатий при первом сигнале."
+      ],
+      [
+        "Ранняя отмена",
+        "Через 100 мс: 16/20 проб без нажатия."
+      ],
+      [
+        "Поздняя отмена",
+        "Через 220 мс: 6/20 проб без нажатия."
+      ]
+    ],
+    "en": [
+      [
+        "No-stop trials",
+        "20/20 presses to the go cue."
+      ],
+      [
+        "Early stop cue",
+        "At 100 ms: 16/20 trials without a press."
+      ],
+      [
+        "Late stop cue",
+        "At 220 ms: 6/20 trials without a press."
+      ]
+    ],
+    "kk": [
+      [
+        "Тоқтатусыз сынамалар",
+        "Алғашқы белгіде 20/20 басу."
+      ],
+      [
+        "Ерте тоқтату белгісі",
+        "100 мс-та: 20 сынаманың 16-сында басу жоқ."
+      ],
+      [
+        "Кеш тоқтату белгісі",
+        "220 мс-та: 20 сынаманың 6-ында басу жоқ."
+      ]
+    ],
+    "draw": "r29-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-same-wave-different-background-r31",
+    "published": false,
+    "credit": "Kappenman & Luck (2010). The effects of electrode impedance on data quality and statistical significance in ERP recordings · DOI 10.1111/j.1469-8986.2010.01009.x · https://pubmed.ncbi.nlm.nih.gov/20374541/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две версии одной записи",
+      "en": "Two versions of one recording",
+      "kk": "Бір жазбаның екі нұсқасы"
+    },
+    "intro": {
+      "ru": [
+        "Две версии одной записи",
+        "Сравните две условные записи одного сигнала и их контрольные интервалы."
+      ],
+      "en": [
+        "Two versions of one recording",
+        "Compare two simulated records of the same signal and their control intervals."
+      ],
+      "kk": [
+        "Бір жазбаның екі нұсқасы",
+        "Бір сигналдың екі шартты жазбасын және бақылау аралықтарын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Один сигнал",
+        "В обеих моделях задан пик +4 мкВ."
+      ],
+      [
+        "Два фона",
+        "Среднеквадратичный фон: 2 и 5 мкВ."
+      ],
+      [
+        "Различимость ответа",
+        "Отношение пик/фон: 2,0 и 0,8."
+      ]
+    ],
+    "en": [
+      [
+        "Same signal",
+        "Both models receive a +4 µV peak."
+      ],
+      [
+        "Two noise levels",
+        "Background RMS: 2 and 5 µV."
+      ],
+      [
+        "Response visibility",
+        "Peak-to-background ratio: 2.0 versus 0.8."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір сигнал",
+        "Екі модельде де +4 мкВ шың берілген."
+      ],
+      [
+        "Екі шу деңгейі",
+        "Фонның орташа квадраттық мәні: 2 және 5 мкВ."
+      ],
+      [
+        "Жауаптың ажыратылуы",
+        "Шың/фон қатынасы: 2,0 және 0,8."
+      ]
+    ],
+    "draw": "r29-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-three-sites-one-spike-r31",
+    "published": false,
+    "credit": "Palmer & Stuart (2006). Site of action potential initiation in layer 5 pyramidal neurons · DOI 10.1523/JNEUROSCI.4812-05.2006 · https://pubmed.ncbi.nlm.nih.gov/16467534/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Три точки записи",
+      "en": "Three recording sites",
+      "kk": "Үш тіркеу нүктесі"
+    },
+    "intro": {
+      "ru": [
+        "Три точки записи",
+        "На экране три записи одной условной клетки. Сравните порядок событий."
+      ],
+      "en": [
+        "Three recording sites",
+        "The display shows three traces from one simulated cell. Compare the event order."
+      ],
+      "kk": [
+        "Үш тіркеу нүктесі",
+        "Экранда бір шартты жасушаның үш жазбасы бар. Оқиғалар ретін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Медленный подъём",
+        "Сома с 0,5 мс; это не быстрый импульс."
+      ],
+      [
+        "Быстрый подъём",
+        "Начальный сегмент 2,0 мс; сома 2,4; дальний аксон 3,6 мс."
+      ],
+      [
+        "Цифровой контроль",
+        "Без местного усиления медленный подъём остаётся, быстрый импульс исчезает."
+      ]
+    ],
+    "en": [
+      [
+        "Graded rise",
+        "Soma from 0.5 ms; this is not the rapid spike."
+      ],
+      [
+        "Rapid rise",
+        "Initial segment 2.0 ms; soma 2.4; distal axon 3.6 ms."
+      ],
+      [
+        "Digital control",
+        "Without local amplification, the graded rise remains and the rapid spike disappears."
+      ]
+    ],
+    "kk": [
+      [
+        "Градуалды көтерілу",
+        "Сома 0,5 мс-тан; бұл жылдам импульс емес."
+      ],
+      [
+        "Жылдам көтерілу",
+        "Бастапқы сегмент 2,0 мс; сома 2,4; алыс аксон 3,6 мс."
+      ],
+      [
+        "Цифрлық бақылау",
+        "Жергілікті күшейтусіз градуалды көтерілу сақталады, жылдам импульс жоғалады."
+      ]
+    ],
+    "draw": "r29-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-between-two-fast-peaks-r31",
+    "published": false,
+    "credit": "Huxley & Stämpfli (1949). Evidence for saltatory conduction in peripheral myelinated nerve fibres · DOI 10.1113/jphysiol.1949.sp004335 · https://pubmed.ncbi.nlm.nih.gov/18144923/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Метки вдоль волокна",
+      "en": "Markers along a fiber",
+      "kk": "Талшық бойындағы белгілер"
+    },
+    "intro": {
+      "ru": [
+        "Метки вдоль волокна",
+        "На условной схеме волокна несколько датчиков. Сопоставьте записи в разных точках."
+      ],
+      "en": [
+        "Markers along a fiber",
+        "A simulated fiber has several sensors. Compare their recordings."
+      ],
+      "kk": [
+        "Талшық бойындағы белгілер",
+        "Шартты талшықта бірнеше датчик бар. Олардың жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Активные узлы",
+        "N0, N1 и N2: быстрые отметки 0,0 / 0,3 / 0,6 мс."
+      ],
+      [
+        "Между узлами",
+        "Межузловой датчик: плавный подъём примерно +21 мВ."
+      ],
+      [
+        "N1 без регенерации",
+        "В N2 +5 мВ, ниже условного порога +15 мВ."
+      ]
+    ],
+    "en": [
+      [
+        "Active nodes",
+        "N0, N1 and N2: rapid events at 0.0 / 0.3 / 0.6 ms."
+      ],
+      [
+        "Between nodes",
+        "Internodal sensor: graded rise of about +21 mV."
+      ],
+      [
+        "N1 without regeneration",
+        "N2 reaches +5 mV, below the +15 mV model threshold."
+      ]
+    ],
+    "kk": [
+      [
+        "Белсенді түйіндер",
+        "N0, N1 және N2: жылдам оқиғалар 0,0 / 0,3 / 0,6 мс."
+      ],
+      [
+        "Түйіндер арасында",
+        "Түйінаралық датчик: шамамен +21 мВ баяу жоғарылау."
+      ],
+      [
+        "N1 регенерациясыз",
+        "N2-де +5 мВ, шартты +15 мВ табалдырықтан төмен."
+      ]
+    ],
+    "draw": "r29-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-two-transmitter-windows-r31",
+    "published": false,
+    "credit": "Vilim et al. (1996) · doi:10.1523/JNEUROSCI.16-24-08105.1996",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два окна ответа",
+      "en": "Two response windows",
+      "kk": "Жауаптың екі терезесі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сравните две записи одного окончания."
+      ],
+      "en": [
+        "Opening",
+        "Compare two records from one terminal."
+      ],
+      "kk": [
+        "Басталуы",
+        "Бір жүйке ұшының екі жазбасын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Число импульсов",
+        "8 за 350 мс → 8 за 70 мс"
+      ],
+      [
+        "Первый быстрый ток",
+        "60 → 60 пА"
+      ],
+      [
+        "Пептидный выход",
+        "0,10 → 0,70 условной единицы"
+      ]
+    ],
+    "en": [
+      [
+        "Spike count",
+        "8 over 350 ms → 8 over 70 ms"
+      ],
+      [
+        "First fast current",
+        "60 → 60 pA"
+      ],
+      [
+        "Peptide output",
+        "0.10 → 0.70 arbitrary units"
+      ]
+    ],
+    "kk": [
+      [
+        "Импульс саны",
+        "350 мс-та 8 → 70 мс-та 8"
+      ],
+      [
+        "Бірінші жылдам ток",
+        "60 → 60 пА"
+      ],
+      [
+        "Пептид шығысы",
+        "0,10 → 0,70 шартты бірлік"
+      ]
+    ],
+    "draw": "r29-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-edge-with-neighbors-r31",
+    "published": false,
+    "credit": "Hartline, Wagner & Ratliff (1956) · doi:10.1085/jgp.39.5.651",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Соседние окна",
+      "en": "Neighboring windows",
+      "kk": "Көрші терезелер"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сравните ответы в двух световых рисунках."
+      ],
+      "en": [
+        "Opening",
+        "Compare responses to two light patterns."
+      ],
+      "kk": [
+        "Басталуы",
+        "Екі жарық суретіндегі жауаптарды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Переход света",
+        "Яркая и тёмная стороны"
+      ],
+      [
+        "Вдали от края",
+        "16 и 8 имп/с"
+      ],
+      [
+        "На границе",
+        "18 и 6 имп/с"
+      ]
+    ],
+    "en": [
+      [
+        "Light transition",
+        "Bright and dark sides"
+      ],
+      [
+        "Interior",
+        "16 and 8 spikes/s"
+      ],
+      [
+        "At the border",
+        "18 and 6 spikes/s"
+      ]
+    ],
+    "kk": [
+      [
+        "Жарық ауысуы",
+        "Жарық және күңгірт жақтар"
+      ],
+      [
+        "Ішкі бөлік",
+        "16 және 8 имп/с"
+      ],
+      [
+        "Шекарада",
+        "18 және 6 имп/с"
+      ]
+    ],
+    "draw": "r29-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-same-input-new-site-r31",
+    "published": false,
+    "credit": "Human modular withdrawal reflex study (1999) · PMID 10514229",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две точки входа",
+      "en": "Two input locations",
+      "kk": "Кірістің екі орны"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сравните мышечную запись и суставной датчик."
+      ],
+      "en": [
+        "Opening",
+        "Compare the muscle record and joint sensor."
+      ],
+      "kk": [
+        "Басталуы",
+        "Бұлшықет жазбасы мен буын датчигін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Вход A и B",
+        "Размер пакета одинаков"
+      ],
+      [
+        "Распределение активности",
+        "Подъём/опускание: A 0,80/0,20 · B 0,25/0,75"
+      ],
+      [
+        "Датчик сустава",
+        "A +6° · B −4°; плюс — подъём стопы"
+      ]
+    ],
+    "en": [
+      [
+        "Input A and B",
+        "Matched volley size"
+      ],
+      [
+        "Activity pattern",
+        "Lifting/lowering: A 0.80/0.20 · B 0.25/0.75"
+      ],
+      [
+        "Joint sensor",
+        "A +6° · B −4°; positive is upward motion"
+      ]
+    ],
+    "kk": [
+      [
+        "A және B кірісі",
+        "Шоқ шамасы бірдей"
+      ],
+      [
+        "Белсенділік үлгісі",
+        "Көтеру/түсіру: A 0,80/0,20 · B 0,25/0,75"
+      ],
+      [
+        "Буын датчигі",
+        "A +6° · B −4°; оң таңба — жоғары көтерілу"
+      ]
+    ],
+    "draw": "r29-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m8": {
+    "media": "m08-shoulder-sensory-map-r31",
+    "published": true,
+    "credit": "Lamichhane et al. (2026) · doi:10.1002/ccr3.73790",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Плечо и карта чувствительности",
+      "en": "Shoulder and sensory map",
+      "kk": "Иық және сезім картасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сопоставьте жалобу и сенсорные записи."
+      ],
+      "en": [
+        "Opening",
+        "Compare the presenting complaint with sensory records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Шағым мен сезімталдық жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Правое плечо",
+        "Движение ограничено, боль небольшая"
+      ],
+      [
+        "Обе стороны · C3–T1",
+        "Боль и температура снижены"
+      ],
+      [
+        "Вибрация и положение",
+        "Сохранены с обеих сторон"
+      ]
+    ],
+    "en": [
+      [
+        "Right shoulder",
+        "Restricted movement, little pain"
+      ],
+      [
+        "Both sides · C3–T1",
+        "Reduced pain and temperature sensation"
+      ],
+      [
+        "Vibration and position",
+        "Preserved bilaterally"
+      ]
+    ],
+    "kk": [
+      [
+        "Оң иық",
+        "Қимыл шектелген, ауырсыну аз"
+      ],
+      [
+        "Екі жақ · C3–T1",
+        "Ауырсыну мен температура сезімі төмен"
+      ],
+      [
+        "Діріл мен қалып сезімі",
+        "Екі жақта сақталған"
+      ]
+    ],
+    "draw": "r29-m8",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-hands-without-sensory-loss-r31",
+    "published": true,
+    "credit": "Kim et al. (2014) · doi:10.3988/jcn.2014.10.2.171",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Движения кистей",
+      "en": "Hand movements",
+      "kk": "Қол басының қимылдары"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сопоставьте записи о движении и ощущениях."
+      ],
+      "en": [
+        "Opening",
+        "Compare the movement and sensation records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Қимыл мен сезім жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Движения кистей",
+        "Слабость с обеих сторон на первом осмотре"
+      ],
+      [
+        "Боль и температура",
+        "Снижение не отмечалось"
+      ],
+      [
+        "Положение и вибрация",
+        "Снижение не отмечалось"
+      ]
+    ],
+    "en": [
+      [
+        "Hand movements",
+        "Bilateral weakness at initial examination"
+      ],
+      [
+        "Pain and temperature",
+        "No reduction reported"
+      ],
+      [
+        "Position and vibration",
+        "No reduction reported"
+      ]
+    ],
+    "kk": [
+      [
+        "Қол басының қимылдары",
+        "Алғашқы тексеруде екіжақты әлсіздік"
+      ],
+      [
+        "Ауырсыну мен температура",
+        "Сезімінің төмендеуі айтылмаған"
+      ],
+      [
+        "Қалып пен діріл",
+        "Сезімінің төмендеуі айтылмаған"
+      ]
+    ],
+    "draw": "r29-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-grip-force-timing-r31",
+    "published": false,
+    "credit": "Flanagan & Wing (1997). The Role of Internal Models in Motion Planning and Control. https://pubmed.ncbi.nlm.nih.gov/9006993/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Две силовые кривые",
+      "en": "Two force traces",
+      "kk": "Күштің екі қисығы"
+    },
+    "intro": {
+      "ru": [
+        "Две силовые кривые",
+        "На учебной записи различите удержание предмета и нагрузку на руку."
+      ],
+      "en": [
+        "Two force traces",
+        "Use a teaching recording to distinguish gripping an object from the load on the hand."
+      ],
+      "kk": [
+        "Күштің екі қисығы",
+        "Оқу жазбасында затты қысу күшін қолға түсетін жүктемеден ажыратыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Ось времени",
+        "Рост нагрузки отмечен как 0 мс."
+      ],
+      [
+        "Сила захвата",
+        "Сила захвата выросла в −60 мс."
+      ],
+      [
+        "Порядок",
+        "Захват усилился раньше нагрузки."
+      ]
+    ],
+    "en": [
+      [
+        "Time axis",
+        "Load increase is marked at 0 ms."
+      ],
+      [
+        "Grip force",
+        "Grip force rose at −60 ms."
+      ],
+      [
+        "Order",
+        "Grip force rose before the load."
+      ]
+    ],
+    "kk": [
+      [
+        "Уақыт осі",
+        "Жүктеме өсуі 0 мс деп белгіленді."
+      ],
+      [
+        "Қысу күші",
+        "Қысу күші −60 мс-та өсті."
+      ],
+      [
+        "Реті",
+        "Қысу күші жүктемеден бұрын артты."
+      ]
+    ],
+    "draw": "r29-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "m12-task-dependent-gait-r31",
+    "published": true,
+    "credit": "Snijders & Bloem (2010). Cycling for Freezing of Gait. https://doi.org/10.1056/NEJMicm0810287",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Два способа двигаться",
+      "en": "Two ways of moving",
+      "kk": "Қозғалудың екі тәсілі"
+    },
+    "intro": {
+      "ru": [
+        "Два способа двигаться",
+        "Разберите записи двух двигательных задач одного человека."
+      ],
+      "en": [
+        "Two ways of moving",
+        "Compare records of two movement tasks in one person."
+      ],
+      "kk": [
+        "Қозғалудың екі тәсілі",
+        "Бір адамның екі қимыл тапсырмасы туралы жазбаны салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Ходьба",
+        "Начать шаги было трудно."
+      ],
+      [
+        "Велосипед",
+        "Способность ехать сохранялась."
+      ],
+      [
+        "Один человек",
+        "Результат зависел от задачи."
+      ]
+    ],
+    "en": [
+      [
+        "Walking",
+        "Starting steps was difficult."
+      ],
+      [
+        "Cycling",
+        "Riding was preserved."
+      ],
+      [
+        "Same person",
+        "Performance depended on the task."
+      ]
+    ],
+    "kk": [
+      [
+        "Жүру",
+        "Қадам бастау қиын болды."
+      ],
+      [
+        "Велосипед тебу",
+        "Велосипед тебу қабілеті сақталды."
+      ],
+      [
+        "Бір адам",
+        "Нәтиже тапсырмаға тәуелді болды."
+      ]
+    ],
+    "draw": "r29-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-eye-trace-position-r31",
+    "published": true,
+    "credit": "Lee et al. (2023). Periodic Vertigo and Downbeat Nystagmus While Supine. https://doi.org/10.1002/acn3.51883",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Две записи глаз",
+      "en": "Two eye recordings",
+      "kk": "Көз қимылының екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Две записи глаз",
+        "Сопоставьте записи движений глаз одного человека в разных положениях."
+      ],
+      "en": [
+        "Two eye recordings",
+        "Compare one person’s eye movement records across positions."
+      ],
+      "kk": [
+        "Көз қимылының екі жазбасы",
+        "Бір адамның әр қалыптағы көз қимылы жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Положение",
+        "Человек уже лежит на спине."
+      ],
+      [
+        "Глазная запись",
+        "Нисходящие толчки повторялись."
+      ],
+      [
+        "Время",
+        "Эпизод ослабевал за 10–15 с."
+      ]
+    ],
+    "en": [
+      [
+        "Position",
+        "The person is already lying supine."
+      ],
+      [
+        "Eye recording",
+        "Downbeat nystagmus recurred."
+      ],
+      [
+        "Time",
+        "Each episode waned over 10–15 s."
+      ]
+    ],
+    "kk": [
+      [
+        "Қалып",
+        "Адам шалқасынан жатыр."
+      ],
+      [
+        "Көз қимылының жазбасы",
+        "Төмен соғатын нистагм қайталанды."
+      ],
+      [
+        "Уақыт",
+        "Әр эпизод 10–15 с ішінде бәсеңдеді."
+      ]
+    ],
+    "draw": "r29-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-thirst-and-avp-r31",
+    "published": true,
+    "credit": "Kang et al. (2001). Hypodipsic Hypernatremia with Intact AVP Response to Non-Osmotic Stimuli. https://doi.org/10.3346/jkms.2001.16.5.677",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Две линии регуляции",
+      "en": "Two lines of regulation",
+      "kk": "Реттелудің екі желісі"
+    },
+    "intro": {
+      "ru": [
+        "Две линии регуляции",
+        "Сопоставьте ощущения и лабораторные записи одного человека."
+      ],
+      "en": [
+        "Two lines of regulation",
+        "Compare one person’s reported sensation and laboratory records."
+      ],
+      "kk": [
+        "Реттелудің екі желісі",
+        "Бір адамның сезімі мен зертханалық жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Кровь",
+        "Осмоляльность была повышена."
+      ],
+      [
+        "Ощущение",
+        "Человек не ощущал жажды."
+      ],
+      [
+        "Сравнение",
+        "Показатель и ощущение разошлись."
+      ]
+    ],
+    "en": [
+      [
+        "Blood",
+        "Osmolality was elevated."
+      ],
+      [
+        "Sensation",
+        "The person did not feel thirsty."
+      ],
+      [
+        "Comparison",
+        "Measurement and sensation diverged."
+      ]
+    ],
+    "kk": [
+      [
+        "Қан",
+        "Осмоляльдық жоғары болды."
+      ],
+      [
+        "Сезім",
+        "Адам шөл сезбеді."
+      ],
+      [
+        "Салыстыру",
+        "Өлшем мен сезім сәйкес келмеді."
+      ]
+    ],
+    "draw": "r29-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-scene-binding-r31",
+    "published": false,
+    "credit": "Hassabis et al. (2007). Patients with hippocampal amnesia cannot imagine new experiences. PMID 17229836",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Описание новой сцены",
+      "en": "Describing a new scene",
+      "kk": "Жаңа көріністі сипаттау"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр сравнивает несколько описаний условных мест."
+      ],
+      "en": [
+        "Opening",
+        "A simulator compares descriptions of fictional places."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор ойдан шығарылған орындардың сипаттамаларын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Названия предметов",
+        "Модель называет фонарь, мост и скамью по словесной подсказке."
+      ],
+      [
+        "Расположение",
+        "В свободном описании три предмета названы, но их взаимное положение не указано."
+      ],
+      [
+        "Заданная схема",
+        "Когда схема дана извне, модель верно указывает мост слева от скамьи."
+      ]
+    ],
+    "en": [
+      [
+        "Naming objects",
+        "The model names a lamp, bridge and bench from a verbal cue."
+      ],
+      [
+        "Arrangement",
+        "The free description names three objects but gives no spatial relationships."
+      ],
+      [
+        "Provided map",
+        "With a supplied map, the model correctly locates the bridge left of the bench."
+      ]
+    ],
+    "kk": [
+      [
+        "Заттарды атау",
+        "Модель сөздік белгі бойынша шам, көпір мен орындықты атайды."
+      ],
+      [
+        "Орналасу",
+        "Еркін сипаттамада үш зат аталған, бірақ өзара орны көрсетілмеген."
+      ],
+      [
+        "Берілген сызба",
+        "Дайын сызба берілгенде модель көпірдің орындықтан сол жақта екенін дұрыс көрсетеді."
+      ]
+    ],
+    "draw": "r29-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-social-rating-input-r31",
+    "published": false,
+    "credit": "Adolphs, Tranel & Damasio (1998). The human amygdala in social judgment. PMID 9624002",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два источника впечатления",
+      "en": "Two sources of an impression",
+      "kk": "Әсердің екі көзі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр сравнивает оценки условных персонажей по двум видам подсказок."
+      ],
+      "en": [
+        "Opening",
+        "The simulator compares ratings of fictional characters from two cue types."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор ойдан шығарылған кейіпкерлерді екі түрлі белгі бойынша бағалауды салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Первый способ",
+        "Для условных портретов модель A даёт более положительные оценки, чем модель B."
+      ],
+      [
+        "Второй способ",
+        "При словесных описаниях оценки моделей сходны."
+      ],
+      [
+        "Распознать изображение",
+        "Обе модели одинаково успешно сопоставляют одинаковые условные портреты."
+      ]
+    ],
+    "en": [
+      [
+        "First format",
+        "For synthetic portraits, model A gives more positive ratings than model B."
+      ],
+      [
+        "Second format",
+        "For verbal descriptions, ratings from the two models are similar."
+      ],
+      [
+        "Recognize the image",
+        "Both models match identical synthetic portraits equally well."
+      ]
+    ],
+    "kk": [
+      [
+        "Бірінші тәсіл",
+        "Шартты портреттерге A моделі B моделінен жағымдырақ баға береді."
+      ],
+      [
+        "Екінші тәсіл",
+        "Сөздік сипаттамада екі модельдің бағалары ұқсас."
+      ],
+      [
+        "Суретті тану",
+        "Екі модель бірдей шартты портреттерді бірдей жақсы сәйкестендіреді."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-handwriting-output-r31",
+    "published": true,
+    "credit": "Billeri et al. Could pure agraphia be the only sign of stroke? (2021), patient 1",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Задания со словами",
+      "en": "Word tasks",
+      "kk": "Сөзбен орындалатын тапсырмалар"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В опубликованном случае сравнили несколько заданий со словами."
+      ],
+      "en": [
+        "Opening",
+        "The published case compares several tasks involving words."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған жағдайда сөзбен орындалатын бірнеше тапсырма салыстырылған."
+      ]
+    },
+    "ru": [
+      [
+        "Письмо от руки",
+        "В первом случае рукописные буквы формировались медленно, с искажениями и незавершёнными элементами."
+      ],
+      [
+        "По буквам вслух",
+        "Способность произнести буквы слова по порядку была сохранена."
+      ],
+      [
+        "Копирование",
+        "Копирование также было нарушено; образец письма был доступен."
+      ]
+    ],
+    "en": [
+      [
+        "Handwriting",
+        "In case 1, handwriting was slow, with distorted and incomplete letters."
+      ],
+      [
+        "Oral spelling",
+        "Oral spelling was preserved."
+      ],
+      [
+        "Copying",
+        "Copying was impaired even with a written model available."
+      ]
+    ],
+    "kk": [
+      [
+        "Қолмен жазу",
+        "Бірінші жағдайда қолмен жазылған әріптер баяу, бұрмаланып әрі толық аяқталмай қалыптасты."
+      ],
+      [
+        "Дауыстап әріптеу",
+        "Сөзді әріп ретімен дауыстап айту сақталған."
+      ],
+      [
+        "Көшіру",
+        "Жазу үлгісі болғанымен, көшіру де бұзылған."
+      ]
+    ],
+    "draw": "r29-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-forearm-sensory-profile-r31",
+    "published": true,
+    "credit": "Tsukui et al. Postcentral gyrus infarction with spared proprioceptive sensation (2020)",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Ощущения в руке",
+      "en": "Sensation in one arm",
+      "kk": "Қолдағы сезімдер"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Учебный разбор опубликованного сенсорного осмотра."
+      ],
+      "en": [
+        "Opening",
+        "Teaching review of a published sensory examination."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған сезім тексеруінің оқу талдауы."
+      ]
+    },
+    "ru": [
+      [
+        "Прикосновение и боль",
+        "Справа на предплечье и кисти снижены прикосновение и боль."
+      ],
+      [
+        "Положение и вибрация",
+        "Чувство положения сустава и вибрация сохранены."
+      ],
+      [
+        "Различение",
+        "Двухточечное различение и графестезия были сохранены."
+      ]
+    ],
+    "en": [
+      [
+        "Touch and pain",
+        "Touch and pain were reduced in the right forearm and hand."
+      ],
+      [
+        "Position and vibration",
+        "Joint position and vibration sense were preserved."
+      ],
+      [
+        "Discrimination",
+        "Two-point discrimination and graphesthesia were preserved."
+      ]
+    ],
+    "kk": [
+      [
+        "Жанасу және ауырсыну",
+        "Оң білек пен қол басында жанасу мен ауырсыну сезімі төмендеген."
+      ],
+      [
+        "Қалып пен діріл",
+        "Буын қалпын және дірілді сезу сақталған."
+      ],
+      [
+        "Ажырату",
+        "Екі нүктені ажырату мен графестезия сақталған."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-life-facts-and-episodes-r31",
+    "published": true,
+    "credit": "Rosenbaum et al. (2005) · doi:10.1016/j.neuropsychologia.2004.10.007",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Факт биографии или воспоминание",
+      "en": "A life fact or a remembered event",
+      "kk": "Өмірбаян дерегі ме, әлде естелік пе?"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В опубликованном исследовании человеку задавали разные вопросы о прошлом. Сопоставьте типы ответов."
+      ],
+      "en": [
+        "The opening scene",
+        "A published study asked one person different questions about the past. Compare the types of responses."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған зерттеуде бір адамға өткені туралы әртүрлі сұрақ қойылды. Жауап түрлерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Два типа задания",
+        "Вопросы о фактах прошлого и об отдельных пережитых событиях оценивают разные ответы."
+      ],
+      [
+        "Личный факт и эпизод",
+        "В публикации описано сохранение части знаний о собственной жизни при выраженной потере эпизодических воспоминаний."
+      ],
+      [
+        "Граница вывода",
+        "Личное знание не требует воспроизведения конкретного пережитого момента. Один случай не определяет универсальную анатомическую схему памяти."
+      ]
+    ],
+    "en": [
+      [
+        "Two task types",
+        "Questions about facts and about specific experienced events evaluate different responses."
+      ],
+      [
+        "Personal fact and episode",
+        "The report describes some preserved knowledge of personal history alongside profound loss of episodic recollection."
+      ],
+      [
+        "Limit of inference",
+        "Personal knowledge need not entail recollection of a specific lived moment. One case does not establish a universal memory anatomy."
+      ]
+    ],
+    "kk": [
+      [
+        "Тапсырманың екі түрі",
+        "Деректер мен бастан кешкен нақты оқиғалар туралы сұрақтар әртүрлі жауапты бағалайды."
+      ],
+      [
+        "Жеке дерек және эпизод",
+        "Мақалада өткен өмір туралы кей білім сақталып, эпизодтық естеліктер айқын жоғалғаны сипатталған."
+      ],
+      [
+        "Қорытынды шегі",
+        "Өз өмірі туралы білім нақты бастан кешкен сәтті еске түсіруді міндетті етпейді. Бір жағдай жадтың әмбебап анатомиясын анықтамайды."
+      ]
+    ],
+    "draw": "r29-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-local-slow-wave-r31",
+    "published": false,
+    "credit": "Huber et al. (2004) · doi:10.1038/nature02663",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Локальная карта ночной записи",
+      "en": "A local map of overnight activity",
+      "kk": "Түнгі белсенділіктің жергілікті картасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В виртуальной лаборатории сравнивают дневное задание и карты ночной записи. Все значения условные."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual lab compares a daytime task with overnight maps. All values are simulated."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды зертхана күндізгі тапсырманы түнгі жазба карталарымен салыстырады. Барлық мән шартты."
+      ]
+    },
+    "ru": [
+      [
+        "Полоса сигнала",
+        "Мощность медленных колебаний оценивается в сопоставимых окнах NREM."
+      ],
+      [
+        "Локальная разница",
+        "В модели теменной участок: 120 против 100 условных единиц; удалённый участок: 100 против 100."
+      ],
+      [
+        "Ассоциация, не доказательство причины",
+        "Условный локальный прирост совместим с региональной модуляцией сна, но не измеряет её единственную причину и не доказывает эффект вмешательства."
+      ]
+    ],
+    "en": [
+      [
+        "Frequency band",
+        "Slow-wave power is measured in matched NREM windows."
+      ],
+      [
+        "Local difference",
+        "Simulated parietal region: 120 versus 100 arbitrary units; a distant region: 100 versus 100."
+      ],
+      [
+        "Association is not causation",
+        "A simulated local increase fits regional modulation of sleep but neither identifies a sole cause nor proves an intervention effect."
+      ]
+    ],
+    "kk": [
+      [
+        "Жиілік жолағы",
+        "Баяу толқын қуаты салыстырмалы NREM терезелерінде өлшенеді."
+      ],
+      [
+        "Жергілікті айырма",
+        "Модельде төбе аймағы: 120 және 100 шартты бірлік; алыс аймақ: 100 және 100."
+      ],
+      [
+        "Байланыс себептің дәлелі емес",
+        "Шартты жергілікті өсу ұйқының аймақтық реттелуіне сай, бірақ жалғыз себепті не араласу әсерін дәлелдемейді."
+      ]
+    ],
+    "draw": "r29-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-size-weight-recalibration-r31",
+    "published": false,
+    "credit": "Flanagan & Beltzner (2000) · doi:10.1038/76701",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Размер, ощущение и настройка усилия",
+      "en": "Size, sensation and force recalibration",
+      "kk": "Өлшем, сезім және күшті қайта баптау"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Виртуальный участник поочерёдно поднимает два предмета. Датчики показывают усилие отдельно от словесного ответа."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual participant alternately lifts two objects. Sensors record force separately from the verbal response."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды қатысушы екі затты кезекпен көтереді. Датчик күшті ауызша жауаптан бөлек жазады."
+      ]
+    },
+    "ru": [
+      [
+        "Размер и масса",
+        "Предметы различны по размеру, но равны по массе."
+      ],
+      [
+        "Поздние пробы",
+        "В модели раннее усилие сближается для обоих предметов, но малый всё ещё чаще называют более тяжёлым."
+      ],
+      [
+        "Раздельная настройка",
+        "Моторная настройка может измениться без исчезновения ощущения. Нарушение или место конкретного нейронного механизма из модели не следуют."
+      ]
+    ],
+    "en": [
+      [
+        "Size and mass",
+        "The objects differ in size but have the same mass."
+      ],
+      [
+        "Late trials",
+        "In the model early force becomes similar for both objects, yet the small one is still more often judged heavier."
+      ],
+      [
+        "Separate updating",
+        "Motor calibration can change without eliminating a perceptual effect. The simulation establishes neither impairment nor a unique neural locus."
+      ]
+    ],
+    "kk": [
+      [
+        "Өлшем және масса",
+        "Заттар өлшемі бөлек, массасы бірдей."
+      ],
+      [
+        "Кейінгі сынамалар",
+        "Модельде ерте күш екі затта жуықтасады, бірақ кішісін әлі жиірек ауыр деп бағалайды."
+      ],
+      [
+        "Бөлек бапталу",
+        "Қимыл бапталуы сезімдік әсер жойылмай-ақ өзгеруі мүмкін. Симуляция бұзылыс не нақты нейрондық орын туралы қорытынды бермейді."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

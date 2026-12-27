@@ -1,0 +1,76 @@
+{
+  "moduleId": 21,
+  "caseId": "regional-taste-map",
+  "stageId": "vp-21-regional-taste-map-map",
+  "media": "m21-regional-taste-map-r32",
+  "draw": "r29-m21",
+  "published": false,
+  "credit": "Kveton & Bartoshuk (1994) · doi:10.1288/00005537-199401000-00006",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Вкус языка и вкус во рту",
+    "en": "Regional taste and whole-mouth taste",
+    "kk": "Тіл аймағындағы және бүкіл ауыздағы дәм"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В условной лаборатории сравнивают ответы из разных участков рта и оценку вкуса в целом."
+    ],
+    "en": [
+      "The opening scene",
+      "A simulated laboratory compares responses at different oral sites with whole-mouth taste ratings."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Шартты зертхана ауыздың әртүрлі аймағындағы жауаптар мен жалпы дәм бағасын салыстырады."
+    ]
+  },
+  "ru": [
+    [
+      "Два масштаба",
+      "Общая оценка вкуса и сравнение отдельных участков отвечают на разные вопросы."
+    ],
+    [
+      "Сравнение участков",
+      "В модели передние оценки слева и справа 2 и 6; задние 6 и 6; общая оценка 6. Шкала условная."
+    ],
+    [
+      "Ограничение",
+      "Общая оценка вкуса может скрыть локальное снижение; отдельное сравнение участков не доказывает конкретный очаг или механизм компенсации."
+    ]
+  ],
+  "en": [
+    [
+      "Two scales of testing",
+      "Whole-mouth and local taste ratings answer different questions."
+    ],
+    [
+      "Compare regions",
+      "In the model anterior left and right ratings are 2 and 6; posterior ratings are 6 and 6; whole-mouth rating is 6. The scale is fictional."
+    ],
+    [
+      "Limit",
+      "A whole-mouth rating can hide a local reduction; regional differences do not establish a lesion site or compensatory mechanism."
+    ]
+  ],
+  "kk": [
+    [
+      "Өлшеудің екі ауқымы",
+      "Жалпы дәм бағасы мен жеке аймақтарды салыстыру әртүрлі сұрақтарға жауап береді."
+    ],
+    [
+      "Аймақтарды салыстыру",
+      "Модельде алдыңғы сол және оң бағалар 2 және 6, артқы бағалар 6 және 6, жалпы баға 6. Шкала шартты."
+    ],
+    [
+      "Шектеу",
+      "Жалпы дәм бағасы жергілікті төмендеуді жасыруы мүмкін; аймақ айырмасы зақым орнын не өтем механизмін дәлелдемейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

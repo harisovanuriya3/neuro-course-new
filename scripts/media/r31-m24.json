@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "local-slow-wave",
+  "stageId": "vp-24-local-slow-wave-local",
+  "media": "m24-local-slow-wave-r31",
+  "draw": "r29-m24",
+  "published": false,
+  "credit": "Huber et al. (2004) · doi:10.1038/nature02663",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Локальная карта ночной записи",
+    "en": "A local map of overnight activity",
+    "kk": "Түнгі белсенділіктің жергілікті картасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В виртуальной лаборатории сравнивают дневное задание и карты ночной записи. Все значения условные."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual lab compares a daytime task with overnight maps. All values are simulated."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды зертхана күндізгі тапсырманы түнгі жазба карталарымен салыстырады. Барлық мән шартты."
+    ]
+  },
+  "ru": [
+    [
+      "Полоса сигнала",
+      "Мощность медленных колебаний оценивается в сопоставимых окнах NREM."
+    ],
+    [
+      "Локальная разница",
+      "В модели теменной участок: 120 против 100 условных единиц; удалённый участок: 100 против 100."
+    ],
+    [
+      "Ассоциация, не доказательство причины",
+      "Условный локальный прирост совместим с региональной модуляцией сна, но не измеряет её единственную причину и не доказывает эффект вмешательства."
+    ]
+  ],
+  "en": [
+    [
+      "Frequency band",
+      "Slow-wave power is measured in matched NREM windows."
+    ],
+    [
+      "Local difference",
+      "Simulated parietal region: 120 versus 100 arbitrary units; a distant region: 100 versus 100."
+    ],
+    [
+      "Association is not causation",
+      "A simulated local increase fits regional modulation of sleep but neither identifies a sole cause nor proves an intervention effect."
+    ]
+  ],
+  "kk": [
+    [
+      "Жиілік жолағы",
+      "Баяу толқын қуаты салыстырмалы NREM терезелерінде өлшенеді."
+    ],
+    [
+      "Жергілікті айырма",
+      "Модельде төбе аймағы: 120 және 100 шартты бірлік; алыс аймақ: 100 және 100."
+    ],
+    [
+      "Байланыс себептің дәлелі емес",
+      "Шартты жергілікті өсу ұйқының аймақтық реттелуіне сай, бірақ жалғыз себепті не араласу әсерін дәлелдемейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

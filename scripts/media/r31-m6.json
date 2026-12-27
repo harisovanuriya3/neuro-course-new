@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "edge-with-neighbors-r31",
+  "stageId": "vp-06-edge-with-neighbors-r31-contrast",
+  "media": "m06-edge-with-neighbors-r31",
+  "draw": "r29-m6",
+  "published": false,
+  "credit": "Hartline, Wagner & Ratliff (1956) · doi:10.1085/jgp.39.5.651",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Соседние окна",
+    "en": "Neighboring windows",
+    "kk": "Көрші терезелер"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сравните ответы в двух световых рисунках."
+    ],
+    "en": [
+      "Opening",
+      "Compare responses to two light patterns."
+    ],
+    "kk": [
+      "Басталуы",
+      "Екі жарық суретіндегі жауаптарды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Переход света",
+      "Яркая и тёмная стороны"
+    ],
+    [
+      "Вдали от края",
+      "16 и 8 имп/с"
+    ],
+    [
+      "На границе",
+      "18 и 6 имп/с"
+    ]
+  ],
+  "en": [
+    [
+      "Light transition",
+      "Bright and dark sides"
+    ],
+    [
+      "Interior",
+      "16 and 8 spikes/s"
+    ],
+    [
+      "At the border",
+      "18 and 6 spikes/s"
+    ]
+  ],
+  "kk": [
+    [
+      "Жарық ауысуы",
+      "Жарық және күңгірт жақтар"
+    ],
+    [
+      "Ішкі бөлік",
+      "16 және 8 имп/с"
+    ],
+    [
+      "Шекарада",
+      "18 және 6 имп/с"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения вымышлены.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән ойдан шығарылған."
+  }
+}
