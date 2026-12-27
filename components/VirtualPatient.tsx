@@ -24,7 +24,6 @@ const diagnosisCopy = {
 } as const;
 
 
-type ReasoningLevel = "supported" | "partial" | "contradicted" | "uncertain";
 const teacherBranches = {
  RU:{history:["Хорошее начало. Теперь уточните распределение симптомов по пальцам.","Вы выяснили время появления симптомов. Сопоставьте ночное усиление с возможным уровнем компрессии.","Отсутствие боли в шее уменьшает поддержку шейной гипотезы, но само по себе её не исключает.","Снижение ловкости — функционально важная находка. Теперь проверьте двигательную функцию тенара."],examGood:"Вы выбрали исследование, которое проверяет локализацию. Сначала сравните I–III пальцы с V пальцем, затем оцените тенар.",examWrong:"Этот выбор не проверяет вашу нейроанатомическую гипотезу. Вернитесь к территории чувствительности и двигательной функции.",diagnosisGood:"Локализация и ключевые признаки согласованы. Сформулируйте, какие данные всё ещё нужны для клинического подтверждения.",diagnosisPartial:"Название диагноза похоже на рабочую гипотезу, но преподавателю важно увидеть ход рассуждения: нерв, уровень поражения и два поддерживающих признака.",diagnosisWrong:"Не спешите менять весь диагноз. Сначала найдите конкретный признак, который противоречит выбранной локализации."},
  EN:{history:["Good start. Now clarify the sensory distribution across the fingers.","You established the timing. Relate nocturnal worsening to a possible compression level.","Absence of neck pain weakens a cervical hypothesis but does not exclude it by itself.","Reduced dexterity is functionally important. Now test thenar motor function."],examGood:"This examination tests localization. Compare digits I–III with digit V, then assess the thenar muscles.",examWrong:"This choice does not test your neuroanatomical hypothesis. Return to sensory territory and motor function.",diagnosisGood:"Your localization and key findings are coherent. State what would still be needed for clinical confirmation.",diagnosisPartial:"The diagnostic label may fit, but show your reasoning: nerve, lesion level, and two supporting findings.",diagnosisWrong:"Do not replace the whole diagnosis yet. First identify the finding that contradicts your chosen localization."},
@@ -32,8 +31,8 @@ const teacherBranches = {
 } as const;
 const dialogueCopy = {
  RU:{label:"Что вы хотите спросить у пациента?",send:"Спросить",student:"Студент",patient:"Пациент",teacher:"Наставник",known:"Что уже известно",retry:"Повторить ошибочные решения",theory:"Повторить теорию",summary:"Итог по случаю",voiceTeacher:"Озвучить комментарий наставника",handMap:"Карта чувствительности",unknown:"Я не совсем понял вопрос. Уточните, что именно вы хотите узнать.",supported:"Вывод согласуется с уже собранными данными. Какой следующий признак поможет его проверить?",partial:"В выводе есть верная часть, но данных пока недостаточно. Что ещё нужно уточнить?",contradicted:"Этот вывод не совпадает с частью собранных данных. Найдите признак, который ему противоречит.",uncertain:"Это пока гипотеза. Сформулируйте, каким наблюдением вы могли бы её проверить.",diagGood:"Диагноз и обоснование согласуются с локализацией и симптомами.",diagPartial:"Диагноз возможен, но обоснование неполное. Добавьте локализацию и ключевой признак.",diagWrong:"Диагноз противоречит собранным данным. Сопоставьте зоны срединного и локтевого нервов."},
- EN:{label:"What would you like to ask the patient?",send:"Ask",student:"Student",patient:"Patient",teacher:"Mentor",known:"What we know so far",retry:"Retry incorrect decisions",theory:"Review theory",summary:"Case summary",voiceTeacher:"Speak mentor feedback",handMap:"Sensory map",unknown:"I did not quite understand. Please clarify what you want to know.",supported:"Your inference fits the data collected so far. Which finding would test it next?",partial:"Part of the inference is reasonable, but the evidence is incomplete. What else should you clarify?",contradicted:"This inference conflicts with part of the collected data. Identify the finding that contradicts it.",uncertain:"Treat this as a hypothesis for now. What observation could test it?",diagGood:"The diagnosis and reasoning fit the localization and symptom pattern.",diagPartial:"The diagnosis may fit, but the reasoning is incomplete. Add the localization and a key finding.",diagWrong:"The diagnosis conflicts with the collected findings. Compare median and ulnar nerve territories."},
- KZ:{label:"Пациенттен не сұрағыңыз келеді?",send:"Сұрау",student:"Студент",patient:"Пациент",teacher:"Тәлімгер",known:"Қазір не белгілі",retry:"Қате шешімдерді қайталау",theory:"Теорияны қайталау",summary:"Жағдай қорытындысы",voiceTeacher:"Тәлімгер пікірін дыбыстау",handMap:"Сезімталдық картасы",unknown:"Сұрақты толық түсінбедім. Нені білгіңіз келетінін нақтылаңыз.",supported:"Қорытынды жиналған деректерге сәйкес. Оны келесі қандай белгімен тексеруге болады?",partial:"Қорытындының бір бөлігі дұрыс, бірақ дерек жеткіліксіз. Тағы нені нақтылау керек?",contradicted:"Бұл қорытынды жиналған деректердің бір бөлігіне қайшы. Қай белгі қайшы екенін табыңыз.",uncertain:"Әзірге бұл гипотеза. Оны қандай бақылаумен тексеруге болады?",diagGood:"Диагноз бен негіздеме локализация және симптомдармен сәйкес.",diagPartial:"Диагноз мүмкін, бірақ негіздеме толық емес. Локализация мен негізгі белгіні қосыңыз.",diagWrong:"Диагноз жиналған деректерге қайшы. Ортаңғы және шынтақ жүйке аймақтарын салыстырыңыз."}
+ EN:{label:"What would you like to ask the patient?",send:"Ask",student:"Student",patient:"Patient",teacher:"Mentor",known:"What we know so far",retry:"Retry incorrect decisions",theory:"Review theory",summary:"Case summary",voiceTeacher:"Speak mentor feedback",handMap:"Sensory map",unknown:"I did not quite understand. Please clarify what you want to know.",supported:"Your inference fits the data collected so far. Which finding would test it next?",partial:"Part of the inference is reasonable, but the evidence is incomplete. What else should you clarify?",contradicted:"This inference conflicts with part of the collected data. Identify the finding that contradicts it.",uncertain:"Treat this as a hypothesis for now. What observation could test it?",diagGood:"The selected diagnosis fits the localization and symptom pattern.",diagPartial:"The diagnosis may fit, but the reasoning is incomplete. Add the localization and a key finding.",diagWrong:"The diagnosis conflicts with the collected findings. Compare median and ulnar nerve territories."},
+ KZ:{label:"Пациенттен не сұрағыңыз келеді?",send:"Сұрау",student:"Студент",patient:"Пациент",teacher:"Тәлімгер",known:"Қазір не белгілі",retry:"Қате шешімдерді қайталау",theory:"Теорияны қайталау",summary:"Жағдай қорытындысы",voiceTeacher:"Тәлімгер пікірін дыбыстау",handMap:"Сезімталдық картасы",unknown:"Сұрақты толық түсінбедім. Нені білгіңіз келетінін нақтылаңыз.",supported:"Қорытынды жиналған деректерге сәйкес. Оны келесі қандай белгімен тексеруге болады?",partial:"Қорытындының бір бөлігі дұрыс, бірақ дерек жеткіліксіз. Тағы нені нақтылау керек?",contradicted:"Бұл қорытынды жиналған деректердің бір бөлігіне қайшы. Қай белгі қайшы екенін табыңыз.",uncertain:"Әзірге бұл гипотеза. Оны қандай бақылаумен тексеруге болады?",diagGood:"Таңдалған диагноз зақым орны мен симптомдарға сәйкес.",diagPartial:"Диагноз мүмкін, бірақ негіздеме толық емес. Локализация мен негізгі белгіні қосыңыз.",diagWrong:"Диагноз жиналған деректерге қайшы. Ортаңғы және шынтақ жүйке аймақтарын салыстырыңыз."}
 } as const;
 
 function classifyQuestion(q:string, language:Language){
@@ -43,16 +42,11 @@ function classifyQuestion(q:string, language:Language){
  [/finger|thumb|index|middle|little|pinky/,/night|when|sleep|time/,/neck|cervical/,/weak|hold|grip|drop|object/];
  return groups.findIndex(x=>x.test(v));
 }
-function classifyStatement(q:string, language:Language):ReasoningLevel{
- const v=q.toLowerCase();
- const median=language==="RU"?/средин|карпал|запяст/:language==="KZ"?/ортаңғы жүйке|карпал/:/median|carpal/;
- const ulnar=language==="RU"?/локтев/:language==="KZ"?/шынтақ жүйке/:/ulnar/;
- const evidence=language==="RU"?/пал|ноч|онем/:language==="KZ"?/саусақ|түн|ұю/:/finger|night|numb/;
- if(ulnar.test(v)) return "contradicted";
- if(median.test(v)&&evidence.test(v)) return "supported";
- if(median.test(v)) return "partial";
- return "uncertain";
-}
+const freeTextFeedback = {
+ RU:"Письменное обоснование сохранено без автоматической оценки. Сверьте чувствительность I–III пальцев и мизинца с картой иннервации, затем выберите диагноз.",
+ EN:"Your written reasoning is saved without automated grading. Compare sensation in digits I–III and the little finger with the innervation map, then choose a diagnosis.",
+ KZ:"Жазбаша негіздемеңіз автоматты бағалаусыз сақталды. I–III саусақтар мен шынашақтың сезімталдығын жүйкелену картасымен салыстырып, диагнозды таңдаңыз.",
+} as const;
 
 const text = {
   RU: {
@@ -109,16 +103,11 @@ export default function VirtualPatient({ language }: { language: Language }) {
   const [showOptions, setShowOptions] = useState(false);
   const [questionText, setQuestionText] = useState("");
   const [dialogue, setDialogue] = useState<Array<{ question: string; reply: string; feedback?: string }>>([]);
-  const [diagnosisAssessment, setDiagnosisAssessment] = useState<"good" | "partial" | "review" | null>(null);
   useEffect(() => {
     const restored = readPatientProgress();
     setProgress(restored);
     const pending = restored.answers.findIndex(value => value === null);
     setStage(pending < 0 ? 5 : pending);
-    if (restored.answers[4] !== null && restored.diagnosisText.trim()) {
-      const level = classifyStatement(restored.diagnosisText, language);
-      setDiagnosisAssessment(level === "supported" ? "good" : level === "partial" ? "partial" : "review");
-    }
     setReady(true);
   }, [language]);
   const c = text[language];
@@ -152,18 +141,14 @@ export default function VirtualPatient({ language }: { language: Language }) {
     if (patientAnswerTextStatus(clean,"question") !== "ready") return;
     const looksLikeStatement = /(^|\s)(думаю|считаю|полагаю|это|диагноз|because|think|diagnosis|болуы|деп ойлаймын)(\s|[.,!:;?]|$)/i.test(clean);
     const index = looksLikeStatement ? -1 : classifyQuestion(clean, language);
-    const reasoning = looksLikeStatement ? classifyStatement(clean, language) : null;
-    const reply = index >= 0 ? c.replies[index] : reasoning ? d[reasoning] : d.unknown;
-    setDialogue(items => [...items, { question: clean, reply, feedback: reasoning ? d[reasoning] : undefined }]);
+    const reply = index >= 0 ? c.replies[index] : looksLikeStatement ? d.uncertain : d.unknown;
+    setDialogue(items => [...items, { question: clean, reply, feedback: looksLikeStatement ? d.uncertain : undefined }]);
     setQuestionText("");
     if (index >= 0) ask(index);
-    if (reasoning) speakTeacher(reply); else speakPatient(reply);
+    if (looksLikeStatement) speakTeacher(reply); else speakPatient(reply);
   }
   function evaluateDiagnosis() {
     if (!ready || patientAnswerTextStatus(progress.diagnosisText) !== "ready") return;
-    const level = classifyStatement(progress.diagnosisText, language);
-    const result = level === "supported" ? "good" : level === "partial" ? "partial" : "review";
-    setDiagnosisAssessment(result);
     setShowOptions(true);
   }
   function select(index: number) {
@@ -201,7 +186,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
     utterance.volume = Math.min(1, masterVolume * patientVolume);
     window.speechSynthesis.speak(utterance);
   }
-  function reset() { if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel(); const cleared = emptyPatientProgress(); update(cleared); setStage(0); setShowOptions(false); setQuestionText(""); setDialogue([]); setDiagnosisAssessment(null); }
+  function reset() { if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel(); const cleared = emptyPatientProgress(); update(cleared); setStage(0); setShowOptions(false); setQuestionText(""); setDialogue([]); }
   const tb = teacherBranches[language];
   const lastAsked = progress.asked.length ? progress.asked[progress.asked.length - 1] : -1;
   const teacherNow = stage === 0
@@ -209,10 +194,9 @@ export default function VirtualPatient({ language }: { language: Language }) {
     : stage === 1
       ? (selected === null ? c.tasks[1] : selected === 0 ? tb.examGood : tb.examWrong)
       : stage < 4 ? (selected === null ? (language === "RU" ? "Выберите действие и объясните, проверяет ли оно вашу текущую гипотезу." : language === "KZ" ? "Әрекетті таңдап, оның гипотезаңызды тексеретінін түсіндіріңіз." : "Choose an action and explain whether it tests your current hypothesis.") : selected === 0 ? tb.examGood : tb.examWrong)
-      : diagnosisAssessment === "good" ? tb.diagnosisGood
-        : diagnosisAssessment === "partial" ? tb.diagnosisPartial
-        : diagnosisAssessment === "review" ? tb.diagnosisWrong
-        : diagnosisCopy[language].note;
+      : progress.answers[4] !== null
+        ? (progress.answers[4] === 0 ? tb.diagnosisGood : tb.diagnosisWrong)
+        : showOptions ? freeTextFeedback[language] : diagnosisCopy[language].note;
   return <article className={styles.patient}>
     <h1>{c.title}</h1><p>{c.intro}</p>
     <VirtualPatientPreview key={language} moduleId={1} caseId="original" language={language} taskHeadingRef={stageTaskRef} />
@@ -247,7 +231,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
           <VoiceTextarea language={language} label={diagnosisCopy[language].label} rows={4} maxLength={5000} value={progress.diagnosisText} aria-describedby={textHintId} disabled={!ready} onValue={text => update({ ...progress, diagnosisText: text })} />
           <p id={textHintId} data-testid="vp-m1-answer-hint">{diagnosisStatus === "placeholder" ? writing.placeholder : diagnosisStatus === "too-short" ? writing.short : diagnosisCopy[language].note}</p>
           {!showOptions && selected === null && <button type="button" data-testid="vp-m1-compare" disabled={!ready || diagnosisStatus !== "ready"} onClick={evaluateDiagnosis}>{diagnosisCopy[language].compare}</button>}
-          {diagnosisAssessment && <div className={styles.teacherDecision} role="status"><strong>{d.teacher}:</strong><p>{teacherNow}</p><button type="button" onClick={() => speakTeacher(teacherNow)}>🔊 {d.voiceTeacher}</button></div>}
+          {(showOptions || selected !== null) && <div className={styles.teacherDecision} role="status"><strong>{d.teacher}:</strong><p>{teacherNow}</p><button type="button" onClick={() => speakTeacher(teacherNow)}>🔊 {d.voiceTeacher}</button></div>}
         </div>}
         {stage === 0 ? <div>
           <VoiceTextarea language={language} label={d.label} rows={2} maxLength={500} value={questionText} aria-describedby={textHintId} disabled={!ready} onValue={setQuestionText} />
@@ -303,7 +287,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
       </aside>
     </div>
     {ready && answered === 6 && getEarlyClinicalMedia(1,"original") && <M21SupplementalVideo moduleId={1} caseId="original" language={language} title={d.summary} summary={c.saved} summaryByLanguage={earlyOriginalFilmTranscript.review} />}
-    {answered === 6 && <section role="status" className={styles.finished}><h3>{d.summary}</h3><p>{diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong}</p><button type="button" onClick={() => speakTeacher(diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong)}>🔊 {d.voiceTeacher}</button><p>{c.independent}: {progress.firstTryCorrect.filter(Boolean).length} / 6. {c.saved}</p><div className={styles.actions}><button type="button" onClick={() => { const firstWrong = progress.firstTryCorrect.findIndex(value => !value); const restart = firstWrong < 0 ? 0 : firstWrong; const cleared = emptyPatientProgress(); update({...cleared, asked: restart > 0 ? progress.asked : [], answers: progress.answers.map((value,index) => index < restart ? value : null), firstTryCorrect: progress.firstTryCorrect.map((value,index) => index < restart && value), diagnosisText:restart>4 ? progress.diagnosisText : ""}); setStage(restart); setShowOptions(false); if(restart<=4)setDiagnosisAssessment(null); }}>{d.retry}</button><Link href={`/modules/1/theory?lang=${language}`}>{d.theory}</Link><Link href={`/modules/1/progress?lang=${language}`}>{c.progress}</Link></div></section>}
+    {answered === 6 && <section role="status" className={styles.finished}><h3>{d.summary}</h3><p>{progress.answers[4] === 0 ? d.diagGood : d.diagWrong}</p><button type="button" onClick={() => speakTeacher(progress.answers[4] === 0 ? d.diagGood : d.diagWrong)}>🔊 {d.voiceTeacher}</button><p>{c.independent}: {progress.firstTryCorrect.filter(Boolean).length} / 6. {c.saved}</p><div className={styles.actions}><button type="button" onClick={() => { const firstWrong = progress.firstTryCorrect.findIndex(value => !value); const restart = firstWrong < 0 ? 0 : firstWrong; const cleared = emptyPatientProgress(); update({...cleared, asked: restart > 0 ? progress.asked : [], answers: progress.answers.map((value,index) => index < restart ? value : null), firstTryCorrect: progress.firstTryCorrect.map((value,index) => index < restart && value), diagnosisText:restart>4 ? progress.diagnosisText : ""}); setStage(restart); setShowOptions(false); }}>{d.retry}</button><Link href={`/modules/1/theory?lang=${language}`}>{d.theory}</Link><Link href={`/modules/1/progress?lang=${language}`}>{c.progress}</Link></div></section>}
     <button type="button" className={styles.reset} onClick={reset}>{c.reset}</button>
     {ready && answered === 6 && <section data-testid="vp-m1-provenance" className={styles.sources}>
       <h3>{c.sources}</h3><p>{getLegacyClinicalProvenance(1,language)?.adaptationNote}</p>
