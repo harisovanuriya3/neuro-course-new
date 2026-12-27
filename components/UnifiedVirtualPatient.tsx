@@ -203,7 +203,14 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
     {state.current === 0 && batchPatientMedia[caseId]?.intro && <details data-testid="vp-case-preview" className={styles.casePreview}>
-      <summary>{({RU:"Короткий предпросмотр без подсказок",EN:"Short preview without hints",KZ:"Жауапқа ишарасыз қысқа бейне"})[language]}</summary>
+      <summary>
+        <span className={styles.previewPlay} aria-hidden="true">▶</span>
+        <span className={styles.previewCopy}>
+          <strong>{({RU:"Смотреть короткое видео",EN:"Watch the short preview",KZ:"Қысқа бейнені көру"})[language]}</strong>
+          <small>{({RU:"Без подсказок и ответов",EN:"No hints or answers",KZ:"Ишаралар мен жауаптар жоқ"})[language]}</small>
+        </span>
+        <span className={styles.previewChevron} aria-hidden="true">⌄</span>
+      </summary>
       <M21SupplementalVideo key={language} previewIntro caseId={caseId} language={language} title={scenario.title} summary={batchPatientMedia[caseId].intro![language]} />
     </details>}
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
