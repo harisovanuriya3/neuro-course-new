@@ -213,3 +213,6 @@
 }
 .casePreview .previewAction button:hover { background: #064758; }
 .casePreview .previewAction button:focus-visible { outline: 3px solid #0a7190; outline-offset: 3px; }
+
+.stageTaskHeading { scroll-margin-top: 5.5rem; }
+.stageTaskHeading:focus-visible { outline: 2px solid #0a7190; outline-offset: 3px; border-radius: 4px; }

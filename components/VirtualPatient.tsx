@@ -2,7 +2,7 @@
 
 import VirtualPatientPreview, { VirtualPatientStagesHeading } from "./VirtualPatientPreview";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import type { Language } from "../content/course";
@@ -99,6 +99,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
   const [ready, setReady] = useState(false);
   const textHintId = useId();
   const stageHeadingId = useId();
+  const stageTaskRef = useRef<HTMLHeadingElement>(null);
   const [stage, setStage] = useState(0);
   const [showOptions, setShowOptions] = useState(false);
   const [questionText, setQuestionText] = useState("");
@@ -211,7 +212,16 @@ export default function VirtualPatient({ language }: { language: Language }) {
     <h1>{c.title}</h1><p>{c.intro}</p>
     <VirtualPatientPreview key={language} caseId="original" language={language} stageHeadingId={stageHeadingId} />
     <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
-    <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={()=>{if(!locked)setStage(i)}}><span>{i+1}</span><b>{name}</b>{locked&&<i aria-hidden="true">🔒</i>}</button>})}</nav><p className={styles.stageHelp}>{language==="RU"?"Этапы открываются по порядку. Завершите текущий этап, чтобы открыть следующий.":language==="KZ"?"Кезеңдер ретімен ашылады. Келесі кезеңді ашу үшін ағымдағы кезеңді аяқтаңыз.":"Stages open in order. Complete the current stage to unlock the next one."}</p>
+    <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} aria-current={i===stage ? "step" : undefined} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={() => {
+      if (locked) return;
+      setStage(i);
+      requestAnimationFrame(() => {
+        const target = stageTaskRef.current;
+        if (!target) return;
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: "start" });
+      });
+    }}><span>{i+1}</span><b>{name}</b>{locked&&<i aria-hidden="true">🔒</i>}</button>})}</nav><p className={styles.stageHelp}>{language==="RU"?"Этапы открываются по порядку. Завершите текущий этап, чтобы открыть следующий.":language==="KZ"?"Кезеңдер ретімен ашылады. Келесі кезеңді ашу үшін ағымдағы кезеңді аяқтаңыз.":"Stages open in order. Complete the current stage to unlock the next one."}</p>
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <details className={styles.voiceMixer}>
       <summary>🔊 {language === "RU" ? "Микшер голосов" : language === "KZ" ? "Дауыс микшері" : "Voice mixer"}</summary>
@@ -232,7 +242,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         <p className={styles.situation}>{c.situation}</p>
         <p className={styles.counter}>{c.stage} {stage + 1} / 6 · {answered} / 6</p>
         <progress value={answered} max={6} aria-label={c.stage} />
-        <h2>{stage===0?c.tasks[0]:stages[stage]}</h2>
+        <h2 ref={stageTaskRef} tabIndex={-1} className={styles.stageTaskHeading} data-testid="vp-m1-stage-task">{stage===0?c.tasks[0]:stages[stage]}</h2>
         {stage === 4 && <div>
           <VoiceTextarea language={language} label={diagnosisCopy[language].label} rows={4} maxLength={5000} value={progress.diagnosisText} aria-describedby={textHintId} disabled={!ready} onValue={text => update({ ...progress, diagnosisText: text })} />
           <p id={textHintId} data-testid="vp-m1-answer-hint">{diagnosisStatus === "placeholder" ? writing.placeholder : diagnosisStatus === "too-short" ? writing.short : diagnosisCopy[language].note}</p>

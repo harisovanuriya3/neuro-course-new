@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useId, useMemo, useState } from "react";
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Language } from "../content/course";
 import { defaultVirtualPatientId, getVirtualPatientScenario, listVirtualPatientCases } from "../content/virtual-patients";
 import AuditoryCaseVideo from "./AuditoryCaseVideo";
@@ -100,6 +100,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
   const ready = loadedKey === storageKey;
   const answerHintId = useId();
   const stageHeadingId = useId();
+  const stageTaskRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     if (loadedKey === storageKey) return;
@@ -212,7 +213,16 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
     <nav className={styles.stageNav} aria-label={c.stage}>
       {scenario.stages.map((item, index) => {
         const locked = !ready || index > state.unlocked;
-        return <button key={item.id} type="button" className={index === state.current ? styles.activeStage : undefined} data-locked={locked || undefined} aria-disabled={locked} aria-current={index === state.current ? "step" : undefined} title={locked ? c.locked : undefined} onClick={() => { if (!locked) setState((value) => ({ ...value, current: index })); }}><span>{index + 1}</span><b>{item.title}</b>{locked && <i aria-hidden="true">🔒</i>}</button>;
+        return <button key={item.id} type="button" className={index === state.current ? styles.activeStage : undefined} data-locked={locked || undefined} aria-disabled={locked} aria-current={index === state.current ? "step" : undefined} title={locked ? c.locked : undefined} onClick={() => {
+          if (locked) return;
+          setState((value) => value.current === index ? value : ({ ...value, current: index }));
+          requestAnimationFrame(() => {
+            const target = stageTaskRef.current;
+            if (!target) return;
+            target.focus({ preventScroll: true });
+            target.scrollIntoView({ block: "start" });
+          });
+        }}><span>{index + 1}</span><b>{item.title}</b>{locked && <i aria-hidden="true">🔒</i>}</button>;
       })}
     </nav>
     <p className={styles.stageHelp}>{c.stagesLocked}</p>
@@ -227,7 +237,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       </aside>
       <section className={styles.workspace} aria-labelledby="vp-stage-title">
         <div className={styles.stageCount}>{c.stage} {state.current + 1}/6</div>
-        <h2 id="vp-stage-title">{stage.title}</h2>
+        <h2 id="vp-stage-title" ref={stageTaskRef} tabIndex={-1} className={styles.stageTaskHeading}>{stage.title}</h2>
         {previousOption && <div className={styles.response} data-testid="branch-consequence"><h3>{c.history}</h3><p>{previousOption.response}</p></div>}
         <section className={styles.situationCard}><h3>{c.situation}</h3><p>{stage.situation}</p></section>
         <section className={styles.dataCard}><h3>{c.newData}</h3><p>{stage.newData}</p></section>
