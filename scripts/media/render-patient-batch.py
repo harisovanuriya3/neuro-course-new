@@ -1,5 +1,6 @@
 from PIL import Image,ImageDraw,ImageFont
 from pathlib import Path
+from patient_opening_art import draw_opening, poster
 import argparse, subprocess, os, math, wave, textwrap, tempfile, json, shutil
 a=argparse.ArgumentParser()
 a.add_argument('spec');a.add_argument('case');a.add_argument('lang');a.add_argument('output')
@@ -54,13 +55,7 @@ def picture(i,p):
   d.rounded_rectangle((18,68,18+522*min(1,p),73),2,fill=color)
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
-   # Opening cards never render case-specific answer diagrams or study results.
-   for j,x in enumerate((156,375)):
-    d.rounded_rectangle((x-27,97,x+27,154),9,outline=color,width=3)
-    for k in range(3):
-     y=109+13*k
-     d.line((x-16,y,x-16+32*min(1,ease+(j-k)*.10),y),fill=color,width=2)
-   arr(d,195,126,195+139*ease,126,(117,161,170))
+   draw_opening(d, draw, m["published"], p)
   elif draw=="reach":
    for j, v in enumerate((6,4,2)):
      x=196+j*82;y=165-v*10*ease
@@ -281,6 +276,8 @@ with tempfile.TemporaryDirectory(prefix=name) as tmp:
    w.writeframes(raw+b'\0'*(audioframes*2-len(raw)));total_frames+=n
  (folder/(name+'.vtt')).write_text('WEBVTT\n\n'+'\n\n'.join(f'{timing(a)} --> {timing(b)}\n'+textwrap.fill(line,42) for a,b,line in cues)+'\n',encoding='utf-8')
  out=folder/(name+'.mp4')
+ if args.intro and l=='ru':
+  poster(m['draw'],m['published']).save(folder/(m['media']+'-intro-poster.webp'),quality=87)
  proc=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',str(aud),'-c:v','libx264','-preset','veryfast','-crf','25','-pix_fmt','yuv420p','-c:a','aac','-b:a','56k','-af','loudnorm=I=-18:TP=-1.8:LRA=10','-ar','48000','-metadata:s:a:0','language='+tag,'-movflags','+faststart','-shortest',str(out)],stdin=subprocess.PIPE)
  for i,n,_ in sounds:
   for j in range(n):proc.stdin.write(picture(i,j/max(1,n-1)).tobytes())

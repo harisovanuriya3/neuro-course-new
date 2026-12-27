@@ -1,0 +1,133 @@
+"""Narrative preview artwork. No patient likenesses, readouts, or answer cues."""
+import math
+from PIL import Image, ImageDraw
+
+INK="#193c4a"
+TEAL="#137e80"
+SKIN="#c99172"
+GOLD="#e7ac59"
+
+def draw_opening(d, kind, published, phase):
+    """Wide illustrated vignette with low-amplitude motion, never clinical data."""
+    room = kind in {"column","pressure-pulse"} or (kind=="opening" and published)
+    wall = "#e5eeea" if room else "#e7eff3"
+    d.rounded_rectangle((16,64,544,189),11,fill=wall)
+    for y in range(76,187,8):
+        d.line((28,y,530,y),fill="#edf3f2" if room else "#edf3f4")
+    d.polygon([(22,162),(537,162),(542,181),(533,188),(26,188),(18,180)],fill="#d9e5e5")
+    def rr(box,r=5,fill=INK,outline=None,w=1):
+        d.rounded_rectangle(box,r,fill=fill,outline=outline,width=w)
+    def ellipse(box,c): d.ellipse(box,fill=c)
+    def line(points,c=INK,w=3): d.line(points,fill=c,width=w,joint="curve")
+    def limb(points,c,w):
+        line(points,c,w)
+        r=w/2
+        for x,y in points:
+            ellipse((x-r,y-r,x+r,y+r),c)
+    def person(x,y,shirt,hair,flip=False,coat=False):
+        sign=-1 if flip else 1
+        rr((x-25,y+17,x+25,y+53),15,shirt)
+        rr((x-7,y+10,x+7,y+26),4,SKIN)
+        ellipse((x-14,y-17,x+14,y+18),hair)
+        ellipse((x-12,y-10,x+12,y+16),SKIN)
+        d.polygon([(x-13,y-2),(x+11,y-7),(x+12,y-15),(x-9,y-14)],fill=hair)
+        eye=x+4*sign
+        if int(phase*3.4)%4==3:
+            line((eye-2,y+1,eye+2,y+1),INK,1)
+        else:
+            ellipse((eye-1,y,eye+1,y+2),INK)
+        line((x+sign*4,y+9,x+sign*8,y+8),"#815951",1)
+        if coat:
+            line([(x-8,y+20),(x,y+31),(x+8,y+21)],"#96b7bc",2)
+            rr((x+11,y+34,x+21,y+38),2,"#73acb6")
+    def desk(x,y,w):
+        rr((x,y,x+w,y+8),3,"#b07d59")
+        for dx in (11,w-11): rr((x+dx,y+8,x+dx+6,184),1,"#678994")
+    def window(x):
+        rr((x,75,x+74,123),5,"#a8c9d2")
+        rr((x+4,79,x+70,119),2,"#d9eef1")
+        line([(x+37,79),(x+37,119)],"#b0d0d7",2)
+        d.polygon([(x+7,116),(x+27,91),(x+32,91),(x+13,118)],fill="#f1f7f6")
+    def monitor(x,y,w=88):
+        rr((x,y,x+w,y+49),5,INK)
+        rr((x+4,y+4,x+w-4,y+43),3,"#345967")
+        # Glare, not an interpreted signal or a numeric result.
+        d.polygon([(x+8,y+38),(x+32,y+8),(x+45,y+8),(x+21,y+38)],fill="#426774")
+        ellipse((x+w-12,y+45,x+w-9,y+48),GOLD)
+        rr((x+w//2-3,y+48,x+w//2+3,y+58),2,"#627f87")
+        rr((x+w//2-19,y+58,x+w//2+19,y+62),2,"#627f87")
+    t=math.sin(2*math.pi*phase)
+    if kind=="voltage":
+        window(57)
+        desk(97,159,373)
+        monitor(322,91)
+        # Covered preparation and two probes; a blank monitor prevents answer leakage.
+        ellipse((151,137,275,160),"#b1cad1")
+        ellipse((157,139,269,156),"#a4d9d6")
+        d.arc((154,133,273,153),180,360,fill="#eef9f7",width=3)
+        rr((196,111,203,142),2,INK); rr((239,111,246,141),2,INK)
+        d.arc((197,84,350,135),181,349,fill=TEAL,width=2)
+        d.arc((241,96,355,137),181,349,fill="#7196a3",width=2)
+        for dx in (0,19,42): ellipse((167+dx,143,172+dx,145),"#d8f4f0")
+        rr((422,113,440,158),4,"#839eaa")
+        rr((426,105,436,115),2,"#5c7787")
+    elif kind=="overshoot":
+        window(50); desk(144,152,312)
+        person(173,107,"#367d88","#3e414f")
+        limb([(189,138),(210,147),(278+2*t,137)],SKIN,10)
+        ellipse((278,111,390,155),"#456674")
+        ellipse((283,113,385,150),"#e9f2ee")
+        for x,y in [(294,136),(307,126),(324,120),(342,120),(360,126),(373,135)]:
+            line((x,y,x+1,y+4),"#648891",2)
+        line([(334,139),(366,121)],GOLD,2)
+        limb([(335,139),(291+2*t,135)],TEAL,8)
+        ellipse((325,133,345,146),INK)
+        ellipse((284+2*t,129,296+2*t,141),SKIN)
+    elif kind=="column":
+        window(64)
+        rr((119,139,190,151),5,"#6897a1")
+        rr((127,149,135,181),2,"#678994")
+        rr((177,148,185,181),2,"#678994")
+        person(265,97,TEAL,"#404756")
+        limb([(254,141),(244,157),(242,178)],"#345561",10)
+        limb([(275,141),(281,158),(280,178)],"#345561",10)
+        limb([(238,180),(249,180)],INK,6); limb([(277,181),(290,181)],INK,6)
+        person(357,97,"#f3f7f3","#494452",True,True)
+        limb([(341,127),(329,138),(311,139+t)],SKIN,7)
+        rr((374,129,395,157),3,"#b48d68"); rr((377,132,391,154),2,"#f4f0e8")
+    elif kind=="pressure-pulse":
+        window(53); desk(156,153,310)
+        person(177,105,"#508e96","#414652")
+        limb([(188,131),(218,145),(268,147)],SKIN,13)
+        rr((208,135,229,151),4,INK); line([(228,145),(249,157),(318,153),(350,145)],TEAL,2)
+        monitor(348,90,77)
+        rr((285,140,318,151),3,"#d0dedf",outline="#96b2ba")
+        line((291,144,310,144),"#a3bbc0",1)
+    elif published:
+        window(236); desk(205,154,158)
+        person(152,104,TEAL,"#423b47")
+        person(394,104,"#f7faf6","#414957",True,True)
+        limb([(169,137),(188,149),(212,149+t)],SKIN,8)
+        limb([(377,134),(355,147),(330,145-t)],SKIN,8)
+        d.polygon([(262,137),(304,137),(317,152),(250,152)],fill="#8aa9aa")
+        d.polygon([(265,139),(300,139),(310,149),(257,149)],fill="#fcf7ea")
+        line((271,143,298,143),"#b6c3b9",1)
+    else:
+        window(63); desk(161,154,302)
+        person(173,107,"#3b818c","#47424a")
+        limb([(189,134),(212,148),(249,148+t)],SKIN,8)
+        monitor(290,89,91)
+        rr((248,146,299,153),2,"#7796a0")
+        line((252,149,294,149),"#b7cdd1",1)
+        rr((392,131,407,153),4,"#c49253"); ellipse((393,129,406,134),"#dba863")
+        d.arc((405,135,415,147),-88,86,fill="#a97643",width=2)
+    # Thin border keeps the art distinct from the transcript.
+    rr((16,64,544,189),11,None,"#b7cacf",1)
+
+def poster(kind, published):
+    im=Image.new("RGB",(560,316),"#143941")
+    draw_opening(ImageDraw.Draw(im),kind,published,.25)
+    crop=im.crop((16,64,545,190))
+    im=Image.new("RGB",(560,316),"#143941")
+    im.paste(crop,(15,95))
+    return im

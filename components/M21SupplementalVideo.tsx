@@ -41,7 +41,7 @@ export default function M21SupplementalVideo({ caseId, language, title, summary,
        {(["RU","EN","KZ"] as const).map(lang=><option key={lang} value={lang}>{languageName[lang]}</option>)}
      </select>
    </label>
-   <video key={code} className={styles.m21WideVideo} aria-label={label} controls playsInline preload="none" width={960} height={540} onError={()=>setFailed(true)}>
+   <video key={code} className={styles.m21WideVideo} aria-label={label} controls playsInline poster={previewIntro ? "/media/patients/"+name+"-intro-poster.webp" : undefined} preload="none" width={960} height={540} onError={()=>setFailed(true)}>
      <source src={path+".mp4"} type="video/mp4" onError={()=>setFailed(true)} />
      <track kind="captions" srcLang={code} label={copy[audioLanguage].caption} src={path+".vtt"} default />
    </video>
