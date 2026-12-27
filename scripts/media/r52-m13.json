@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "aim-before-and-after",
+  "stageId": "vp-13-aim-before-and-after-remove",
+  "media": "m13-aim-before-and-after-r52",
+  "draw": "clinic-m13",
+  "published": false,
+  "credit": "Prism adaptation in spinocerebellar ataxia type 2 (2007), primary matched study · https://pubmed.ncbi.nlm.nih.gov/17507059/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Промах до и после",
+    "en": "Missing before and after",
+    "kk": "Бұрынғы және кейінгі мүлт кету"
+  },
+  "intro": {
+    "ru": [
+      "Промах до и после",
+      "Вымышленному пациенту с атаксией трудно привыкать к изменённому зрительному ориентиру."
+    ],
+    "en": [
+      "Missing before and after",
+      "A fictional patient with spinocerebellar ataxia type 2 reports adapting slowly to a shifted visual reference."
+    ],
+    "kk": [
+      "Бұрынғы және кейінгі мүлт кету",
+      "Жұлын-мишық атаксиясының 2 түрі бар ойдан шығарылған пациент өзгерген көру бағдарына баяу бейімделетінін айтады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Проба до изменения",
+      "Без сдвига пациент достаёт цель; направление промахов переменное."
+    ],
+    [
+      "Первая ошибка",
+      "С оптическим сдвигом вправо первые достигательные движения уходят вправо."
+    ],
+    [
+      "Сдвиг убирают",
+      "После снятия призм первые движения уходят влево; этот эффект заметен и сравним с контролем."
+    ]
+  ],
+  "en": [
+    [
+      "Before the shift",
+      "Without the shift he reaches the target; any errors vary in direction."
+    ],
+    [
+      "Initial error",
+      "With a rightward visual shift, initial reaches land to the right."
+    ],
+    [
+      "Displacement removed",
+      "After removal initial reaches miss left; the effect is evident and comparable to controls."
+    ]
+  ],
+  "kk": [
+    [
+      "Өзгеріске дейінгі сынақ",
+      "Ығысусыз пациент нысанаға жетеді; мүлт кету бағыттары әртүрлі."
+    ],
+    [
+      "Алғашқы қате",
+      "Көру оңға ығысқанда алғашқы қол қимылы да оңға кетеді."
+    ],
+    [
+      "Ығысуды алып тастау",
+      "Призма алынғанда алғашқы қимылдар солға кетеді; әсер айқын және бақылаумен салыстырмалы."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "vp42plus-m24-04",
+  "stageId": "vp-24-vp42plus-m24-04-compare",
+  "media": "m24-vp42plus-m24-04-r52",
+  "draw": "clinic-m24",
+  "published": true,
+  "credit": "Aguglia, Gambardella and Quattrone (1991), Sleep-induced masticatory myoclonus. DOI 10.1093/sleep/14.1.80 · https://pubmed.ncbi.nlm.nih.gov/1811324/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Укус языка при засыпании",
+    "en": "Tongue biting around sleep onset",
+    "kk": "Ұйықтарда тілін тістеп алу"
+  },
+  "intro": {
+    "ru": [
+      "Укус языка при засыпании",
+      "Шестидесятитрёхлетний мужчина жаловался на бессонницу после повторных эпизодов прикусывания языка во сне."
+    ],
+    "en": [
+      "Tongue biting around sleep onset",
+      "A 63-year-old man reported disrupted sleep after repeated episodes of tongue biting in sleep."
+    ],
+    "kk": [
+      "Ұйықтарда тілін тістеп алу",
+      "63 жастағы ер адам ұйқыда тілін қайта-қайта тістеп, ұйқысының бұзылғанын айтты."
+    ]
+  },
+  "note": {
+    "ru": "Адаптация описанного случая: стадии и вопросы добавлены для обучения.",
+    "en": "Adapted from the published case; stages and questions are teaching additions.",
+    "kk": "Жарияланған жағдайға бейімделген; кезеңдер мен сұрақтар оқу үшін қосылған."
+  },
+  "ru": [
+    [
+      "Причина обращения",
+      "Повторное прикусывание языка сопровождалось нарушением сна."
+    ],
+    [
+      "Первый этап сна",
+      "События зарегистрированы на ранней стадии NREM, а не привязаны к REM."
+    ],
+    [
+      "Эпизод и пробуждение",
+      "Краткий челюстной толчок сопровождался прикусыванием и пробуждением."
+    ]
+  ],
+  "en": [
+    [
+      "Reason for referral",
+      "Repeated tongue biting accompanied disrupted sleep."
+    ],
+    [
+      "The first sleep stage",
+      "Events were recorded in early NREM rather than linked to REM."
+    ],
+    [
+      "Event and arousal",
+      "A brief jaw jerk was associated with biting and arousal."
+    ]
+  ],
+  "kk": [
+    [
+      "Келу себебі",
+      "Тілді қайталап тістеу ұйқының бұзылуымен қатар жүрген."
+    ],
+    [
+      "Ұйқының алғашқы кезеңі",
+      "Оқиғалар REM-де емес, ерте NREM кезеңінде жазылған."
+    ],
+    [
+      "Оқиға және ояну",
+      "Қысқа жақ жұлқынуы тістеу және оянумен қатар жүрген."
+    ]
+  ]
+}

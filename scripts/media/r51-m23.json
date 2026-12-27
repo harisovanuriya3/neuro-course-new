@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "the-word-for-a-pear",
+  "stageId": "vp-23-the-word-for-a-pear-comprehend",
+  "media": "m23-the-word-for-a-pear-r51",
+  "draw": "clinic-m23",
+  "published": false,
+  "credit": "Category-specific naming deficit following cerebral infarction (1985), primary case report · https://pubmed.ncbi.nlm.nih.gov/4022134/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Как назвать грушу?",
+    "en": "What is this fruit called?",
+    "kk": "Алмұрттың аты қандай?"
+  },
+  "intro": {
+    "ru": [
+      "Как назвать грушу?",
+      "Вымышленная пациентка, 59 лет, после инсульта узнаёт продукты на кухне, но стала искать названия некоторых из них."
+    ],
+    "en": [
+      "What is this fruit called?",
+      "A fictional 59-year-old recognizes foods after stroke, but now struggles to name some of them."
+    ],
+    "kk": [
+      "Алмұрттың аты қандай?",
+      "Ойдан шығарылған 59 жастағы пациент инсульттен кейін тағамдарды таниды, бірақ кейбірінің атауын таба алмайды."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Знакомое без названия",
+      "Пациентка берёт нужный фрукт по просьбе, но сама не называет его."
+    ],
+    [
+      "Парные наборы",
+      "На снимках сопоставили похожие по знакомости предметы, овощи и фрукты."
+    ],
+    [
+      "Название по предъявлению",
+      "На просьбу показать фрукт по слову отвечает лучше, чем при назывании того же изображения."
+    ]
+  ],
+  "en": [
+    [
+      "Familiar but unnamed",
+      "She selects the requested fruit but does not name it spontaneously."
+    ],
+    [
+      "Matched sets",
+      "Pictures compare objects, vegetables and fruits of similar familiarity."
+    ],
+    [
+      "Given a name",
+      "Matching the spoken fruit name to its picture is better than naming that same image."
+    ]
+  ],
+  "kk": [
+    [
+      "Таныс, бірақ атаусыз",
+      "Пациент сұралған жемісті алады, бірақ өзі атай алмайды."
+    ],
+    [
+      "Салыстырмалы жиындар",
+      "Суреттерде бірдей таныс заттар, көкөністер және жемістер салыстырылды."
+    ],
+    [
+      "Атау берілгенде",
+      "Сөзбен аталған жемісті көрсету сол суретті өзі атаудан жақсы орындалады."
+    ]
+  ]
+}

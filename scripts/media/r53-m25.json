@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "vp42plus-m25-05",
+  "stageId": "vp-25-vp42plus-m25-05-compare",
+  "media": "m25-vp42plus-m25-05-r53",
+  "draw": "clinic-m25",
+  "published": true,
+  "credit": "Robinaugh et al. (2024), Computer-Based Naming Treatment for Semantic Variant Primary Progressive Aphasia With History of Traumatic Brain Injury · https://pmc.ncbi.nlm.nih.gov/articles/PMC11000793/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слова на карточках",
+    "en": "Words on cards",
+    "kk": "Карточкадағы сөздер"
+  },
+  "intro": {
+    "ru": [
+      "Слова на карточках",
+      "У участника исследования прогрессировала трудность называния предметов. Специалисты сравнили слова, которые человек повторял, и слова вне практики."
+    ],
+    "en": [
+      "Words on cards",
+      "A research participant had progressive difficulty naming objects. Clinicians compared practiced words with words that were not trained."
+    ],
+    "kk": [
+      "Карточкадағы сөздер",
+      "Зерттеуге қатысушының зат атаудағы қиындығы біртіндеп күшейген. Мамандар жаттыққан және жаттықпаған сөздерді салыстырды."
+    ]
+  },
+  "note": {
+    "ru": "Адаптация описанного случая: стадии и вопросы добавлены для обучения.",
+    "en": "Adapted from the published case; stages and questions are teaching additions.",
+    "kk": "Жарияланған жағдайға бейімделген; кезеңдер мен сұрақтар оқу үшін қосылған."
+  },
+  "ru": [
+    [
+      "Начальная жалоба",
+      "В статье указаны семантическая прогрессирующая афазия и ЧМТ в анамнезе."
+    ],
+    [
+      "Обучение конкретным словам",
+      "Авторы оценили результат примерно в 35 дополнительно названных тренированных слов из 60."
+    ],
+    [
+      "Проверка новых слов",
+      "После практики переноса на эти названия не продемонстрировано."
+    ]
+  ],
+  "en": [
+    [
+      "Initial problem",
+      "The paper documents semantic variant progressive aphasia and a history of brain trauma."
+    ],
+    [
+      "Learning specific words",
+      "The authors estimated a gain of about 35 out of 60 trained words."
+    ],
+    [
+      "Testing untrained words",
+      "No improvement attributable to transfer was demonstrated for untrained names."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы шағым",
+      "Мақалада семантикалық үдемелі афазия мен бұрынғы бас-ми жарақаты жазылған."
+    ],
+    [
+      "Нақты сөздерді үйрену",
+      "Авторлар үйретілген 60 сөздің шамамен 35-і қосымша дұрыс аталғанын бағалады."
+    ],
+    [
+      "Жаңа сөздерді тексеру",
+      "Жаттығудан кейін бұл атауларға берілу көрсетілмеді."
+    ]
+  ]
+}

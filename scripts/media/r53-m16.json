@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "new-details-old-gaps",
+  "stageId": "vp-16-new-details-old-gaps-s4",
+  "media": "m16-new-details-old-gaps-r53",
+  "draw": "clinic-m16",
+  "published": false,
+  "credit": "Kritchevsky, Chang & Squire. Functional amnesia: clinical description and neuropsychological profile of 10 cases. · https://pubmed.ncbi.nlm.nih.gov/15054137/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Новые сведения и старые пробелы",
+    "en": "New details and old gaps",
+    "kk": "Жаңа мәлімет және бұрынғы бос аралық"
+  },
+  "intro": {
+    "ru": [
+      "Новые сведения и старые пробелы",
+      "34-летний пациент помнит, что произошло на вчерашнем приёме, но затрудняется вспоминать отдельные события собственной жизни. Нейропсихолог составляет карту сохранных и уязвимых функций."
+    ],
+    "en": [
+      "New details and old gaps",
+      "A 34-year-old can recall yesterday's appointment but struggles to retrieve particular events from their past. The clinician maps preserved and vulnerable functions."
+    ],
+    "kk": [
+      "Жаңа мәлімет және бұрынғы бос аралық",
+      "34 жастағы пациент кешегі қабылдауды есте сақтайды, бірақ өз өміріндегі кей оқиғаларды еске түсіру қиын. Нейропсихолог сақталған және осал қызметтерді бөледі."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Вчерашний визит",
+      "Помнит кабинет и часть беседы."
+    ],
+    [
+      "Из прежней жизни",
+      "Может назвать место работы, но без отдельных эпизодов."
+    ],
+    [
+      "Новая проба",
+      "Узнаёт новые фотографии после задержки."
+    ]
+  ],
+  "en": [
+    [
+      "Yesterday's visit",
+      "Recalls the room and some discussion."
+    ],
+    [
+      "Past life",
+      "Names the workplace without recalling particular events."
+    ],
+    [
+      "New learning test",
+      "Recognizes new pictures after a delay."
+    ]
+  ],
+  "kk": [
+    [
+      "Кешегі қабылдау",
+      "Бөлме мен әңгіменің бір бөлігін есіне алады."
+    ],
+    [
+      "Бұрынғы өмірден",
+      "Жұмыс орнын атайды, жеке оқиғаларды еске түсірмейді."
+    ],
+    [
+      "Жаңа үйрену сынағы",
+      "Кідірістен кейін жаңа суреттерді таниды."
+    ]
+  ]
+}

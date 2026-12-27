@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "exercise-paired-times-control",
+  "stageId": "vp-06-exercise-paired-times-control-directions",
+  "media": "m06-exercise-paired-times-control-r59",
+  "draw": "r29-m6",
+  "published": false,
+  "credit": "Kujirai et al. (1993), J Physiol. doi:10.1113/jphysiol.1993.sp019912",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Один импульс или два?",
+    "en": "One pulse or two?",
+    "kk": "Бір импульс пе, екі импульс пе?"
+  },
+  "note": {
+    "ru": "Синтетические данные. График или таблица иллюстрируют только это упражнение.",
+    "en": "Synthetic data. The graph or table illustrates this exercise only.",
+    "kk": "Синтетикалық деректер. График не кесте осы жаттығуды ғана сипаттайды."
+  },
+  "intro": {
+    "ru": [
+      "Условие задачи",
+      "В учебной лаборатории сопоставляют амплитуды мышечного ответа в нескольких режимах стимуляции."
+    ],
+    "en": [
+      "Exercise setup",
+      "A teaching lab compares muscle-response amplitudes across several stimulation conditions."
+    ],
+    "kk": [
+      "Тапсырма шарты",
+      "Оқу зертханасы бірнеше стимуляция режиміндегі бұлшықет жауабының амплитудасын салыстырады."
+    ]
+  },
+  "ru": [
+    [
+      "Оси сравнения",
+      "X: интервал (мс); Y: амплитуда (мВ)"
+    ],
+    [
+      "Три режима",
+      "Тест: 1,00; 3 мс: 0,48; 12 мс: 1,27 мВ"
+    ],
+    [
+      "Проверка фона",
+      "Для сравнения нужен одинаковый фон ЭМГ"
+    ]
+  ],
+  "en": [
+    [
+      "Comparison axes",
+      "X: interval (ms); Y: amplitude (mV)"
+    ],
+    [
+      "Three conditions",
+      "Test: 1.00; 3 ms: 0.48; 12 ms: 1.27 mV"
+    ],
+    [
+      "Check the baseline",
+      "Match background EMG for comparison"
+    ]
+  ],
+  "kk": [
+    [
+      "Салыстыру осьтері",
+      "X: аралық (мс); Y: амплитуда (мВ)"
+    ],
+    [
+      "Үш режим",
+      "Тест: 1,00; 3 мс: 0,48; 12 мс: 1,27 мВ"
+    ],
+    [
+      "Фонды тексеру",
+      "Салыстыруда ЭМГ фоны бірдей болсын"
+    ]
+  ]
+}

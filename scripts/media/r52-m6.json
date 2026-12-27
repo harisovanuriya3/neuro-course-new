@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "urge-before-the-movement",
+  "stageId": "vp-6-urge-before-the-movement-state",
+  "media": "m06-urge-before-the-movement-r52",
+  "draw": "clinic-m6",
+  "published": false,
+  "credit": "Ganos et al., Motor cortical excitability during voluntary inhibition of tic movements (2018) · https://pubmed.ncbi.nlm.nih.gov/30379360/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Импульс перед движением",
+    "en": "The urge before movement",
+    "kk": "Қимыл алдындағы түрткі"
+  },
+  "intro": {
+    "ru": [
+      "Импульс перед движением",
+      "24-летний мужчина многие годы непроизвольно поднимает плечо. Иногда он замечает предшествующее ощущение и может ненадолго задержать движение."
+    ],
+    "en": [
+      "The urge before movement",
+      "A 24-year-old man has involuntarily raised his shoulder for years. He sometimes notices a preceding urge and can briefly postpone the movement."
+    ],
+    "kk": [
+      "Қимыл алдындағы түрткі",
+      "24 жастағы ер адамның бірнеше жылдан бері иығы еріксіз көтеріледі. Кейде алдын ала түрткі сезіп, қимылды қысқа уақыт кідірте алады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Что предшествует",
+      "Перед повторяющимся подъёмом плеча нарастает неприятное внутреннее ощущение, которое часто уменьшается после движения."
+    ],
+    [
+      "Условие наблюдения",
+      "В свободном наблюдении подъёмы плеча повторяются; по инструкции часть движений он временно задерживает."
+    ],
+    [
+      "Два состояния выхода",
+      "В условной ТМС-записи моторные ответы меньше при попытке подавить тик, чем при свободном состоянии."
+    ]
+  ],
+  "en": [
+    [
+      "What precedes the movement",
+      "An uncomfortable inner sensation builds before repeated shoulder elevation and often subsides afterwards."
+    ],
+    [
+      "Observation conditions",
+      "Shoulder lifts recur during free observation; on request, he postpones some briefly."
+    ],
+    [
+      "Output in two states",
+      "In the illustrative TMS record, motor responses are smaller during attempted suppression than during free ticcing."
+    ]
+  ],
+  "kk": [
+    [
+      "Не бұрын болады",
+      "Иық қайта көтерілер алдында жағымсыз ішкі сезім күшейеді, қимылдан кейін жиі басылады."
+    ],
+    [
+      "Бақылау жағдайы",
+      "Еркін бақылауда иық қайта көтеріледі; нұсқаумен ол кей қимылды уақытша кідіртеді."
+    ],
+    [
+      "Екі күйдегі шығыс",
+      "Үлгілік ТМС жазбасында мотор жауаптар тикті тежеуге тырысқанда еркін күйден кіші."
+    ]
+  ]
+}

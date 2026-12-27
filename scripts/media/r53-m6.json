@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "dropped-cup-at-breakfast",
+  "stageId": "vp-6-dropped-cup-at-breakfast-event",
+  "media": "m06-dropped-cup-at-breakfast-r53",
+  "draw": "clinic-m6",
+  "published": false,
+  "credit": "Pedersen & Petersen, Juvenile myoclonic epilepsy: clinical and EEG features (1998), PMID 9531431 · https://pubmed.ncbi.nlm.nih.gov/9531431/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Чашка падает утром",
+    "en": "The cup falls at breakfast",
+    "kk": "Таңғы ас кезінде кесе түседі"
+  },
+  "intro": {
+    "ru": [
+      "Чашка падает утром",
+      "17-летняя девушка несколько раз роняла чашку утром из-за коротких вздрагиваний рук. После этого она может сразу продолжить разговор."
+    ],
+    "en": [
+      "The cup falls at breakfast",
+      "A 17-year-old girl has repeatedly dropped her cup in the morning after brief arm jerks. She resumes conversation immediately."
+    ],
+    "kk": [
+      "Таңғы ас кезінде кесе түседі",
+      "17 жастағы қыз таңертең қолы қысқа селк еткенде кесені бірнеше рет түсіріп алған. Содан кейін әңгімені бірден жалғастырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Утренняя связь",
+      "Вздрагивания группируются первые часы после пробуждения, чаще после недосыпа; днём руки обычно не беспокоят."
+    ],
+    [
+      "Характер движения",
+      "На видеозаписи обе руки коротко и почти одновременно дёргаются; чашка выпадает, речь продолжается."
+    ],
+    [
+      "Сопоставление ЭЭГ и видео",
+      "На мониторинге короткий толчок совпал с генерализованным комплексом полиспайк–волна, который начинался раньше видимого движения."
+    ]
+  ],
+  "en": [
+    [
+      "Morning pattern",
+      "Jerks cluster in the first hours after waking, especially after too little sleep; arms are otherwise usually unremarkable."
+    ],
+    [
+      "Movement features",
+      "Video shows a brief nearly simultaneous jerk of both arms; the cup drops and speech continues."
+    ],
+    [
+      "Matching EEG with video",
+      "A brief jerk coincided with a generalized polyspike–wave discharge that began before visible movement."
+    ]
+  ],
+  "kk": [
+    [
+      "Таңмен байланысы",
+      "Селкілдеу оянғаннан кейінгі алғашқы сағаттарда, әсіресе ұйқы аз болса топталады; күндіз қол шағымы әдетте жоқ."
+    ],
+    [
+      "Қимыл сипаты",
+      "Бейнеде екі қол қысқа және бір мезгілге жуық селк етеді; кесе түсіп, сөйлеу жалғасады."
+    ],
+    [
+      "ЭЭГ мен бейнені сәйкестендіру",
+      "Бақылауда қысқа селк ету көрінетін қимылдан бұрын басталған жайылған полиспайк–толқын разрядымен сәйкес келді."
+    ]
+  ]
+}

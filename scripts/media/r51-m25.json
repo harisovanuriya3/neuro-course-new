@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "vp42plus-m25-03",
+  "stageId": "vp-25-vp42plus-m25-03-compare",
+  "media": "m25-vp42plus-m25-03-r51",
+  "draw": "clinic-m25",
+  "published": false,
+  "credit": "Li and Levi (2004), Characterizing the mechanisms of improvement for position discrimination in adult amblyopia. DOI 10.1167/4.6.7 · https://pubmed.ncbi.nlm.nih.gov/15330715/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Различить положение линии",
+    "en": "Judging the position of a line",
+    "kk": "Сызық орнын ажырату"
+  },
+  "intro": {
+    "ru": [
+      "Различить положение линии",
+      "У 31-летней женщины с детства левый глаз передаёт менее чёткое изображение. Даже с коррекцией она неточно совмещает мелкие отметки."
+    ],
+    "en": [
+      "Judging the position of a line",
+      "A fictional 31-year-old woman with longstanding left amblyopia still misaligns small marks even with optical correction."
+    ],
+    "kk": [
+      "Сызық орнын ажырату",
+      "Ойдан шығарылған 31 жастағы әйелдің сол көзі бала кезінен көмескі көреді. Оптикалық түзетумен де ұсақ белгілерді дәл келтіре алмайды."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Функциональная трудность",
+      "Очки обновлены; сравнение двух глаз всё ещё даёт различие."
+    ],
+    [
+      "Повторная проба",
+      "В той же конфигурации после практики порог смещения уменьшился."
+    ],
+    [
+      "Проверка ориентации",
+      "Точность вертикального шаблона выросла сильнее, чем горизонтального."
+    ]
+  ],
+  "en": [
+    [
+      "Functional difficulty",
+      "Optical correction is up to date, but performance still differs between eyes."
+    ],
+    [
+      "Repeated assessment",
+      "After practice, the offset threshold fell in the same configuration."
+    ],
+    [
+      "Testing another orientation",
+      "The vertical pattern improved more than the horizontal one."
+    ]
+  ],
+  "kk": [
+    [
+      "Күнделікті қиындық",
+      "Көзілдірік түзетілген, бірақ екі көздің нәтижесі әлі әртүрлі."
+    ],
+    [
+      "Қайталама сынама",
+      "Жаттығудан кейін сол конфигурацияда ығысу табалдырығы төмендеді."
+    ],
+    [
+      "Басқа бағытты тексеру",
+      "Тік үлгідегі дәлдік көлденең үлгіден көбірек жақсарды."
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+const a=require('node:assert/strict');
+const { load }=require('./check-tests.cjs');
+const { clinicalPatientEvidence }=load('lib/clinicalPatientEvidence.ts');
+const { listVirtualPatientCases }=load('content/virtual-patients.ts');
+const { patientMaterialKind }=load('content/virtual-patient-categories.ts');
+const ids=id=>listVirtualPatientCases(id,'RU').filter(x=>patientMaterialKind(x.id,x.origin,id)==='clinical').map(x=>x.id);
+const clinical=ids(2).find(id=>id!=='original');a(clinical);a(!ids(2).includes('original'));
+const attempt={correct:4,total:6}, legacy={correct:2,total:6};
+const outcomes=Object.freeze({'2:virtual-patient':legacy,'2:criterion:clinical:virtual-patient':legacy,['2:patient-case:'+clinical]:attempt,'2:patient-case:non-existent':legacy});
+a.deepEqual(clinicalPatientEvidence(2,outcomes,ids(2)),[attempt]);
+a.deepEqual(clinicalPatientEvidence(2,{'2:virtual-patient':legacy,'2:criterion:clinical:virtual-patient':legacy},ids(2)),[]);
+a.deepEqual(clinicalPatientEvidence(2,outcomes,['original','original',clinical]),[legacy,attempt]);
+a.deepEqual(clinicalPatientEvidence(3,outcomes,ids(3)),[]);
+a.equal(outcomes['2:virtual-patient'],legacy);
+console.log('Patient progress: genuine cases counted once; exercises excluded; historical storage untouched.');

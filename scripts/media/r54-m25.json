@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "vp42plus-m25-06",
+  "stageId": "vp-25-vp42plus-m25-06-compare",
+  "media": "m25-vp42plus-m25-06-r54",
+  "draw": "clinic-m25",
+  "published": false,
+  "credit": "Shaw et al. (2005), Constraint-induced movement therapy for recovery of upper-limb function following traumatic brain injury · https://pubmed.ncbi.nlm.nih.gov/16680614/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Рука может, но редко участвует",
+    "en": "The arm can act, but rarely does",
+    "kk": "Қол қимылдай алады, бірақ сирек қатысады"
+  },
+  "intro": {
+    "ru": [
+      "Рука может, но редко участвует",
+      "Через полтора года после черепно-мозговой травмы мужчина способен поднять лёгкую кружку левой рукой на осмотре, но дома почти всегда подставляет правую."
+    ],
+    "en": [
+      "The arm can act, but rarely does",
+      "A fictional man can lift a light cup with his left hand in clinic 18 months after brain injury, but nearly always uses the right at home."
+    ],
+    "kk": [
+      "Қол қимылдай алады, бірақ сирек қатысады",
+      "Ойдан шығарылған ер адам бас-ми жарақатынан 18 ай өткенде тексеруде сол қолымен жеңіл кесені көтереді, бірақ үйде көбіне оң қолын қолданады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Кабинет и дом",
+      "С подсказкой он берёт кружку левой рукой; дома предпочитает правую."
+    ],
+    [
+      "Домашний выбор руки",
+      "При лёгких действиях пациент редко пробует левую руку даже тогда, когда может её использовать."
+    ],
+    [
+      "Два измерения после поддержки",
+      "Скорость переноски предмета в кабинете меняется мало; дома левая рука чаще помогает в лёгких действиях."
+    ]
+  ],
+  "en": [
+    [
+      "Clinic and home",
+      "He lifts the cup left-handed when cued but favors the right at home."
+    ],
+    [
+      "Hand choice at home",
+      "He rarely tries the left hand in light tasks, even when he can use it."
+    ],
+    [
+      "Two outcomes after supported practice",
+      "Transfer speed in clinic changes little, but the left arm more often assists in easy activities at home."
+    ]
+  ],
+  "kk": [
+    [
+      "Кабинет пен үй",
+      "Нұсқағанда кесені сол қолымен ұстайды, ал үйде оң қолын таңдайды."
+    ],
+    [
+      "Үйдегі қол таңдауы",
+      "Жеңіл істе сол қолды қолдана алса да, сирек қолданып көреді."
+    ],
+    [
+      "Қолдаулы жаттығудан кейінгі екі нәтиже",
+      "Кабинетте зат тасу жылдамдығы аз өзгереді, үйде сол қол жеңіл істе жиірек қатысады."
+    ]
+  ]
+}

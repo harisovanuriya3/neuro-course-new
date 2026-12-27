@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "enjoys-the-song-when-it-starts",
+  "stageId": "vp-16-enjoys-the-song-when-it-starts-s4",
+  "media": "m16-enjoys-the-song-when-it-starts-r54",
+  "draw": "clinic-m16",
+  "published": false,
+  "credit": "Sherdell, Waugh & Gotlib. Anticipatory pleasure predicts motivation for reward in major depression. · https://pubmed.ncbi.nlm.nih.gov/21842963/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Когда музыка уже звучит",
+    "en": "When the music begins",
+    "kk": "Музыка басталған кезде"
+  },
+  "intro": {
+    "ru": [
+      "Когда музыка уже звучит",
+      "36-летняя пациентка перестала сама включать любимую музыку. Когда знакомая песня всё же звучит, она говорит, что по-прежнему радуется ей."
+    ],
+    "en": [
+      "When the music begins",
+      "A 36-year-old no longer turns on favorite music herself. Once a familiar song is playing, she says she still enjoys it."
+    ],
+    "kk": [
+      "Музыка басталған кезде",
+      "36 жастағы пациент сүйікті музыкасын өзі қоспайтын болды. Таныс ән ойнағанда оны әлі де ұнататынын айтады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Перед песней",
+      "Сама редко включает музыку."
+    ],
+    [
+      "Во время песни",
+      "Узнаёт мелодию и отмечает удовольствие."
+    ],
+    [
+      "Два условия",
+      "Выбор усилия снизился, оценка знакомой песни не снизилась."
+    ]
+  ],
+  "en": [
+    [
+      "Before the song",
+      "She seldom starts music on her own."
+    ],
+    [
+      "During the song",
+      "She recognizes and enjoys it."
+    ],
+    [
+      "Two conditions",
+      "Willing effort is lower; enjoyment does not fall."
+    ]
+  ],
+  "kk": [
+    [
+      "Әнге дейін",
+      "Музыканы өзі сирек қосады."
+    ],
+    [
+      "Ән кезінде",
+      "Әуенді танып, ләззат сезеді."
+    ],
+    [
+      "Екі жағдай",
+      "Күш салу таңдауы аз, ләззат төмендемеген."
+    ]
+  ]
+}

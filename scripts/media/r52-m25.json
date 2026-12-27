@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "vp42plus-m25-04",
+  "stageId": "vp-25-vp42plus-m25-04-compare",
+  "media": "m25-vp42plus-m25-04-r52",
+  "draw": "clinic-m25",
+  "published": false,
+  "credit": "Legris et al. (2020), Development of cortical auditory responses to speech in noise in unilaterally deaf adults following cochlear implantation. DOI 10.1371/journal.pone.0239487 · https://pubmed.ncbi.nlm.nih.gov/32976532/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Разговор на фоне шума",
+    "en": "Conversation against background noise",
+    "kk": "Шу ішіндегі әңгіме"
+  },
+  "intro": {
+    "ru": [
+      "Разговор на фоне шума",
+      "У 47-летнего мужчины выраженная односторонняя потеря слуха. После подключения импланта он лучше слышит голоса, но не всегда разбирает слова в шуме."
+    ],
+    "en": [
+      "Conversation against background noise",
+      "A fictional 47-year-old man has severe unilateral hearing loss. After implant activation he hears voices more readily but still struggles with words in noise."
+    ],
+    "kk": [
+      "Шу ішіндегі әңгіме",
+      "Ойдан шығарылған 47 жастағы ер адамның бір жақ естуі қатты төмендеген. Имплант қосылғаннан кейін дауысты жақсырақ естиді, бірақ шу ішінде сөзді әрдайым ажыратпайды."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Слышать или понимать",
+      "В тишине голос слышен хорошо; на фоне нескольких говорящих слова теряются."
+    ],
+    [
+      "Сравнение в динамике",
+      "На стороне импланта разбирается больше фраз, но итог хуже ориентира нормально слышащих слушателей."
+    ],
+    [
+      "Корковый ответ",
+      "В шуме выраженность акустического N1 выше при повторной записи, но не достигает контрольного паттерна."
+    ]
+  ],
+  "en": [
+    [
+      "Hearing versus understanding",
+      "Speech is audible in quiet, but words are lost with competing talkers."
+    ],
+    [
+      "Changes over time",
+      "More phrases are recognized from the implant side, but performance remains below the normal-hearing benchmark."
+    ],
+    [
+      "Cortical response",
+      "The acoustic N1 response in noise is larger at retest but remains below the reference pattern."
+    ]
+  ],
+  "kk": [
+    [
+      "Есту және түсіну",
+      "Тынышта дауыс естіледі, бәсекелес дауыстарда сөздер жоғалады."
+    ],
+    [
+      "Уақыт бойынша өзгеріс",
+      "Имплант жағынан көбірек сөз танылады, бірақ нәтиже қалыпты еститіндердің межесінен төмен."
+    ],
+    [
+      "Қыртыстық жауап",
+      "Шуда қайта жазылған акустикалық N1 үлкенірек, бірақ бақылау үлгісіне жетпейді."
+    ]
+  ]
+}

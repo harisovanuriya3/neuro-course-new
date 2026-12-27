@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.522
+X: interval (ms); Y: amplitude (mV)
+
+00:00:06.736 --> 00:00:16.021
+Test: 1.00; 3 ms: 0.48; 12 ms: 1.27 mV
+
+00:00:17.236 --> 00:00:20.160
+Match background EMG for comparison

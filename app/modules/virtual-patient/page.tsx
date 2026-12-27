@@ -28,7 +28,6 @@ export default async function VirtualPatientIndex({ searchParams }: {
   }));
   const flat = sections.flatMap(m => m.cases.map(c => ({ ...c, moduleId: m.id })));
   const count = flat.length;
-  const extra = flat.filter(c => isSupplementalPatientExercise(c.id)).length;
   const clinical = flat.filter(c => patientMaterialKind(c.id, c.origin, c.moduleId) === "clinical").length;
   const counts = { all: count, clinical, simulation: count - clinical };
   const filtered = sections.map(m => ({ ...m, groups: kinds.map(kind => ({
@@ -49,10 +48,7 @@ export default async function VirtualPatientIndex({ searchParams }: {
       <p>{t.note}</p>
       <p>{labels.description}</p>
       <strong data-testid="vp-index-count">{view === "all" ? t.count : labels[view]}: {counts[view]}</strong>
-      {view === "all" && extra > 0 && <div className={styles.countDetails}>
-        <span data-testid="vp-index-main-count">{t.core}: {count - extra}</span>
-        <span data-testid="vp-index-extra-count">{t.added} {extra}</span>
-      </div>}
+
       <nav className={styles.categories} aria-label={labels.browse}>
         {(["all","clinical","simulation"] as const).map(kind => <Link key={kind} href={href(lang,kind)}
           aria-current={view === kind ? "page" : undefined} data-patient-category={kind}>

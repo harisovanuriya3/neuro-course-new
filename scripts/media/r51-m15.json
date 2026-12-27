@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "no-thirst-with-water-loss",
+  "stageId": "vp-15-no-thirst-with-water-loss-exam",
+  "media": "m15-no-thirst-with-water-loss-r51",
+  "draw": "clinic-m15",
+  "published": false,
+  "credit": "Heterogenous patterns of recovery of thirst in adult patients with adipsic diabetes insipidus. · https://pmc.ncbi.nlm.nih.gov/articles/PMC4888324/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Жажда не предупреждает",
+    "en": "No warning from thirst",
+    "kk": "Шөл сезімі ескертпейді"
+  },
+  "intro": {
+    "ru": [
+      "Жажда не предупреждает",
+      "После нейрохирургического вмешательства вымышленная пациентка много мочится, но не просит воды."
+    ],
+    "en": [
+      "No warning from thirst",
+      "After neurosurgery, a fictional patient passes large amounts of urine but never asks for water."
+    ],
+    "kk": [
+      "Шөл сезімі ескертпейді",
+      "Нейрохирургиядан кейін ойдан шығарылған пациент көп зәр шығарады, бірақ су сұрамайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Два сигнала",
+      "Объём мочи заметно вырос, питьё не увеличилось."
+    ],
+    [
+      "Временная связь",
+      "Сочетание новое, появилось после вмешательства в передней срединной области."
+    ],
+    [
+      "Плазма и моча",
+      "Плазма гиперосмолярна; моча остаётся разбавленной."
+    ]
+  ],
+  "en": [
+    [
+      "Two signals",
+      "Urine output rose markedly without increased drinking."
+    ],
+    [
+      "Timing",
+      "The combination is new after an anterior midline procedure."
+    ],
+    [
+      "Plasma and urine",
+      "Plasma is hyperosmolar while urine remains dilute."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі сигнал",
+      "Зәр көлемі өсті, су ішу көбеймеді."
+    ],
+    [
+      "Уақыттық байланыс",
+      "Белгілер алдыңғы орта сызық аймағындағы операциядан кейін жаңа пайда болды."
+    ],
+    [
+      "Плазма мен зәр",
+      "Плазма гиперосмостық, зәр сұйық күйде."
+    ]
+  ]
+}

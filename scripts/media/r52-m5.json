@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "repeated-questions-and-temporal-signal",
+  "stageId": "vp-5-repeated-questions-and-temporal-signal-exam",
+  "media": "m05-repeated-questions-and-temporal-signal-r52",
+  "draw": "clinic-m5",
+  "published": false,
+  "credit": "Lai et al. AMPA receptor antibodies in limbic encephalitis alter synaptic receptor location. · https://pubmed.ncbi.nlm.nih.gov/19338055/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Один и тот же вопрос",
+    "en": "The same question",
+    "kk": "Бір сұрақ қайта қойылады"
+  },
+  "intro": {
+    "ru": [
+      "Один и тот же вопрос",
+      "Вымышленная пациентка за короткое время стала повторять одни и те же вопросы, хотя охотно поддерживает беседу."
+    ],
+    "en": [
+      "The same question",
+      "A fictional patient begins repeating questions despite remaining able to converse."
+    ],
+    "kk": [
+      "Бір сұрақ қайта қойылады",
+      "Ойдан шығарылған пациент әңгімеге қатысады, бірақ бір сұрақты қайталай береді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Как теряется информация",
+      "Пациентка узнаёт близких, но спустя несколько минут не помнит только что полученный ответ."
+    ],
+    [
+      "Сроки",
+      "Изменение появилось за несколько недель, резко отличается от прежнего уровня."
+    ],
+    [
+      "Задание на память",
+      "Простую инструкцию повторяет сразу; спустя паузу не воспроизводит новую историю."
+    ]
+  ],
+  "en": [
+    [
+      "What is lost",
+      "She recognizes relatives but forgets an answer just heard a few minutes earlier."
+    ],
+    [
+      "Timing",
+      "The change developed over weeks and differs sharply from baseline."
+    ],
+    [
+      "Memory task",
+      "She repeats an instruction immediately but cannot recall a new story after a delay."
+    ]
+  ],
+  "kk": [
+    [
+      "Не жоғалады",
+      "Жақындарын таниды, бірақ жаңа жауапты бірнеше минуттан кейін ұмытады."
+    ],
+    [
+      "Уақыт",
+      "Өзгеріс бірнеше аптада пайда болып, бұрынғы деңгейден айқын бөлек."
+    ],
+    [
+      "Жад сынамасы",
+      "Қарапайым нұсқауды бірден қайталайды, бірақ кідірістен кейін жаңа оқиғаны айта алмайды."
+    ]
+  ]
+}

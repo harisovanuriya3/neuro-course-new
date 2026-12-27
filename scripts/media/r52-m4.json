@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-05",
+  "stageId": "vp-4-vp42plus-m04-05-compare",
+  "media": "m04-vp42plus-m04-05-r52",
+  "draw": "clinic-m4",
+  "published": false,
+  "credit": "Weckhuysen et al. (2012), KCNQ2 encephalopathy: emerging phenotype of a neonatal epileptic encephalopathy. DOI 10.1002/ana.22644 · https://pubmed.ncbi.nlm.nih.gov/22275249/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Эпизоды скованности у новорождённого",
+    "en": "Stiffening episodes in a newborn",
+    "kk": "Жаңа туған сәбидің сіресу эпизодтары"
+  },
+  "intro": {
+    "ru": [
+      "Эпизоды скованности у новорождённого",
+      "Новорождённый несколько раз напрягает руку и туловище без видимой внешней причины. Врач сопоставляет наблюдения с видео-ЭЭГ."
+    ],
+    "en": [
+      "Stiffening episodes in a newborn",
+      "A fictional newborn has recurrent stiffening of an arm and the trunk without an obvious stimulus. The team reviews the events alongside video-EEG."
+    ],
+    "kk": [
+      "Жаңа туған сәбидің сіресу эпизодтары",
+      "Ойдан шығарылған жаңа туған сәби сыртқы себепсіз бірнеше рет қолы мен тұлғасын сірестірді. Дәрігер оқиғаларды бейне-ЭЭГ-мен салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Наблюдение у кровати",
+      "Скованность повторяется и не всегда следует за прикосновением или шумом."
+    ],
+    [
+      "Проверка обратимого фона",
+      "Глюкоза и измеренные электролиты не объясняют события в этой записи."
+    ],
+    [
+      "Мембранный канал",
+      "Канал Kv7.2 участвует в медленном калиевом токе, который противодействует возбуждению."
+    ]
+  ],
+  "en": [
+    [
+      "Bedside observation",
+      "Stiffening recurs and does not consistently follow touch or noise."
+    ],
+    [
+      "Reversible contributors",
+      "Recorded glucose and electrolytes do not explain the events."
+    ],
+    [
+      "Membrane channel",
+      "Kv7.2 contributes to a slow potassium current that limits excitability."
+    ]
+  ],
+  "kk": [
+    [
+      "Төсек жанындағы бақылау",
+      "Сіресу қайталанады және үнемі жанасу не шудан кейін емес."
+    ],
+    [
+      "Қайтымды ықпалдарды тексеру",
+      "Тіркелген глюкоза мен электролиттер осы оқиғаларды түсіндірмейді."
+    ],
+    [
+      "Мембраналық арна",
+      "Kv7.2 қозғыштықты шектейтін баяу калий тогына қатысады."
+    ]
+  ]
+}

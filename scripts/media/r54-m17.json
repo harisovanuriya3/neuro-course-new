@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "gaze-and-recognition",
+  "stageId": "vp-17-gaze-and-recognition-result",
+  "media": "m17-gaze-and-recognition-r54",
+  "draw": "clinic-m17",
+  "published": false,
+  "credit": "Okruszek et al. (2017), Gaze matters! The effect of gaze direction on emotional enhancement of memory for faces in patients with mesial temporal lobe epilepsy · https://pubmed.ncbi.nlm.nih.gov/28575764/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Чей взгляд легче вспомнить?",
+    "en": "Whose gaze is easier to remember?",
+    "kk": "Кімнің көзқарасы жақсы есте қалады?"
+  },
+  "intro": {
+    "ru": [
+      "Чей взгляд легче вспомнить?",
+      "Вымышленная пациентка с медиальной височной эпилепсией жалуется, что плохо узнаёт недавно виденных людей."
+    ],
+    "en": [
+      "Whose gaze is easier to remember?",
+      "A fictional patient with mesial temporal lobe epilepsy has trouble recognizing recently seen people."
+    ],
+    "kk": [
+      "Кімнің көзқарасы жақсы есте қалады?",
+      "Медиал самайлық эпилепсиясы бар ойдан шығарылған пациент жуырда көрген адамдарды нашар таниды."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Жалоба на узнавание",
+      "Пациентка видит и описывает лицо при встрече, но иногда не узнаёт его позже."
+    ],
+    [
+      "Два признака лиц",
+      "Нейтральные и эмоциональные лица представлены с прямым или отведённым взглядом."
+    ],
+    [
+      "Два результата памяти",
+      "У пациентки лучше узнаются лица с отведённым взглядом; эмоциональное выражение явного преимущества не даёт."
+    ]
+  ],
+  "en": [
+    [
+      "Recognition complaint",
+      "She can see and describe a face at presentation, but may fail to recognize it later."
+    ],
+    [
+      "Two face features",
+      "Neutral and emotional faces are shown with either direct or averted gaze."
+    ],
+    [
+      "Two memory contrasts",
+      "She recognizes averted-gaze faces better, without a clear emotional-expression benefit."
+    ]
+  ],
+  "kk": [
+    [
+      "Тану шағымы",
+      "Пациент бетті көріп, сипаттай алады, бірақ кейін кейде танымайды."
+    ],
+    [
+      "Беттің екі белгісі",
+      "Бейтарап және эмоциялық беттер тіке не басқа жаққа қарады."
+    ],
+    [
+      "Жадтың екі салыстыруы",
+      "Пациент басқа жаққа қараған беттерді жақсы таниды; эмоциялық әлпеттің айқын артықшылығы жоқ."
+    ]
+  ]
+}

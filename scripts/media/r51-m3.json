@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "mood-and-white-matter-course",
+  "stageId": "vp-3-mood-and-white-matter-course-s4",
+  "media": "m03-mood-and-white-matter-course-r51",
+  "draw": "clinic-m3",
+  "published": true,
+  "credit": "Metelmann et al. Psychological Framing of Illness: Early Family Trauma and Diagnostic Delay in Adult-Onset Metachromatic Leukodystrophy. · https://pubmed.ncbi.nlm.nih.gov/41293478/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изменения настроения и поведения",
+    "en": "Changes in mood and behavior",
+    "kk": "Көңіл күй мен мінез өзгерістері"
+  },
+  "intro": {
+    "ru": [
+      "Изменения настроения и поведения",
+      "Женщину 53 лет госпитализировали с депрессивными жалобами. Беседа с близким человеком прояснила, как её поведение и повседневные навыки менялись со временем."
+    ],
+    "en": [
+      "Changes in mood and behavior",
+      "A 53-year-old was admitted with depressive symptoms. Collateral history clarified how her behavior and everyday abilities had changed over time."
+    ],
+    "kk": [
+      "Көңіл күй мен мінез өзгерістері",
+      "53 жастағы әйел депрессиялық шағыммен түсті. Жақынымен әңгіме мінезі мен күнделікті дағдылары уақыт өте қалай өзгергенін нақтылады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного случая. Клинические данные сведены; варианты ответа добавлены авторами.",
+    "en": "Teaching adaptation of a published case. Clinical findings are summarized; learner choices are editorial.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Клиникалық деректер ықшамдалған; жауап нұсқаларын авторлар қосқан."
+  },
+  "ru": [
+    [
+      "Госпитализация",
+      "Сначала на первом плане депрессивные жалобы."
+    ],
+    [
+      "Анамнез",
+      "Со временем снижались когнитивные и бытовые функции."
+    ],
+    [
+      "МРТ",
+      "Отмечен аномальный сигнал белого вещества."
+    ]
+  ],
+  "en": [
+    [
+      "Admission",
+      "Depressive symptoms dominated at admission."
+    ],
+    [
+      "History",
+      "Cognition and daily functioning declined over time."
+    ],
+    [
+      "MRI",
+      "Abnormal white matter signal was reported."
+    ]
+  ],
+  "kk": [
+    [
+      "Қабылдау",
+      "Алғашында депрессиялық шағым басым болды."
+    ],
+    [
+      "Анамнез",
+      "Уақыт өте таным мен тұрмыстық қызмет төмендеді."
+    ],
+    [
+      "МРТ",
+      "Ақ зат сигналының ауытқуы тіркелді."
+    ]
+  ]
+}

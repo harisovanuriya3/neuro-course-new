@@ -3,6 +3,9 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { modules, type Language } from "../content/course";
 import { readCourseProgress, recordVisit, type CourseProgressData } from "../lib/courseProgress";
+import { listVirtualPatientCases } from "../content/virtual-patients";
+import { patientMaterialKind } from "../content/virtual-patient-categories";
+import { clinicalPatientEvidence } from "../lib/clinicalPatientEvidence";
 import styles from "./VirtualPatient.module.css";
 
 type Level="review"|"forming"|"mastered"|"none";
@@ -16,22 +19,26 @@ export default function ModuleProgress({language,moduleId}:{language:Language;mo
  const [data,setData]=useState<CourseProgressData|null>(null);
  useEffect(()=>{recordVisit(moduleId,"progress");setData(readCourseProgress())},[moduleId]);
  const c=C[language], outcomes=data?.outcomes??{};
+ const patientEvidence=(id:number)=>clinicalPatientEvidence(id,outcomes,listVirtualPatientCases(id,"RU").filter(row=>patientMaterialKind(row.id,row.origin,id)==="clinical").map(row=>row.id));
+
  const visitedSections=data?.visitedSections[moduleId]??[];
  const coreSections=["objectives","pretest","theory","one-minute","clinical","interactive","practice","cases","tests","questions","virtual-patient"] as const;
  const coreVisited=coreSections.filter(section=>visitedSections.includes(section)).length;
  const supportSections=["media","glossary","voice","progress","notes","references"] as const;
  const supportVisited=supportSections.filter(section=>visitedSections.includes(section)).length;
  const currentPercent=Math.round((coreVisited/coreSections.length)*100);
- const allModules=modules[language].map((title,index)=>{const id=index+1;const sections=data?.visitedSections[id]??[];const core=coreSections.filter(s=>sections.includes(s)).length;const o=data?.outcomes??{};const evidence=Object.entries(o).filter(([k])=>[`${id}:tests`,`${id}:criterion:clinical:cases`,`${id}:virtual-patient`].includes(k)).map(([,v])=>v);const correct=evidence.reduce((s,v)=>s+v.correct,0),total=evidence.reduce((s,v)=>s+v.total,0);const mastery=total?Math.round(correct/total*100):0;const nextSection=coreSections.find(section=>!sections.includes(section))??null;return{id,title,core,completion:Math.round(core/coreSections.length*100),mastery,total,nextSection}});
+ const allModules=modules[language].map((title,index)=>{const id=index+1;const sections=data?.visitedSections[id]??[];const core=coreSections.filter(s=>sections.includes(s)).length;const o=data?.outcomes??{};const evidence=Object.entries(o).filter(([k])=>[`${id}:tests`,`${id}:criterion:clinical:cases`].includes(k)).map(([,v])=>v).concat(patientEvidence(id));const correct=evidence.reduce((s,v)=>s+v.correct,0),total=evidence.reduce((s,v)=>s+v.total,0);const mastery=total?Math.round(correct/total*100):0;const nextSection=coreSections.find(section=>!sections.includes(section))??null;return{id,title,core,completion:Math.round(core/coreSections.length*100),mastery,total,nextSection}});
  const courseCompletion=Math.round(allModules.reduce((s,m)=>s+m.completion,0)/allModules.length);
  const assessed=allModules.filter(m=>m.total>0);const courseMastery=assessed.length?Math.round(assessed.reduce((s,m)=>s+m.mastery,0)/assessed.length):0;
  const needsAttention=allModules.filter(m=>m.total>0&&m.mastery<55).sort((a,b)=>a.mastery-b.mastery).slice(0,5);
- const test=outcomes[`${moduleId}:tests`], cases=outcomes[`${moduleId}:cases`], practice=outcomes[`${moduleId}:practice`], questions=outcomes[`${moduleId}:questions`], patient=outcomes[`${moduleId}:virtual-patient`], sketch=outcomes[`${moduleId}:criterion:application:sketch`], builder=outcomes[`${moduleId}:criterion:application:path-builder`];
+ const test=outcomes[`${moduleId}:tests`], cases=outcomes[`${moduleId}:cases`], practice=outcomes[`${moduleId}:practice`], questions=outcomes[`${moduleId}:questions`], sketch=outcomes[`${moduleId}:criterion:application:sketch`], builder=outcomes[`${moduleId}:criterion:application:path-builder`];
  const combined=(items:({correct:number;total:number}|undefined)[])=>{const x=items.filter(Boolean) as {correct:number;total:number}[];return {correct:x.reduce((a,b)=>a+b.correct,0),total:x.reduce((a,b)=>a+b.total,0)}};
+ const patientTotals=combined(patientEvidence(moduleId)), patient=patientTotals.total?patientTotals:undefined;
  const tc=combined([test,outcomes[`${moduleId}:criterion:clinical:cases`]]), tOnly=combined([test]), cOnly=combined([cases]);
  const criterion=(name:string)=>{
    const prefix=`${moduleId}:criterion:${name}`;
-   const values=Object.entries(outcomes).filter(([key])=>key===prefix||(name==="clinical"&&[prefix+":cases",prefix+":virtual-patient"].includes(key))).map(([,value])=>value);
+   const values=Object.entries(outcomes).filter(([key])=>key===prefix||(name==="clinical"&&key===prefix+":cases")).map(([,value])=>value);
+   if(name==="clinical")values.push(...patientEvidence(moduleId));
    if(!values.length)return undefined;
    return {correct:values.reduce((sum,value)=>sum+value.correct,0),total:values.reduce((sum,value)=>sum+value.total,0)};
  };

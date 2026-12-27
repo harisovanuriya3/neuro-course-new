@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "new-unplanned-purchases",
+  "stageId": "vp-5-new-unplanned-purchases-exam",
+  "media": "m05-new-unplanned-purchases-r54",
+  "draw": "clinic-m5",
+  "published": false,
+  "credit": "Weintraub et al. Impulse control disorders in Parkinson disease: a cross-sectional study of 3090 patients. · https://pubmed.ncbi.nlm.nih.gov/20457959/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Незапланированные покупки",
+    "en": "Unplanned purchases",
+    "kk": "Жоспарсыз сатып алу"
+  },
+  "intro": {
+    "ru": [
+      "Незапланированные покупки",
+      "На контрольном визите вымышленный пациент отмечает, что движения стали легче. Семья рассказывает о новом поведении."
+    ],
+    "en": [
+      "Unplanned purchases",
+      "At follow-up, a fictional patient reports easier movement. Family members describe a new behavior."
+    ],
+    "kk": [
+      "Жоспарсыз сатып алу",
+      "Бақылау қабылдауында ойдан шығарылған пациент қимылы жеңілдегенін айтады. Отбасы жаңа мінезді сипаттайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Поведение и движение",
+      "Ходить стало легче, но появилась серия непланированных покупок с сожалением позднее."
+    ],
+    [
+      "Временной контекст",
+      "В учебной карте поведение началось вслед за изменением дофаминергической терапии."
+    ],
+    [
+      "Отдельные цепи",
+      "Родные отмечают: речь и ориентировка сохранены, трудно остановить именно покупки."
+    ]
+  ],
+  "en": [
+    [
+      "Behavior and movement",
+      "Walking is easier, but repeated unplanned purchases are followed by regret."
+    ],
+    [
+      "Timing",
+      "In the teaching chart the behavior followed a change in dopaminergic therapy."
+    ],
+    [
+      "Distinct circuits",
+      "Relatives report intact speech and orientation but difficulty stopping purchases."
+    ]
+  ],
+  "kk": [
+    [
+      "Мінез және қозғалыс",
+      "Жүру жеңілдеген, бірақ кейін өкінетін жоспарсыз сатып алу қимылы қайталайды."
+    ],
+    [
+      "Уақыттық мәнмәтін",
+      "Оқу картасында мінез дофаминдік ем өзгергеннен кейін басталған."
+    ],
+    [
+      "Бөлек контурлар",
+      "Отбасы сөйлеу мен бағдар сақталғанын, нақты сатып алуды тоқтату қиын екенін айтады."
+    ]
+  ]
+}

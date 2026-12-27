@@ -9,6 +9,7 @@ import AuditoryCaseVideo from "./AuditoryCaseVideo";
 import M21SupplementalVideo from "./M21SupplementalVideo";
 import { M21PatientVisual } from "./M21PatientVisual";
 import { PatientBatchFigure } from "./PatientBatchFigure";
+import { ExerciseEvidenceGraph } from "./ExerciseEvidenceGraph";
 import {batchPatientMedia} from "../content/virtual-patient-batch-media";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
@@ -269,6 +270,8 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         {decisionCommitted && <div className={styles.actions}><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button>{state.current < 5 && <button type="button" data-testid="vp-next" onClick={() => { setState(advanceUnifiedStage); focusPatientTask(stageTaskRef.current); }}>{c.next}</button>}<p className={styles.saved}>{submitCopy.warning}</p></div>}
         {moduleId === 21 && ready && selectedOption && decisionCommitted && <M21PatientVisual stageId={stage.id} language={language} />}
         {ready && selectedOption && decisionCommitted && <PatientBatchFigure caseId={caseId} stageId={stage.id} language={language} />}
+        {ready && selectedOption && decisionCommitted && <ExerciseEvidenceGraph stageId={stage.id} language={language} />}
+
         {state.current === 5 && allStagesCompleted && <section className={styles.final} data-testid="virtual-patient-review">
           <h3>{c.final}</h3><p><strong>{c.completed}</strong></p>
           <div style={{margin:"14px 0",padding:"14px 16px",border:"1px solid #d6e3eb",borderRadius:12,background:"#f8fcff"}}>
