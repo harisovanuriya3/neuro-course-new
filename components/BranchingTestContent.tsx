@@ -34,18 +34,25 @@ function VersionedTest({test,language,moduleId}:Props){
   const v=versionsCopy[language];
   const registry=useMemo(()=>({...test.revisions?.archived,[current]:test}),[current,test]);
   useEffect(()=>{
-    const existing:string[]=[],invalid:string[]=[];
+    const existing:string[]=[],unfinished:string[]=[],invalid:string[]=[];
+    let currentStarted=false;
     try{
       for(const [revision,bank] of Object.entries(registry)){
         const raw=localStorage.getItem(testRevisionStorage(moduleId,language,revision));
         const saved=readTestAttempt(bank,raw);
         if(raw&&!saved)invalid.push(revision);
-        if(revision!==current&&isMeaningfulTestAttempt(saved))existing.push(revision);
+        if(isMeaningfulTestAttempt(saved)){
+          if(revision===current)currentStarted=true;
+          else{
+            existing.push(revision);
+            if(saved && saved.phase!=="results" && saved.retryIds===null)unfinished.push(revision);
+          }
+        }
       }
       const savedChoice=localStorage.getItem(rootKey);
       setChoice(savedChoice&&(savedChoice===current||existing.includes(savedChoice))
         ? savedChoice
-        : existing[0]??current);
+        : currentStarted ? current : unfinished[0]??current);
     }catch{setChoice(current)}
     setArchived(existing);setIncompatible(invalid);
   },[registry,current,moduleId,language,rootKey]);

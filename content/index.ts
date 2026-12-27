@@ -1,3 +1,4 @@
+import { applyAuditedSpinalQuestions } from "./course-foundation/audited-spinal";
 import { fillSituationalCases } from "./course-foundation/case-gap-revisions";
 import { repairExplainedRoutes } from "./course-foundation/repair-explained-routes";
 import { addExplainedRevision,hasExplainedRevision } from "./course-foundation/explained-m1-m2";
@@ -194,7 +195,7 @@ export function getLesson(moduleId: number, section: Section, language: Language
     const active=hasExplainedRevision(moduleId)
       ? addExplainedRevision(original,language,moduleId)
       : moduleId===20 ? applyVisualExplainedRevision(original,language) : original;
-    return repairExplainedRoutes(active,moduleId);
+    return applyAuditedSpinalQuestions(repairExplainedRoutes(active,moduleId),moduleId,language);
   }
   switch(moduleId) {
     case 19: {
