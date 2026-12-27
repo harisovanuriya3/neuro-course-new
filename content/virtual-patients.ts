@@ -43,6 +43,10 @@ import { m2R24, m2R24Id } from "./virtual-patient-m2-r24";
 import { m11R24, m11R24Id } from "./virtual-patient-m11-r24";
 import { m12R24, m12R24Id } from "./virtual-patient-m12-r24";
 import { m18R24, m18R24Id } from "./virtual-patient-m18-r24";
+import { m15R25, m15R25Id } from "./virtual-patient-m15-r25";
+import { m16R25, m16R25Id } from "./virtual-patient-m16-r25";
+import { m17R25, m17R25Id } from "./virtual-patient-m17-r25";
+import { m19R25, m19R25Id } from "./virtual-patient-m19-r25";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -551,8 +555,8 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   2: [{ id:m2BatchId, scenario:m2Batch }, { id:m2R24Id, scenario:m2R24 }],
   12: [{ id:m12BatchId, scenario:m12Batch }, { id:m12R24Id, scenario:m12R24 }],
   18: [{ id:m18BatchId, scenario:m18Batch }, { id:m18R24Id, scenario:m18R24 }],
-  16: [{ id:m16R19Id, scenario:m16R19 }],
-  19: [{ id:m19R19Id, scenario:m19R19 }],
+  16: [{ id:m16R19Id, scenario:m16R19 }, { id:m16R25Id, scenario:m16R25 }],
+  19: [{ id:m19R19Id, scenario:m19R19 }, { id:m19R25Id, scenario:m19R25 }],
   25: [{ id:m25BatchId, scenario:m25Batch }, { id:m25R23Id, scenario:m25R23 }],
   3: [{ id:m3CaseId, scenario:m3Case }, { id:m3R21Id, scenario:m3R21 }],
   4: [{ id:m4CaseId, scenario:m4Case }, { id:m4R22Id, scenario:m4R22 }],
@@ -562,8 +566,8 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   9: [{ id:m9CaseId, scenario:m9Case }, { id:m9R22Id, scenario:m9R22 }],
   10: [{ id:pontineCaseId, scenario:pontineCase }, { id:m10R23Id, scenario:m10R23 }],
   11: [{ id:m11BatchId, scenario:m11Batch }, { id:m11R24Id, scenario:m11R24 }],
-  15: [{ id:m15BatchId, scenario:m15Batch }],
-  17: [{ id:m17BatchId, scenario:m17Batch }],
+  15: [{ id:m15BatchId, scenario:m15Batch }, { id:m15R25Id, scenario:m15R25 }],
+  17: [{ id:m17BatchId, scenario:m17Batch }, { id:m17R25Id, scenario:m17R25 }],
   20: [{ id:visualCaseId, scenario:visualCase }, { id:m20BatchId, scenario:m20Batch }],
   22: [{ id:autonomicCaseId, scenario:autonomicCase }, { id:m22R22Id, scenario:m22R22 }],
   6: [{ id:m6SimulationId, scenario:m6Simulation }, { id:m6R23Id, scenario:m6R23 }],

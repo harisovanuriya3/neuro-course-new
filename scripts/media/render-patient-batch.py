@@ -56,6 +56,44 @@ def picture(i,p):
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
    draw_opening(d, draw, m["published"], p)
+  elif draw=="osmotic-control":
+   volumes=(100,97,100); indices=(100,140,100)
+   for j,x in enumerate((175,360)):
+    y=120; val=(volumes if j==0 else indices)[i]
+    if j==0:
+     r=round(24+((val-100)/3)*4*ease)
+     d.ellipse((x-r,y-r,x+r,y+r),fill=(167,214,213),outline=color,width=3)
+     d.ellipse((x-6,y-6,x+6,y+6),fill=color)
+    else:
+     d.rounded_rectangle((x-31,94,x+32,145),5,fill=(202,222,225))
+     top=145-round(51*val/140*ease)
+     d.rounded_rectangle((x-31,top,x+32,145),5,fill=color)
+    names={"ru":["Объём клетки","Индекс АВП"],"en":["Cell volume","AVP index"],"kk":["Жасуша көлемі","АВП индексі"]}[l]
+    d.text((x-42,153),names[j]+" "+str(val)+"%",fill=(17,41,48),font=fm)
+  elif draw=="effort-choice":
+   effort,points,count=((30,6,8),(60,6,3),(60,10,8))[i]
+   d.rounded_rectangle((102,84,456,165),11,fill=(240,248,249),outline=color,width=2)
+   for j,(x,text) in enumerate(zip((134,244,353),(str(effort),str(points),str(count)+"/10"))):
+    d.text((x,100),text,fill=(15,52,64),font=fb)
+    labels={"ru":["Усилие","Баллы","Выборы"],"en":["Effort","Points","Selections"],"kk":["Күш","Ұпай","Таңдау"]}[l]
+    d.text((x,139),labels[j],fill=color,font=fm)
+  elif draw=="story-memory":
+   d.rounded_rectangle((118,87,437,171),10,fill=(246,247,232),outline=color,width=2)
+   d.line((277,95,277,161),fill=(120,159,163),width=2)
+   for k in range(4):
+    for x in (139,299):
+     length=86+(k%2)*13
+     d.line((x,105+k*13,x+length,105+k*13),fill=(149,178,177),width=2)
+   if i==1:
+    d.arc((447,108,475,135),0,360,fill=color,width=2)
+  elif draw=="sensation-response":
+   d.ellipse((120,91,184,153),fill=(217,177,155),outline=color,width=2)
+   d.arc((134,99,169,135),180,360,fill=color,width=2)
+   d.line((150,115,157,119,155,124),fill=color,width=2)
+   for j,x in enumerate((250,408)):
+    d.rounded_rectangle((x-52,104,x+52,147),8,fill=(191,218,220) if j!=i%2 else (229,199,151),outline=color,width=2)
+    word={"ru":["Ощущение","Реакция"],"en":["Sensation","Response"],"kk":["Сезім","Жауап"]}[l][j]
+    d.text((x-40,119),word,fill=(17,41,48),font=fm)
   elif draw=="erp-jitter":
    events=(221,307,393)
    for j,x in enumerate(events):

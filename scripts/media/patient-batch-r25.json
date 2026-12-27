@@ -1,0 +1,294 @@
+{
+  "m15": {
+    "media": "m15-tonicity-r25",
+    "draw": "osmotic-control",
+    "published": false,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Bourque (1989) · doi:10.1113/jphysiol.1989.sp017800",
+    "name": {
+      "ru": "Четыре записи регуляции",
+      "en": "Four regulation traces",
+      "kk": "Реттелудің төрт жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На панели четыре условные записи. Выясните, какая величина лучше объясняет различия."
+      ],
+      "en": [
+        "The opening scene",
+        "The display shows four simulated traces. Find which variable best explains their differences."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Панельде төрт шартты жазба бар. Айырмашылықты қай шама жақсы түсіндіретінін анықтаңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходное состояние",
+        "290 мОсм/кг; объём клетки и индекс АВП приняты за 100%."
+      ],
+      [
+        "Непроникающие осмоли",
+        "300 мОсм/кг; объём около 97%, индекс АВП 140%."
+      ],
+      [
+        "Проникающий осмоль",
+        "При 300 мОсм/кг после выравнивания: объём около 100%, индекс АВП 100%."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline",
+        "290 mOsm/kg; cell volume and AVP index are set to 100%."
+      ],
+      [
+        "Nonpenetrating osmoles",
+        "300 mOsm/kg; cell volume about 97%, AVP index 140%."
+      ],
+      [
+        "Penetrating osmole",
+        "At 300 mOsm/kg after equilibration: volume about 100%, AVP index 100%."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы күй",
+        "290 мОсм/кг; жасуша көлемі мен АВП индексі 100% деп алынды."
+      ],
+      [
+        "Өтпейтін осмольдер",
+        "300 мОсм/кг; көлемі шамамен 97%, АВП индексі 140%."
+      ],
+      [
+        "Өтетін осмоль",
+        "300 мОсм/кг кезінде теңескеннен кейін көлемі шамамен 100%, АВП индексі 100%."
+      ]
+    ]
+  },
+  "m16": {
+    "media": "m16-effort-reward-r25",
+    "draw": "effort-choice",
+    "published": false,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Klein-Flügge et al. (2015) · doi:10.1371/journal.pcbi.1004116",
+    "name": {
+      "ru": "Цена выбора",
+      "en": "The cost of a choice",
+      "kk": "Таңдау құны"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В учебной модели виртуальный участник выбирает между двумя предложениями на экране. Каждое показывает требуемое усилие и число баллов."
+      ],
+      "en": [
+        "The opening scene",
+        "In a teaching simulation, a virtual participant chooses between two offers on a screen. Each shows a required effort and a point reward."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Оқу моделінде виртуалды қатысушы экрандағы екі ұсыныстың бірін таңдайды. Әр ұсыныста қажет күш пен ұпай саны көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "Меньшее усилие",
+        "30 единиц, 6 баллов: выбрано 8 раз из 10."
+      ],
+      [
+        "Большее усилие",
+        "60 единиц, 6 баллов: выбрано 3 раза из 10."
+      ],
+      [
+        "Больше баллов",
+        "60 единиц, 10 баллов: выбрано 8 раз из 10."
+      ]
+    ],
+    "en": [
+      [
+        "Lower effort",
+        "30 units, 6 points: chosen 8 of 10 times."
+      ],
+      [
+        "Higher effort",
+        "60 units, 6 points: chosen 3 of 10 times."
+      ],
+      [
+        "More points",
+        "60 units, 10 points: chosen 8 of 10 times."
+      ]
+    ],
+    "kk": [
+      [
+        "Аз күш",
+        "30 бірлік, 6 ұпай: 10 реттен 8 рет таңдалды."
+      ],
+      [
+        "Көбірек күш",
+        "60 бірлік, 6 ұпай: 10 реттен 3 рет таңдалды."
+      ],
+      [
+        "Көбірек ұпай",
+        "60 бірлік, 10 ұпай: 10 реттен 8 рет таңдалды."
+      ]
+    ]
+  },
+  "m17": {
+    "media": "m17-emotion-recall-r25",
+    "draw": "story-memory",
+    "published": true,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Cahill et al. 1995 doi:10.1038/377295a0 · Adolphs et al. 1997",
+    "name": {
+      "ru": "Наблюдения при просмотре и позже",
+      "en": "Observations now and later",
+      "kk": "Бірден және кейінгі бақылаулар"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сопоставьте наблюдения из опубликованного исследования, не смешивая разные показатели."
+      ],
+      "en": [
+        "The opening scene",
+        "Compare findings from a published study without conflating different measures."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған зерттеу деректерін салыстырыңыз, әртүрлі көрсеткіштерді шатастырмаңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Сразу",
+        "Эмоциональная оценка была сопоставима с контролем."
+      ],
+      [
+        "Через неделю",
+        "У контроля лучше запомнился особенно эмоциональный эпизод."
+      ],
+      [
+        "Один участник",
+        "У него преимущества этого эпизода над предшествовавшими нейтральными не было."
+      ]
+    ],
+    "en": [
+      [
+        "Immediately",
+        "Emotional rating was comparable to controls."
+      ],
+      [
+        "One week later",
+        "Controls remembered a highly emotional episode best."
+      ],
+      [
+        "One participant",
+        "That episode showed no advantage over earlier neutral material."
+      ]
+    ],
+    "kk": [
+      [
+        "Бірден",
+        "Эмоциялық баға бақылау тобымен шамалас болды."
+      ],
+      [
+        "Бір аптадан кейін",
+        "Бақылау тобы аса эмоциялық көріністі жақсырақ есте сақтаған."
+      ],
+      [
+        "Бір қатысушы",
+        "Бұл көрініс алдыңғы бейтарап материалдардан артық есте қалмаған."
+      ]
+    ]
+  },
+  "m19": {
+    "media": "m19-detection-withdrawal-r25",
+    "draw": "sensation-response",
+    "published": true,
+    "excerptPanel": 2,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Berthier et al. 1988, patient 1 · doi:10.1002/ana.410240109",
+    "name": {
+      "ru": "Ощущения и реакции",
+      "en": "Sensations and responses",
+      "kk": "Сезіну және жауаптар"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Рассмотрите опубликованные наблюдения за ощущениями и реакциями взрослого пациента."
+      ],
+      "en": [
+        "The opening scene",
+        "Review published observations of an adult’s sensations and responses."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Ересек пациенттің сезімдері мен жауаптары туралы жарияланған бақылауларды қарастырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Ощущение",
+        "Поверхностное и глубокое болевое воздействие воспринималось."
+      ],
+      [
+        "Защитная реакция",
+        "Обычного отдёргивания не наблюдали."
+      ],
+      [
+        "Раздельная оценка",
+        "Восприятие стимула не равно защитному ответу."
+      ]
+    ],
+    "en": [
+      [
+        "Sensation",
+        "Superficial and deep painful stimuli were perceived."
+      ],
+      [
+        "Protective response",
+        "Usual withdrawal was absent."
+      ],
+      [
+        "Separate measures",
+        "Perception is not the same as a protective response."
+      ]
+    ],
+    "kk": [
+      [
+        "Сезіну",
+        "Беткей және терең ауырсыну әсері сезілген."
+      ],
+      [
+        "Қорғаныш жауабы",
+        "Әдеттегі тартып алу қимылы байқалмаған."
+      ],
+      [
+        "Бөлек бағалау",
+        "Әсерді сезіну қорғаныш жауабына тең емес."
+      ]
+    ]
+  }
+}

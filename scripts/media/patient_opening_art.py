@@ -57,7 +57,28 @@ def draw_opening(d, kind, published, phase):
         rr((x+w//2-3,y+48,x+w//2+3,y+58),2,"#627f87")
         rr((x+w//2-19,y+58,x+w//2+19,y+62),2,"#627f87")
     t=math.sin(2*math.pi*phase)
-    if kind=="walking-priority":
+    if kind=="osmotic-control":
+        window(55); desk(122,152,335); monitor(311,89,91)
+        for j in range(3):
+            x=147+j*41
+            rr((x,114,x+23,151),4,"#799ca3",outline=INK)
+            rr((x+3,128,x+20,148),4,"#b3ded8")
+            line((x+4,120,x+19,120),"#d0e3e4",1)
+    elif kind=="effort-choice":
+        window(59); desk(131,153,327)
+        person(174,107,"#377a84","#434a4a")
+        limb([(192,136),(214,146),(256,146+t)],SKIN,8)
+        monitor(284,88,121)
+        for x in (303,355):
+            rr((x,103,x+30,122),4,"#7da7af")
+            line((x+7,110,x+23,110),"#bed8da",1)
+    elif kind=="story-memory":
+        window(50); desk(141,153,310)
+        person(166,105,"#397c89","#44424c")
+        limb([(186,135),(216,146),(264,145+t)],SKIN,8)
+        d.polygon([(262,133),(328,133),(353,152),(246,152)],fill="#fff5e3")
+        line((297,134,299,151),"#a7c1be",1)
+    elif kind=="walking-priority":
         window(60)
         d.polygon([(115,188),(471,188),(356,139),(239,139)],fill="#a9c8c7")
         line([(190,181),(407,181)],"#e9f4ef",2)
