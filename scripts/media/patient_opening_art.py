@@ -9,7 +9,7 @@ GOLD="#e7ac59"
 
 def draw_opening(d, kind, published, phase):
     """Wide illustrated vignette with low-amplitude motion, never clinical data."""
-    room = kind in {"column","pressure-pulse","response-timeline","face-relay"} or (kind=="opening" and published)
+    room = kind in {"column","pressure-pulse","response-timeline","face-relay","reading-actions","neck-gaze"} or (kind=="opening" and published)
     wall = "#e5eeea" if room else "#e7eff3"
     d.rounded_rectangle((16,64,544,189),11,fill=wall)
     for y in range(76,187,8):
@@ -57,7 +57,25 @@ def draw_opening(d, kind, published, phase):
         rr((x+w//2-3,y+48,x+w//2+3,y+58),2,"#627f87")
         rr((x+w//2-19,y+58,x+w//2+19,y+62),2,"#627f87")
     t=math.sin(2*math.pi*phase)
-    if kind=="sequences":
+    if kind=="walking-priority":
+        window(60)
+        d.polygon([(115,188),(471,188),(356,139),(239,139)],fill="#a9c8c7")
+        line([(190,181),(407,181)],"#e9f4ef",2)
+        person(296,111,"#306c7e","#47434b")
+        stride=7*t
+        limb([(286,154),(278-stride,167),(276-stride,180)],"#355766",9)
+        limb([(306,154),(313+stride,167),(317+stride,179)],"#355766",9)
+        limb([(272-stride,180),(283-stride,180)],INK,5)
+        limb([(314+stride,180),(325+stride,180)],INK,5)
+        rr((392,109,415,132),4,"#658894")
+        d.arc((405,108,430,134),-65,65,fill="#85a9ad",width=2)
+    elif kind=="reading-actions":
+        window(55); desk(126,156,340)
+        person(172,107,"#357e85","#4c434e")
+        limb([(185,137),(205,150),(253,149+t)],SKIN,8)
+        d.polygon([(256,136),(341,134),(366,154),(244,154)],fill="#f8f4df")
+        for x,y in [(268,142),(278,146),(300,150)]: line((x,y,x+51,y),"#92adad",1)
+    elif kind=="sequences":
         window(60); desk(109,153,343)
         person(154,107,"#377f86","#444351")
         limb([(172,134),(196,148),(251,142+t)],SKIN,8)

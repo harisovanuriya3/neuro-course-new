@@ -56,6 +56,52 @@ def picture(i,p):
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
    draw_opening(d, draw, m["published"], p)
+  elif draw=="erp-jitter":
+   events=(221,307,393)
+   for j,x in enumerate(events):
+    d.line((x,78,x,155),fill=(190,208,214),width=1)
+    if i!=2: d.text((x-7,158),str(90+j*10),fill=(50,75,83),font=fm)
+   if i==0:
+    for j in range(6):
+     y=88+11*j;x=events[j//2]
+     d.line((156,y,463,y),fill=(144,167,174),width=1)
+     d.line([(x-9,y),(x,y-6*ease),(x+9,y)],fill=color,width=2)
+   else:
+    d.line((156,124,463,124),fill=(131,156,166),width=1)
+    height=9 if i==1 else 28
+    for x in (events if i==1 else (307,)):
+     d.line([(x-15,124),(x,124-height*ease),(x+15,124)],fill=color,width=3)
+   d.text((30,113),("+2" if i==1 else "+6")+" "+("µV" if l=="en" else "мкВ"),fill=(17,41,48),font=fb)
+   if i!=2: d.text((474,157),"ms" if l=="en" else "мс",fill=(50,75,83),font=fm)
+  elif draw=="walking-priority":
+   if i==0:
+    draw_opening(d,"walking-priority",False,p)
+   else:
+    speed=("1.14","0.96")[i-1] if l=="en" else ("1,14","0,96")[i-1]
+    axes=[(55,98,speed,"m/s" if l=="en" else "м/с",.88 if i==1 else .74),(288,98,("70" if i==1 else "90"),"%",.70 if i==1 else .90)]
+    for x,y,num,unit,ratio in axes:
+     d.text((x,y),num+" "+unit,fill=(17,41,48),font=fb)
+     d.rounded_rectangle((x,y+40,x+192,y+55),5,fill=(184,209,214))
+     d.rounded_rectangle((x,y+40,x+192*ratio*ease,y+55),5,fill=color)
+  elif draw=="neck-gaze":
+   draw_opening(d,"opening",True,p)
+   d.rounded_rectangle((214,86,363,155),9,fill=(248,251,252),outline=color,width=2)
+   for x in (250,320):
+    d.arc((x-18,106,x+18,133),180,360,fill=color,width=3)
+    if i==0: d.ellipse((x-11,114,x-2,123),fill=color)
+    else: d.line((x-18,121,x+18,121),fill=color,width=2)
+   if i==2: d.ellipse((335,87,351,103),outline=(153,121,87),width=2)
+  elif draw=="reading-actions":
+   draw_opening(d,"reading-actions",True,p)
+   d.rounded_rectangle((257,85,455,151),6,fill=(249,248,235),outline=(109,141,145))
+   letters={"ru":"А     Б     В","en":"A     B     C","kk":"А     Ә     Б"}[l]
+   word={"ru":"ПРИМЕР","en":"EXAMPLE","kk":"МЫСАЛ"}[l]
+   if i<2:
+    d.text((274,105),letters if i==0 else word,fill=color,font=fb)
+   else:
+    d.line((284,120,414,120),fill=color,width=2)
+    d.line((311,134,406,134),fill=color,width=2)
+    d.line((398,115,421,92),fill=(172,114,46),width=5)
   elif draw=="dendrite-pair":
    # Illustrative soma and branch layout, with matched input locations distinguished by color.
    d.ellipse((109,116,133,140),fill=color)
