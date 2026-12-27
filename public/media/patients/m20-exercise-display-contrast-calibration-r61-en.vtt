@@ -1,0 +1,12 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.724
+Input: codes. Output: luminance in cd/m².
+
+00:00:06.950 --> 00:00:15.455
+A: 60/20; B: 70/10 before and 60/20 after
+calibration.
+
+00:00:16.664 --> 00:00:20.495
+Match visual angle and lighting; balance
+order.

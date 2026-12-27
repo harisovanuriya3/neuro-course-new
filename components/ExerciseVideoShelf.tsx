@@ -5,6 +5,9 @@ import { batchPatientMedia } from "../content/virtual-patient-batch-media";
 import { patientMaterialKind } from "../content/virtual-patient-categories";
 
 const showcase = [
+  [20, "exercise-display-contrast-calibration"],
+  [24, "exercise-sleep-log-clock-and-motion"],
+
   [2, "two-channels-shared-source"],
   [22, "respiratory-spectrum"],
   [11, "walk-tone-priority-r24"],

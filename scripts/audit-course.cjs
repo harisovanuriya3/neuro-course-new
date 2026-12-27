@@ -96,6 +96,7 @@ expectedCases.push([1, "unsteady-after-gastrectomy"],[2, "sharp-print-late-respo
 expectedCases.push([2, "one-tone-different"],[3, "field-loss-changes-sides"],[4, "vp42plus-m04-06"],[5, "not-sleepy-after-late-coffee"],[6, "dropped-cup-at-breakfast"],[15, "water-kept-after-surgery"],[16, "new-details-old-gaps"],[17, "fear-on-the-recording"],[25, "vp42plus-m25-05"]);
 expectedCases.push([2, "the-two-hand-maps"],[4, "vp42plus-m04-07"],[5, "new-unplanned-purchases"],[6, "speech-and-face-changed"],[16, "enjoys-the-song-when-it-starts"],[17, "gaze-and-recognition"],[25, "vp42plus-m25-06"]);
 expectedCases.push([6, "exercise-paired-times-control"],[22, "exercise-test-movement-artifact"]);
+expectedCases.push([20, "exercise-display-contrast-calibration"],[24, "exercise-sleep-log-clock-and-motion"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {

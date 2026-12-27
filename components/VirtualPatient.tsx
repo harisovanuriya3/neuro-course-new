@@ -1,6 +1,7 @@
 "use client";
 
 import M21SupplementalVideo from "./M21SupplementalVideo";
+import { getLegacyClinicalProvenance } from "../content/legacy-fiction-provenance";
 import { getEarlyClinicalMedia } from "../content/virtual-patient-batch-media";
 import VirtualPatientPreview, { VirtualPatientStagesHeading, focusPatientTask } from "./VirtualPatientPreview";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
@@ -302,6 +303,9 @@ export default function VirtualPatient({ language }: { language: Language }) {
     {ready && answered === 6 && getEarlyClinicalMedia(1,"original") && <M21SupplementalVideo moduleId={1} caseId="original" language={language} title={d.summary} summary={c.saved} />}
     {answered === 6 && <section role="status" className={styles.finished}><h3>{d.summary}</h3><p>{diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong}</p><button type="button" onClick={() => speakTeacher(diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong)}>🔊 {d.voiceTeacher}</button><p>{c.independent}: {progress.firstTryCorrect.filter(Boolean).length} / 6. {c.saved}</p><div className={styles.actions}><button type="button" onClick={() => { const firstWrong = progress.firstTryCorrect.findIndex(value => !value); const restart = firstWrong < 0 ? 0 : firstWrong; const cleared = emptyPatientProgress(); update({...cleared, asked: restart > 0 ? progress.asked : [], answers: progress.answers.map((value,index) => index < restart ? value : null), firstTryCorrect: progress.firstTryCorrect.map((value,index) => index < restart && value), diagnosisText:restart>4 ? progress.diagnosisText : ""}); setStage(restart); setShowOptions(false); if(restart<=4)setDiagnosisAssessment(null); }}>{d.retry}</button><Link href={`/modules/1/theory?lang=${language}`}>{d.theory}</Link><Link href={`/modules/1/progress?lang=${language}`}>{c.progress}</Link></div></section>}
     <button type="button" className={styles.reset} onClick={reset}>{c.reset}</button>
-    <p className={styles.sources}>{c.sources}: <a href="https://www.niams.nih.gov/health-topics/carpal-tunnel-syndrome" target="_blank" rel="noopener noreferrer">NIAMS</a> · <a href="https://orthoinfo.aaos.org/globalassets/pdfs/plain-language-summary_carpal-tunnel-syndrome-2024.pdf" target="_blank" rel="noopener noreferrer">AAOS</a></p>
+    {ready && answered === 6 && <section data-testid="vp-m1-provenance" className={styles.sources}>
+      <h3>{c.sources}</h3><p>{getLegacyClinicalProvenance(1,language)?.adaptationNote}</p>
+      {getLegacyClinicalProvenance(1,language)?.citations.map(source=><a key={source.href} href={source.href} target="_blank" rel="noopener noreferrer">{source.title}</a>)}
+    </section>}
   </article>;
 }
