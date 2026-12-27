@@ -159,21 +159,40 @@
   display: grid; grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center; column-gap: .7rem; box-sizing: border-box;
   min-height: 60px; padding: .65rem .85rem; border-radius: 11px;
-  color: #fff; background: #075668; cursor: pointer; list-style: none;
+  color: #251703; background: #ffc657; cursor: pointer; list-style: none;
 }
 .casePreview > summary::-webkit-details-marker { display: none; }
 .casePreview > summary::marker { content: ""; }
-.casePreview > summary:hover { background: #064758; }
+.casePreview > summary:hover { background: #ffd580; }
 .casePreview > summary:focus-visible { outline: 3px solid #0a7190; outline-offset: 3px; }
 .casePreview[open] > summary { border-end-start-radius: 0; border-end-end-radius: 0; }
 .casePreview[open] .previewChevron { transform: rotate(180deg); }
 .previewPlay {
   display: grid; place-items: center; width: 2rem; height: 2rem;
-  border-radius: 50%; color: #075668; background: #fff; font-size: .85rem;
+  border-radius: 50%; color: #fff; background: #523204; font-size: .85rem;
 }
 .previewCopy { display: grid; gap: .15rem; overflow-wrap: anywhere; }
 .previewCopy > strong { font-size: 1rem; line-height: 1.25; }
-.previewCopy > small { color: #d7f3f6; font-size: .8rem; line-height: 1.25; }
+.previewCopy > small { color: #533605; font-size: .8rem; line-height: 1.25; }
 .previewChevron { justify-self: end; font-size: 1.25rem; line-height: 1; }
 .casePreview > :not(summary) { margin-inline: .8rem; }
 .casePreview .caseVideo video.m21WideVideo { width: min(100%,400px); }
+
+
+.previewFrame {
+  position: relative;
+  width: min(100%, 400px);
+  isolation: isolate;
+}
+.casePreview .previewFrame video.m21WideVideo { display: block; width: 100%; }
+.previewCoverTitle {
+  position: absolute; inset-block-start: .55rem; inset-inline-start: .55rem;
+  z-index: 1; padding: .25rem .55rem; border-radius: .35rem;
+  background: #172633; color: #fff; font-weight: 750;
+  font-size: clamp(.85rem, 3.8vw, 1rem); line-height: 1.25;
+  pointer-events: none;
+}
+.previewFrame video::cue {
+  color: #fff;
+  background: #121d29;
+}
