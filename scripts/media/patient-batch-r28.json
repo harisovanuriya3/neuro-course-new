@@ -1,0 +1,1462 @@
+{
+  "m1": {
+    "media": "m01-force-readouts-r28",
+    "published": false,
+    "credit": "Merton (1954), doi:10.1113/jphysiol.1954.sp005070 · https://pubmed.ncbi.nlm.nih.gov/13152698/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две записи силы",
+      "en": "Two force traces",
+      "kk": "Күштің екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Две записи силы",
+        "На экране две условные записи силы. Сопоставьте условия и результаты."
+      ],
+      "en": [
+        "Two force traces",
+        "The display shows two simulated force traces. Compare the conditions and outcomes."
+      ],
+      "kk": [
+        "Күштің екі жазбасы",
+        "Экранда күштің екі шартты жазбасы бар. Жағдайлар мен нәтижелерді салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходное сравнение",
+        "Произвольная сила 100, вызванный ответ 20 условных единиц."
+      ],
+      [
+        "После серии",
+        "Произвольная сила 70; вызванный ответ остаётся 20."
+      ],
+      [
+        "Дополнительный цифровой вход",
+        "Прибавка к усилию меняется с +2 до +10 условных единиц."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline comparison",
+        "Voluntary force 100, resting twitch 20 arbitrary units."
+      ],
+      [
+        "After the series",
+        "Voluntary force 70; resting twitch still 20."
+      ],
+      [
+        "Superimposed digital input",
+        "The added force rises from +2 to +10 arbitrary units."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы салыстыру",
+        "Ерікті күш 100, тыныштықтағы шақырылған жауап 20 шартты бірлік."
+      ],
+      [
+        "Сериядан кейін",
+        "Ерікті күш 70; тыныштықтағы жауап әлі 20."
+      ],
+      [
+        "Қосымша цифрлық кіріс",
+        "Күш өсімі +2-ден +10 шартты бірлікке артады."
+      ]
+    ],
+    "draw": "r28-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-window-resolution-r28",
+    "published": false,
+    "credit": "Welch (1967), doi:10.1109/TAU.1967.1161901 · https://research.ibm.com/publications/the-use-of-fast-fourier-transform-for-the-estimation-of-power-spectra-a-method-based-on-time-averaging-over-short-modified-periodograms",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две версии спектра",
+      "en": "Two views of a spectrum",
+      "kk": "Спектрдің екі көрінісі"
+    },
+    "intro": {
+      "ru": [
+        "Две версии спектра",
+        "Одна условная запись показана на двух спектральных панелях. Сравните их настройки."
+      ],
+      "en": [
+        "Two views of a spectrum",
+        "One simulated trace appears in two spectral views. Compare their settings."
+      ],
+      "kk": [
+        "Спектрдің екі көрінісі",
+        "Бір шартты жазба екі спектрлік панельде берілген. Баптауларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Один вход",
+        "Два условных тона: 10 и 10,5 Гц, частота выборки 128/с."
+      ],
+      [
+        "Окно 1 с",
+        "Шаг 1 Гц. Два пика не разделены уверенно."
+      ],
+      [
+        "Окно 4 с",
+        "Шаг 0,25 Гц. В модели различимы 10 и 10,5 Гц."
+      ]
+    ],
+    "en": [
+      [
+        "One input",
+        "Two simulated tones: 10 and 10.5 Hz, sampled at 128/s."
+      ],
+      [
+        "Window: 1 s",
+        "Bin spacing 1 Hz. Two peaks are not clearly separated."
+      ],
+      [
+        "Window: 4 s",
+        "Bin spacing 0.25 Hz. The model separates 10 and 10.5 Hz."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір кіріс",
+        "Екі шартты жиілік: 10 және 10,5 Гц, секундына 128 санақ."
+      ],
+      [
+        "1 с терезе",
+        "Қадам 1 Гц. Екі шың анық ажырамайды."
+      ],
+      [
+        "4 с терезе",
+        "Қадам 0,25 Гц. Модельде 10 және 10,5 Гц ажырайды."
+      ]
+    ],
+    "draw": "r28-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-contact-refinement-r28",
+    "published": false,
+    "credit": "Schafer et al. (2012), doi:10.1016/j.neuron.2012.03.026 · https://pubmed.ncbi.nlm.nih.gov/22632727/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две группы контактов",
+      "en": "Two groups of contacts",
+      "kk": "Байланыстардың екі тобы"
+    },
+    "intro": {
+      "ru": [
+        "Две группы контактов",
+        "В цифровой сети отметили две группы контактов. Сравните карты."
+      ],
+      "en": [
+        "Two groups of contacts",
+        "Two groups of contacts are marked in a digital network. Compare the maps."
+      ],
+      "kk": [
+        "Байланыстардың екі тобы",
+        "Цифрлық желіде байланыстардың екі тобы белгіленді. Карталарды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходная карта",
+        "По десять отмеченных контактов в каждой условной группе."
+      ],
+      [
+        "Разная активность",
+        "A: 10 событий/мин, осталось 8/10. B: 3 события/мин, осталось 4/10."
+      ],
+      [
+        "Модельный контроль метки",
+        "При выключенной метке: A 8/10, B 7/10, активность прежняя."
+      ]
+    ],
+    "en": [
+      [
+        "Starting map",
+        "Ten marked contacts in each simulated group."
+      ],
+      [
+        "Different activity",
+        "A: 10 events/min, 8/10 remain. B: 3 events/min, 4/10 remain."
+      ],
+      [
+        "Modeled recognition-tag control",
+        "With the tag off: A 8/10, B 7/10, activity unchanged."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы карта",
+        "Әр шартты топта он белгіленген байланыс бар."
+      ],
+      [
+        "Белсенділік әртүрлі",
+        "A: 10 оқиға/мин, 8/10 сақталды. B: 3 оқиға/мин, 4/10 сақталды."
+      ],
+      [
+        "Тану белгісінің модельдік бақылауы",
+        "Белгі өшкенде: A 8/10, B 7/10, белсенділік өзгермеген."
+      ]
+    ],
+    "draw": "r28-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-ramp-threshold-r28",
+    "published": false,
+    "credit": "Azouz & Gray (2000) · doi:10.1073/pnas.130200797",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две траектории напряжения",
+      "en": "Two voltage trajectories",
+      "kk": "Кернеудің екі траекториясы"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сравните, что происходит до первого импульса."
+      ],
+      "en": [
+        "Opening scene",
+        "Compare what happens before the first spike."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Алғашқы импульске дейін не болатынын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Общий старт",
+        "−70 мВ"
+      ],
+      [
+        "Быстрый подъём",
+        "8 мВ/мс · начало при −54 мВ"
+      ],
+      [
+        "Медленный подъём",
+        "0,8 мВ/мс · начало при −48 мВ"
+      ]
+    ],
+    "en": [
+      [
+        "Matched start",
+        "−70 mV"
+      ],
+      [
+        "Fast ramp",
+        "8 mV/ms · onset at −54 mV"
+      ],
+      [
+        "Slow ramp",
+        "0.8 mV/ms · onset at −48 mV"
+      ]
+    ],
+    "kk": [
+      [
+        "Бірдей басталу",
+        "−70 мВ"
+      ],
+      [
+        "Тез көтерілу",
+        "8 мВ/мс · −54 мВ-та басталады"
+      ],
+      [
+        "Баяу көтерілу",
+        "0,8 мВ/мс · −48 мВ-та басталады"
+      ]
+    ],
+    "draw": "r28-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-rectifying-junction-r28",
+    "published": false,
+    "credit": "Furshpan & Potter (1959) · doi:10.1113/jphysiol.1959.sp006143",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Сигнал между двумя клетками",
+      "en": "A signal between two cells",
+      "kk": "Екі жасуша арасындағы сигнал"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В двух пробах меняется сторона входного сигнала."
+      ],
+      "en": [
+        "Opening scene",
+        "The side receiving the input changes between two tests."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Екі сынамада кіріс сигналы берілетін жақ өзгереді."
+      ]
+    },
+    "ru": [
+      [
+        "Общий вход",
+        "Сдвиг 10 мВ в каждой пробе"
+      ],
+      [
+        "Клетка A → B",
+        "Ответ B: 4,0 мВ"
+      ],
+      [
+        "Клетка B → A",
+        "Ответ A: 0,5 мВ"
+      ]
+    ],
+    "en": [
+      [
+        "Matched input",
+        "10 mV step in each test"
+      ],
+      [
+        "Cell A → B",
+        "B response: 4.0 mV"
+      ],
+      [
+        "Cell B → A",
+        "A response: 0.5 mV"
+      ]
+    ],
+    "kk": [
+      [
+        "Бірдей кіріс",
+        "Әр сынамада 10 мВ ығысу"
+      ],
+      [
+        "A → B жасушасы",
+        "B жауабы: 4,0 мВ"
+      ],
+      [
+        "B → A жасушасы",
+        "A жауабы: 0,5 мВ"
+      ]
+    ],
+    "draw": "r28-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-noise-and-detection-r28",
+    "published": false,
+    "credit": "Stacey & Durand (2001) · doi:10.1152/jn.2001.86.3.1104",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Слабый сигнал и фон",
+      "en": "A weak signal and its background",
+      "kk": "Әлсіз сигнал және фон"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В одних временных окнах есть слабый сигнал, в других его нет."
+      ],
+      "en": [
+        "Opening scene",
+        "Some windows contain a weak signal and some do not."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Кейбір уақыт терезесінде әлсіз сигнал бар, кейбірінде жоқ."
+      ]
+    },
+    "ru": [
+      [
+        "Что сравниваем?",
+        "По 100 окон с сигналом и без него"
+      ],
+      [
+        "Умеренный шум · SD 2 мВ",
+        "65 обнаружений · 10 ложных тревог"
+      ],
+      [
+        "Сильный шум · SD 7 мВ",
+        "85 обнаружений · 70 ложных тревог"
+      ]
+    ],
+    "en": [
+      [
+        "What is compared?",
+        "100 signal windows and 100 no-signal windows"
+      ],
+      [
+        "Moderate noise · SD 2 mV",
+        "65 hits · 10 false alarms"
+      ],
+      [
+        "Strong noise · SD 7 mV",
+        "85 hits · 70 false alarms"
+      ]
+    ],
+    "kk": [
+      [
+        "Не салыстырылады?",
+        "Сигналы бар 100 және сигналсыз 100 терезе"
+      ],
+      [
+        "Орташа шу · SD 2 мВ",
+        "65 дұрыс анықтау · 10 жалған дабыл"
+      ],
+      [
+        "Күшті шу · SD 7 мВ",
+        "85 дұрыс анықтау · 70 жалған дабыл"
+      ]
+    ],
+    "draw": "r28-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-blink-timing-r28",
+    "published": false,
+    "credit": "Steinmetz et al. Auditory delay eye-blink conditioning and interval shift. PMID 21562779. Synthetic numbers.",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Интервал между сигналами",
+      "en": "The interval between signals",
+      "kk": "Сигналдар арасындағы аралық"
+    },
+    "intro": {
+      "ru": [
+        "Интервал между сигналами",
+        "Сопоставьте сигналы со временем движения века."
+      ],
+      "en": [
+        "The interval between signals",
+        "Compare the signal markers and eyelid timing."
+      ],
+      "kk": [
+        "Сигналдар арасындағы аралық",
+        "Сигнал белгілерін қабақ қимылының уақытымен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходная метка",
+        "Первый сигнал: 0 мс."
+      ],
+      [
+        "Начало ответа",
+        "Веко начало закрываться в 260 мс."
+      ],
+      [
+        "Второе событие",
+        "Метка 300 мс: уже после начала движения."
+      ]
+    ],
+    "en": [
+      [
+        "Starting marker",
+        "First cue: 0 ms."
+      ],
+      [
+        "Response onset",
+        "The eyelid began closing at 260 ms."
+      ],
+      [
+        "Second event",
+        "The 300 ms marker is after movement began."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы белгі",
+        "Алғашқы белгі: 0 мс."
+      ],
+      [
+        "Жауаптың басталуы",
+        "Қабақ 260 мс-та жабыла бастады."
+      ],
+      [
+        "Екінші оқиға",
+        "300 мс белгісі қимыл басталғаннан кейін."
+      ]
+    ],
+    "draw": "r27-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m8": {
+    "media": "m08-face-body-same-side-r28",
+    "published": true,
+    "credit": "Vrettos et al. BMJ Case Reports (2013). doi:10.1136/bcr-2012-006709; PMC3603658.",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Карта чувствительности",
+      "en": "Mapping sensation",
+      "kk": "Сезім картасы"
+    },
+    "intro": {
+      "ru": [
+        "Карта чувствительности",
+        "Нанесите результаты осмотра на карту."
+      ],
+      "en": [
+        "Mapping sensation",
+        "Map the reported examination findings."
+      ],
+      "kk": [
+        "Сезім картасы",
+        "Тексеру нәтижелерін картаға түсіріңіз."
+      ]
+    },
+    "ru": [
+      [
+        "Лицо",
+        "Справа утрачено восприятие боли и тепла."
+      ],
+      [
+        "Туловище и конечности",
+        "Дефицит также справа."
+      ],
+      [
+        "Сторона совпадает",
+        "На левом лице соответствующий дефицит не описан."
+      ]
+    ],
+    "en": [
+      [
+        "Face",
+        "Pain and heat sensation are absent on the right."
+      ],
+      [
+        "Trunk and limbs",
+        "The deficit is also on the right."
+      ],
+      [
+        "Same side",
+        "No corresponding deficit was described on the left face."
+      ]
+    ],
+    "kk": [
+      [
+        "Бет",
+        "Оң жақта ауырсыну мен жылу сезілмейді."
+      ],
+      [
+        "Тұлға мен аяқ-қол",
+        "Тапшылық мұнда да оң жақта."
+      ],
+      [
+        "Жағы бірдей",
+        "Сол бетте сондай тапшылық сипатталмаған."
+      ]
+    ],
+    "draw": "r27-m8",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-load-hip-rhythm-r28",
+    "published": false,
+    "credit": "Dietz, Müller & Colombo (2002). Locomotor activity in spinal man. PMID 12429590. Synthetic numbers.",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Два входа для одного ритма",
+      "en": "Two inputs for one rhythm",
+      "kk": "Бір ырғаққа екі кіріс"
+    },
+    "intro": {
+      "ru": [
+        "Два входа для одного ритма",
+        "Сопоставьте записи двигательной сети."
+      ],
+      "en": [
+        "Two inputs for one rhythm",
+        "Compare the motor-network records."
+      ],
+      "kk": [
+        "Бір ырғаққа екі кіріс",
+        "Қозғалтқыш желінің жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходное условие",
+        "Оба сигнала выключены: 10 усл. ед."
+      ],
+      [
+        "По одному входу",
+        "Только бедро: 35; только нагрузка: 40."
+      ],
+      [
+        "Оба входа",
+        "Совместный выход: 80 усл. ед. Во всех условиях колено неподвижно."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline",
+        "Neither input: 10 arbitrary units."
+      ],
+      [
+        "One input at a time",
+        "Hip only: 35; load only: 40."
+      ],
+      [
+        "Both inputs",
+        "Combined output: 80 arbitrary units. Knee is fixed throughout."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы шарт",
+        "Екі кіріс те жоқ: 10 шартты бірлік."
+      ],
+      [
+        "Бір кірістен",
+        "Тек жамбас: 35; тек жүктеме: 40."
+      ],
+      [
+        "Екі кіріс",
+        "Бірлескен шығыс: 80 шартты бірлік. Барлық шартта тізе қозғалмайды."
+      ]
+    ],
+    "draw": "r27-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m10": {
+    "media": "r28-m10",
+    "published": false,
+    "credit": "Clinical physiological principle: unilateral lateral medullary infarction with central sleep apnea, PMID 1458729, https://pubmed.ncbi.nlm.nih.gov/1458729/; simulated records only.",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два канала записи",
+      "en": "Two recording channels",
+      "kk": "Екі жазба арнасы"
+    },
+    "intro": {
+      "ru": [
+        "Два канала записи",
+        "Сопоставьте записи в разных состояниях учебной симуляции."
+      ],
+      "en": [
+        "Two recording channels",
+        "Compare recordings across states in a teaching simulation."
+      ],
+      "kk": [
+        "Екі жазба арнасы",
+        "Оқу симуляциясындағы әртүрлі күй жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Бодрствование",
+        "Дыхательные колебания сохраняются."
+      ],
+      [
+        "Сон",
+        "В паузе поток исчезает."
+      ],
+      [
+        "Второй канал",
+        "В паузе нет дыхательного усилия."
+      ]
+    ],
+    "en": [
+      [
+        "Wakefulness",
+        "Breathing oscillations are present."
+      ],
+      [
+        "Sleep",
+        "Flow is absent in the pause."
+      ],
+      [
+        "Second channel",
+        "Respiratory effort is absent in the pause."
+      ]
+    ],
+    "kk": [
+      [
+        "Ояулық",
+        "Тыныс тербелістері сақталған."
+      ],
+      [
+        "Ұйқы",
+        "Үзілісте ауа ағыны жоқ."
+      ],
+      [
+        "Екінші арна",
+        "Үзілісте тыныс алу күші жоқ."
+      ]
+    ],
+    "draw": "r27-m10",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "r28-m11",
+    "published": false,
+    "credit": "Martin et al., Brain 119:1199–1211 (1996), doi:10.1093/brain/119.4.1199; Bracco et al., doi:10.1016/j.neuropsychologia.2017.05.006 (cortical context). Fictional display.",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Когда меняется условие",
+      "en": "When the condition changes",
+      "kk": "Шарт өзгерген кезде"
+    },
+    "intro": {
+      "ru": [
+        "Когда меняется условие",
+        "Проследите, как меняются результаты в учебной виртуальной задаче."
+      ],
+      "en": [
+        "When the condition changes",
+        "Track how performance changes in a virtual teaching task."
+      ],
+      "kk": [
+        "Шарт өзгерген кезде",
+        "Виртуалды оқу тапсырмасындағы нәтижелердің өзгерісін бақылаңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Сдвиг",
+        "Первый бросок отклонился вправо."
+      ],
+      [
+        "Повторение",
+        "Промахи к правой стороне уменьшились."
+      ],
+      [
+        "После снятия",
+        "Промах временно оказался слева."
+      ]
+    ],
+    "en": [
+      [
+        "Shift",
+        "The first throw missed to the right."
+      ],
+      [
+        "Practice",
+        "Rightward errors became smaller."
+      ],
+      [
+        "After removal",
+        "The error briefly shifted to the left."
+      ]
+    ],
+    "kk": [
+      [
+        "Ығысу",
+        "Алғашқы лақтыру оңға ауытқыған."
+      ],
+      [
+        "Қайталау",
+        "Оң жаққа ауытқу азайған."
+      ],
+      [
+        "Алып тастағаннан кейін",
+        "Ауытқу уақытша солға ауысқан."
+      ]
+    ],
+    "draw": "r27-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "r28-m12",
+    "published": false,
+    "credit": "primary cueing study indexed PMID 23366966, https://pubmed.ncbi.nlm.nih.gov/23366966/; fictional model and conditions, not reproduced trial data.",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два результата одной задачи",
+      "en": "Two outcomes in one task",
+      "kk": "Бір тапсырманың екі нәтижесі"
+    },
+    "intro": {
+      "ru": [
+        "Два результата одной задачи",
+        "Сравните отдельные этапы движения в учебной симуляции."
+      ],
+      "en": [
+        "Two outcomes in one task",
+        "Compare separate parts of a movement in a teaching simulation."
+      ],
+      "kk": [
+        "Бір тапсырманың екі нәтижесі",
+        "Оқу симуляциясындағы қимылдың бөлек кезеңдерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходно",
+        "Задерживалось начало шага."
+      ],
+      [
+        "С меткой",
+        "Начало шага ускорилось в модели."
+      ],
+      [
+        "Без метки",
+        "Задержка вернулась."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline",
+        "Step initiation was delayed."
+      ],
+      [
+        "With a marker",
+        "Step initiation became faster in the model."
+      ],
+      [
+        "Without the marker",
+        "The delay returned."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқыда",
+        "Қадамның басталуы кідірген."
+      ],
+      [
+        "Белгімен",
+        "Модельде қадамның басталуы жеделдеген."
+      ],
+      [
+        "Белгісіз",
+        "Кідіріс қайта байқалған."
+      ]
+    ],
+    "draw": "r27-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-vestibular-gain-memory-r28",
+    "published": false,
+    "credit": "Lisberger, Miles & Zee (1984), PMID 6335171",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Движения головы и глаз",
+      "en": "Head and eye movements",
+      "kk": "Бас пен көз қозғалысы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр показывает угол и скорость движений головы и глаз."
+      ],
+      "en": [
+        "Opening",
+        "A simulator shows head and eye angles and speeds."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор бас пен көз қозғалысының бұрыштары мен жылдамдықтарын көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Исходный ответ",
+        "Голова +30°/с, глаза −24°/с."
+      ],
+      [
+        "Два условия",
+        "При оптическом несовпадении усиление изменилось с 0,8 до 1,0; при тех же поворотах без него осталось 0,8."
+      ],
+      [
+        "Проверка переноса",
+        "Обучение было горизонтальным; вертикальный ответ не измерялся."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline response",
+        "Head +30°/s, eyes −24°/s."
+      ],
+      [
+        "Two conditions",
+        "With optical mismatch gain changed from 0.8 to 1.0; matched head turns without mismatch left it at 0.8."
+      ],
+      [
+        "Testing transfer",
+        "Training was horizontal; vertical response was not measured."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы жауап",
+        "Бас +30°/с, көз −24°/с."
+      ],
+      [
+        "Екі жағдай",
+        "Оптикалық сәйкессіздікпен күшейту 0,8-ден 1,0-ге өзгерді; сәйкессіздіксіз сондай бұрылыстарда 0,8 болып қалды."
+      ],
+      [
+        "Тасымалды тексеру",
+        "Үйрену көлденең бағытта өтті; тік жауап өлшенген жоқ."
+      ]
+    ],
+    "draw": "r28-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-thalamic-spindle-loop-r28",
+    "published": false,
+    "credit": "Steriade et al. (1985), PMID 4087044",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Откуда берётся веретено?",
+      "en": "Where does a spindle come from?",
+      "kk": "Ұйқы ұршығы қалай пайда болады?"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "На экране учебные дорожки таламической сети."
+      ],
+      "en": [
+        "Opening",
+        "The display shows simulated thalamic network traces."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Экранда таламус желісінің оқу жазбалары көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "Узнать рисунок",
+        "В модели видна короткая серия 12 Гц с ростом и спадом амплитуды."
+      ],
+      [
+        "После торможения",
+        "После гиперполяризации релейная клетка даёт пачку при её прекращении."
+      ],
+      [
+        "Обратная проверка",
+        "После возврата связи пакеты снова видны, внешний стимул не менялся."
+      ]
+    ],
+    "en": [
+      [
+        "Recognize the pattern",
+        "The model shows a short 12 Hz train that waxes and wanes."
+      ],
+      [
+        "After inhibition",
+        "The relay cell bursts when hyperpolarization ends."
+      ],
+      [
+        "Restoration control",
+        "Packets return when the connection is restored; external input is unchanged."
+      ]
+    ],
+    "kk": [
+      [
+        "Үлгіні тану",
+        "Модельде амплитудасы өсіп, кейін азаятын қысқа 12 Гц тізбек бар."
+      ],
+      [
+        "Тежелуден кейін",
+        "Гиперполяризация тоқтағанда релелік жасуша топталған импульс береді."
+      ],
+      [
+        "Қайтару арқылы бақылау",
+        "Байланыс қалпына келгенде топтамалар қайтты; сыртқы кіріс өзгерген жоқ."
+      ]
+    ],
+    "draw": "r28-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-circadian-phase-marker-r28",
+    "published": false,
+    "credit": "Khalsa et al. (2003), PMID 12717008",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две записи мелатонина",
+      "en": "Two melatonin records",
+      "kk": "Мелатониннің екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Модель показывает записи биологического ритма в нескольких условиях."
+      ],
+      "en": [
+        "Opening",
+        "The model displays biological-rhythm recordings under several conditions."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Модель әртүрлі жағдайдағы биологиялық ырғақ жазбаларын көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Выбрать метку",
+        "В слабом свете начало подъёма мелатонина отмечено в 21:00; сон по расписанию в 23:00."
+      ],
+      [
+        "Разная фаза воздействия",
+        "Два модельных импульса одинаковы: около биологического вечера метка позже на час, около биологического утра раньше на час."
+      ],
+      [
+        "Контроль дрейфа",
+        "Без светового импульса контрольная ветка сохраняет отметку 21:00 при той же процедуре измерения."
+      ]
+    ],
+    "en": [
+      [
+        "Choose a marker",
+        "In dim light, melatonin onset is 21:00; scheduled sleep is 23:00."
+      ],
+      [
+        "Different exposure phase",
+        "Matched simulated pulses yield a marker one hour later near biological evening and one hour earlier near biological morning."
+      ],
+      [
+        "Control for drift",
+        "Without a light pulse, the control retains 21:00 with the same assessment procedure."
+      ]
+    ],
+    "kk": [
+      [
+        "Белгіні таңдау",
+        "Күңгірт жарықта мелатониннің көтерілуі 21:00-де, жоспарлы ұйқы 23:00-де."
+      ],
+      [
+        "Әсердің әртүрлі фазасы",
+        "Бірдей модельдік импульс биологиялық кеште белгіні бір сағат кешіктірді, ал биологиялық таңға жуық бір сағат ілгерілетті."
+      ],
+      [
+        "Өздігінен ығысуды бақылау",
+        "Жарық импульсінсіз бақылау тармағында сол өлшеу әдісімен белгі 21:00-де сақталады."
+      ]
+    ],
+    "draw": "r28-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-probabilistic-reversal-r28",
+    "published": false,
+    "credit": "Cools, Clark, Owen & Robbins (2002) · doi:10.1523/JNEUROSCI.22-11-04563.2002",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Когда удачный выбор перестаёт работать",
+      "en": "When the better choice stops working",
+      "kk": "Тиімді таңдау нәтиже бермей қалғанда"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране две кнопки и журнал условных выигрышей. Сравните, как выбор меняется от пробы к пробе."
+      ],
+      "en": [
+        "The opening scene",
+        "Two buttons and a simulated outcome log are on screen. Compare how choices change from trial to trial."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Экранда екі батырма мен шартты ұтыс журналы бар. Таңдаудың сынамадан сынамаға өзгеруін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Отдельный промах",
+        "Один проигрыш возможен даже при более выгодном выборе."
+      ],
+      [
+        "Серия после возможной смены",
+        "В модели для A отмечены 6 потерь из 8, для B — 6 выигрышей из 8. Это наблюдения, а не точные вероятности."
+      ],
+      [
+        "Обновление выбора",
+        "Устойчивое изменение обратной связи поддерживает пересмотр выбора. Оно не доказывает повреждение стриатума, уровень дофамина или единственное правило обучения."
+      ]
+    ],
+    "en": [
+      [
+        "An isolated omission",
+        "One loss can occur even on the better option."
+      ],
+      [
+        "Series after a possible change",
+        "In the simulation A lost on 6 of 8 choices and B won on 6 of 8. These are observations, not exact probabilities."
+      ],
+      [
+        "Updating action choice",
+        "A persistent feedback shift supports updating choice. It does not prove striatal damage, dopamine levels, or a unique learning rule."
+      ]
+    ],
+    "kk": [
+      [
+        "Жеке сәтсіздік",
+        "Тиімді нұсқа да бір рет ұтылуы мүмкін."
+      ],
+      [
+        "Ықтимал өзгерістен кейінгі серия",
+        "Модельде A-ның 8 таңдауының 6-уы ұтылыс, B-нің 8 таңдауының 6-уы ұтыс болды. Бұл нақты ықтималдықтар емес, бақылаулар."
+      ],
+      [
+        "Әрекет таңдауын жаңарту",
+        "Кері байланыстың тұрақты өзгеруі таңдауды қайта қарауға негіз болады. Бұл стриатум зақымын, дофамин деңгейін немесе үйренудің бір ғана ережесін дәлелдемейді."
+      ]
+    ],
+    "draw": "r28-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-eye-sampling-r28",
+    "published": false,
+    "credit": "Adolphs et al. (2005) · doi:10.1038/nature03086",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Где ищут эмоциональный сигнал",
+      "en": "Where emotion cues are sampled",
+      "kk": "Эмоция белгісін қайдан іздейміз"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В виртуальной лаборатории участник рассматривает рисунки лиц. Сравните условия предъявления."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual participant views drawings of faces. Compare the presentation conditions."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды қатысушы бет суреттерін қарайды. Көрсету жағдайларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Два результата",
+        "Движение глаз и выбор выражения измеряются по отдельности."
+      ],
+      [
+        "Проверка области глаз",
+        "В модели при свободном просмотре верны 4 из 10 ответов, с указанием смотреть на глаза — 8 из 10, на нижнюю часть лица — 5 из 10."
+      ],
+      [
+        "Граница вывода",
+        "Выбор зрительной информации может влиять на распознавание выражения. Эти данные не измеряют чувство страха и не локализуют поражение."
+      ]
+    ],
+    "en": [
+      [
+        "Two records",
+        "Eye movements and expression judgments are measured separately."
+      ],
+      [
+        "Eye-region comparison",
+        "In the simulation: free-view 4/10, eye-region direction 8/10, lower-face direction 5/10."
+      ],
+      [
+        "Limit of inference",
+        "Visual sampling can influence expression recognition. These data neither measure felt fear nor localize a lesion."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі жазба",
+        "Көз қозғалысы мен бет әлпетін таңдау бөлек өлшенеді."
+      ],
+      [
+        "Көз маңын салыстыру",
+        "Симуляцияда еркін қарауда 4/10, көз маңына қарау нұсқауында 8/10, беттің төменгі бөлігіне қарауда 5/10 жауап дұрыс."
+      ],
+      [
+        "Қорытынды шегі",
+        "Көру ақпаратын іріктеу бет әлпетін тануға ықпал етуі мүмкін. Бұл деректер қорқыныш сезімін өлшемейді және зақым орнын анықтамайды."
+      ]
+    ],
+    "draw": "r28-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-auditory-change-control-r28",
+    "published": false,
+    "credit": "Jacobsen & Schröger (2001) · PMID 11446587",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Редкий тон и правило ряда",
+      "en": "A rare tone and the sequence rule",
+      "kk": "Сирек дыбыс және қатар ережесі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране условные корковые записи для трёх рядов звуков. Сравните ответы, учитывая свойства самих звуков."
+      ],
+      "en": [
+        "The opening scene",
+        "The display shows simulated cortical recordings for three tone sequences. Compare responses while considering the properties of the tones themselves."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Экранда үш дыбыс қатарының шартты қыртыстық жазбалары бар. Дыбыстардың қасиеттерін ескеріп, жауаптарды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Один отклик, разные причины",
+        "Редкий тон отличается от частого и высотой, и историей повторений."
+      ],
+      [
+        "Сравнение того же тона",
+        "Ответ на один и тот же редкий тон: −4 мкВ в ряду с правилом и −2 мкВ в перемежающемся контроле. Числа условные."
+      ],
+      [
+        "Предел вывода",
+        "Разность совместима с вкладом структуры ряда, но не доказывает единственный механизм, генератор или осознанное восприятие."
+      ]
+    ],
+    "en": [
+      [
+        "One response, different explanations",
+        "The rare tone differs from the frequent tone in pitch and repetition history."
+      ],
+      [
+        "Compare the same tone",
+        "Response to the same rare tone: −4 µV in the regular sequence and −2 µV in the mixed control. Values are simulated."
+      ],
+      [
+        "Limit of inference",
+        "The difference is consistent with an effect of sequence structure, but does not prove a unique mechanism, generator or conscious perception."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір жауап, әртүрлі себептер",
+        "Сирек дыбыс жиі дыбыстан биіктігімен де, қайталану тарихымен де ерекшеленеді."
+      ],
+      [
+        "Бір дыбысты салыстыру",
+        "Бір сирек дыбысқа жауап: ережелі қатарда −4 мкВ, аралас бақылауда −2 мкВ. Сандар шартты."
+      ],
+      [
+        "Қорытынды шегі",
+        "Айырма қатар құрылымының ықпалына сай, бірақ бір ғана механизмді, генераторды немесе саналы қабылдауды дәлелдемейді."
+      ]
+    ],
+    "draw": "r28-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-two-taps-hand-position-r28",
+    "published": false,
+    "credit": "Yamamoto & Kitazawa (2001) · doi:10.1038/89559",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два коротких сигнала",
+      "en": "Two brief signals",
+      "kk": "Екі қысқа белгі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Виртуальный участник знакомится с двумя сериями тактильных сигналов."
+      ],
+      "en": [
+        "Opening scene",
+        "A virtual participant is introduced to two sets of touch signals."
+      ],
+      "kk": [
+        "Жағдайдың басы",
+        "Виртуалды қатысушы жанасу белгілерінің екі сериясымен танысады."
+      ]
+    },
+    "ru": [
+      [
+        "Два свойства ответа",
+        "Отдельно фиксируют, заметил ли участник касания и в каком порядке он их назвал."
+      ],
+      [
+        "Короткий интервал",
+        "Модель, 180 мс: порядок верен в 18 из 20 проб без перекрёста и в 6 из 20 с перекрёстом. Оба касания замечены каждый раз."
+      ],
+      [
+        "Длинный интервал",
+        "При 1200 мс руки всё ещё перекрещены, но верно определены 17 из 20 порядков. Условные числа не задают норму."
+      ]
+    ],
+    "en": [
+      [
+        "Two response features",
+        "The log distinguishes whether both touches were detected from which was reported first."
+      ],
+      [
+        "Short gap",
+        "Simulation at 180 ms: 18 of 20 correct uncrossed, 6 of 20 crossed. Both touches were always detected."
+      ],
+      [
+        "Long gap",
+        "At 1200 ms the hands remain crossed, but 17 of 20 orders are right. Fictional counts are not norms."
+      ]
+    ],
+    "kk": [
+      [
+        "Жауаптың екі сипаты",
+        "Журнал екі жанасудың байқалуын және қайсысы бірінші аталғанын ажыратады."
+      ],
+      [
+        "Қысқа аралық",
+        "Модельде 180 мс-та қол айқаспағанда 20-дан 18, айқасқанда 20-дан 6 дұрыс. Екі жанасу да әр жолы байқалды."
+      ],
+      [
+        "Ұзақ аралық",
+        "1200 мс-та қол әлі айқасқан, бірақ 20 реттің 17-сі дұрыс анықталды. Шартты сандар норма емес."
+      ]
+    ],
+    "draw": "r28-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-speed-accuracy-curve-r28",
+    "published": false,
+    "credit": "Reis et al. (2009) · doi:10.1073/pnas.0805413106",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Маршрут курсора",
+      "en": "The cursor route",
+      "kk": "Меңзер бағыты"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В виртуальной лаборатории участник знакомится с маршрутом курсора."
+      ],
+      "en": [
+        "Opening scene",
+        "A virtual laboratory participant is introduced to a cursor route."
+      ],
+      "kk": [
+        "Жағдайдың басы",
+        "Виртуалды зертханада қатысушы меңзердің бағытымен танысады."
+      ]
+    },
+    "ru": [
+      [
+        "Исходные пробы",
+        "До практики в модели при трёх секундах 18 из 20 без ошибок; при двух секундах 12 из 20."
+      ],
+      [
+        "То же время",
+        "При тех же двух секундах после практики число безошибочных маршрутов выросло с 12 до 17 из 20."
+      ],
+      [
+        "Проверка с паузой",
+        "На следующий день при двух секундах 16 из 20 без ошибок. Новый маршрут в модели не проверяли."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline trials",
+        "Before practice in the model: 18 of 20 error-free at three seconds and 12 of 20 at two seconds."
+      ],
+      [
+        "The same time",
+        "At the same two seconds, practice increased error-free routes from 12 to 17 of 20."
+      ],
+      [
+        "After a delay",
+        "The next day at two seconds, 16 of 20 were error-free. The model did not test a new route."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы сынамалар",
+        "Модельде жаттығуға дейін үш секундта 20-дан 18, екі секундта 20-дан 12 әрекет қатесіз."
+      ],
+      [
+        "Сол уақыт",
+        "Сол екі секундта жаттығудан кейін 20 бағыттың қатесіз саны 12-ден 17-ге өсті."
+      ],
+      [
+        "Үзілістен кейін",
+        "Келесі күні екі секундта 20-дан 16 әрекет қатесіз. Жаңа бағыт модельде тексерілмеді."
+      ]
+    ],
+    "draw": "r28-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

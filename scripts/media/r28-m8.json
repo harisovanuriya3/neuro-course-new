@@ -1,0 +1,75 @@
+{
+  "moduleId": 8,
+  "caseId": "face-body-same-side-r28",
+  "stageId": "vp-08-face-body-same-side-r28-map",
+  "media": "m08-face-body-same-side-r28",
+  "published": true,
+  "credit": "Vrettos et al. BMJ Case Reports (2013). doi:10.1136/bcr-2012-006709; PMC3603658.",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Карта чувствительности",
+    "en": "Mapping sensation",
+    "kk": "Сезім картасы"
+  },
+  "intro": {
+    "ru": [
+      "Карта чувствительности",
+      "Нанесите результаты осмотра на карту."
+    ],
+    "en": [
+      "Mapping sensation",
+      "Map the reported examination findings."
+    ],
+    "kk": [
+      "Сезім картасы",
+      "Тексеру нәтижелерін картаға түсіріңіз."
+    ]
+  },
+  "ru": [
+    [
+      "Лицо",
+      "Справа утрачено восприятие боли и тепла."
+    ],
+    [
+      "Туловище и конечности",
+      "Дефицит также справа."
+    ],
+    [
+      "Сторона совпадает",
+      "На левом лице соответствующий дефицит не описан."
+    ]
+  ],
+  "en": [
+    [
+      "Face",
+      "Pain and heat sensation are absent on the right."
+    ],
+    [
+      "Trunk and limbs",
+      "The deficit is also on the right."
+    ],
+    [
+      "Same side",
+      "No corresponding deficit was described on the left face."
+    ]
+  ],
+  "kk": [
+    [
+      "Бет",
+      "Оң жақта ауырсыну мен жылу сезілмейді."
+    ],
+    [
+      "Тұлға мен аяқ-қол",
+      "Тапшылық мұнда да оң жақта."
+    ],
+    [
+      "Жағы бірдей",
+      "Сол бетте сондай тапшылық сипатталмаған."
+    ]
+  ],
+  "note": {
+    "ru": "Данные одного опубликованного наблюдения; без исходных изображений.",
+    "en": "One published case; no source images.",
+    "kk": "Бір жарияланған жағдай; бастапқы суреттерсіз."
+  }
+}

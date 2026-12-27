@@ -11,8 +11,8 @@ read=lambda path:json.loads(path.read_text(encoding="utf8"))
 cards=[read(path) for path in args.sidecars]
 cards.sort(key=lambda x:x["moduleId"])
 case_ids=[c["caseId"] for c in cards]
-if len(case_ids)!=len(set(case_ids)) or len(case_ids)>10:
-    raise ValueError("Case IDs must be unique and there may be at most 10 cases")
+if len(case_ids)!=len(set(case_ids)) or len(case_ids)>20:
+    raise ValueError("Case IDs must be unique and there may be at most 20 cases")
 if len(cards)!=len({c["moduleId"] for c in cards}):
     raise ValueError("This batch layout permits one case per module")
 p=Path("content/virtual-patients.ts"); registry=p.read_text()

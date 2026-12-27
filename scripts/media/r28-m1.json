@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "two-force-readouts",
+  "stageId": "vp-1-two-force-readouts-extra",
+  "media": "m01-force-readouts-r28",
+  "draw": "r28-m1",
+  "published": false,
+  "credit": "Merton (1954), doi:10.1113/jphysiol.1954.sp005070 · https://pubmed.ncbi.nlm.nih.gov/13152698/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две записи силы",
+    "en": "Two force traces",
+    "kk": "Күштің екі жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Две записи силы",
+      "На экране две условные записи силы. Сопоставьте условия и результаты."
+    ],
+    "en": [
+      "Two force traces",
+      "The display shows two simulated force traces. Compare the conditions and outcomes."
+    ],
+    "kk": [
+      "Күштің екі жазбасы",
+      "Экранда күштің екі шартты жазбасы бар. Жағдайлар мен нәтижелерді салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Исходное сравнение",
+      "Произвольная сила 100, вызванный ответ 20 условных единиц."
+    ],
+    [
+      "После серии",
+      "Произвольная сила 70; вызванный ответ остаётся 20."
+    ],
+    [
+      "Дополнительный цифровой вход",
+      "Прибавка к усилию меняется с +2 до +10 условных единиц."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline comparison",
+      "Voluntary force 100, resting twitch 20 arbitrary units."
+    ],
+    [
+      "After the series",
+      "Voluntary force 70; resting twitch still 20."
+    ],
+    [
+      "Superimposed digital input",
+      "The added force rises from +2 to +10 arbitrary units."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы салыстыру",
+      "Ерікті күш 100, тыныштықтағы шақырылған жауап 20 шартты бірлік."
+    ],
+    [
+      "Сериядан кейін",
+      "Ерікті күш 70; тыныштықтағы жауап әлі 20."
+    ],
+    [
+      "Қосымша цифрлық кіріс",
+      "Күш өсімі +2-ден +10 шартты бірлікке артады."
+    ]
+  ],
+  "note": {
+    "ru": "Все записи вымышлены; статья подтверждает принцип сравнения.",
+    "en": "All traces are fictional; the study supports the comparison principle.",
+    "kk": "Барлық жазба ойдан шығарылған; мақала салыстыру принципін негіздейді."
+  }
+}

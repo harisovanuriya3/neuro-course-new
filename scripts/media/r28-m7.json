@@ -1,0 +1,75 @@
+{
+  "moduleId": 7,
+  "caseId": "blink-timing-r28",
+  "stageId": "vp-07-blink-timing-r28-timing",
+  "media": "m07-blink-timing-r28",
+  "published": false,
+  "credit": "Steinmetz et al. Auditory delay eye-blink conditioning and interval shift. PMID 21562779. Synthetic numbers.",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Интервал между сигналами",
+    "en": "The interval between signals",
+    "kk": "Сигналдар арасындағы аралық"
+  },
+  "intro": {
+    "ru": [
+      "Интервал между сигналами",
+      "Сопоставьте сигналы со временем движения века."
+    ],
+    "en": [
+      "The interval between signals",
+      "Compare the signal markers and eyelid timing."
+    ],
+    "kk": [
+      "Сигналдар арасындағы аралық",
+      "Сигнал белгілерін қабақ қимылының уақытымен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Исходная метка",
+      "Первый сигнал: 0 мс."
+    ],
+    [
+      "Начало ответа",
+      "Веко начало закрываться в 260 мс."
+    ],
+    [
+      "Второе событие",
+      "Метка 300 мс: уже после начала движения."
+    ]
+  ],
+  "en": [
+    [
+      "Starting marker",
+      "First cue: 0 ms."
+    ],
+    [
+      "Response onset",
+      "The eyelid began closing at 260 ms."
+    ],
+    [
+      "Second event",
+      "The 300 ms marker is after movement began."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы белгі",
+      "Алғашқы белгі: 0 мс."
+    ],
+    [
+      "Жауаптың басталуы",
+      "Қабақ 260 мс-та жабыла бастады."
+    ],
+    [
+      "Екінші оқиға",
+      "300 мс белгісі қимыл басталғаннан кейін."
+    ]
+  ],
+  "note": {
+    "ru": "Условная запись. Без воспроизведения стимулов.",
+    "en": "Synthetic recording. No stimulus reenactment.",
+    "kk": "Шартты жазба. Тітіркендіргіштер қайталанбайды."
+  }
+}

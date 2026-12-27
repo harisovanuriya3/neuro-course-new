@@ -1,0 +1,75 @@
+{
+  "moduleId": 10,
+  "caseId": "state-breathing-drive-r28",
+  "stageId": "vp-10-state-breathing-drive-r28-effort",
+  "media": "r28-m10",
+  "published": false,
+  "credit": "Clinical physiological principle: unilateral lateral medullary infarction with central sleep apnea, PMID 1458729, https://pubmed.ncbi.nlm.nih.gov/1458729/; simulated records only.",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два канала записи",
+    "en": "Two recording channels",
+    "kk": "Екі жазба арнасы"
+  },
+  "intro": {
+    "ru": [
+      "Два канала записи",
+      "Сопоставьте записи в разных состояниях учебной симуляции."
+    ],
+    "en": [
+      "Two recording channels",
+      "Compare recordings across states in a teaching simulation."
+    ],
+    "kk": [
+      "Екі жазба арнасы",
+      "Оқу симуляциясындағы әртүрлі күй жазбаларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Бодрствование",
+      "Дыхательные колебания сохраняются."
+    ],
+    [
+      "Сон",
+      "В паузе поток исчезает."
+    ],
+    [
+      "Второй канал",
+      "В паузе нет дыхательного усилия."
+    ]
+  ],
+  "en": [
+    [
+      "Wakefulness",
+      "Breathing oscillations are present."
+    ],
+    [
+      "Sleep",
+      "Flow is absent in the pause."
+    ],
+    [
+      "Second channel",
+      "Respiratory effort is absent in the pause."
+    ]
+  ],
+  "kk": [
+    [
+      "Ояулық",
+      "Тыныс тербелістері сақталған."
+    ],
+    [
+      "Ұйқы",
+      "Үзілісте ауа ағыны жоқ."
+    ],
+    [
+      "Екінші арна",
+      "Үзілісте тыныс алу күші жоқ."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

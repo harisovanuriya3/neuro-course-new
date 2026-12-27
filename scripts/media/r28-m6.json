@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "noise-and-detection-r28",
+  "stageId": "vp-06-noise-and-detection-r28-discriminate",
+  "media": "m06-noise-and-detection-r28",
+  "draw": "r28-m6",
+  "published": false,
+  "credit": "Stacey & Durand (2001) · doi:10.1152/jn.2001.86.3.1104",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слабый сигнал и фон",
+    "en": "A weak signal and its background",
+    "kk": "Әлсіз сигнал және фон"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В одних временных окнах есть слабый сигнал, в других его нет."
+    ],
+    "en": [
+      "Opening scene",
+      "Some windows contain a weak signal and some do not."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Кейбір уақыт терезесінде әлсіз сигнал бар, кейбірінде жоқ."
+    ]
+  },
+  "ru": [
+    [
+      "Что сравниваем?",
+      "По 100 окон с сигналом и без него"
+    ],
+    [
+      "Умеренный шум · SD 2 мВ",
+      "65 обнаружений · 10 ложных тревог"
+    ],
+    [
+      "Сильный шум · SD 7 мВ",
+      "85 обнаружений · 70 ложных тревог"
+    ]
+  ],
+  "en": [
+    [
+      "What is compared?",
+      "100 signal windows and 100 no-signal windows"
+    ],
+    [
+      "Moderate noise · SD 2 mV",
+      "65 hits · 10 false alarms"
+    ],
+    [
+      "Strong noise · SD 7 mV",
+      "85 hits · 70 false alarms"
+    ]
+  ],
+  "kk": [
+    [
+      "Не салыстырылады?",
+      "Сигналы бар 100 және сигналсыз 100 терезе"
+    ],
+    [
+      "Орташа шу · SD 2 мВ",
+      "65 дұрыс анықтау · 10 жалған дабыл"
+    ],
+    [
+      "Күшті шу · SD 7 мВ",
+      "85 дұрыс анықтау · 70 жалған дабыл"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения условны.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән шартты."
+  }
+}

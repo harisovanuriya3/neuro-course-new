@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "thalamic-spindle-loop",
+  "stageId": "vp-14-thalamic-spindle-loop-limit",
+  "media": "m14-thalamic-spindle-loop-r28",
+  "draw": "r28-m14",
+  "published": false,
+  "credit": "Steriade et al. (1985), PMID 4087044",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Откуда берётся веретено?",
+    "en": "Where does a spindle come from?",
+    "kk": "Ұйқы ұршығы қалай пайда болады?"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "На экране учебные дорожки таламической сети."
+    ],
+    "en": [
+      "Opening",
+      "The display shows simulated thalamic network traces."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Экранда таламус желісінің оқу жазбалары көрсетілген."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция; показаны только модельные данные.",
+    "en": "Teaching simulation; only modeled data are shown.",
+    "kk": "Оқу симуляциясы; тек модельдік деректер көрсетілген."
+  },
+  "ru": [
+    [
+      "Узнать рисунок",
+      "В модели видна короткая серия 12 Гц с ростом и спадом амплитуды."
+    ],
+    [
+      "После торможения",
+      "После гиперполяризации релейная клетка даёт пачку при её прекращении."
+    ],
+    [
+      "Обратная проверка",
+      "После возврата связи пакеты снова видны, внешний стимул не менялся."
+    ]
+  ],
+  "en": [
+    [
+      "Recognize the pattern",
+      "The model shows a short 12 Hz train that waxes and wanes."
+    ],
+    [
+      "After inhibition",
+      "The relay cell bursts when hyperpolarization ends."
+    ],
+    [
+      "Restoration control",
+      "Packets return when the connection is restored; external input is unchanged."
+    ]
+  ],
+  "kk": [
+    [
+      "Үлгіні тану",
+      "Модельде амплитудасы өсіп, кейін азаятын қысқа 12 Гц тізбек бар."
+    ],
+    [
+      "Тежелуден кейін",
+      "Гиперполяризация тоқтағанда релелік жасуша топталған импульс береді."
+    ],
+    [
+      "Қайтару арқылы бақылау",
+      "Байланыс қалпына келгенде топтамалар қайтты; сыртқы кіріс өзгерген жоқ."
+    ]
+  ]
+}

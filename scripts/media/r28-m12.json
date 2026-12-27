@@ -1,0 +1,75 @@
+{
+  "moduleId": 12,
+  "caseId": "cue-start-freeze-model-r28",
+  "stageId": "vp-12-cue-start-freeze-model-r28-withdrawal",
+  "media": "r28-m12",
+  "published": false,
+  "credit": "primary cueing study indexed PMID 23366966, https://pubmed.ncbi.nlm.nih.gov/23366966/; fictional model and conditions, not reproduced trial data.",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два результата одной задачи",
+    "en": "Two outcomes in one task",
+    "kk": "Бір тапсырманың екі нәтижесі"
+  },
+  "intro": {
+    "ru": [
+      "Два результата одной задачи",
+      "Сравните отдельные этапы движения в учебной симуляции."
+    ],
+    "en": [
+      "Two outcomes in one task",
+      "Compare separate parts of a movement in a teaching simulation."
+    ],
+    "kk": [
+      "Бір тапсырманың екі нәтижесі",
+      "Оқу симуляциясындағы қимылдың бөлек кезеңдерін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Исходно",
+      "Задерживалось начало шага."
+    ],
+    [
+      "С меткой",
+      "Начало шага ускорилось в модели."
+    ],
+    [
+      "Без метки",
+      "Задержка вернулась."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline",
+      "Step initiation was delayed."
+    ],
+    [
+      "With a marker",
+      "Step initiation became faster in the model."
+    ],
+    [
+      "Without the marker",
+      "The delay returned."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқыда",
+      "Қадамның басталуы кідірген."
+    ],
+    [
+      "Белгімен",
+      "Модельде қадамның басталуы жеделдеген."
+    ],
+    [
+      "Белгісіз",
+      "Кідіріс қайта байқалған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

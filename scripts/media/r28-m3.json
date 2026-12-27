@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "which-contacts-remain",
+  "stageId": "vp-3-which-contacts-remain-tag",
+  "media": "m03-contact-refinement-r28",
+  "draw": "r28-m3",
+  "published": false,
+  "credit": "Schafer et al. (2012), doi:10.1016/j.neuron.2012.03.026 · https://pubmed.ncbi.nlm.nih.gov/22632727/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две группы контактов",
+    "en": "Two groups of contacts",
+    "kk": "Байланыстардың екі тобы"
+  },
+  "intro": {
+    "ru": [
+      "Две группы контактов",
+      "В цифровой сети отметили две группы контактов. Сравните карты."
+    ],
+    "en": [
+      "Two groups of contacts",
+      "Two groups of contacts are marked in a digital network. Compare the maps."
+    ],
+    "kk": [
+      "Байланыстардың екі тобы",
+      "Цифрлық желіде байланыстардың екі тобы белгіленді. Карталарды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Исходная карта",
+      "По десять отмеченных контактов в каждой условной группе."
+    ],
+    [
+      "Разная активность",
+      "A: 10 событий/мин, осталось 8/10. B: 3 события/мин, осталось 4/10."
+    ],
+    [
+      "Модельный контроль метки",
+      "При выключенной метке: A 8/10, B 7/10, активность прежняя."
+    ]
+  ],
+  "en": [
+    [
+      "Starting map",
+      "Ten marked contacts in each simulated group."
+    ],
+    [
+      "Different activity",
+      "A: 10 events/min, 8/10 remain. B: 3 events/min, 4/10 remain."
+    ],
+    [
+      "Modeled recognition-tag control",
+      "With the tag off: A 8/10, B 7/10, activity unchanged."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы карта",
+      "Әр шартты топта он белгіленген байланыс бар."
+    ],
+    [
+      "Белсенділік әртүрлі",
+      "A: 10 оқиға/мин, 8/10 сақталды. B: 3 оқиға/мин, 4/10 сақталды."
+    ],
+    [
+      "Тану белгісінің модельдік бақылауы",
+      "Белгі өшкенде: A 8/10, B 7/10, белсенділік өзгермеген."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели вымышлены. Это не протокол исследования.",
+    "en": "All values are fictional. This is not a research protocol.",
+    "kk": "Барлық көрсеткіш ойдан шығарылған. Бұл зерттеу хаттамасы емес."
+  }
+}

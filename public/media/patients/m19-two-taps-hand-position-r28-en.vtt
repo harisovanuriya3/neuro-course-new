@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:06.390
+The log distinguishes whether both touches
+were detected from which was reported
+first.
+
+00:00:07.593 --> 00:00:17.626
+Simulation at 180 ms: 18 of 20 correct
+uncrossed, 6 of 20 crossed. Both touches
+were always detected.
+
+00:00:18.879 --> 00:00:28.320
+At 1200 ms the hands remain crossed, but
+17 of 20 orders are right. Fictional
+counts are not norms.

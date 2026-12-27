@@ -1,0 +1,87 @@
+{
+  "moduleId": 25,
+  "caseId": "speed-accuracy-curve-r28",
+  "stageId": "vp-25-speed-accuracy-curve-r28-two-tempos",
+  "media": "m25-speed-accuracy-curve-r28",
+  "published": false,
+  "credit": "Reis et al. (2009) · doi:10.1073/pnas.0805413106",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Маршрут курсора",
+    "en": "The cursor route",
+    "kk": "Меңзер бағыты"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В виртуальной лаборатории участник знакомится с маршрутом курсора."
+    ],
+    "en": [
+      "Opening scene",
+      "A virtual laboratory participant is introduced to a cursor route."
+    ],
+    "kk": [
+      "Жағдайдың басы",
+      "Виртуалды зертханада қатысушы меңзердің бағытымен танысады."
+    ]
+  },
+  "note": {
+    "ru": "Числа вымышлены; статья обосновывает принцип, а не числа модели.",
+    "en": "Numbers are fictional; the research supports the principle, not these model values.",
+    "kk": "Сандар ойдан шығарылған; зерттеу модель сандарын емес, қағиданы негіздейді."
+  },
+  "draw": "r28-m25",
+  "ru": [
+    [
+      "Исходные пробы",
+      "До практики в модели при трёх секундах 18 из 20 без ошибок; при двух секундах 12 из 20."
+    ],
+    [
+      "То же время",
+      "При тех же двух секундах после практики число безошибочных маршрутов выросло с 12 до 17 из 20."
+    ],
+    [
+      "Проверка с паузой",
+      "На следующий день при двух секундах 16 из 20 без ошибок. Новый маршрут в модели не проверяли."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline trials",
+      "Before practice in the model: 18 of 20 error-free at three seconds and 12 of 20 at two seconds."
+    ],
+    [
+      "The same time",
+      "At the same two seconds, practice increased error-free routes from 12 to 17 of 20."
+    ],
+    [
+      "After a delay",
+      "The next day at two seconds, 16 of 20 were error-free. The model did not test a new route."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы сынамалар",
+      "Модельде жаттығуға дейін үш секундта 20-дан 18, екі секундта 20-дан 12 әрекет қатесіз."
+    ],
+    [
+      "Сол уақыт",
+      "Сол екі секундта жаттығудан кейін 20 бағыттың қатесіз саны 12-ден 17-ге өсті."
+    ],
+    [
+      "Үзілістен кейін",
+      "Келесі күні екі секундта 20-дан 16 әрекет қатесіз. Жаңа бағыт модельде тексерілмеді."
+    ]
+  ],
+  "gateRows": {
+    "ru": [
+      "При тех же двух секундах после практики число безошибочных маршрутов выросло с 12 до 17 из 20."
+    ],
+    "en": [
+      "At the same two seconds, practice increased error-free routes from 12 to 17 of 20."
+    ],
+    "kk": [
+      "Сол екі секундта жаттығудан кейін 20 бағыттың қатесіз саны 12-ден 17-ге өсті."
+    ]
+  }
+}

@@ -14,6 +14,11 @@ def draw_opening(d, kind, published, phase):
               "r27-m6":"synapse-repeat","r27-m9":"effort-choice","r27-m10":"column",
               "r27-m14":"opening","r27-m22":"pressure-pulse","r27-m23":"story-memory",
               "r27-m24":"response-time"}.get(kind,"opening")
+    if kind.startswith("r28-m"):
+        kind=("response-time","voltage","dendrite-pair","voltage","synapse-repeat","response-time",
+              "neck-gaze","reading-actions","walking-priority","column","walking-priority",
+              "walking-priority","sequences","column","osmotic-control","effort-choice",
+              "story-memory","reading-actions","effort-choice","sequences")[int(kind[5:])-1] if int(kind[5:])<=19 else "sequences"
     room = kind in {"column","pressure-pulse","response-timeline","face-relay","reading-actions","neck-gaze"} or (kind=="opening" and published)
     wall = "#e5eeea" if room else "#e7eff3"
     d.rounded_rectangle((16,64,544,189),11,fill=wall)

@@ -1,4 +1,4 @@
-"""Original qualitative illustrations for the R27 case panels, never data traces."""
+"""Original qualitative illustrations for the case panels, never data traces."""
 from PIL import ImageFont
 import math
 from patient_opening_art import draw_opening
@@ -17,6 +17,32 @@ def review_art(d,kind,i,p,lang):
         line(points,c,w)
         if dot:
             x,y=points[-1];el((x-4,y-4,x+4,y+4),c)
+    if kind.startswith("r28-m"):
+        # Original vignettes of the objects/setup; observations appear only in the reviewed captions.
+        if m==19:
+            # Two original views of the same hands. No traces, ratings, or expected choices.
+            d.rounded_rectangle((22,68,538,168),radius=10,fill="#e2efec")
+            for x0,cross in ((142,False),(392,True)):
+                d.rounded_rectangle((x0-104,79,x0+104,157),radius=9,fill="#f3f7f5",outline="#9fbcc0")
+                for j,c in ((-1,teal),(1,warm)):
+                    x=x0+j*28; tx=x0-j*37 if cross else x
+                    line([(x,148),(x0+j*18,124),(tx,108)],c,13)
+                    el((tx-8,95,tx+8,114),c)
+                    for dx in (-5,0,5):line([(tx+dx,105),(tx+dx,92)],c,2)
+        elif m==25:
+            # A stylized cursor workspace, not a data graph.
+            d.rounded_rectangle((132,72,428,166),radius=10,fill="#284e61")
+            d.rounded_rectangle((141,81,419,156),radius=6,fill="#e2eff0")
+            pts=[(170,135),(227,107),(286,129),(350,104),(387,128)]
+            line(pts,"#93b1bc",2)
+            for x,y in pts:el((x-9,y-9,x+9,y+9),None,ink,2)
+            x,y=pts[min(4,i+int(2*p))]
+            d.polygon(((x-2,y-8),(x+10,y+2),(x+4,y+3),(x+5,y+9),(x+1,y+11)),fill=teal)
+        else:
+            draw_opening(d,kind,m in (10,11,12,13,14,18),p)
+        d.rounded_rectangle((396,158,536,179),radius=4,fill="#f0f6f4")
+        d.text((401,162),badge,fill=ink,font=ImageFont.truetype(FONT,8))
+        return
     if m==2:
         for y in (109,146):
             line([(130,y),(438,y)],"#93b0bc",1)
