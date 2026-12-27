@@ -1,6 +1,6 @@
 "use client";
 
-import VirtualPatientPreview from "./VirtualPatientPreview";
+import VirtualPatientPreview, { VirtualPatientStagesHeading } from "./VirtualPatientPreview";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { useEffect, useId, useState } from "react";
 import Image from "next/image";
@@ -98,6 +98,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
   const [progress, setProgress] = useState<PatientProgress>(emptyPatientProgress);
   const [ready, setReady] = useState(false);
   const textHintId = useId();
+  const stageHeadingId = useId();
   const [stage, setStage] = useState(0);
   const [showOptions, setShowOptions] = useState(false);
   const [questionText, setQuestionText] = useState("");
@@ -208,7 +209,9 @@ export default function VirtualPatient({ language }: { language: Language }) {
         : diagnosisCopy[language].note;
   return <article className={styles.patient}>
     <h1>{c.title}</h1><p>{c.intro}</p>
-    <VirtualPatientPreview key={language} caseId="original" language={language} />
+    <VirtualPatientPreview key={language} caseId="original" language={language} stageHeadingId={stageHeadingId} />
+    <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
+    <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={()=>{if(!locked)setStage(i)}}><span>{i+1}</span><b>{name}</b>{locked&&<i aria-hidden="true">🔒</i>}</button>})}</nav><p className={styles.stageHelp}>{language==="RU"?"Этапы открываются по порядку. Завершите текущий этап, чтобы открыть следующий.":language==="KZ"?"Кезеңдер ретімен ашылады. Келесі кезеңді ашу үшін ағымдағы кезеңді аяқтаңыз.":"Stages open in order. Complete the current stage to unlock the next one."}</p>
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <details className={styles.voiceMixer}>
       <summary>🔊 {language === "RU" ? "Микшер голосов" : language === "KZ" ? "Дауыс микшері" : "Voice mixer"}</summary>
@@ -227,7 +230,6 @@ export default function VirtualPatient({ language }: { language: Language }) {
       </figure>
       <div className={`${styles.work} ${styles.studentPanel}`}>
         <p className={styles.situation}>{c.situation}</p>
-        <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={()=>{if(!locked)setStage(i)}}><span>{i+1}</span><b>{name}</b>{locked&&<i aria-hidden="true">🔒</i>}</button>})}</nav><p className={styles.stageHelp}>{language==="RU"?"Этапы открываются по порядку. Завершите текущий этап, чтобы открыть следующий.":language==="KZ"?"Кезеңдер ретімен ашылады. Келесі кезеңді ашу үшін ағымдағы кезеңді аяқтаңыз.":"Stages open in order. Complete the current stage to unlock the next one."}</p>
         <p className={styles.counter}>{c.stage} {stage + 1} / 6 · {answered} / 6</p>
         <progress value={answered} max={6} aria-label={c.stage} />
         <h2>{stage===0?c.tasks[0]:stages[stage]}</h2>

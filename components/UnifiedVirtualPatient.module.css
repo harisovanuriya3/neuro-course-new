@@ -196,3 +196,20 @@
   color: #fff;
   background: #121d29;
 }
+
+.patientStagesHeading {
+  color: #153848;
+  font-size: clamp(1.15rem, 3.6vw, 1.42rem);
+  line-height: 1.3;
+  margin: .9rem 0 .5rem;
+  scroll-margin-top: 5rem;
+}
+.patientStagesHeading:focus-visible { outline: 2px solid #0a7190; outline-offset: 3px; border-radius: 4px; }
+.previewAction { padding: 0 0 .75rem; }
+.casePreview .previewAction button {
+  min-height: 44px; border: 1px solid #075668; border-radius: 8px;
+  padding: .55rem 1rem; background: #075668; color: #fff; font-weight: 700;
+  cursor: pointer;
+}
+.casePreview .previewAction button:hover { background: #064758; }
+.casePreview .previewAction button:focus-visible { outline: 3px solid #0a7190; outline-offset: 3px; }

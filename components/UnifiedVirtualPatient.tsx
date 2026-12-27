@@ -12,7 +12,7 @@ import { PatientBatchFigure } from "./PatientBatchFigure";
 import {batchPatientMedia} from "../content/virtual-patient-batch-media";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
-import VirtualPatientPreview from "./VirtualPatientPreview";
+import VirtualPatientPreview, { VirtualPatientStagesHeading } from "./VirtualPatientPreview";
 import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
@@ -99,6 +99,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
   const storageKey = original ? `neuro-course:virtual-patient:${moduleId}:v2` : `neuro-course:virtual-patient:${moduleId}:case:${caseId}:v1`;
   const ready = loadedKey === storageKey;
   const answerHintId = useId();
+  const stageHeadingId = useId();
 
   useEffect(() => {
     if (loadedKey === storageKey) return;
@@ -204,7 +205,8 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
     <VirtualPatientPreview key={`${caseId}:${language}`} caseId={caseId} language={language}
-      published={evidence?.kind === "published-case"} />
+      stageHeadingId={stageHeadingId} published={evidence?.kind === "published-case"} />
+    <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <progress value={state.current + 1} max={6} aria-label={`${c.stage} ${state.current + 1}/6`} />
     <nav className={styles.stageNav} aria-label={c.stage}>
