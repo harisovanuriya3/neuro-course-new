@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "hand-when-addressed-r40",
+  "stageId": "vp-11-hand-when-addressed-r40-command",
+  "media": "m11-hand-when-addressed-r40",
+  "published": true,
+  "credit": "Brugger et al. (2015). Supplementary Motor Complex and Disturbed Motor Control. Individual P2 only. https://doi.org/10.3389/fneur.2015.00209",
+  "excerptPanel": 1,
+  "draw": "r29-m11",
+  "name": {
+    "ru": "Рука в разных ситуациях",
+    "en": "A hand in different situations",
+    "kk": "Әртүрлі жағдайдағы қол"
+  },
+  "intro": {
+    "ru": [
+      "Рука в разных ситуациях",
+      "В остром периоде после инсульта у пациента почти не наблюдали самостоятельных движений одной руки. В карте отдельно описаны реакции в разных ситуациях."
+    ],
+    "en": [
+      "A hand in different situations",
+      "Early after stroke, a patient showed little self-initiated movement in one arm. His record separately describes what happened under different conditions."
+    ],
+    "kk": [
+      "Әртүрлі жағдайдағы қол",
+      "Инсульттен кейінгі жедел кезеңде пациент бір қолын өздігінен өте аз қимылдатқан. Картада әртүрлі жағдайдағы жауаптар бөлек сипатталған."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Спонтанно",
+      "Самостоятельных движений руки почти не наблюдали."
+    ],
+    [
+      "По прямой просьбе",
+      "Пациент смог сильно сжать руку обследующего."
+    ],
+    [
+      "Разные выходы",
+      "Доступная сила не равна частоте действия."
+    ]
+  ],
+  "en": [
+    [
+      "Spontaneously",
+      "Little self-initiated arm movement was observed."
+    ],
+    [
+      "On direct request",
+      "The patient produced a strong grip when explicitly asked."
+    ],
+    [
+      "Separate outputs",
+      "Available force is not the same as action frequency."
+    ]
+  ],
+  "kk": [
+    [
+      "Өздігінен",
+      "Қолдың өздігінен қимылы өте аз байқалған."
+    ],
+    [
+      "Тікелей өтінішпен",
+      "Тікелей өтініштен кейін тексерушінің қолын қатты қыса алған."
+    ],
+    [
+      "Бөлек жауаптар",
+      "Қолжетімді күш әрекет жиілігімен тең емес."
+    ]
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "moduleId": 18,
+  "caseId": "scene-integration-posterior-r40",
+  "stageId": "vp-18-scene-integration-posterior-r40-imaging",
+  "media": "m18-scene-integration-posterior-r40",
+  "draw": "r29-m18",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Haddad et al. 2023 doi:10.1212/WNL.0000000000207650",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Сложная зрительная сцена",
+    "en": "A complex visual scene",
+    "kk": "Күрделі көру көрінісі"
+  },
+  "intro": {
+    "ru": [
+      "Сложная зрительная сцена",
+      "Пациента направили на обследование из-за выраженных зрительных трудностей."
+    ],
+    "en": [
+      "A complex visual scene",
+      "A patient was referred for assessment because of marked visual difficulty."
+    ],
+    "kk": [
+      "Күрделі көру көрінісі",
+      "Пациент айқын көру қиындықтарына байланысты тексеруге жіберілген."
+    ]
+  },
+  "ru": [
+    [
+      "Сцена",
+      "Несколько элементов одновременно распознавались с трудом."
+    ],
+    [
+      "Левая сторона",
+      "Омечалось левостороннее игнорирование."
+    ],
+    [
+      "Снимки",
+      "Задняя атрофия сочеталась со сниженным метаболизмом в задних отделах."
+    ]
+  ],
+  "en": [
+    [
+      "Scene",
+      "Several items were difficult to identify together."
+    ],
+    [
+      "Left side",
+      "Left-sided neglect was documented."
+    ],
+    [
+      "Imaging",
+      "Posterior atrophy accompanied reduced posterior metabolism."
+    ]
+  ],
+  "kk": [
+    [
+      "Көрініс",
+      "Бірнеше элементті қатар тану қиын болған."
+    ],
+    [
+      "Сол жақ",
+      "Сол жақты елемеу байқалған."
+    ],
+    [
+      "Кескіндер",
+      "Артқы атрофия артқы метаболизмнің төмендеуімен қатар болған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

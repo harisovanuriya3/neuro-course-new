@@ -1,0 +1,77 @@
+{
+  "moduleId": 13,
+  "caseId": "axial-limb-exam",
+  "expectedKind": "published-case",
+  "stageId": "vp-13-axial-limb-exam-arm",
+  "media": "m13-axial-limb-exam-r39",
+  "draw": "r29-m13",
+  "published": true,
+  "credit": "A case of infarction of the region from the declive to the tuber in the cerebellar vermis (2018)",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Шаг и движения руки",
+    "en": "Walking and arm movements",
+    "kk": "Жүру және қол қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациентку беспокоило внезапное головокружение. В опубликованном случае отдельно описали ходьбу, туловище и левую руку."
+    ],
+    "en": [
+      "Opening",
+      "The patient sought evaluation for sudden dizziness. The report describes gait, trunk control, and the left arm separately."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациентті кенет басталған бас айналу мазалаған. Мақалада жүріс, дене қалпы және сол қол бөлек сипатталған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Начало",
+      "Головокружение началось внезапно."
+    ],
+    [
+      "Туловище и шаг",
+      "Отмечены лёгкая туловищная и походочная атаксия."
+    ],
+    [
+      "Рука",
+      "Кроме осевых нарушений, отмечена лёгкая дискоординация левой руки."
+    ]
+  ],
+  "en": [
+    [
+      "Onset",
+      "Dizziness began suddenly."
+    ],
+    [
+      "Trunk and gait",
+      "Mild truncal and gait ataxia were reported."
+    ],
+    [
+      "Arm",
+      "Besides axial impairment, mild left upper-limb incoordination was reported."
+    ]
+  ],
+  "kk": [
+    [
+      "Басталуы",
+      "Бас айналу кенет басталған."
+    ],
+    [
+      "Дене мен жүріс",
+      "Дене қалпы мен жүрістің жеңіл атаксиясы байқалған."
+    ],
+    [
+      "Қол",
+      "Дене осі бұзылысымен бірге сол қолдың жеңіл үйлесімсіздігі байқалған."
+    ]
+  ]
+}

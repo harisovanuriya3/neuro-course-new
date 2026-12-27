@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "breathing-output-cervical-r40",
+  "stageId": "vp-09-breathing-output-cervical-r40-motion",
+  "media": "m09-breathing-output-cervical-r40",
+  "published": true,
+  "credit": "Manabe et al. (2019). Hemidiaphragmatic Paralysis Due to Cervical Spondylosis: A Case Report. https://doi.org/10.22603/ssrr.2018-0015",
+  "excerptPanel": 1,
+  "draw": "r29-m9",
+  "name": {
+    "ru": "Неожиданная находка на снимке",
+    "en": "An unexpected imaging finding",
+    "kk": "Суреттегі күтпеген өзгеріс"
+  },
+  "intro": {
+    "ru": [
+      "Неожиданная находка на снимке",
+      "Пациент обратился из-за стойкой боли в левой руке и онемения обеих кистей. Во время обследования выявили отдельное изменение, связанное с дыханием."
+    ],
+    "en": [
+      "An unexpected imaging finding",
+      "A patient sought assessment for persistent left arm pain and numbness in both hands. The assessment found a separate breathing-related abnormality."
+    ],
+    "kk": [
+      "Суреттегі күтпеген өзгеріс",
+      "Пациент сол қолының тұрақты ауырсынуы мен екі қол басының ұюына байланысты тексеруге келді. Тексеру барысында тыныс алуға қатысты бөлек өзгеріс анықталған."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Положение",
+      "Правая половина диафрагмы поднята."
+    ],
+    [
+      "Движение",
+      "Справа экскурсия была мала."
+    ],
+    [
+      "Сравнение",
+      "Нужна оценка не только высоты, но и движения."
+    ]
+  ],
+  "en": [
+    [
+      "Position",
+      "The right hemidiaphragm was elevated."
+    ],
+    [
+      "Movement",
+      "Right-sided excursion was small."
+    ],
+    [
+      "Comparison",
+      "Movement adds evidence beyond static height."
+    ]
+  ],
+  "kk": [
+    [
+      "Қалып",
+      "Диафрагманың оң жартысы жоғары тұрған."
+    ],
+    [
+      "Қимыл",
+      "Оң жақтағы қозғалыс ауқымы аз болған."
+    ],
+    [
+      "Салыстыру",
+      "Биіктікпен бірге қимыл да бағаланады."
+    ]
+  ]
+}

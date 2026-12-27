@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "jaw-and-blink-r39",
+  "stageId": "vp-07-jaw-and-blink-r39-cornea",
+  "media": "m07-jaw-and-blink-r39",
+  "published": true,
+  "credit": "Unilateral Trigeminal Mandibular Motor Neuropathy Caused by Tumor in the Foramen Ovale (2006). https://pmc.ncbi.nlm.nih.gov/articles/PMC2854964/",
+  "excerptPanel": 1,
+  "draw": "r29-m7",
+  "name": {
+    "ru": "Изменения при жевании",
+    "en": "Changes while chewing",
+    "kk": "Шайнаудағы өзгеріс"
+  },
+  "intro": {
+    "ru": [
+      "Изменения при жевании",
+      "Пациентка заметила нарастающую слабость челюсти слева и уменьшение объёма мышц щеки и виска. В карте есть результаты осмотра и записей нервно-мышечной активности."
+    ],
+    "en": [
+      "Changes while chewing",
+      "A patient noticed progressive left jaw weakness and wasting around the cheek and temple. Her chart contains examination and neurophysiological records."
+    ],
+    "kk": [
+      "Шайнаудағы өзгеріс",
+      "Пациент сол жақ жақ сүйегіндегі әлсіздік үдеп, бет пен самай бұлшықеті жұқарғанын байқаған. Картада тексеру мен жүйке-бұлшықет жазбалары бар."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Жевание",
+      "Слева жевательные мышцы ослабли."
+    ],
+    [
+      "Чувствительность",
+      "При осмотре чувствительность лица сохранена."
+    ],
+    [
+      "Дуга моргания",
+      "Корнеальный и исследованный мигательный ответы нормальны."
+    ]
+  ],
+  "en": [
+    [
+      "Chewing",
+      "Left chewing muscles were weak."
+    ],
+    [
+      "Sensation",
+      "Facial sensation was preserved on exam."
+    ],
+    [
+      "Blink pathways",
+      "Corneal and tested blink responses were normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Шайнау",
+      "Сол шайнау бұлшықеттері әлсіз."
+    ],
+    [
+      "Сезім",
+      "Бет сезімі сақталған."
+    ],
+    [
+      "Жыпылықтау жолы",
+      "Қасаң қабық және тексерілген жыпылықтау жауаптары қалыпты."
+    ]
+  ]
+}

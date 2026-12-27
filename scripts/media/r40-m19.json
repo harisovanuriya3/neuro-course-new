@@ -1,0 +1,77 @@
+{
+  "moduleId": 19,
+  "caseId": "exertional-throat-sensation-r40",
+  "stageId": "vp-19-exertional-throat-sensation-r40-vessel",
+  "media": "m19-exertional-throat-sensation-r40",
+  "draw": "r29-m19",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Sone et al. 2009, doi:10.1177/0003319707311537 (primary single case)",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Боль при нагрузке",
+    "en": "Pain during exertion",
+    "kk": "Жүктемедегі ауырсыну"
+  },
+  "intro": {
+    "ru": [
+      "Боль при нагрузке",
+      "Пациент обратился из-за повторяющегося жжения в горле при физической нагрузке."
+    ],
+    "en": [
+      "Pain during exertion",
+      "A patient sought help for recurrent burning in the throat during physical exertion."
+    ],
+    "kk": [
+      "Жүктемедегі ауырсыну",
+      "Пациент дене жүктемесі кезінде қайталанатын тамақтағы күйдіру сезіміне шағымданған."
+    ]
+  },
+  "ru": [
+    [
+      "Ощущение",
+      "Жжение ощущалось в горле."
+    ],
+    [
+      "Контекст",
+      "Жалоба возникала при нагрузке без боли в груди."
+    ],
+    [
+      "Находка",
+      "В средней части передней межжелудочковой артерии описано сужение 99%."
+    ]
+  ],
+  "en": [
+    [
+      "Sensation",
+      "Burning was felt in the throat."
+    ],
+    [
+      "Context",
+      "Symptoms occurred with exertion without chest pain."
+    ],
+    [
+      "Finding",
+      "The report found 99% narrowing of the mid left anterior descending artery."
+    ]
+  ],
+  "kk": [
+    [
+      "Сезім",
+      "Күйдіру тамақта сезілген."
+    ],
+    [
+      "Жағдай",
+      "Белгі жүктемеде кеуде ауырсынуынсыз болған."
+    ],
+    [
+      "Дерек",
+      "Сол алдыңғы төмендейтін артерияның орта бөлігінде 99% тарылу сипатталған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

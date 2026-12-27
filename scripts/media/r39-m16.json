@@ -1,0 +1,77 @@
+{
+  "moduleId": 16,
+  "caseId": "oral-exploration-after-illness",
+  "expectedKind": "published-case",
+  "stageId": "vp-16-oral-exploration-after-illness-objects",
+  "media": "m16-oral-exploration-after-illness-r39",
+  "draw": "r29-m16",
+  "published": true,
+  "credit": "Kluver–Bucy Syndrome Following Herpes Simplex Encephalitis, PMC4922926",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изменение обращения с предметами",
+    "en": "A change in handling objects",
+    "kk": "Заттармен әрекеттесудің өзгеруі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациента обследовали после лихорадки, головной боли и спутанности. Позднее во время наблюдения появились новые необычные действия с предметами и изменения пищевого поведения."
+    ],
+    "en": [
+      "Opening",
+      "The patient was assessed after fever, headache, and confusion. New ways of handling objects and altered eating behavior appeared later during observation."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациент қызба, бас ауруы және шатасудан кейін тексерілген. Кейін бақылау кезінде заттармен әдеттен тыс әрекеттер мен тамақтану өзгерістері пайда болған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Начало болезни",
+      "На первом осмотре пациент был дезориентирован, не отвечал на словесные команды; глаза открывались самостоятельно."
+    ],
+    [
+      "Новый этап наблюдения",
+      "Позднее пациент стал бодрствовать и реагировать на команды, но афазия сохранялась."
+    ],
+    [
+      "Предметы и еда",
+      "После улучшения бодрствования описаны усиленное пищевое поведение и кусание непищевых предметов."
+    ]
+  ],
+  "en": [
+    [
+      "Illness onset",
+      "At first examination he was disoriented and did not follow verbal commands, but opened his eyes spontaneously."
+    ],
+    [
+      "A new phase",
+      "Later he was alert and responsive to commands, but aphasia persisted."
+    ],
+    [
+      "Objects and food",
+      "After alertness improved, the report describes increased eating and biting nonfood objects."
+    ]
+  ],
+  "kk": [
+    [
+      "Аурудың басталуы",
+      "Алғашқы тексеруде пациент бағдарсыз болған, ауызша нұсқауға жауап бермеген, бірақ көзін өздігінен ашқан."
+    ],
+    [
+      "Бақылаудың жаңа кезеңі",
+      "Кейін пациент сергек болып, нұсқауға жауап берген, бірақ афазия сақталған."
+    ],
+    [
+      "Заттар мен тағам",
+      "Сергектік артқаннан кейін тамақтану күшейіп, тағам емес заттарды тістеу сипатталған."
+    ]
+  ]
+}

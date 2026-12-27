@@ -1,0 +1,75 @@
+{
+  "m25": {
+    "media": "m25-reach-history-two-biases-r41",
+    "published": false,
+    "credit": "Diedrichsen et al. 2010, doi:10.1523/JNEUROSCI.5406-09.2010; fictional clinical vignette",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Куда идёт рука?",
+      "en": "Where does the hand go?",
+      "kk": "Қол қай бағытқа барады?"
+    },
+    "intro": {
+      "ru": [
+        "Куда идёт рука?",
+        "Вымышленный пациент после периода ограничения движений замечает, что при попытке взять предмет рука поначалу уходит на привычную траекторию."
+      ],
+      "en": [
+        "Where does the hand go?",
+        "A fictional patient notices that after a period of restricted motion, the hand initially follows a familiar route when reaching for an object."
+      ],
+      "kk": [
+        "Қол қай бағытқа барады?",
+        "Ойдан шығарылған пациент қимылы шектелген кезеңнен кейін затқа қол созғанда қолы әуелі үйреншікті жолмен қозғалатынын байқайды."
+      ]
+    },
+    "ru": [
+      [
+        "Исходная жалоба",
+        "Рука склонна повторять привычный путь."
+      ],
+      [
+        "Повторение",
+        "В модели устойчивое предпочтение совпадает с направлением недавних движений."
+      ],
+      [
+        "После помехи",
+        "Краткая поправка направлена в противоположную сторону."
+      ]
+    ],
+    "en": [
+      [
+        "Complaint",
+        "The hand tends to repeat a familiar path."
+      ],
+      [
+        "Repetition",
+        "Persistent bias follows the recent movement direction."
+      ],
+      [
+        "After perturbation",
+        "A brief correction points the other way."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым",
+        "Қол үйреншікті жолды қайталауға бейім."
+      ],
+      [
+        "Қайталау",
+        "Тұрақты бейімдік соңғы қимыл бағытына сәйкес."
+      ],
+      [
+        "Кедергіден кейін",
+        "Қысқа түзету қарсы бағытта."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

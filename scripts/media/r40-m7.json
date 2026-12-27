@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "ankle-rhythm-record-r40",
+  "stageId": "vp-07-ankle-rhythm-record-r40-bursts",
+  "media": "m07-ankle-rhythm-record-r40",
+  "published": false,
+  "credit": "Wallace, Ross & Thomas (2012). Characteristics of Lower Extremity Clonus after Human Cervical Spinal Cord Injury. https://pubmed.ncbi.nlm.nih.gov/21910643/",
+  "excerptPanel": 1,
+  "draw": "r29-m7",
+  "name": {
+    "ru": "Повторяющиеся движения стопы",
+    "en": "Repeated ankle movements",
+    "kk": "Табанның қайталанатын қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Повторяющиеся движения стопы",
+      "После давней травмы шеи пациент замечает непроизвольные повторные движения стопы при переносе ноги. В учебной карте уже есть две записи движения и мышечной активности."
+    ],
+    "en": [
+      "Repeated ankle movements",
+      "After a remote neck injury, a patient notices repeated involuntary ankle movements during transfers. The fictional chart contains two motion and muscle recordings."
+    ],
+    "kk": [
+      "Табанның қайталанатын қимылы",
+      "Мойынның бұрынғы жарақатынан кейін пациент аяғын ауыстырғанда табаны еріксіз қайталай қимылдайтынын байқаған. Оқу картасында қимыл мен бұлшықет белсенділігінің екі жазбасы бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебные числа и персонаж вымышлены. Пробы не воспроизводятся.",
+    "en": "Teaching numbers and person are fictional. No procedures are reenacted.",
+    "kk": "Оқу сандары мен кейіпкер ойдан шығарылған. Сынақтар қайталанбайды."
+  },
+  "ru": [
+    [
+      "Движение",
+      "После первого движения следовала серия."
+    ],
+    [
+      "ЭМГ",
+      "Каждому циклу соответствовал отдельный разряд."
+    ],
+    [
+      "Статус чисел",
+      "Все отметки условны и учебны."
+    ]
+  ],
+  "en": [
+    [
+      "Motion",
+      "One movement was followed by a series."
+    ],
+    [
+      "EMG",
+      "Each cycle had a separate burst."
+    ],
+    [
+      "Status of values",
+      "All values are fictional teaching data."
+    ]
+  ],
+  "kk": [
+    [
+      "Қимыл",
+      "Бірінші қимылдан кейін серия болған."
+    ],
+    [
+      "ЭМГ",
+      "Әр циклге бөлек серпін сәйкес келген."
+    ],
+    [
+      "Мәндер мәртебесі",
+      "Барлық мән — ойдан шығарылған оқу дерегі."
+    ]
+  ]
+}

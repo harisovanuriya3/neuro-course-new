@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "weakness-since-childhood-r40",
+  "stageId": "vp-05-weakness-since-childhood-r40-exam",
+  "media": "m05-weakness-since-childhood-r40",
+  "draw": "r29-m5",
+  "published": true,
+  "credit": "Slow-channel congenital myasthenic syndrome case report (2025) · PMC12681908",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слабость с детства",
+    "en": "Weakness since childhood",
+    "kk": "Бала кезден әлсіздік"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Взрослая пациентка описывает медленно нарастающую утомляемую слабость с детства. Она ходила без опоры, но при осмотре разные мышцы были ослаблены неодинаково."
+    ],
+    "en": [
+      "Opening",
+      "An adult reports slowly progressive fatigable weakness since childhood. She could walk unaided, but examination showed unequal weakness across muscles."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адам бала кезден біртіндеп күшейген қажығыш әлсіздікті айтады. Өздігінен жүрген, бірақ тексеруде бұлшықеттер әркелкі әлсіреген."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "История",
+      "С детства нарастает утомляемость"
+    ],
+    [
+      "Сила",
+      "Левая стопа: тыльное сгибание 0/5"
+    ],
+    [
+      "Осмотр",
+      "Чувствительность и рефлексы сохранены"
+    ]
+  ],
+  "en": [
+    [
+      "History",
+      "Fatigability since childhood"
+    ],
+    [
+      "Strength",
+      "Left ankle dorsiflexion 0/5"
+    ],
+    [
+      "Examination",
+      "Sensation and reflexes preserved"
+    ]
+  ],
+  "kk": [
+    [
+      "Анамнез",
+      "Бала кезден қажығыштық"
+    ],
+    [
+      "Күш",
+      "Сол табанды бүгу 0/5"
+    ],
+    [
+      "Тексеру",
+      "Сезімталдық пен рефлекс сақталған"
+    ]
+  ]
+}

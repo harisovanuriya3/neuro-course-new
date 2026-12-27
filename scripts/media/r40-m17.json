@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "tone-expression-gap",
+  "stageId": "vp-17-tone-expression-gap-contrast",
+  "media": "m17-tone-expression-gap-r40",
+  "draw": "r29-m17",
+  "published": true,
+  "credit": "Jumah, Allen & Navalkele (2026) · doi:10.1002/ana.78267",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Слова и интонация",
+    "en": "Words and intonation",
+    "kk": "Сөз және интонация"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "У пациента внезапно изменилась речь. Сопоставьте опубликованные наблюдения о понимании, словах и интонации."
+    ],
+    "en": [
+      "The opening scene",
+      "The patient’s speech changed suddenly. Compare published observations of comprehension, words, and tone."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Пациенттің сөйлеуі кенет өзгерген. Түсіну, сөз және интонация жайлы жарияланған бақылауларды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Изменение голоса",
+      "У пациента отмечена уплощённая интонация при сохранном выполнении ряда речевых заданий."
+    ],
+    [
+      "Выражение и распознавание",
+      "Пациент не мог изменить эмоциональную интонацию повторяемых фраз, но правильно распознавал эмоциональное намерение собеседника."
+    ],
+    [
+      "Граница раздельных функций",
+      "Выражение эмоции голосом и её распознавание могли расходиться. Чужой голос не измерял чувства пациента, а снимок не выделяет один универсальный центр."
+    ]
+  ],
+  "en": [
+    [
+      "A change in speech tone",
+      "The patient’s speech sounded flat despite preserved performance on several basic language tasks."
+    ],
+    [
+      "Expression and recognition",
+      "The patient could not modulate the emotional tone of repeated sentences but correctly recognized the examiner’s emotional intent."
+    ],
+    [
+      "Limit of separate functions",
+      "Vocal emotional expression and recognition dissociated. Judging another voice did not measure the patient’s feelings, and imaging does not identify a universal center."
+    ]
+  ],
+  "kk": [
+    [
+      "Дауыс реңінің өзгерісі",
+      "Пациенттің дауысы бірсарынды болған, бірқатар тіл тапсырмасы сақталған."
+    ],
+    [
+      "Білдіру және тану",
+      "Пациент қайталанған сөйлемнің эмоциялық интонациясын өзгерте алмаған, бірақ тексерушінің эмоциялық ниетін дұрыс таныған."
+    ],
+    [
+      "Бөлек қызметтердің шегі",
+      "Эмоцияны дауыспен білдіру мен тану алшақтаған. Өзге дауысты бағалау пациент сезімін өлшемейді, бейнелеу әмбебап орталықты анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

@@ -1,0 +1,1462 @@
+{
+  "m1": {
+    "media": "m01-objects-on-the-desk-r40",
+    "published": false,
+    "credit": "Shallice, Burgess, Schon & Baxter (1989), The origins of utilization behaviour · DOI 10.1093/brain/112.6.1587 · https://pubmed.ncbi.nlm.nih.gov/2597999/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Предметы на столе",
+      "en": "Objects on the Desk",
+      "kk": "Үстел үстіндегі заттар"
+    },
+    "intro": {
+      "ru": [
+        "Предметы на столе",
+        "Вымышленный пациент, 59 лет, после травмы головы часто начинает пользоваться случайными предметами и прерывает начатое дело. Семья приводит пример с расчёской на столе."
+      ],
+      "en": [
+        "Objects on the Desk",
+        "A fictional 59-year-old patient recovering from a head injury repeatedly starts using nearby objects, interrupting what he was doing. His family mentions a comb on a desk."
+      ],
+      "kk": [
+        "Үстел үстіндегі заттар",
+        "Ойдан шығарылған 59 жастағы пациент бас жарақатынан кейін қасындағы заттарды қолданып кетіп, бастаған ісін үзе береді. Отбасы үстелдегі тарақты мысалға келтіреді."
+      ]
+    },
+    "ru": [
+      [
+        "Бытовая жалоба",
+        "После травмы пациент прерывает начатые дела."
+      ],
+      [
+        "Цель понятна",
+        "Пациент верно повторяет цель беседы."
+      ],
+      [
+        "Два отрезка беседы",
+        "Видимый предмет прерывает задачу; после его удаления пациент продолжает её."
+      ]
+    ],
+    "en": [
+      [
+        "Everyday complaint",
+        "After injury he interrupts ongoing tasks."
+      ],
+      [
+        "Goal understood",
+        "He accurately repeats the goal of the conversation."
+      ],
+      [
+        "Two parts of the visit",
+        "A visible object interrupts the task; once removed, he resumes it."
+      ]
+    ],
+    "kk": [
+      [
+        "Күнделікті шағым",
+        "Жарақаттан кейін пациент басталған істі үзе береді."
+      ],
+      [
+        "Мақсат түсінікті",
+        "Пациент әңгіменің мақсатын дұрыс қайталайды."
+      ],
+      [
+        "Қаралудың екі бөлігі",
+        "Көрінетін зат тапсырманы бөледі; зат алынғанда пациент оны жалғастырады."
+      ]
+    ],
+    "draw": "r29-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-two-spells-one-chart-r40",
+    "published": false,
+    "credit": "El-Naggar et al. (2018), Simultaneous occurrence of nonepileptic and epileptic seizures during a single period of in-patient video-EEG monitoring · DOI 10.1002/epi4.12071 · https://pubmed.ncbi.nlm.nih.gov/29588977/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два рассказа об эпизодах",
+      "en": "Two Accounts of Spells",
+      "kk": "Эпизодтар туралы екі әңгіме"
+    },
+    "intro": {
+      "ru": [
+        "Два рассказа об эпизодах",
+        "Вымышленная пациентка, 38 лет, описывает два повторяющихся эпизода: то внезапно обрывается речь, то возникают более длительные неритмичные движения рук. В её карте есть видео-ЭЭГ обоих событий."
+      ],
+      "en": [
+        "Two Accounts of Spells",
+        "A fictional 38-year-old patient describes two recurring spells: abrupt speech arrest and longer irregular arm movements. Her chart contains video-EEG of both events."
+      ],
+      "kk": [
+        "Эпизодтар туралы екі әңгіме",
+        "Ойдан шығарылған 38 жастағы пациент екі қайталанатын эпизодты айтады: сөйлеу кенет үзіледі немесе қолдары ұзағырақ ретсіз қимылдайды. Картада екі оқиғаның бейне-ЭЭГ жазбасы бар."
+      ]
+    },
+    "ru": [
+      [
+        "Два рассказа",
+        "Короткая остановка речи и более длительные движения рук."
+      ],
+      [
+        "Подтверждение привычных эпизодов",
+        "Пациентка и близкий узнают оба типа событий."
+      ],
+      [
+        "Разные записи",
+        "Остановке речи сопутствует эволюционирующий височный ритм; при движениях такого паттерна не видно."
+      ]
+    ],
+    "en": [
+      [
+        "Two accounts",
+        "Brief speech arrest and longer arm movements."
+      ],
+      [
+        "Recognition of habitual spells",
+        "Patient and relative recognize both event types."
+      ],
+      [
+        "Different recordings",
+        "Speech arrest shows an evolving temporal rhythm; no such pattern is seen with the movements."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі әңгіме",
+        "Сөздің қысқа үзілуі және ұзағырақ қол қимылы."
+      ],
+      [
+        "Әдеттегі эпизодтарды тану",
+        "Пациент пен жақыны оқиғаның екі түрін де таниды."
+      ],
+      [
+        "Бөлек жазбалар",
+        "Сөйлеу үзілгенде самайлық ырғақ өзгеріп дамиды, қол қимылында ондай үлгі көрінбейді."
+      ]
+    ],
+    "draw": "r29-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-burning-through-the-socks-r40",
+    "published": false,
+    "credit": "Devigili et al. (2008), The diagnostic criteria for small fibre neuropathy: from symptoms to neuropathology · DOI 10.1093/brain/awn093 · https://pubmed.ncbi.nlm.nih.gov/18524793/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Ощущение под носками",
+      "en": "A Feeling Under the Socks",
+      "kk": "Шұлық астындағы сезім"
+    },
+    "intro": {
+      "ru": [
+        "Ощущение под носками",
+        "Вымышленная пациентка, 52 года, несколько месяцев чувствует жжение в обеих стопах по вечерам. Иногда даже мягкие носки неприятны, но ходить и подниматься по лестнице она может."
+      ],
+      "en": [
+        "A Feeling Under the Socks",
+        "A fictional 52-year-old woman has had burning in both feet for several months in the evening. Even soft socks sometimes hurt, but she can walk and climb stairs."
+      ],
+      "kk": [
+        "Шұлық астындағы сезім",
+        "Ойдан шығарылған 52 жастағы әйелдің бірнеше ай бойы кешке екі табаны ашиды. Кейде жұмсақ шұлық та жайсыз, бірақ жүріп, баспалдақпен көтеріле алады."
+      ]
+    },
+    "ru": [
+      [
+        "Стопы вечером",
+        "Жжение двустороннее, мягкие носки иногда неприятны."
+      ],
+      [
+        "Разные виды чувствительности",
+        "Холод и укол снижены у пальцев, вибрация сохранена."
+      ],
+      [
+        "Обычное исследование",
+        "Стандартные моторные и чувствительные ответы не снижены по заключению лаборатории."
+      ]
+    ],
+    "en": [
+      [
+        "Feet in the evening",
+        "Burning is bilateral; soft socks sometimes hurt."
+      ],
+      [
+        "Different sensory modalities",
+        "Cold and pin sensation lessen at the toes; vibration is preserved."
+      ],
+      [
+        "Routine conduction record",
+        "The lab reports no reduction in routine motor or sensory responses."
+      ]
+    ],
+    "kk": [
+      [
+        "Кешкі табан сезімі",
+        "Екі табан ашиды, жұмсақ шұлық кейде жайсыз."
+      ],
+      [
+        "Сезімталдықтың бөлек түрлері",
+        "Башпайларда суық пен шаншуды сезу төмен, дірілді сезу сақталған."
+      ],
+      [
+        "Стандартты өткізу жазбасы",
+        "Зертхана стандартты моторлық және сезімтал жауаптар азаймағанын хабарлаған."
+      ]
+    ],
+    "draw": "r29-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-weakness-in-episodes-r40",
+    "published": true,
+    "credit": "Atypical electrophysiological pattern in hypokalemic periodic paralysis (2025) · PMC11937951",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Повторные эпизоды слабости",
+      "en": "Recurring weakness",
+      "kk": "Қайталанатын әлсіздік"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "У взрослого с подросткового возраста повторяются приступы слабости всех четырёх конечностей. Между приступами слабость проходит; на этот раз она мешала вставать и ходить."
+      ],
+      "en": [
+        "Opening",
+        "An adult has had attacks of weakness in all four limbs since adolescence. Weakness clears between attacks; this time it prevented standing and walking."
+      ],
+      "kk": [
+        "Басталуы",
+        "Ересек адамның жасөспірім кезінен төрт аяқ-қолы қайталап әлсірейді. Ұстамалар арасында әлсіздік басылады; бұл жолы тұрып жүруге кедергі болған."
+      ]
+    },
+    "ru": [
+      [
+        "Анамнез",
+        "Слабость повторяется приступами"
+      ],
+      [
+        "Осмотр",
+        "Сила 2/5 симметрично"
+      ],
+      [
+        "Граница",
+        "Лицо и бульбарные мышцы не вовлечены"
+      ]
+    ],
+    "en": [
+      [
+        "History",
+        "Weakness recurs in attacks"
+      ],
+      [
+        "Examination",
+        "Symmetric 2/5 strength"
+      ],
+      [
+        "Scope",
+        "Face and bulbar muscles not involved"
+      ]
+    ],
+    "kk": [
+      [
+        "Анамнез",
+        "Әлсіздік ұстама түрінде қайталанады"
+      ],
+      [
+        "Тексеру",
+        "Симметриялы күш 2/5"
+      ],
+      [
+        "Шегі",
+        "Бет пен бульбарлық бұлшықеттер қатыспаған"
+      ]
+    ],
+    "draw": "r29-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-weakness-since-childhood-r40",
+    "published": true,
+    "credit": "Slow-channel congenital myasthenic syndrome case report (2025) · PMC12681908",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Слабость с детства",
+      "en": "Weakness since childhood",
+      "kk": "Бала кезден әлсіздік"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Взрослая пациентка описывает медленно нарастающую утомляемую слабость с детства. Она ходила без опоры, но при осмотре разные мышцы были ослаблены неодинаково."
+      ],
+      "en": [
+        "Opening",
+        "An adult reports slowly progressive fatigable weakness since childhood. She could walk unaided, but examination showed unequal weakness across muscles."
+      ],
+      "kk": [
+        "Басталуы",
+        "Ересек адам бала кезден біртіндеп күшейген қажығыш әлсіздікті айтады. Өздігінен жүрген, бірақ тексеруде бұлшықеттер әркелкі әлсіреген."
+      ]
+    },
+    "ru": [
+      [
+        "История",
+        "С детства нарастает утомляемость"
+      ],
+      [
+        "Сила",
+        "Левая стопа: тыльное сгибание 0/5"
+      ],
+      [
+        "Осмотр",
+        "Чувствительность и рефлексы сохранены"
+      ]
+    ],
+    "en": [
+      [
+        "History",
+        "Fatigability since childhood"
+      ],
+      [
+        "Strength",
+        "Left ankle dorsiflexion 0/5"
+      ],
+      [
+        "Examination",
+        "Sensation and reflexes preserved"
+      ]
+    ],
+    "kk": [
+      [
+        "Анамнез",
+        "Бала кезден қажығыштық"
+      ],
+      [
+        "Күш",
+        "Сол табанды бүгу 0/5"
+      ],
+      [
+        "Тексеру",
+        "Сезімталдық пен рефлекс сақталған"
+      ]
+    ],
+    "draw": "r29-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-left-leg-jerks-r40",
+    "published": true,
+    "credit": "Ashby et al. (1999) · doi:10.1016/S1388-2457(99)00101-7",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Непроизвольные движения ноги",
+      "en": "Involuntary leg movements",
+      "kk": "Аяқтың еріксіз қимылы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "У взрослой пациентки подёргивания левой ноги сначала возникали при движении, затем также при обычном прикосновении; со временем они мешали стоять и ходить."
+      ],
+      "en": [
+        "Opening",
+        "An adult first noticed left leg jerks during movement. Later ordinary touch could also bring them on, and the jerks eventually interfered with standing and walking."
+      ],
+      "kk": [
+        "Басталуы",
+        "Ересек адам сол аяғының алғаш қимыл кезінде жұлқынғанын, кейін кәдімгі жанасуда да қайталанып, ақырында тұру мен жүруге кедергі келтіргенін байқаған."
+      ]
+    },
+    "ru": [
+      [
+        "Анамнез",
+        "Рывки левой ноги при движении и касании"
+      ],
+      [
+        "Осмотр",
+        "Непроизвольные движения стопы и ноги"
+      ],
+      [
+        "Другие конечности",
+        "Сила, тонус и координация сохранены"
+      ]
+    ],
+    "en": [
+      [
+        "History",
+        "Left leg jerks with movement and touch"
+      ],
+      [
+        "Examination",
+        "Involuntary foot and leg movements"
+      ],
+      [
+        "Other limbs",
+        "Normal strength, tone and coordination"
+      ]
+    ],
+    "kk": [
+      [
+        "Анамнез",
+        "Қимыл мен жанасуда сол аяқ жұлқынады"
+      ],
+      [
+        "Тексеру",
+        "Табан мен аяқтың еріксіз қимылы"
+      ],
+      [
+        "Басқа аяқ-қол",
+        "Күші, тонусы және үйлесімі қалыпты"
+      ]
+    ],
+    "draw": "r29-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-ankle-rhythm-record-r40",
+    "published": false,
+    "credit": "Wallace, Ross & Thomas (2012). Characteristics of Lower Extremity Clonus after Human Cervical Spinal Cord Injury. https://pubmed.ncbi.nlm.nih.gov/21910643/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Повторяющиеся движения стопы",
+      "en": "Repeated ankle movements",
+      "kk": "Табанның қайталанатын қимылы"
+    },
+    "intro": {
+      "ru": [
+        "Повторяющиеся движения стопы",
+        "После давней травмы шеи пациент замечает непроизвольные повторные движения стопы при переносе ноги. В учебной карте уже есть две записи движения и мышечной активности."
+      ],
+      "en": [
+        "Repeated ankle movements",
+        "After a remote neck injury, a patient notices repeated involuntary ankle movements during transfers. The fictional chart contains two motion and muscle recordings."
+      ],
+      "kk": [
+        "Табанның қайталанатын қимылы",
+        "Мойынның бұрынғы жарақатынан кейін пациент аяғын ауыстырғанда табаны еріксіз қайталай қимылдайтынын байқаған. Оқу картасында қимыл мен бұлшықет белсенділігінің екі жазбасы бар."
+      ]
+    },
+    "ru": [
+      [
+        "Движение",
+        "После первого движения следовала серия."
+      ],
+      [
+        "ЭМГ",
+        "Каждому циклу соответствовал отдельный разряд."
+      ],
+      [
+        "Статус чисел",
+        "Все отметки условны и учебны."
+      ]
+    ],
+    "en": [
+      [
+        "Motion",
+        "One movement was followed by a series."
+      ],
+      [
+        "EMG",
+        "Each cycle had a separate burst."
+      ],
+      [
+        "Status of values",
+        "All values are fictional teaching data."
+      ]
+    ],
+    "kk": [
+      [
+        "Қимыл",
+        "Бірінші қимылдан кейін серия болған."
+      ],
+      [
+        "ЭМГ",
+        "Әр циклге бөлек серпін сәйкес келген."
+      ],
+      [
+        "Мәндер мәртебесі",
+        "Барлық мән — ойдан шығарылған оқу дерегі."
+      ]
+    ],
+    "draw": "r29-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-breathing-output-cervical-r40",
+    "published": true,
+    "credit": "Manabe et al. (2019). Hemidiaphragmatic Paralysis Due to Cervical Spondylosis: A Case Report. https://doi.org/10.22603/ssrr.2018-0015",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Неожиданная находка на снимке",
+      "en": "An unexpected imaging finding",
+      "kk": "Суреттегі күтпеген өзгеріс"
+    },
+    "intro": {
+      "ru": [
+        "Неожиданная находка на снимке",
+        "Пациент обратился из-за стойкой боли в левой руке и онемения обеих кистей. Во время обследования выявили отдельное изменение, связанное с дыханием."
+      ],
+      "en": [
+        "An unexpected imaging finding",
+        "A patient sought assessment for persistent left arm pain and numbness in both hands. The assessment found a separate breathing-related abnormality."
+      ],
+      "kk": [
+        "Суреттегі күтпеген өзгеріс",
+        "Пациент сол қолының тұрақты ауырсынуы мен екі қол басының ұюына байланысты тексеруге келді. Тексеру барысында тыныс алуға қатысты бөлек өзгеріс анықталған."
+      ]
+    },
+    "ru": [
+      [
+        "Положение",
+        "Правая половина диафрагмы поднята."
+      ],
+      [
+        "Движение",
+        "Справа экскурсия была мала."
+      ],
+      [
+        "Сравнение",
+        "Нужна оценка не только высоты, но и движения."
+      ]
+    ],
+    "en": [
+      [
+        "Position",
+        "The right hemidiaphragm was elevated."
+      ],
+      [
+        "Movement",
+        "Right-sided excursion was small."
+      ],
+      [
+        "Comparison",
+        "Movement adds evidence beyond static height."
+      ]
+    ],
+    "kk": [
+      [
+        "Қалып",
+        "Диафрагманың оң жартысы жоғары тұрған."
+      ],
+      [
+        "Қимыл",
+        "Оң жақтағы қозғалыс ауқымы аз болған."
+      ],
+      [
+        "Салыстыру",
+        "Биіктікпен бірге қимыл да бағаланады."
+      ]
+    ],
+    "draw": "r29-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-hand-when-addressed-r40",
+    "published": true,
+    "credit": "Brugger et al. (2015). Supplementary Motor Complex and Disturbed Motor Control. Individual P2 only. https://doi.org/10.3389/fneur.2015.00209",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Рука в разных ситуациях",
+      "en": "A hand in different situations",
+      "kk": "Әртүрлі жағдайдағы қол"
+    },
+    "intro": {
+      "ru": [
+        "Рука в разных ситуациях",
+        "В остром периоде после инсульта у пациента почти не наблюдали самостоятельных движений одной руки. В карте отдельно описаны реакции в разных ситуациях."
+      ],
+      "en": [
+        "A hand in different situations",
+        "Early after stroke, a patient showed little self-initiated movement in one arm. His record separately describes what happened under different conditions."
+      ],
+      "kk": [
+        "Әртүрлі жағдайдағы қол",
+        "Инсульттен кейінгі жедел кезеңде пациент бір қолын өздігінен өте аз қимылдатқан. Картада әртүрлі жағдайдағы жауаптар бөлек сипатталған."
+      ]
+    },
+    "ru": [
+      [
+        "Спонтанно",
+        "Самостоятельных движений руки почти не наблюдали."
+      ],
+      [
+        "По прямой просьбе",
+        "Пациент смог сильно сжать руку обследующего."
+      ],
+      [
+        "Разные выходы",
+        "Доступная сила не равна частоте действия."
+      ]
+    ],
+    "en": [
+      [
+        "Spontaneously",
+        "Little self-initiated arm movement was observed."
+      ],
+      [
+        "On direct request",
+        "The patient produced a strong grip when explicitly asked."
+      ],
+      [
+        "Separate outputs",
+        "Available force is not the same as action frequency."
+      ]
+    ],
+    "kk": [
+      [
+        "Өздігінен",
+        "Қолдың өздігінен қимылы өте аз байқалған."
+      ],
+      [
+        "Тікелей өтінішпен",
+        "Тікелей өтініштен кейін тексерушінің қолын қатты қыса алған."
+      ],
+      [
+        "Бөлек жауаптар",
+        "Қолжетімді күш әрекет жиілігімен тең емес."
+      ]
+    ],
+    "draw": "r29-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-gait-between-spells-r40",
+    "published": true,
+    "credit": "Pearls & Oy-sters: Episodic ataxia type 2: Case report and review (2016), PMC4898315",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Повторные периоды неустойчивости",
+      "en": "Recurring unsteadiness",
+      "kk": "Қайталанатын тұрақсыздық"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Пациента беспокоили всё более частые приступы неустойчивости, двоения и головокружения; история началась ещё в подростковом возрасте."
+      ],
+      "en": [
+        "Opening",
+        "The patient sought care for increasingly frequent spells of unsteadiness, double vision and vertigo dating back to adolescence."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Пациентті жасөспірім кезінен басталған, жиілей түскен теңселу, қос көріну және бас айналу ұстамалары мазалаған."
+      ]
+    },
+    "ru": [
+      [
+        "Ход жалоб",
+        "В начале истории периоды головокружения возникали без других отмеченных симптомов."
+      ],
+      [
+        "В приступе",
+        "Поздние приступы включали двоение, головокружение и неустойчивость; типичные описанные эпизоды длились 2–8 часов."
+      ],
+      [
+        "Между приступами",
+        "Между приступами пациент возвращался к обычному состоянию, кроме лёгкого сохраняющегося двоения."
+      ]
+    ],
+    "en": [
+      [
+        "Symptom course",
+        "Early episodes involved vertigo without other reported symptoms."
+      ],
+      [
+        "During a spell",
+        "Later spells included diplopia, vertigo, and gait instability; the described episodes lasted 2–8 hours."
+      ],
+      [
+        "Between spells",
+        "Between spells he returned to baseline except for persistent mild diplopia."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым барысы",
+        "Алғашқы эпизодтарда бас айналу басқа сипатталған белгілерсіз болған."
+      ],
+      [
+        "Ұстама кезінде",
+        "Кейінгі ұстамаларда қос көріну, бас айналу, жүріс тұрақсыздығы болған; сипатталған эпизодтар 2–8 сағатқа созылған."
+      ],
+      [
+        "Ұстамалар арасында",
+        "Ұстамалар арасында жеңіл қос көріну қалып, басқа күйі бастапқы деңгейге қайтқан."
+      ]
+    ],
+    "draw": "r29-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-cycle-and-central-signals-r40",
+    "published": false,
+    "credit": "Loucks & Thuma (2003). Luteinizing hormone pulsatility is disrupted at a threshold of energy availability. PMID 12519869",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Изменение цикла",
+      "en": "A changing cycle",
+      "kk": "Етеккір циклінің өзгеруі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Пациентку беспокоит исчезновение ранее регулярных менструаций. За несколько месяцев до этого нагрузка выросла, а приёмы пищи стали менее регулярными."
+      ],
+      "en": [
+        "Opening",
+        "The patient is concerned that previously regular periods have stopped. In the preceding months training increased and meals became irregular."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Пациентті бұрын тұрақты етеккірдің тоқтауы мазалайды. Алдыңғы айларда жаттығу көбейіп, тамақтану ретсіз болған."
+      ]
+    },
+    "ru": [
+      [
+        "Изменение в анамнезе",
+        "В вымышленной карте цикл отсутствует три месяца после периода регулярных менструаций."
+      ],
+      [
+        "Сигналы оси",
+        "В учебной записи беременность не выявлена; эстрадиол снижён, а ФСГ не повышен."
+      ],
+      [
+        "Нагрузка и питание",
+        "В её дневнике рост тренировок совпал с нерегулярными приёмами пищи; масса тела почти не менялась."
+      ]
+    ],
+    "en": [
+      [
+        "History change",
+        "The fictional chart records three months without periods after previously regular cycles."
+      ],
+      [
+        "Axis signals",
+        "In the teaching chart, pregnancy is not detected; estradiol is low and FSH is not raised."
+      ],
+      [
+        "Activity and intake",
+        "Her diary shows increased training alongside irregular meals, with little change in body weight."
+      ]
+    ],
+    "kk": [
+      [
+        "Анамнездегі өзгеріс",
+        "Ойдан шығарылған картада бұрын тұрақты циклдің үш айға тоқтағаны жазылған."
+      ],
+      [
+        "Ось сигналдары",
+        "Оқу картасында жүктілік анықталмаған; эстрадиол төмен, ал ФСГ жоғары емес."
+      ],
+      [
+        "Жүктеме мен тамақтану",
+        "Күнделікте жаттығу көбейіп, тамақтану ретсіз болған; дене массасы аз өзгерген."
+      ]
+    ],
+    "draw": "r29-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-memory-around-a-spell-r40",
+    "published": true,
+    "credit": "Case Report: Cognitive Assessment Before an Amnesic Seizure in Transient Epileptic Amnesia Syndrome (2022), PMC9289512",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Изменение памяти во времени",
+      "en": "Memory over time",
+      "kk": "Жадтың уақыт бойынша өзгеруі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Пациента обследовали из-за проблем памяти. Во время повторной оценки возник короткий эпизод спутанности, после которого обычная речь вернулась."
+      ],
+      "en": [
+        "Opening",
+        "The patient was having memory difficulties evaluated. During repeat assessment he became briefly confused, and ordinary speech returned after the event."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Пациент жад қиындығына байланысты тексерілген. Қайталама бағалауда қысқа шатасу эпизоды болып, кейін әдеттегі сөйлеуі қайтқан."
+      ]
+    },
+    "ru": [
+      [
+        "Запись до эпизода",
+        "Во второй оценке до клинически наблюдаемого эпизода обнаружили нарушение кодирования и хранения словесных и зрительных событий."
+      ],
+      [
+        "Изменение в беседе",
+        "К концу беседы появились неясные ответы и повторение объяснений."
+      ],
+      [
+        "Сам эпизод",
+        "В наблюдавшемся эпизоде отмечены бледность, повторное глотание, дезориентация и нарушение понимания."
+      ]
+    ],
+    "en": [
+      [
+        "Before the observed episode",
+        "Before the observed episode, the second assessment found impaired encoding and storage of verbal and visual episodic material."
+      ],
+      [
+        "Change in conversation",
+        "Near the end of the discussion, replies became unclear and explanations repeated."
+      ],
+      [
+        "The observed spell",
+        "The observed episode included pallor, repetitive swallowing, disorientation, and impaired comprehension."
+      ]
+    ],
+    "kk": [
+      [
+        "Эпизодқа дейін",
+        "Бақыланған эпизодқа дейін екінші бағалау сөздік және көру эпизодтық материалын кодтау мен сақтау бұзылысын көрсетті."
+      ],
+      [
+        "Әңгімедегі өзгеріс",
+        "Әңгіме соңына қарай түсініксіз жауаптар мен түсіндірмелерді қайталау байқалған."
+      ],
+      [
+        "Бақыланған эпизод",
+        "Бақыланған эпизодта бозару, қайталама жұтыну, бағдарсыздық және түсіну қиындығы болған."
+      ]
+    ],
+    "draw": "r29-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-tone-expression-gap-r40",
+    "published": true,
+    "credit": "Jumah, Allen & Navalkele (2026) · doi:10.1002/ana.78267",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Слова и интонация",
+      "en": "Words and intonation",
+      "kk": "Сөз және интонация"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "У пациента внезапно изменилась речь. Сопоставьте опубликованные наблюдения о понимании, словах и интонации."
+      ],
+      "en": [
+        "The opening scene",
+        "The patient’s speech changed suddenly. Compare published observations of comprehension, words, and tone."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Пациенттің сөйлеуі кенет өзгерген. Түсіну, сөз және интонация жайлы жарияланған бақылауларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Изменение голоса",
+        "У пациента отмечена уплощённая интонация при сохранном выполнении ряда речевых заданий."
+      ],
+      [
+        "Выражение и распознавание",
+        "Пациент не мог изменить эмоциональную интонацию повторяемых фраз, но правильно распознавал эмоциональное намерение собеседника."
+      ],
+      [
+        "Граница раздельных функций",
+        "Выражение эмоции голосом и её распознавание могли расходиться. Чужой голос не измерял чувства пациента, а снимок не выделяет один универсальный центр."
+      ]
+    ],
+    "en": [
+      [
+        "A change in speech tone",
+        "The patient’s speech sounded flat despite preserved performance on several basic language tasks."
+      ],
+      [
+        "Expression and recognition",
+        "The patient could not modulate the emotional tone of repeated sentences but correctly recognized the examiner’s emotional intent."
+      ],
+      [
+        "Limit of separate functions",
+        "Vocal emotional expression and recognition dissociated. Judging another voice did not measure the patient’s feelings, and imaging does not identify a universal center."
+      ]
+    ],
+    "kk": [
+      [
+        "Дауыс реңінің өзгерісі",
+        "Пациенттің дауысы бірсарынды болған, бірқатар тіл тапсырмасы сақталған."
+      ],
+      [
+        "Білдіру және тану",
+        "Пациент қайталанған сөйлемнің эмоциялық интонациясын өзгерте алмаған, бірақ тексерушінің эмоциялық ниетін дұрыс таныған."
+      ],
+      [
+        "Бөлек қызметтердің шегі",
+        "Эмоцияны дауыспен білдіру мен тану алшақтаған. Өзге дауысты бағалау пациент сезімін өлшемейді, бейнелеу әмбебап орталықты анықтамайды."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-scene-integration-posterior-r40",
+    "published": true,
+    "credit": "Haddad et al. 2023 doi:10.1212/WNL.0000000000207650",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Сложная зрительная сцена",
+      "en": "A complex visual scene",
+      "kk": "Күрделі көру көрінісі"
+    },
+    "intro": {
+      "ru": [
+        "Сложная зрительная сцена",
+        "Пациента направили на обследование из-за выраженных зрительных трудностей."
+      ],
+      "en": [
+        "A complex visual scene",
+        "A patient was referred for assessment because of marked visual difficulty."
+      ],
+      "kk": [
+        "Күрделі көру көрінісі",
+        "Пациент айқын көру қиындықтарына байланысты тексеруге жіберілген."
+      ]
+    },
+    "ru": [
+      [
+        "Сцена",
+        "Несколько элементов одновременно распознавались с трудом."
+      ],
+      [
+        "Левая сторона",
+        "Омечалось левостороннее игнорирование."
+      ],
+      [
+        "Снимки",
+        "Задняя атрофия сочеталась со сниженным метаболизмом в задних отделах."
+      ]
+    ],
+    "en": [
+      [
+        "Scene",
+        "Several items were difficult to identify together."
+      ],
+      [
+        "Left side",
+        "Left-sided neglect was documented."
+      ],
+      [
+        "Imaging",
+        "Posterior atrophy accompanied reduced posterior metabolism."
+      ]
+    ],
+    "kk": [
+      [
+        "Көрініс",
+        "Бірнеше элементті қатар тану қиын болған."
+      ],
+      [
+        "Сол жақ",
+        "Сол жақты елемеу байқалған."
+      ],
+      [
+        "Кескіндер",
+        "Артқы атрофия артқы метаболизмнің төмендеуімен қатар болған."
+      ]
+    ],
+    "draw": "r29-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-exertional-throat-sensation-r40",
+    "published": true,
+    "credit": "Sone et al. 2009, doi:10.1177/0003319707311537 (primary single case)",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Боль при нагрузке",
+      "en": "Pain during exertion",
+      "kk": "Жүктемедегі ауырсыну"
+    },
+    "intro": {
+      "ru": [
+        "Боль при нагрузке",
+        "Пациент обратился из-за повторяющегося жжения в горле при физической нагрузке."
+      ],
+      "en": [
+        "Pain during exertion",
+        "A patient sought help for recurrent burning in the throat during physical exertion."
+      ],
+      "kk": [
+        "Жүктемедегі ауырсыну",
+        "Пациент дене жүктемесі кезінде қайталанатын тамақтағы күйдіру сезіміне шағымданған."
+      ]
+    },
+    "ru": [
+      [
+        "Ощущение",
+        "Жжение ощущалось в горле."
+      ],
+      [
+        "Контекст",
+        "Жалоба возникала при нагрузке без боли в груди."
+      ],
+      [
+        "Находка",
+        "В средней части передней межжелудочковой артерии описано сужение 99%."
+      ]
+    ],
+    "en": [
+      [
+        "Sensation",
+        "Burning was felt in the throat."
+      ],
+      [
+        "Context",
+        "Symptoms occurred with exertion without chest pain."
+      ],
+      [
+        "Finding",
+        "The report found 99% narrowing of the mid left anterior descending artery."
+      ]
+    ],
+    "kk": [
+      [
+        "Сезім",
+        "Күйдіру тамақта сезілген."
+      ],
+      [
+        "Жағдай",
+        "Белгі жүктемеде кеуде ауырсынуынсыз болған."
+      ],
+      [
+        "Дерек",
+        "Сол алдыңғы төмендейтін артерияның орта бөлігінде 99% тарылу сипатталған."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-monocular-static-retinal-r40",
+    "published": true,
+    "credit": "Hang & Yan 2022, case 2, doi:10.3389/fneur.2022.972943",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Серая зона зрения",
+      "en": "A gray visual patch",
+      "kk": "Көрудегі сұр аймақ"
+    },
+    "intro": {
+      "ru": [
+        "Серая зона зрения",
+        "Пациентка обратилась из-за серого участка с непрерывной зрительной рябью в поле левого глаза."
+      ],
+      "en": [
+        "A gray visual patch",
+        "A patient reported a gray area of continuous visual static in the field of her left eye."
+      ],
+      "kk": [
+        "Көрудегі сұр аймақ",
+        "Пациент сол көзінің көру өрісіндегі үздіксіз жыбырлаған сұр аймаққа шағымданған."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба",
+        "Рябь была ограничена височной частью поля левого глаза."
+      ],
+      [
+        "Центр",
+        "Центральная острота с коррекцией была 20/20."
+      ],
+      [
+        "Локальная находка",
+        "На томографии изменена зона сетчатки вокруг диска; слепое пятно увеличено."
+      ]
+    ],
+    "en": [
+      [
+        "Complaint",
+        "Static was confined to the temporal field of the left eye."
+      ],
+      [
+        "Center",
+        "Corrected central acuity was 20/20."
+      ],
+      [
+        "Local finding",
+        "Imaging showed peripapillary retinal change and the blind spot was enlarged."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым",
+        "Жыбырлау сол көздің самай жақ өрісімен шектелген."
+      ],
+      [
+        "Орталық",
+        "Түзетілген жітілік 20/20 болған."
+      ],
+      [
+        "Жергілікті дерек",
+        "Кескінде диск маңындағы тор қабық өзгерген және соқыр дақ ұлғайған."
+      ]
+    ],
+    "draw": "r29-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-pitch-between-ears-r40",
+    "published": false,
+    "credit": "Colin et al. 2016, doi:10.1371/journal.pone.0159975; fictional case",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Один тон, два впечатления",
+      "en": "One tone, two impressions",
+      "kk": "Бір тон, екі әсер"
+    },
+    "intro": {
+      "ru": [
+        "Один тон, два впечатления",
+        "Вымышленная пациентка говорит, что одна и та же нота звучит выше справа, чем слева."
+      ],
+      "en": [
+        "One tone, two impressions",
+        "A fictional patient reports that the same note sounds higher in the right ear than in the left."
+      ],
+      "kk": [
+        "Бір тон, екі әсер",
+        "Ойдан шығарылған пациент бір нотаның оң құлақта сол жаққа қарағанда биігірек естілетінін айтады."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба",
+        "Высота ощущается по-разному в двух ушах."
+      ],
+      [
+        "Физический сигнал",
+        "Частота одинаковая."
+      ],
+      [
+        "Контроль",
+        "Различие остаётся при сопоставленной громкости."
+      ]
+    ],
+    "en": [
+      [
+        "Complaint",
+        "Pitch differs between ears."
+      ],
+      [
+        "Physical signal",
+        "The physical frequency is identical."
+      ],
+      [
+        "Control",
+        "The difference persists at matched loudness."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым",
+        "Екі құлақта тон биіктігі әртүрлі сезіледі."
+      ],
+      [
+        "Физикалық сигнал",
+        "Физикалық жиілік бірдей."
+      ],
+      [
+        "Бақылау",
+        "Қаттылық теңестірілгенде де айырма сақталады."
+      ]
+    ],
+    "draw": "r29-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-meal-pressure-fall-r40",
+    "published": true,
+    "credit": "Hasegawa & Okamoto (1992) · PMID 1300258",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Давление после еды",
+      "en": "Blood pressure after meals",
+      "kk": "Тамақтан кейінгі қысым"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "У пациента с болезнью Паркинсона в истории отмечены эпизоды обморока после еды. Рассмотрите уже записанные показатели."
+      ],
+      "en": [
+        "The opening scene",
+        "The chart of a patient with Parkinson disease records fainting after meals. Review the findings already recorded."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Паркинсон ауруы бар пациенттің тарихында тамақтан кейін естен тану жазылған. Бұрын тіркелген көрсеткіштерді қараңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Эпизоды после еды",
+        "Временная связь с едой появилась в клинической истории."
+      ],
+      [
+        "Падение давления лёжа",
+        "У пациента зарегистрировано выраженное падение давления даже лёжа; выраженного учащения пульса не было."
+      ],
+      [
+        "Ограниченный вывод",
+        "Наблюдения согласуются с постпрандиальной гипотонией и недостаточной компенсацией; конкретный вклад всех механизмов не установлен."
+      ]
+    ],
+    "en": [
+      [
+        "Episodes after meals",
+        "A meal-linked pattern was reported in the clinical history."
+      ],
+      [
+        "Pressure fall while supine",
+        "A marked pressure fall occurred even while supine; a substantial pulse rise was not recorded."
+      ],
+      [
+        "Qualified conclusion",
+        "The observations fit postprandial hypotension and limited compensation; individual mechanisms were not isolated."
+      ]
+    ],
+    "kk": [
+      [
+        "Тамақтан кейінгі эпизодтар",
+        "Клиникалық тарихта тамақпен уақыттық байланыс сипатталған."
+      ],
+      [
+        "Жатқанда қысымның төмендеуі",
+        "Қысым жатқанда да айқын төмендеген; тамыр соғуы айтарлықтай жиілемеген."
+      ],
+      [
+        "Шектеулі қорытынды",
+        "Бақылаулар тамақтан кейінгі гипотония мен өтемнің аздығына сай; жеке механизмдердің үлесі анықталмаған."
+      ]
+    ],
+    "draw": "r29-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-kanji-kana-reading-r40",
+    "published": true,
+    "credit": "Uema et al. (2022) · doi:10.1080/13554794.2022.2050406",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Одна жалоба, два вида письма",
+      "en": "One reading complaint, two scripts",
+      "kk": "Бір оқу қиындығы, екі жазу жүйесі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В опубликованном случае японоговорящий пациент испытывал приобретённую трудность чтения. Сопоставьте результаты для известных слов и новых сочетаний знаков."
+      ],
+      "en": [
+        "The opening scene",
+        "A published Japanese-speaking patient developed difficulty reading. Compare results for known words and novel character strings."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған жағдайда жапон тілінде сөйлейтін пациенттің оқу қиындығы жүре пайда болған. Таныс сөздер мен жаңа таңба тіркестерінің нәтижелерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Два вида письма",
+        "Сопоставлены слова и псевдослова кандзи и кана."
+      ],
+      [
+        "Где проявилась трудность",
+        "Псевдослова из двух кандзи читались с трудом; слова и псевдослова кана и проверенные слова кандзи читались."
+      ],
+      [
+        "Предел одного случая",
+        "Чтение зависит от реальности слова и письменности в этом случае; профиль не доказывает единственный маршрут чтения или такой же эффект в других языках."
+      ]
+    ],
+    "en": [
+      [
+        "Two scripts",
+        "Kanji and Kana words and nonwords were compared."
+      ],
+      [
+        "Where difficulty emerged",
+        "Two-character Kanji nonwords were difficult; tested Kana words and nonwords, and the tested Kanji words, could be read."
+      ],
+      [
+        "Limit of one case",
+        "Reading depends on lexical status and script in this case; the profile does not prove a unique reading route or the same effect across languages."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі жазу жүйесі",
+        "Кандзи мен канадағы сөздер және жалған сөздер салыстырылған."
+      ],
+      [
+        "Қиындық қайда байқалған",
+        "Екі кандзиден тұратын жалған сөздерді оқу қиын; тексерілген кана сөздері мен жалған сөздері және кандзи сөздері оқылған."
+      ],
+      [
+        "Бір жағдай шегі",
+        "Бұл жағдайда оқу сөздің таныстығы мен жазуға тәуелді; жалғыз оқу жолы не басқа тілдегі бірдей әсер дәлелденбейді."
+      ]
+    ],
+    "draw": "r29-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-cycling-insomnia-phase-r40",
+    "published": true,
+    "credit": "Klein et al. (1993) · doi:10.1093/sleep/16.4.333",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Когда возвращается бессонница",
+      "en": "When insomnia returns",
+      "kk": "Ұйқысыздық қашан қайтады?"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Пациент без световосприятия много лет отмечал повторяющиеся периоды бессонницы, хотя час сна оставался регулярным."
+      ],
+      "en": [
+        "The opening scene",
+        "A patient without light perception reported years of cyclic insomnia despite keeping regular sleep hours."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарықты қабылдамайтын пациент бірнеше жыл бойы тұрақты ұйқы кестесіне қарамастан қайталанатын ұйқысыздықты айтқан."
+      ]
+    },
+    "ru": [
+      [
+        "График и жалоба",
+        "При регулярном времени сна пациент переживал повторяющиеся периоды бессонницы."
+      ],
+      [
+        "Регулярное поведение, подвижная фаза",
+        "Физиологические ритмы имели периоды 24,22–24,27 часа при фиксированном 24-часовом расписании."
+      ],
+      [
+        "Зависимость сна от фазы",
+        "При одном времени сна его структура и выраженность жалоб менялись с внутренней фазой. Это наблюдение одного пациента, не указание для лечения."
+      ]
+    ],
+    "en": [
+      [
+        "Schedule and complaint",
+        "Insomnia recurred despite regular sleep hours."
+      ],
+      [
+        "Regular behavior, drifting phase",
+        "Physiological markers had periods of 24.22–24.27 hours despite a fixed 24-hour schedule."
+      ],
+      [
+        "Sleep depends on phase",
+        "At fixed sleep timing, sleep structure and symptom severity changed with internal phase. This is one observed patient, not treatment advice."
+      ]
+    ],
+    "kk": [
+      [
+        "Кесте және шағым",
+        "Ұйқы уақыты тұрақты болса да, ұйқысыздық қайталанған."
+      ],
+      [
+        "Тұрақты мінез-құлық, ығысатын фаза",
+        "Физиологиялық көрсеткіштердің кезеңі тұрақты 24 сағаттық кестеге қарамастан 24,22–24,27 сағат болған."
+      ],
+      [
+        "Ұйқының фазаға тәуелділігі",
+        "Ұйқы уақыты бірдей болса да, құрылымы мен шағым күші ішкі фазамен өзгерген. Бұл бір пациенттің бақылауы, емдеу нұсқауы емес."
+      ]
+    ],
+    "draw": "r29-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

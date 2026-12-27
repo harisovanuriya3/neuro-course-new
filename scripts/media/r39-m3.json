@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "both-boots",
+  "stageId": "vp-3-both-boots-speed",
+  "media": "m03-both-boots-r39",
+  "draw": "r29-m3",
+  "published": false,
+  "credit": "Kaku et al. (1993), Uniform slowing of conduction velocities in Charcot-Marie-Tooth polyneuropathy type 1 · DOI 10.1212/WNL.43.12.2664 · https://pubmed.ncbi.nlm.nih.gov/8255473/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Обе пары шнурков",
+    "en": "Both Sets of Laces",
+    "kk": "Қос аяқтың бауы"
+  },
+  "intro": {
+    "ru": [
+      "Обе пары шнурков",
+      "Вымышленный пациент, 28 лет, со школы часто подворачивает обе стопы и постепенно стал с трудом подниматься по лестнице. У его отца похожая походка."
+    ],
+    "en": [
+      "Both Sets of Laces",
+      "A fictional 28-year-old patient has rolled both ankles since school and has gradually found stairs harder. His father walks similarly."
+    ],
+    "kk": [
+      "Қос аяқтың бауы",
+      "Ойдан шығарылған 28 жастағы пациент мектептен бері екі тобығын да жиі қайырып алады, кейін баспалдақпен көтерілу қиындаған. Әкесінің жүрісі ұқсас."
+    ]
+  },
+  "ru": [
+    [
+      "Школьные годы",
+      "Трудности со стопами медленно нарастали с обеих сторон."
+    ],
+    [
+      "Симметрия",
+      "Архив описывает двусторонние дистальные изменения."
+    ],
+    [
+      "Скорость в нескольких нервах",
+      "Сходное замедление в нервах рук и ног: 23–29 м/с в этой учебной записи."
+    ]
+  ],
+  "en": [
+    [
+      "School years",
+      "Foot difficulty progressed slowly on both sides."
+    ],
+    [
+      "Symmetry",
+      "The chart describes bilateral distal changes."
+    ],
+    [
+      "Speed across nerves",
+      "Similar slowing in arm and leg nerves: 23–29 m/s in this fictional record."
+    ]
+  ],
+  "kk": [
+    [
+      "Мектеп жылдары",
+      "Екі аяқтағы қиындық баяу өскен."
+    ],
+    [
+      "Симметрия",
+      "Карта екіжақты ұштық өзгерісті сипаттайды."
+    ],
+    [
+      "Бірнеше жүйкедегі жылдамдық",
+      "Осы оқу жазбасында қол мен аяқ жүйкелері ұқсас баяулаған: 23–29 м/с."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

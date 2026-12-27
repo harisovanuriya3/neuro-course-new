@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "meal-pressure-fall",
+  "stageId": "vp-22-meal-pressure-fall-position",
+  "media": "m22-meal-pressure-fall-r40",
+  "draw": "r29-m22",
+  "published": true,
+  "credit": "Hasegawa & Okamoto (1992) · PMID 1300258",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Давление после еды",
+    "en": "Blood pressure after meals",
+    "kk": "Тамақтан кейінгі қысым"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "У пациента с болезнью Паркинсона в истории отмечены эпизоды обморока после еды. Рассмотрите уже записанные показатели."
+    ],
+    "en": [
+      "The opening scene",
+      "The chart of a patient with Parkinson disease records fainting after meals. Review the findings already recorded."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Паркинсон ауруы бар пациенттің тарихында тамақтан кейін естен тану жазылған. Бұрын тіркелген көрсеткіштерді қараңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Эпизоды после еды",
+      "Временная связь с едой появилась в клинической истории."
+    ],
+    [
+      "Падение давления лёжа",
+      "У пациента зарегистрировано выраженное падение давления даже лёжа; выраженного учащения пульса не было."
+    ],
+    [
+      "Ограниченный вывод",
+      "Наблюдения согласуются с постпрандиальной гипотонией и недостаточной компенсацией; конкретный вклад всех механизмов не установлен."
+    ]
+  ],
+  "en": [
+    [
+      "Episodes after meals",
+      "A meal-linked pattern was reported in the clinical history."
+    ],
+    [
+      "Pressure fall while supine",
+      "A marked pressure fall occurred even while supine; a substantial pulse rise was not recorded."
+    ],
+    [
+      "Qualified conclusion",
+      "The observations fit postprandial hypotension and limited compensation; individual mechanisms were not isolated."
+    ]
+  ],
+  "kk": [
+    [
+      "Тамақтан кейінгі эпизодтар",
+      "Клиникалық тарихта тамақпен уақыттық байланыс сипатталған."
+    ],
+    [
+      "Жатқанда қысымның төмендеуі",
+      "Қысым жатқанда да айқын төмендеген; тамыр соғуы айтарлықтай жиілемеген."
+    ],
+    [
+      "Шектеулі қорытынды",
+      "Бақылаулар тамақтан кейінгі гипотония мен өтемнің аздығына сай; жеке механизмдердің үлесі анықталмаған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

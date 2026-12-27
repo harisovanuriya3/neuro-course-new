@@ -1,0 +1,77 @@
+{
+  "moduleId": 21,
+  "caseId": "pitch-between-ears-r40",
+  "stageId": "vp-21-pitch-between-ears-r40-matched",
+  "media": "m21-pitch-between-ears-r40",
+  "draw": "r29-m21",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Colin et al. 2016, doi:10.1371/journal.pone.0159975; fictional case",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Один тон, два впечатления",
+    "en": "One tone, two impressions",
+    "kk": "Бір тон, екі әсер"
+  },
+  "intro": {
+    "ru": [
+      "Один тон, два впечатления",
+      "Вымышленная пациентка говорит, что одна и та же нота звучит выше справа, чем слева."
+    ],
+    "en": [
+      "One tone, two impressions",
+      "A fictional patient reports that the same note sounds higher in the right ear than in the left."
+    ],
+    "kk": [
+      "Бір тон, екі әсер",
+      "Ойдан шығарылған пациент бір нотаның оң құлақта сол жаққа қарағанда биігірек естілетінін айтады."
+    ]
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Высота ощущается по-разному в двух ушах."
+    ],
+    [
+      "Физический сигнал",
+      "Частота одинаковая."
+    ],
+    [
+      "Контроль",
+      "Различие остаётся при сопоставленной громкости."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Pitch differs between ears."
+    ],
+    [
+      "Physical signal",
+      "The physical frequency is identical."
+    ],
+    [
+      "Control",
+      "The difference persists at matched loudness."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Екі құлақта тон биіктігі әртүрлі сезіледі."
+    ],
+    [
+      "Физикалық сигнал",
+      "Физикалық жиілік бірдей."
+    ],
+    [
+      "Бақылау",
+      "Қаттылық теңестірілгенде де айырма сақталады."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

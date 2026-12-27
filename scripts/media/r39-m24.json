@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "rem-breathing-effort",
+  "stageId": "vp-24-rem-breathing-effort-effort",
+  "media": "m24-rem-breathing-effort-r39",
+  "draw": "r29-m24",
+  "published": true,
+  "credit": "Jouett et al. (2017) · PMC5430122",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Паузы дыхания ночью",
+    "en": "Breathing pauses at night",
+    "kk": "Түнгі тыныс үзілістері"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Пациент сообщил о дневной сонливости и храпе; близкие замечали паузы дыхания. В карте уже есть ночная запись."
+    ],
+    "en": [
+      "The opening scene",
+      "The patient reported daytime sleepiness and snoring, with witnessed breathing pauses. An overnight tracing is already in the chart."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Пациент күндіз ұйқышылдық пен қорылды айтқан; жақындары тыныс үзілістерін байқаған. Картада түнгі жазба бар."
+    ]
+  },
+  "ru": [
+    [
+      "Что видят близкие",
+      "Пауза дыхания сама по себе не различает её механизм."
+    ],
+    [
+      "Поток и усилие",
+      "Исходная запись содержала обструктивные и центральные события; отчётливо центральные паузы были зарегистрированы в REM."
+    ],
+    [
+      "Граница причинного вывода",
+      "Сопоставление усилия, потока и стадии различает эпизоды в этой записи, но не устанавливает причину для всех людей."
+    ]
+  ],
+  "en": [
+    [
+      "What witnesses report",
+      "A witnessed breathing pause does not establish its mechanism."
+    ],
+    [
+      "Flow and effort",
+      "Baseline recording showed obstructive and central events; unequivocal central pauses were recorded during REM."
+    ],
+    [
+      "Causal limit",
+      "Matching effort, airflow and stage distinguishes events in this tracing without assigning a universal cause."
+    ]
+  ],
+  "kk": [
+    [
+      "Жақындары не байқаған",
+      "Байқалған тыныс үзілісінің өзі механизмді анықтамайды."
+    ],
+    [
+      "Ағын және тыныс күші",
+      "Бастапқы жазбада обструкциялық және орталық оқиғалар бар; айқын орталық үзілістер REM-де тіркелген."
+    ],
+    [
+      "Себептік қорытынды шегі",
+      "Күш, ағын және кезеңді салыстыру осы жазбадағы эпизодтарды ажыратады, бірақ жалпы себепті анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "moduleId": 15,
+  "caseId": "cortisol-signal-pair",
+  "expectedKind": "published-case",
+  "stageId": "vp-15-cortisol-signal-pair-mineral",
+  "media": "m15-cortisol-signal-pair-r39",
+  "draw": "r29-m15",
+  "published": true,
+  "credit": "Rehman et al. (2025). Isolated ACTH deficiency presenting with recurrent hypoglycemia and hyponatremia, PMC11918600",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Повторные эпизоды слабости",
+    "en": "Recurring episodes of weakness",
+    "kk": "Қайталанатын әлсіздік эпизодтары"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациентка поступила после потери сознания, которой предшествовали сердцебиение, сонливость и холодный пот. Ранее отмечались повторные эпизоды низкой глюкозы."
+    ],
+    "en": [
+      "Opening",
+      "The patient presented after loss of consciousness preceded by palpitations, drowsiness and cold sweating. Recurrent low-glucose episodes had occurred before."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациент жүрек қағуы, ұйқышылдық пен салқын терден кейін есінен танып, қаралған. Бұған дейін глюкоза төмендеген эпизодтар қайталанған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Первичные находки",
+      "При поступлении обнаружены низкая глюкоза и низкий натрий, при калии в референсном диапазоне."
+    ],
+    [
+      "Гормональная пара",
+      "Утренний кортизол и АКТГ были снижены относительно указанных в статье интервалов."
+    ],
+    [
+      "Другие показатели",
+      "Активность ренина и альдостерон были описаны как нормальные."
+    ]
+  ],
+  "en": [
+    [
+      "Initial findings",
+      "Initial tests showed low glucose and sodium, with potassium within the reported reference range."
+    ],
+    [
+      "Hormone pair",
+      "Morning cortisol and ACTH were both below the reported ranges."
+    ],
+    [
+      "Other markers",
+      "Renin activity and aldosterone were reported as normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы деректер",
+      "Алғашқы талдауда глюкоза мен натрий төмен, калий көрсетілген референстік ауқымда болған."
+    ],
+    [
+      "Гормон жұбы",
+      "Таңғы кортизол мен АКТГ мақаладағы ауқымнан төмен болған."
+    ],
+    [
+      "Басқа көрсеткіштер",
+      "Ренин белсенділігі мен альдостерон қалыпты деп сипатталған."
+    ]
+  ]
+}

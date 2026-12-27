@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "kanji-kana-reading",
+  "stageId": "vp-23-kanji-kana-reading-script",
+  "media": "m23-kanji-kana-reading-r40",
+  "draw": "r29-m23",
+  "published": true,
+  "credit": "Uema et al. (2022) · doi:10.1080/13554794.2022.2050406",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Одна жалоба, два вида письма",
+    "en": "One reading complaint, two scripts",
+    "kk": "Бір оқу қиындығы, екі жазу жүйесі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В опубликованном случае японоговорящий пациент испытывал приобретённую трудность чтения. Сопоставьте результаты для известных слов и новых сочетаний знаков."
+    ],
+    "en": [
+      "The opening scene",
+      "A published Japanese-speaking patient developed difficulty reading. Compare results for known words and novel character strings."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жарияланған жағдайда жапон тілінде сөйлейтін пациенттің оқу қиындығы жүре пайда болған. Таныс сөздер мен жаңа таңба тіркестерінің нәтижелерін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два вида письма",
+      "Сопоставлены слова и псевдослова кандзи и кана."
+    ],
+    [
+      "Где проявилась трудность",
+      "Псевдослова из двух кандзи читались с трудом; слова и псевдослова кана и проверенные слова кандзи читались."
+    ],
+    [
+      "Предел одного случая",
+      "Чтение зависит от реальности слова и письменности в этом случае; профиль не доказывает единственный маршрут чтения или такой же эффект в других языках."
+    ]
+  ],
+  "en": [
+    [
+      "Two scripts",
+      "Kanji and Kana words and nonwords were compared."
+    ],
+    [
+      "Where difficulty emerged",
+      "Two-character Kanji nonwords were difficult; tested Kana words and nonwords, and the tested Kanji words, could be read."
+    ],
+    [
+      "Limit of one case",
+      "Reading depends on lexical status and script in this case; the profile does not prove a unique reading route or the same effect across languages."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі жазу жүйесі",
+      "Кандзи мен канадағы сөздер және жалған сөздер салыстырылған."
+    ],
+    [
+      "Қиындық қайда байқалған",
+      "Екі кандзиден тұратын жалған сөздерді оқу қиын; тексерілген кана сөздері мен жалған сөздері және кандзи сөздері оқылған."
+    ],
+    [
+      "Бір жағдай шегі",
+      "Бұл жағдайда оқу сөздің таныстығы мен жазуға тәуелді; жалғыз оқу жолы не басқа тілдегі бірдей әсер дәлелденбейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

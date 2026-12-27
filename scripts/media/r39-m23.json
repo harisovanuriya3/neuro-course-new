@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "numbers-across-codes",
+  "stageId": "vp-23-numbers-across-codes-codes",
+  "media": "m23-numbers-across-codes-r39",
+  "draw": "r29-m23",
+  "published": true,
+  "credit": "Martory et al. (2003) · doi:10.1076/neur.9.4.319.15549",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Трудность с числами",
+    "en": "Difficulty with numbers",
+    "kk": "Сандарды қолдану қиындығы"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "После приобретённого поражения пациент испытывал трудности с числами. Сопоставьте несколько результатов опубликованной оценки."
+    ],
+    "en": [
+      "The opening scene",
+      "A patient had difficulty with numbers after acquired brain injury. Compare findings from the published assessment."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жүре пайда болған ми зақымынан кейін пациент сандармен қиналған. Жарияланған бағалаудың бірнеше нәтижесін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два кода",
+      "Оценивали арабские цифры и словесную форму чисел."
+    ],
+    [
+      "Больше одного способа записи",
+      "Трудности были с обоими кодами, пониманием и порождением чисел, а также вычислениями."
+    ],
+    [
+      "Предел локализации",
+      "Выраженный дефицит числовой обработки описан без общей интеллектуальной деградации. Один очаг не определяет единственный центр арифметики."
+    ]
+  ],
+  "en": [
+    [
+      "Two codes",
+      "Both Arabic-number and verbal-number formats were assessed."
+    ],
+    [
+      "Beyond one notation",
+      "Difficulties affected both codes, number comprehension and production, and calculation."
+    ],
+    [
+      "Localization limit",
+      "Major number-processing deficits occurred without general intellectual decline. One lesion does not establish one arithmetic center."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі код",
+      "Араб цифрлары мен санның сөздік пішіні бағаланды."
+    ],
+    [
+      "Бір жазылымнан артық",
+      "Қиындық екі кодта, санды түсіну мен айтуда және есептеуде болды."
+    ],
+    [
+      "Локализация шегі",
+      "Сан өңдеудің айқын бұзылысы жалпы зияткерлік төмендеусіз сипатталған. Бір ошақ арифметиканың жалғыз орталығын анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

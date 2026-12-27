@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "reflexes-across-days-r39",
+  "stageId": "vp-09-reflexes-across-days-r39-early",
+  "media": "m09-reflexes-across-days-r39",
+  "published": false,
+  "credit": "Ko et al. (1999). The pattern of reflex recovery during spinal shock. https://pubmed.ncbi.nlm.nih.gov/10432259/",
+  "excerptPanel": 1,
+  "draw": "r29-m9",
+  "name": {
+    "ru": "Записи после травмы",
+    "en": "Records after injury",
+    "kk": "Жарақаттан кейінгі жазбалар"
+  },
+  "intro": {
+    "ru": [
+      "Записи после травмы",
+      "После травмы грудного отдела позвоночника пациент перестал произвольно двигать ногами. В вымышленной карте сравните повторные осмотры, а не рекомендации по обследованию."
+    ],
+    "en": [
+      "Records after injury",
+      "After a thoracic spinal injury, a patient lost voluntary leg movement. Compare the repeat examinations in this fictional chart."
+    ],
+    "kk": [
+      "Жарақаттан кейінгі жазбалар",
+      "Кеуде омыртқасы жарақатынан кейін пациент аяқтарын ерікті қозғалта алмады. Ойдан шығарылған картадағы қайталама тексерулерді салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Учебные числа и персонаж вымышлены. Пробы не воспроизводятся.",
+    "en": "Teaching numbers and person are fictional. No procedures are reenacted.",
+    "kk": "Оқу сандары мен кейіпкер ойдан шығарылған. Сынақтар қайталанбайды."
+  },
+  "ru": [
+    [
+      "Первый осмотр",
+      "Коленные рефлексы не получены."
+    ],
+    [
+      "Следующая запись",
+      "На 2-е сутки появился подошвенный ответ."
+    ],
+    [
+      "Колени",
+      "Коленные рефлексы всё ещё отсутствуют."
+    ]
+  ],
+  "en": [
+    [
+      "First record",
+      "No knee jerks were elicited."
+    ],
+    [
+      "Later record",
+      "A plantar response was recorded on day 2."
+    ],
+    [
+      "Knees",
+      "Knee jerks were still absent."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы жазба",
+      "Тізе рефлекстері шақырылмаған."
+    ],
+    [
+      "Кейінгі жазба",
+      "2-тәулікте табан жауабы тіркелген."
+    ],
+    [
+      "Тізелер",
+      "Тізе рефлекстері әлі болмаған."
+    ]
+  ]
+}

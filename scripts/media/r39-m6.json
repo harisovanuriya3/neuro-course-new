@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "stiffness-and-sudden-spasms-r39",
+  "stageId": "vp-06-stiffness-and-sudden-spasms-r39-exam",
+  "media": "m06-stiffness-and-sudden-spasms-r39",
+  "draw": "r29-m6",
+  "published": true,
+  "credit": "Jung et al. (2014), case 1 · PMC4051723",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Скованность и внезапные спазмы",
+    "en": "Stiffness and sudden spasms",
+    "kk": "Сіресу және кенет түйілу"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Взрослая пациентка около года замечала нарастающую скованность ног, боль в обоих бёдрах и трудности при ходьбе. Внезапные спазмы после испуга иногда приводили к падениям."
+    ],
+    "en": [
+      "Opening",
+      "An adult had about a year of progressive leg stiffness, pain in both thighs and difficulty walking. Sudden startle-related spasms sometimes caused falls."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адам бір жылдай аяқтары біртіндеп сіресіп, екі саны ауырып, жүру қиындағанын байқаған. Селк еткеннен кейінгі кенет түйілу кейде құлауға әкелген."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Скованность ног"
+    ],
+    [
+      "Рефлексы",
+      "Усилены"
+    ],
+    [
+      "Сила и ощущения",
+      "Сохранены"
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Leg stiffness"
+    ],
+    [
+      "Reflexes",
+      "Brisk"
+    ],
+    [
+      "Power and sensation",
+      "Preserved"
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Аяқтың сіресуі"
+    ],
+    [
+      "Рефлекстер",
+      "Күшейген"
+    ],
+    [
+      "Күш пен сезім",
+      "Сақталған"
+    ]
+  ]
+}

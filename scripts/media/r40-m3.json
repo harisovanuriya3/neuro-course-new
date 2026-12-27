@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "burning-through-the-socks",
+  "stageId": "vp-3-burning-through-the-socks-routine",
+  "media": "m03-burning-through-the-socks-r40",
+  "draw": "r29-m3",
+  "published": false,
+  "credit": "Devigili et al. (2008), The diagnostic criteria for small fibre neuropathy: from symptoms to neuropathology · DOI 10.1093/brain/awn093 · https://pubmed.ncbi.nlm.nih.gov/18524793/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Ощущение под носками",
+    "en": "A Feeling Under the Socks",
+    "kk": "Шұлық астындағы сезім"
+  },
+  "intro": {
+    "ru": [
+      "Ощущение под носками",
+      "Вымышленная пациентка, 52 года, несколько месяцев чувствует жжение в обеих стопах по вечерам. Иногда даже мягкие носки неприятны, но ходить и подниматься по лестнице она может."
+    ],
+    "en": [
+      "A Feeling Under the Socks",
+      "A fictional 52-year-old woman has had burning in both feet for several months in the evening. Even soft socks sometimes hurt, but she can walk and climb stairs."
+    ],
+    "kk": [
+      "Шұлық астындағы сезім",
+      "Ойдан шығарылған 52 жастағы әйелдің бірнеше ай бойы кешке екі табаны ашиды. Кейде жұмсақ шұлық та жайсыз, бірақ жүріп, баспалдақпен көтеріле алады."
+    ]
+  },
+  "ru": [
+    [
+      "Стопы вечером",
+      "Жжение двустороннее, мягкие носки иногда неприятны."
+    ],
+    [
+      "Разные виды чувствительности",
+      "Холод и укол снижены у пальцев, вибрация сохранена."
+    ],
+    [
+      "Обычное исследование",
+      "Стандартные моторные и чувствительные ответы не снижены по заключению лаборатории."
+    ]
+  ],
+  "en": [
+    [
+      "Feet in the evening",
+      "Burning is bilateral; soft socks sometimes hurt."
+    ],
+    [
+      "Different sensory modalities",
+      "Cold and pin sensation lessen at the toes; vibration is preserved."
+    ],
+    [
+      "Routine conduction record",
+      "The lab reports no reduction in routine motor or sensory responses."
+    ]
+  ],
+  "kk": [
+    [
+      "Кешкі табан сезімі",
+      "Екі табан ашиды, жұмсақ шұлық кейде жайсыз."
+    ],
+    [
+      "Сезімталдықтың бөлек түрлері",
+      "Башпайларда суық пен шаншуды сезу төмен, дірілді сезу сақталған."
+    ],
+    [
+      "Стандартты өткізу жазбасы",
+      "Зертхана стандартты моторлық және сезімтал жауаптар азаймағанын хабарлаған."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}
