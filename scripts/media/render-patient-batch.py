@@ -4,15 +4,17 @@ import argparse, subprocess, os, math, wave, textwrap, tempfile, json, shutil
 a=argparse.ArgumentParser()
 a.add_argument('spec');a.add_argument('case');a.add_argument('lang');a.add_argument('output')
 a.add_argument('--panel',type=int,choices=[1,2,3])
+a.add_argument("--intro",action="store_true")
 args=a.parse_args()
+if args.intro and args.panel: a.error("Choose either intro or a reviewed panel")
 rows=json.loads(Path(args.spec).read_text())
 m=rows[args.case]; l=args.lang; tag={'ru':'rus','en':'eng','kk':'kaz'}[l]
 label={'ru':'РЕАЛЬНЫЙ СЛУЧАЙ' if m["published"] else 'УЧЕБНАЯ СИМУЛЯЦИЯ','en':'PUBLISHED CASE' if m["published"] else 'TEACHING SIMULATION','kk':'ЖАРИЯЛАНҒАН ЖАҒДАЙ' if m["published"] else 'ОҚУ СИМУЛЯЦИЯСЫ'}[l]
 W,H=560,316; FPS=14
 folder=Path(args.output).resolve()
 folder.mkdir(parents=True,exist_ok=True)
-name=m["media"]+("-excerpt" if args.panel else "")+"-"+l
-preview=m[l]
+name=m["media"]+("-intro" if args.intro else "-excerpt" if args.panel else "")+"-"+l
+preview=[m["intro"][l]] if args.intro else m[l]
 color=tuple(m["color"])
 pad=.45
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
@@ -46,12 +48,20 @@ def picture(i,p):
   im=Image.new('RGB',(W,H),(240,248,249)); d=ImageDraw.Draw(im)
   d.rectangle((0,0,W,52),fill=(17,41,48))
   d.text((18,12),label,fill=(179,231,222),font=fm)
-  d.text((18,27),m['name'][l],fill=(255,255,255),font=fs)
-  if not args.panel: d.text((493,19),f'{i+1} / 3',fill=(255,255,255),font=ft)
+  d.text((18,27),(m.get('introName',m['name']) if args.intro else m['name'])[l],fill=(255,255,255),font=fs)
+  if not args.panel and not args.intro: d.text((493,19),f'{i+1} / 3',fill=(255,255,255),font=ft)
   d.rounded_rectangle((16,66,544,184),10,fill=(226,240,242),outline=(178,204,212))
   d.rounded_rectangle((18,68,18+522*min(1,p),73),2,fill=color)
   draw=m["draw"];ease=min(1,p*3)
-  if draw=="reach":
+  if args.intro:
+   # Opening cards never render case-specific answer diagrams or study results.
+   for j,x in enumerate((156,375)):
+    d.rounded_rectangle((x-27,97,x+27,154),9,outline=color,width=3)
+    for k in range(3):
+     y=109+13*k
+     d.line((x-16,y,x-16+32*min(1,ease+(j-k)*.10),y),fill=color,width=2)
+   arr(d,195,126,195+139*ease,126,(117,161,170))
+  elif draw=="reach":
    for j, v in enumerate((6,4,2)):
      x=196+j*82;y=165-v*10*ease
      d.rounded_rectangle((x,y,x+44,165),3,fill=color if j==i else (118,156,163))
@@ -200,6 +210,40 @@ def picture(i,p):
     x=269+76*k
     height=18+int((20+12*((i+k)%2))*ease)
     d.rounded_rectangle((x,161-height,x+44,161),4,fill=color if k==0 else (111,134,168))
+  elif draw=='voltage':
+   d.line((99,151,476,151),fill=(132,160,168),width=2)
+   d.line((281,99,281,159),fill=(132,160,168),width=2)
+   for value in [-80,0,80]:
+    x=281+value*2.1
+    d.text((x-14,164),str(value),fill=(45,80,94),font=fs)
+   v=((-70,-70),(62,43),(30,15))[i]
+   for j,reading in enumerate(v):
+    y=99+j*26;x=281+reading*2.1*ease
+    d.line((281,y,x,y),fill=color if j==0 else (100,135,168),width=3)
+    d.ellipse((x-4,y-4,x+4,y+4),fill=color)
+    d.text((x+8,y-8),str(reading),fill=(24,63,75),font=fm)
+  elif draw=='column':
+   d.rounded_rectangle((235,86,325,166),32,outline=(100,150,158),width=3)
+   d.line((280,96,280,154),fill=(138,177,185),width=2)
+   for j,y in enumerate((103,149)):
+    x0=92;x1=235
+    arr(d,x0,y,x0+(x1-x0)*ease,y,color if j==i%2 else (148,181,187))
+    d.ellipse((350,y-9,368,y+9),outline=color if j==i%2 else (148,181,187),width=3)
+  elif draw=='overshoot':
+   y=132
+   d.line((105,y,478,y),fill=(142,166,175),width=3)
+   d.ellipse((346,y-13,372,y+13),outline=(101,152,158),width=4)
+   end=(359,374,449)[i]
+   arr(d,106,y,106+(end-106)*ease,y,color)
+   if i>0:
+    d.line((end,y-18,end,y+17),fill=(140,160,174),width=2)
+  elif draw=='pressure-pulse':
+   for j in range(2):
+    y=105+j*39
+    d.line((103,y,466,y),fill=(142,166,175),width=2)
+    end=(475 if j==0 else 418)
+    change = (29 if i==0 else 27 if i==1 else 0) if j==0 else (14 if i==1 else 0)
+    arr(d,113,y,113+(end-113)*ease,y-change*ease,color if j==0 else (112,142,174))
   else:
    for j in range(2):
     c=color if j==i or i==2 else (151,178,187)
@@ -210,7 +254,7 @@ def picture(i,p):
   title, text=preview[i]
   d.text((19,199),title,fill=(14,50,63),font=fb)
   for j,line in enumerate(lines(text,517)): d.text((19,233+j*20),line,fill=(30,56,63),font=ft)
-  if not args.panel: d.text((19,298),m['credit'],fill=(65,91,96),font=fs)
+  if not args.panel and not args.intro: d.text((19,298),m['credit'],fill=(65,91,96),font=fs)
   d.line((18,292,542,292),fill=(166,184,189),width=1)
   return im
 def timing(seconds):

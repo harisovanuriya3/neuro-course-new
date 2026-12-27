@@ -2,7 +2,7 @@ import type { Language } from "./course";
 
 type Kind="comparison"|"sequence";
 type Local={label:string;note:string;rows:readonly string[]};
-type Media={moduleId:number;stageId:string;file:string;kind:Kind;values?:readonly number[];max?:number;unit?:string;copy:Record<Language,Local>};
+type Media={moduleId:number;intro?:Record<Language,string>;stageId:string;file:string;kind:Kind;values?:readonly number[];max?:number;unit?:string;copy:Record<Language,Local>};
 export const batchPatientMedia: Record<string,Media> = {
  "reaching-without-hand-vision": {moduleId:11,stageId:"vp-11-reaching-without-hand-vision-online",file:"m11-reaching-review",kind:"comparison",values:[6,4,2],max:6,unit:"cm",copy:{
   RU:{label:"Как зрительная обратная связь меняет точность",note:"Учебные данные: ошибка конечного положения, см. Меньшее значение означает более точное движение.",rows:["Без курсора","Предварительный показ","Курсор виден в движении"]},
@@ -88,5 +88,25 @@ export const batchPatientMedia: Record<string,Media> = {
   RU:{label:"Раздельное сравнение фазы суток и времени бодрствования",note:"Время засыпания модельное; это не рекомендации по режиму сна.",rows:["Биологический вечер: 29 мин после 8 ч и 16 мин после 16 ч бодрствования","Биологическая ночь: 17 мин после 8 ч и 7 мин после 16 ч"]},
   EN:{label:"Separate the circadian phase from time awake",note:"The sleep-onset values are simulated; these are not sleep schedule recommendations.",rows:["Biological evening: 29 min after 8 h awake and 16 min after 16 h","Biological night: 17 min after 8 h and 7 min after 16 h"]},
   KZ:{label:"Тәуліктік фазаны сергектік уақытынан ажырату",note:"Ұйқыға кету уақыты модельдік. Бұл ұйқы кестесіне қатысты кеңес емес.",rows:["Биологиялық кеш: 8 сағаттан кейін 29 мин, 16 сағаттан кейін 16 мин","Биологиялық түн: 8 сағаттан кейін 17 мин, 16 сағаттан кейін 7 мин"]},
+ }},
+ "sodium-reversal-not-rest":{moduleId:4,intro:{"RU":"Сравните записи напряжения на мембране и тока в учебной модели.","EN":"Compare membrane voltage and current records in a teaching model.","KZ":"Оқу үлгісіндегі мембрана кернеуі мен ток жазбаларын салыстырыңыз."},stageId:"vp-4-sodium-reversal-not-rest-propagation",file:"m04-sodium-reversal-review",kind:"sequence",copy:{
+  RU:{label:"Три измерения, три разных вывода",note:"Показаны учебные данные. Сохранённый ответ в следующей точке не означает, что так будет при любом снижении Na⁺.",rows:["Покой: около −70 мВ в обеих сериях","Реверсия натриевого тока: +62 → +43 мВ","Пик импульса: +30 → +15 мВ; следующий датчик всё ещё регистрирует ответ"]},
+  EN:{label:"Three measurements, different conclusions",note:"Simulated findings. A downstream response here does not imply propagation at every reduced Na⁺ level.",rows:["Rest: about −70 mV in both conditions","Sodium current reversal: +62 to +43 mV","Spike peak: +30 to +15 mV; the downstream sensor still records a response"]},
+  KZ:{label:"Үш өлшем, үш түрлі қорытынды",note:"Оқу деректері. Келесі датчиктегі жауап Na⁺ кез келген деңгейге төмендегенде импульс сақталады деген сөз емес.",rows:["Тыныштықта екі серияда да шамамен −70 мВ","Натрий тогының реверсиясы +62-ден +43 мВ-қа өзгерді","Импульс шыңы +30-дан +15 мВ-қа төмендеді, келесі датчикте жауап бар"]},
+ }},
+ "posterior-sensory-infarct-r22":{moduleId:9,intro:{"RU":"Пациенту внезапно стало трудно стоять и ходить. Какие данные помогут разобраться?","EN":"The participant suddenly has difficulty standing and walking. What evidence would help?","KZ":"Қатысушыға кенет тұру мен жүру қиындады. Қандай дерек көмектеседі?"},stageId:"vp-09-posterior-sensory-infarct-r22-dissociation",file:"m09-position-sense-review",kind:"sequence",copy:{
+  RU:{label:"Нарушение ощущения положения при сохранённой мышечной силе",note:"Данные осмотра из статьи; по этой схеме не следует судить о неописанных видах чувствительности.",rows:["Сила конечностей и болевая чувствительность сохранены","Ощущение положения ног и вибрации снижено, заметнее слева"]},
+  EN:{label:"Impaired position sense with preserved muscle strength",note:"Exam findings from the article. The diagram does not establish other unreported sensory results.",rows:["Limb strength and pain sensation were preserved","Leg position and vibration sense were reduced, more on the left"]},
+  KZ:{label:"Бұлшықет күші сақталған, қалыпты сезу төмендеген",note:"Мақаладағы тексеру деректері. Сызбада сипатталмаған сезім түрлеріне қорытынды жасалмайды.",rows:["Аяқ-қол күші мен ауырсыну сезімі сақталған","Аяқтың қалпы мен дірілді сезу төмендеген, сол жақта айқынырақ"]},
+ }},
+ "reach-braking-dysmetria-r22":{moduleId:13,intro:{"RU":"В модели участник поворачивает рукоятку к метке. Сравните скорость и точность.","EN":"In the simulation, the participant turns a handle toward a mark. Compare speed and accuracy.","KZ":"Оқу үлгісінде қатысушы тұтқаны белгіге қарай бұрады. Жылдамдық пен дәлдікті салыстырыңыз."},stageId:"vp-13-reach-braking-dysmetria-r22-speed",file:"m13-reach-braking-review",kind:"sequence",copy:{
+  RU:{label:"Где движение впервые остановилось?",note:"Цель 20°. Все значения модельные; три пробы не устанавливают диагноз.",rows:["Медленно: 19°, 21°, 23°; среднее 21°","Быстро: 23°, 26°, 29°; среднее 26°"]},
+  EN:{label:"Where did movement first stop?",note:"The target is 20°. All values are simulated; three trials do not establish a diagnosis.",rows:["Slow: 19°, 21°, 23°; mean 21°","Fast: 23°, 26°, 29°; mean 26°"]},
+  KZ:{label:"Қимыл алғаш қай жерде тоқтады?",note:"Нысана 20°. Барлық мән модельдік; үш сынама диагноз қоюға жеткіліксіз.",rows:["Баяу: 19°, 21°, 23°; орташа 21°","Жылдам: 23°, 26°, 29°; орташа 26°"]},
+ }},
+ "afferent-pressure-coupling-published":{moduleId:22,intro:{"RU":"В кабинете есть записи давления и частоты сердца. Посмотрите, что можно узнать из их сравнения.","EN":"The chart shows blood pressure and heart rate records. What can we learn by comparing them?","KZ":"Картада қан қысымы мен жүрек жиілігінің жазбалары бар. Оларды салыстырғанда не білеміз?"},stageId:"vp-22-afferent-pressure-coupling-published-contrast",file:"m22-pressure-coupling-review",kind:"sequence",copy:{
+  RU:{label:"Два разных вида ответа",note:"Схема показывает наблюдения из статьи. Она не доказывает точное место нарушения.",rows:["При изменении давления ответ частоты сердца был почти отсутствующим","При отдельном стимуле давление и частота сердца смогли увеличиться"]},
+  EN:{label:"Two different response patterns",note:"The figure summarizes the published observations. It does not pinpoint the affected site.",rows:["With manipulated pressure, the heart-rate response was nearly absent","A separate stimulus could still raise blood pressure and heart rate"]},
+  KZ:{label:"Жауаптың екі түрлі үлгісі",note:"Сызба мақаладағы бақылауларды көрсетеді. Ол бұзылыстың нақты орнын анықтамайды.",rows:["Қысым өзгергенде жүрек жиілігінің жауабы жоққа жуық болды","Бөлек тітіркендіргіш қысым мен жүрек жиілігін арттыра алды"]},
  }},
 };

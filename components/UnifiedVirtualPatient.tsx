@@ -9,6 +9,7 @@ import AuditoryCaseVideo from "./AuditoryCaseVideo";
 import M21SupplementalVideo from "./M21SupplementalVideo";
 import { M21PatientVisual } from "./M21PatientVisual";
 import { PatientBatchFigure } from "./PatientBatchFigure";
+import {batchPatientMedia} from "../content/virtual-patient-batch-media";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
 import VirtualPatientVisual from "./VirtualPatientVisual";
@@ -201,6 +202,10 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       </div>
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
+    {state.current === 0 && batchPatientMedia[caseId]?.intro && <details data-testid="vp-case-preview" className={styles.casePreview}>
+      <summary>{({RU:"Короткий предпросмотр без подсказок",EN:"Short preview without hints",KZ:"Жауапқа ишарасыз қысқа бейне"})[language]}</summary>
+      <M21SupplementalVideo key={language} previewIntro caseId={caseId} language={language} title={scenario.title} summary={batchPatientMedia[caseId].intro![language]} />
+    </details>}
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <progress value={state.current + 1} max={6} aria-label={`${c.stage} ${state.current + 1}/6`} />
     <nav className={styles.stageNav} aria-label={c.stage}>

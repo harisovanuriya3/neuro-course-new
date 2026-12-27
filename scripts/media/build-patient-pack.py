@@ -24,13 +24,19 @@ for case, record in manifest.items():
         if len(record.get(lang, [])) != 3:
             raise ValueError(f"{case}/{lang}: need three narrated panels")
         jobs.extend([(case, lang, None), (case, lang, panel)])
+        if "intro" in record:
+            if len(record["intro"].get(lang, []))!=2:
+                raise ValueError(f"{case}/{lang}: expected a neutral intro heading and sentence")
+            jobs.append((case, lang, "intro"))
 
 def compile_review(job):
     case, lang, panel = job
     record = manifest[case]
-    path = args.output / (record["media"] + ("-excerpt" if panel else "") + "-" + lang)
+    path = args.output / (record["media"] + ("-intro" if panel=="intro" else "-excerpt" if panel else "") + "-" + lang)
     command = [sys.executable, str(renderer), str(args.manifest), case, lang, str(args.output)]
-    if panel:
+    if panel == "intro":
+        command.append("--intro")
+    elif panel:
         command.extend(["--panel", str(panel)])
     subprocess.run(command, check=True)
     video = path.with_suffix(".mp4")

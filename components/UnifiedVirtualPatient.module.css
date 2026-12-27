@@ -153,3 +153,7 @@
 .vpBatchBars li > .m21Track {grid-column: 1 / -1;}
 .vpBatchCompare { grid-template-columns: repeat(auto-fit,minmax(min(100%, 14rem),1fr)); }
 .vpBatchCompare li {display:grid; grid-template-columns:auto minmax(0,1fr); gap:.6rem; align-items:start; border:1px solid #c4dbe0; padding:.6rem; background:#fff; border-radius:8px; overflow-wrap:break-word; }
+
+.casePreview { margin: .6rem 0 1rem; padding: .65rem .85rem; border: 1px solid #b8d4da; border-radius: 10px; background: #f0f8fa; }
+.casePreview > summary { cursor: pointer; font-weight: 650; }
+.casePreview .caseVideo video.m21WideVideo { width: min(100%,400px); }
