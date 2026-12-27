@@ -19,7 +19,7 @@ const files: Record<string,string> = {
 
 const languageName = { RU:"Русский", EN:"English", KZ:"Қазақша" } as const;
 
-export default function M21SupplementalVideo({ moduleId, caseId, language, title, summary, stageExcerpt = false, previewIntro = false, previewPublished = false }: {moduleId?:number; caseId:string; language:Language; title:string; summary:string; stageExcerpt?:boolean; previewIntro?:boolean; previewPublished?:boolean}) {
+export default function M21SupplementalVideo({ moduleId, caseId, language, title, summary, summaryByLanguage, stageExcerpt = false, previewIntro = false, previewPublished = false }: {moduleId?:number; caseId:string; language:Language; title:string; summary:string; summaryByLanguage?:Record<Language,string>; stageExcerpt?:boolean; previewIntro?:boolean; previewPublished?:boolean}) {
  const [audioLanguage,setAudioLanguage] = useState<Language>(language);
  const [failed,setFailed] = useState(false);
  const [started,setStarted] = useState(false);
@@ -31,7 +31,7 @@ export default function M21SupplementalVideo({ moduleId, caseId, language, title
  const c=copy[language];
  const label=(previewIntro ? c.intro : stageExcerpt ? c.clip : c.title)+": "+title;
  const code=audioLanguage==="KZ"?"kk":audioLanguage.toLowerCase();
- const transcript=previewIntro ? (batch?.intro?.[audioLanguage] ?? opening.intro[code as keyof typeof opening.intro][1]) : summary;
+ const transcript=previewIntro ? (batch?.intro?.[audioLanguage] ?? opening.intro[code as keyof typeof opening.intro][1]) : (summaryByLanguage?.[audioLanguage] ?? summary);
  const path="/media/patients/"+name+(previewIntro?"-intro":stageExcerpt?"-excerpt":"")+"-"+code;
  const player = <video key={code} className={styles.m21WideVideo} aria-label={label} controls playsInline poster={previewIntro ? "/media/patients/"+name+"-intro-poster.webp" : undefined} preload="none" width={960} height={540} onError={()=>setFailed(true)} onPlay={previewIntro ? ()=>setStarted(true) : undefined}>
      <source src={path+".mp4"} type="video/mp4" onError={()=>setFailed(true)} />
