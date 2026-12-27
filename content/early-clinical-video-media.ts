@@ -2485,5 +2485,1445 @@ export const earlyClinicalVideoMedia: Record<string, PatientMedia> = {
         "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
       }
     }
+  },
+  "11/gesture-command-copy-r39": {
+    "moduleId": 11,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: После какого события понадобилась госпитализация?\nСопровождающий: После внезапного эпизода спутанности.\nВрач: Что ещё отмечалось в истории?\nСопровождающий: Изменения речи и чувствительности.",
+      "EN": "Clinician: What led to the hospital admission?\nCompanion: An abrupt episode of confusion.\nClinician: What else was noted in the history?\nCompanion: Changes in speech and sensation.",
+      "KZ": "Дәрігер: Қандай оқиғадан кейін ауруханаға түсті?\nЕріп келген адам: Кенеттен есі шатасқаннан кейін.\nДәрігер: Анамнезде тағы не аталған?\nЕріп келген адам: Сөйлеуі мен сезімталдығы өзгерген."
+    },
+    "stageId": "vp-11-gesture-command-copy-r39-copy",
+    "file": "m11-gesture-command-copy-r39-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Узнавание и копирование",
+        "rows": [
+          "Пациент узнал 14/14 жестов. По словесной команде правильно показал 1/14; на 8/14 заданий подражание было хуже, чем по команде."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Recognition and imitation",
+        "rows": [
+          "The patient identified 14/14 gestures. He pantomimed 1/14 correctly on verbal command, and imitation was worse than command on 8/14 items."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Тану және қайталау",
+        "rows": [
+          "Пациент 14/14 ымды таныды. Ауызша нұсқаумен 1/14-ін дұрыс көрсетті; 14 тапсырманың 8-інде қайталау нұсқаумен орындаудан нашар болды."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "11/grasp-without-transport-r33": {
+    "moduleId": 11,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какое действие изучали авторы?\nСопровождающий: Они наблюдали за рукой, когда человек брал предмет.\nВрач: Что меняли между заданиями?\nСопровождающий: Меняли положение предмета и записывали, как раскрывается кисть при захвате.",
+      "EN": "Clinician: What action did the authors study?\nCompanion: They watched the hand as the person picked up an object.\nClinician: What did they change between tasks?\nCompanion: They changed where the object was presented and recorded how the hand opened to grasp it.",
+      "KZ": "Дәрігер: Авторлар қандай әрекетті зерттеген?\nЕріп келген адам: Адам затты алғанда қолдың қимылын бақылаған.\nДәрігер: Тапсырмалар арасында нені өзгерткен?\nЕріп келген адам: Заттың орнын өзгертіп, оны ұстағанда қолдың қалай ашылғанын тіркеген."
+    },
+    "stageId": "vp-11-grasp-without-transport-r33-near",
+    "file": "m11-grasp-without-transport-r33-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Предмет рядом",
+        "rows": [
+          "Объект размещался рядом с кистью либо в 30 см от неё. Нарушение настройки раскрытия кисти не обнаружили в близком условии."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Object nearby",
+        "rows": [
+          "The object was next to the hand or 30 cm away. The grip-aperture scaling deficit was not found in the near condition."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Зат жақында",
+        "rows": [
+          "Зат қол басының жанында немесе одан 30 см жерде тұрды. Жақын жағдайда қол басының ашылуын зат өлшеміне бейімдеу бұзылысы анықталмады."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "11/hand-when-addressed-r40": {
+    "moduleId": 11,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Когда это наблюдали?\nСопровождающий: Вскоре после инсульта.\nВрач: Что тогда замечали с одной рукой?\nСопровождающий: Самостоятельных движений этой рукой почти не видели.",
+      "EN": "Clinician: When was this observed?\nCompanion: Early after the stroke.\nClinician: What was noticed about one of the arms?\nCompanion: The person was hardly seen moving that arm on their own.",
+      "KZ": "Дәрігер: Бұл қашан байқалды?\nЕріп келген адам: Инсульттен кейінгі ерте кезеңде.\nДәрігер: Сол кезде бір қолынан не байқаған?\nЕріп келген адам: Ол қолын өздігінен қимылдатқаны дерлік байқалмаған."
+    },
+    "stageId": "vp-11-hand-when-addressed-r40-command",
+    "file": "m11-hand-when-addressed-r40-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Сила по просьбе",
+        "rows": [
+          "При отсутствии обычной самостоятельной активности той же руки, по прямой просьбе пациент развил полную силу захвата кистью в описанной пробе."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Strength on request",
+        "rows": [
+          "Despite little self-initiated movement of that arm, the patient generated full grip strength when explicitly asked in the recorded examination."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Өтініш бойынша күш",
+        "rows": [
+          "Сол қолдың өздігінен қимылы аз болғанына қарамастан, тікелей өтінішпен пациент сипатталған сынақта толық қысу күшін көрсетті."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "11/two-hands-one-task-r29": {
+    "moduleId": 11,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что происходило, когда возникла трудность?\nСопровождающий: Человек был занят обычным повседневным действием.\nВрач: В этом действии участвовали обе руки?\nСопровождающий: Да. Речь о том, что происходило, когда он одевался.",
+      "EN": "Clinician: What was happening when the difficulty appeared?\nCompanion: The person was doing an ordinary everyday activity.\nClinician: Did it involve both hands?\nCompanion: Yes. It happened while they were getting dressed.",
+      "KZ": "Дәрігер: Қиындық қандай кезде пайда болған?\nЕріп келген адам: Адам күнделікті бір әрекет жасап жатқан.\nДәрігер: Оған екі қолы да қатысқан ба?\nЕріп келген адам: Иә. Ол киініп жатқан кезде болған."
+    },
+    "stageId": "vp-11-two-hands-one-task-r29-strength",
+    "file": "m11-two-hands-one-task-r29-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Сила и цель",
+        "rows": [
+          "По осмотру сила правой руки 5/5, правой ноги 4/5; мышечный тонус нормальный."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Strength and purpose",
+        "rows": [
+          "On examination right arm strength was 5/5, right leg strength 4/5, and muscle tone normal."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Күш пен мақсат",
+        "rows": [
+          "Тексеруде оң қолдың күші 5/5, оң аяқтікі 4/5, бұлшықет тонусы қалыпты."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "12/daily-initiative-r36": {
+    "moduleId": 12,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что изменилось в повседневной жизни?\nСопровождающий: В публикации сказано, что человек стал реже общаться.\nВрач: Что ещё стало труднее?\nСопровождающий: Самому начинать привычные занятия, которые раньше давались легче.",
+      "EN": "Clinician: What changed in daily life?\nCompanion: The published account says the person started interacting with others less often.\nClinician: What else became harder?\nCompanion: Getting started on familiar activities that had been easier before.",
+      "KZ": "Дәрігер: Күнделікті өмірде не өзгерген?\nЕріп келген адам: Жарияланымда адамның өзгелермен сирек араласа бастағаны айтылған.\nДәрігер: Тағы не қиындаған?\nЕріп келген адам: Бұрын оңай бастайтын үйреншікті істерге кірісу қиындаған."
+    },
+    "stageId": "vp-12-daily-initiative-r36-motor",
+    "file": "m12-daily-initiative-r36-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Двигательная функция",
+        "rows": [
+          "При повторных осмотрах сила, тонус, координация, ходьба и постуральные рефлексы были нормальными, брадикинезии не наблюдали."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Motor function",
+        "rows": [
+          "Repeated examinations found normal strength, tone, coordination, gait, and postural reflexes, with no bradykinesia."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Қимыл қызметі",
+        "rows": [
+          "Қайта тексеруде күш, тонус, үйлесім, жүріс және дене қалпы рефлекстері қалыпты болған, брадикинезия байқалмаған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "12/gaze-neck-coupling-published": {
+    "moduleId": 12,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Чему посвящено это наблюдение?\nСопровождающий: Движениям головы и шеи.\nВрач: Что нужно уточнить в начале разбора?\nСопровождающий: При каких обстоятельствах замечали эти движения.",
+      "EN": "Clinician: What does this case focus on?\nCompanion: Head and neck movements.\nClinician: What should we clarify first?\nCompanion: When those movements were noticed.",
+      "KZ": "Дәрігер: Бұл бақылау неге арналған?\nЕріп келген адам: Бас пен мойынның қимылдарына.\nДәрігер: Алдымен нені нақтылау керек?\nЕріп келген адам: Бұл қимылдар қай кезде байқалғанын."
+    },
+    "stageId": "vp-12-gaze-neck-coupling-published-closed-eyes",
+    "file": "m12-gaze-neck-coupling-published-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Что изменилось без зрительной цели?",
+        "rows": [
+          "С закрытыми глазами снижение ЭМГ сохранялось при фактическом отведении глаз влево. Положение глаз подтверждала электроокулография (ЭОГ)."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "What changed without a visual target?",
+        "rows": [
+          "With eyes closed, the EMG reduction persisted during actual leftward eye deviation. Electrooculography (EOG) confirmed eye position."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Көрінетін нысан болмағанда не өзгерді?",
+        "rows": [
+          "Көз жұмулы кезде көзді шын мәнінде солға бұрғанда ЭМГ төмендеуі сақталған. Көздің қалпын электроокулография (ЭОГ) растаған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "12/hand-task-contrast-r29": {
+    "moduleId": 12,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какую жалобу описали авторы?\nСопровождающий: У взрослого менялись движения кисти во время разных повседневных действий.\nВрач: Какие действия сравниваются в этом наблюдении?\nСопровождающий: Письмо и использование компьютерной мыши правой рукой.",
+      "EN": "Clinician: What complaint did the authors describe?\nCompanion: The adult’s hand movements changed across different everyday tasks.\nClinician: Which activities were compared in the report?\nCompanion: Writing and using a computer mouse with the right hand.",
+      "KZ": "Дәрігер: Авторлар қандай шағымды сипаттаған?\nЕріп келген адам: Ересек адамның қол басының қимылы күнделікті әрекетке қарай өзгерген.\nДәрігер: Бақылауда қандай әрекеттерді салыстырған?\nЕріп келген адам: Жазу мен компьютер тінтуірін оң қолмен қолдануды."
+    },
+    "stageId": "vp-12-hand-task-contrast-r29-contrast",
+    "file": "m12-hand-task-contrast-r29-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Две задачи",
+        "rows": [
+          "Сравниваются записи письма и работы правой рукой с мышью."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Two tasks",
+        "rows": [
+          "Compare records of writing and right-handed mouse use."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Екі тапсырма",
+        "rows": [
+          "Жазу мен тінтуірді оң қолмен қолдану жазбалары салыстырылады."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "12/handwriting-scale-speed-r35": {
+    "moduleId": 12,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что будем рассматривать в этой истории?\nСопровождающий: В публикации есть наблюдения за письмом.\nВрач: Ещё за какими действиями наблюдали?\nСопровождающий: В отчёте описаны и другие двигательные пробы.",
+      "EN": "Clinician: What will we review in this case?\nCompanion: The report includes observations on handwriting.\nClinician: Were any other actions observed?\nCompanion: The report also describes other movement tasks.",
+      "KZ": "Дәрігер: Бұл оқиғада нені қарастырамыз?\nЕріп келген адам: Жарияланымда жазу барысындағы бақылаулар бар.\nДәрігер: Тағы қандай әрекеттерді бақылаған?\nЕріп келген адам: Есепте басқа қимыл тапсырмалары да сипатталған."
+    },
+    "stageId": "vp-12-handwriting-scale-speed-r35-size",
+    "file": "m12-handwriting-scale-speed-r35-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Начало и продолжение",
+        "rows": [
+          "Письмо было быстрым. Буквы были мелкими с начала и дальше не уменьшались."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Start and continuation",
+        "rows": [
+          "Writing was fast. Letters were small from the start and did not get progressively smaller."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Басы және жалғасы",
+        "rows": [
+          "Адам тез жазды. Әріптер басынан ұсақ болды және әрі қарай біртіндеп кішіреймеген."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "12/task-dependent-gait-r31": {
+    "moduleId": 12,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: С чем была связана жалоба?\nСопровождающий: Она касалась ходьбы.\nВрач: Есть ли описание только одной двигательной задачи?\nСопровождающий: Нет, у этого человека записали две разные задачи.",
+      "EN": "Clinician: What was the complaint about?\nCompanion: It had to do with walking.\nClinician: Is only one movement task described?\nCompanion: No. Two different tasks were recorded in the same person.",
+      "KZ": "Дәрігер: Шағым неге қатысты болған?\nЕріп келген адам: Жүруге қатысты.\nДәрігер: Бір ғана қимыл тапсырмасы сипатталған ба?\nЕріп келген адам: Жоқ. Осы адамға екі түрлі тапсырма берілген, екеуі де жазылған."
+    },
+    "stageId": "vp-12-task-dependent-gait-r31-contrast",
+    "file": "m12-task-dependent-gait-r31-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Другая задача",
+        "rows": [
+          "При выраженном замирании ходьбы езда на велосипеде была хорошо сохранена."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "A different task",
+        "rows": [
+          "Despite major freezing of gait, the ability to ride a bicycle was well preserved."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Басқа тапсырма",
+        "rows": [
+          "Жүру кезінде қимыл айқын тоқтағанымен, велосипед тебу қабілеті жақсы сақталды."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "12/tremor-with-position-r39": {
+    "moduleId": 12,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что привело пациентку на первый приём?\nСопровождающий: Ей мешало дрожание рук и ног.\nВрач: Как это влияло на её жизнь?\nСопровождающий: Мешало выполнять обычные повседневные дела.",
+      "EN": "Clinician: What brought the patient in initially?\nCompanion: Trembling in her arms and legs was bothering her.\nClinician: How did it affect her life?\nCompanion: It interfered with ordinary daily activities.",
+      "KZ": "Дәрігер: Пациент алғаш қабылдауға не үшін келген?\nЕріп келген адам: Қолдары мен аяқтарының дірілдеуі мазалаған.\nДәрігер: Бұл күнделікті өміріне қалай әсер еткен?\nЕріп келген адам: Үйреншікті күнделікті істерін орындауға кедергі болған."
+    },
+    "stageId": "vp-12-tremor-with-position-r39-position",
+    "file": "m12-tremor-with-position-r39-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Дрожание и положение руки",
+        "rows": [
+          "При повторном осмотре дрожание сохранялось в покое, усиливалось при движении и особенно при определённом положении плеча и локтя; в руках оно было выраженнее слева."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Tremor and posture",
+        "rows": [
+          "At reassessment, tremor was present at rest, worsened with movement and especially in a particular arm posture, and was stronger on the left."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Діріл мен қол қалпы",
+        "rows": [
+          "Қайта тексеруде діріл тыныш күйде де байқалған, қимылда және әсіресе қолдың белгілі қалпында күшейген; сол қолда айқынырақ болған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "13/axial-limb-exam": {
+    "moduleId": 13,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: На что жаловалась пациентка?\nСопровождающий: Её беспокоило головокружение.\nВрач: Оно появилось постепенно?\nСопровождающий: Нет, началось внезапно.",
+      "EN": "Clinician: What did the patient complain of?\nCompanion: She was troubled by dizziness.\nClinician: Did it come on gradually?\nCompanion: No, it began suddenly.",
+      "KZ": "Дәрігер: Пациент қандай шағым айтты?\nЕріп келген адам: Басы айналғанын айтты.\nДәрігер: Бас айналу біртіндеп басталды ма?\nЕріп келген адам: Жоқ, кенеттен басталды."
+    },
+    "stageId": "vp-13-axial-limb-exam-arm",
+    "file": "m13-axial-limb-exam-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Рука",
+        "rows": [
+          "Кроме осевых нарушений, отмечена лёгкая дискоординация левой руки."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Arm",
+        "rows": [
+          "Besides axial impairment, mild left upper-limb incoordination was reported."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Қол",
+        "rows": [
+          "Дене осі бұзылысымен бірге сол қолдың жеңіл үйлесімсіздігі байқалған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "13/eye-trace-position-r31": {
+    "moduleId": 13,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что изучали в этом наблюдении?\nСопровождающий: Авторы делали записи движений глаз одного человека.\nВрач: Запись получали только в одном положении?\nСопровождающий: Нет, в описании сопоставлены записи, полученные в разных положениях.",
+      "EN": "Clinician: What did the report investigate?\nCompanion: The authors recorded one person’s eye movements.\nClinician: Were the recordings made in just one position?\nCompanion: No. The report compares recordings made in different positions.",
+      "KZ": "Дәрігер: Бұл бақылауда не зерттелген?\nЕріп келген адам: Авторлар бір адамның көз қимылын тіркеген.\nДәрігер: Жазба тек бір қалыпта түсірілген бе?\nЕріп келген адам: Жоқ. Сипаттамада әртүрлі қалыпта алынған жазбаларды салыстырған."
+    },
+    "stageId": "vp-13-eye-trace-position-r31-rest",
+    "file": "m13-eye-trace-position-r31-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Уже в положении лёжа",
+        "rows": [
+          "У человека, уже лежавшего на спине, повторялись головокружение и нисходящий нистагм: каждый эпизод ослабевал за 10–15 с."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Already supine",
+        "rows": [
+          "While already supine, the person had recurrent vertigo and downbeat nystagmus; each episode waned over 10–15 s."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Шалқасынан жатып болғанда",
+        "rows": [
+          "Шалқасынан жатқан адамда бас айналу мен төмен соғатын нистагм қайталанды; әр эпизод 10–15 с ішінде бәсеңдеді."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "13/gait-between-spells": {
+    "moduleId": 13,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что происходит во время этих приступов?\nПациент: Появляются неустойчивость, двоение и головокружение.\nВрач: Давно начались приступы? Как часто они бывают сейчас?\nПациент: Всё началось ещё в подростковом возрасте. Теперь приступы бывают чаще.",
+      "EN": "Clinician: What happens during these spells?\nPatient: I become unsteady, see double, and feel dizzy.\nClinician: How long ago did this begin? How often does it happen now?\nPatient: It began when I was a teenager. The spells are more frequent now.",
+      "KZ": "Дәрігер: Осы ұстамалар кезінде не болады?\nПациент: Теңселіп, көзіме қосарланып көрінеді және басым айналады.\nДәрігер: Бұл қашан басталды? Қазір қаншалықты жиі болады?\nПациент: Жасөспірім кезімде басталды. Қазір ұстамалар жиілеп кетті."
+    },
+    "stageId": "vp-13-gait-between-spells-between",
+    "file": "m13-gait-between-spells-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Между приступами",
+        "rows": [
+          "Между приступами пациент возвращался к обычному состоянию, кроме лёгкого сохраняющегося двоения."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Between spells",
+        "rows": [
+          "Between spells he returned to baseline except for persistent mild diplopia."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Ұстамалар арасында",
+        "rows": [
+          "Ұстамалар арасында жеңіл қос көріну қалып, басқа күйі бастапқы деңгейге қайтқан."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "13/speech-timing-isolated-r33": {
+    "moduleId": 13,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: С чем связана эта история?\nСопровождающий: Речь этого человека стала звучать иначе.\nВрач: В описании есть только речь?\nСопровождающий: Нет, авторы описали и другие движения.",
+      "EN": "Clinician: What is the main concern here?\nCompanion: This person’s speech began to sound different.\nClinician: Is speech the only thing described?\nCompanion: No. The report describes other movements as well.",
+      "KZ": "Дәрігер: Бұл жағдай неге қатысты?\nЕріп келген адам: Бұл адамның сөзі бұрынғыдан басқаша естіле бастаған.\nДәрігер: Есепте сөйлеуі ғана сипатталған ба?\nЕріп келген адам: Жоқ, авторлар басқа қимылдарын да сипаттаған."
+    },
+    "stageId": "vp-13-speech-timing-isolated-r33-limbs",
+    "file": "m13-speech-timing-isolated-r33-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Речь и конечности",
+        "rows": [
+          "На фоне нарушенного ритма речи пальце-носовые и пяточно-коленные пробы были нормальны с обеих сторон; атаксии походки не описано."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Speech and limbs",
+        "rows": [
+          "Despite impaired speech rhythm, bilateral finger-to-nose and heel-to-shin performance was normal; no gait ataxia was reported."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Сөйлеу мен аяқ-қол",
+        "rows": [
+          "Сөйлеу ырғағы бұзылғанымен, саусақ-мұрын және өкше-тізе сынақтары екі жақта қалыпты болды; жүріс атаксиясы сипатталмады."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/auditory-stages-r35": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что человек заметил первым?\nСопровождающий: В публикации говорится, что слух ухудшился.\nВрач: Как началось это изменение?\nСопровождающий: Человек заметил его внезапно.",
+      "EN": "Clinician: What did the person notice first?\nCompanion: The published account says that their hearing worsened.\nClinician: How did the change begin?\nCompanion: The person noticed it suddenly.",
+      "KZ": "Дәрігер: Адам алдымен нені байқаған?\nЕріп келген адам: Жарияланымда есту қабілеті нашарлағаны айтылған.\nДәрігер: Бұл өзгеріс қалай басталған?\nЕріп келген адам: Адам оны кенет байқаған."
+    },
+    "stageId": "vp-14-auditory-stages-r35-brainstem",
+    "file": "m14-auditory-stages-r35-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Ответы разошлись",
+        "rows": [
+          "При выраженном двустороннем снижении тонального слуха ответа в речевой аудиометрии не наблюдали, а стволовые слуховые вызванные потенциалы были нормальными."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "The results diverged",
+        "rows": [
+          "Despite severe bilateral loss on pure-tone audiometry and no response on speech audiometry, auditory brainstem evoked potentials were normal."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Нәтижелер ажырады",
+        "rows": [
+          "Тондық аудиометрияда есту екі жақты айқын төмендеп, сөйлеу аудиометриясында жауап байқалмады, бірақ ми бағанының есту шақырылған потенциалдары қалыпты болды."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/thalamic-facial-sensory-published": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какой симптом описан в истории?\nСопровождающий: Речь идёт об изменении чувствительности.\nВрач: В какой области?\nСопровождающий: В области лица.",
+      "EN": "Clinician: What symptom is described in the history?\nCompanion: A change in sensation is described.\nClinician: In which area?\nCompanion: In the face.",
+      "KZ": "Дәрігер: Анамнезде қандай белгі сипатталған?\nЕріп келген адам: Сезімталдықтың өзгеруі туралы айтылған.\nДәрігер: Қай тұста?\nЕріп келген адам: Бет тұсында."
+    },
+    "stageId": "vp-14-thalamic-facial-sensory-published-laterality",
+    "file": "m14-thalamic-facial-sensory-published-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Сторона очага и сторона признака",
+        "rows": [
+          "МРТ показала острый ишемический очаг в правом таламусе с признаком ограничения диффузии."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Lesion and symptom sides",
+        "rows": [
+          "MRI showed an acute ischemic lesion in the right thalamus, with evidence of restricted diffusion."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Ошақ пен белгінің жақтары",
+        "rows": [
+          "МРТ оң жақ таламуста диффузияның шектелу белгісі бар жедел ишемиялық ошақты көрсеткен."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/thalamic-formed-images": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что случилось до поступления?\nСопровождающий: У пациента ненадолго ослабли лицо и конечности с левой стороны.\nВрач: О чём стало известно уже во время наблюдения?\nСопровождающий: Появились яркие зрительные образы, хотя соответствующих предметов вокруг не было.",
+      "EN": "Clinician: What happened before the patient arrived?\nCompanion: The face and limbs on the left side were briefly weak.\nClinician: What happened during observation?\nCompanion: The patient saw vivid images without corresponding objects nearby.",
+      "KZ": "Дәрігер: Пациент келгенге дейін не болған?\nЕріп келген адам: Бетінің сол жағы мен сол жақ аяқ-қолы уақытша әлсіреген.\nДәрігер: Бақылау кезінде не болған?\nЕріп келген адам: Айналасында сәйкес заттар болмаса да, анық бейнелер көрінген."
+    },
+    "stageId": "vp-14-thalamic-formed-images-attention",
+    "file": "m14-thalamic-formed-images-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Реакция в беседе",
+        "rows": [
+          "По отчёту внимание пациента можно было легко переключить."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Response in conversation",
+        "rows": [
+          "The report says the patient was easily redirected."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Әңгімедегі реакция",
+        "rows": [
+          "Есепте пациенттің зейінін оңай басқаға бұруға болатыны айтылған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/thalamic-memory-formats-r32": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Одна это история или несколько?\nСопровождающий: Все записи относятся к одному наблюдению.\nВрач: Какие материалы в нём есть?\nСопровождающий: Результаты нескольких заданий и снимок.",
+      "EN": "Clinician: Is this one case or several?\nCompanion: All the records come from a single observation.\nClinician: What material does it contain?\nCompanion: Results from several tasks and an image.",
+      "KZ": "Дәрігер: Бұл бір оқиға ма, әлде бірнешеу ме?\nЕріп келген адам: Барлық жазба бір бақылауға қатысты.\nДәрігер: Онда қандай материалдар бар?\nЕріп келген адам: Бірнеше тапсырманың нәтижелері мен түсірілім бар."
+    },
+    "stageId": "vp-14-thalamic-memory-formats-r32-recall",
+    "file": "m14-thalamic-memory-formats-r32-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Два формата ответа",
+        "rows": [
+          "В отсроченном свободном воспроизведении через 10 минут названо 1 из 10 слов. При выборе узнаны 8 из 10 изученных слов; все 10 новых определены как новые."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Two response formats",
+        "rows": [
+          "At 10-minute free recall, 1 of 10 words was recalled. With choices, 8 of 10 studied words were recognized; all 10 foils were identified as new."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Жауаптың екі түрі",
+        "rows": [
+          "10 минуттан кейін еркін еске түсіруде 10 сөздің 1-еуі айтылды. Нұсқалар берілгенде бұрынғы 10 сөздің 8-і танылды, ал 10 бөгде сөздің бәрі жаңа деп белгіленді."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/thalamic-semantic-selection-published": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какая трудность стала заметна в беседе?\nСопровождающий: Человеку было труднее находить нужные слова.\nВрач: Кроме беседы, что есть в материалах?\nСопровождающий: Есть и записи отдельных заданий.",
+      "EN": "Clinician: What difficulty became apparent in conversation?\nCompanion: The person had more trouble finding the words they wanted.\nClinician: What is available besides the conversation?\nCompanion: There are records of separate tasks, too.",
+      "KZ": "Дәрігер: Әңгіме кезінде қандай қиындық байқалған?\nЕріп келген адам: Керек сөзді табуы қиындаған.\nДәрігер: Әңгімеден бөлек тағы не бар?\nЕріп келген адам: Бөлек берілген тапсырмалардың жазбалары да бар."
+    },
+    "stageId": "vp-14-thalamic-semantic-selection-published-competition",
+    "file": "m14-thalamic-semantic-selection-published-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Если не нужно произносить слово",
+        "rows": [
+          "В невербальной задаче выбора лишнего предмета труднее было различать близкие по смыслу варианты."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "When no word must be spoken",
+        "rows": [
+          "On a nonverbal odd-one-out task, closely related alternatives were particularly difficult."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Сөз айтудың қажеті болмаса",
+        "rows": [
+          "Сөзсіз артық нысанды таңдау тапсырмасында мағынасы жақын нұсқаларды ажырату ерекше қиын болған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/thalamic-upright-balance-r30": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: О чём сообщил пациент?\nСопровождающий: Ему стало трудно удерживать своё положение.\nВрач: Это затруднение было новым?\nСопровождающий: Да. В истории оно описано как новое.",
+      "EN": "Clinician: What did the patient report?\nCompanion: He had trouble holding his posture.\nClinician: Was this a new difficulty?\nCompanion: Yes. The history describes it as new.",
+      "KZ": "Дәрігер: Пациент не туралы айтқан?\nЕріп келген адам: Дене қалпын сақтап тұру қиындаған.\nДәрігер: Бұл бұрын болмаған қиындық па?\nЕріп келген адам: Иә. Анамнезде ол жаңа қиындық деп сипатталған."
+    },
+    "stageId": "vp-14-thalamic-upright-balance-r30-posture",
+    "file": "m14-thalamic-upright-balance-r30-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Что именно затруднено?",
+        "rows": [
+          "Нужно отделить ведущее затруднение от его возможной причины."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "What is impaired?",
+        "rows": [
+          "Separate the main difficulty from its possible cause."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Нақты не қиын?",
+        "rows": [
+          "Негізгі қиындығын ықтимал себептен ажыратыңыз."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "14/thalamic-wake-episodes-r33": {
+    "moduleId": 14,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какую часть истории нужно уточнить?\nСопровождающий: Что происходило со сном и бодрствованием.\nВрач: С чего стоит начать?\nСопровождающий: Разобраться, когда человек спал, а когда бодрствовал.",
+      "EN": "Clinician: Which part of the history needs clarifying?\nCompanion: What was happening with sleep and wakefulness.\nClinician: Where should we start?\nCompanion: By finding out when the person was asleep and when they were awake.",
+      "KZ": "Дәрігер: Анамнездің қай тұсын нақтылау керек?\nЕріп келген адам: Ұйқы мен сергектікке қатысты тұсын.\nДәрігер: Неден бастаған жөн?\nЕріп келген адам: Адамның қай кезде ұйықтап, қай кезде сергек болғанын ажыратудан."
+    },
+    "stageId": "vp-14-thalamic-wake-episodes-r33-timing",
+    "file": "m14-thalamic-wake-episodes-r33-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Как распределялись состояния?",
+        "rows": [
+          "На ЭЭГ отмечены повторяющиеся нерегулярные эпизоды и сна, и бодрствования в дневное и ночное время."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "How were states distributed?",
+        "rows": [
+          "EEG showed irregularly recurring episodes of both sleep and wakefulness during the day and at night."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Күйлер қалай таралды?",
+        "rows": [
+          "ЭЭГ-де күндіз де, түнде де ұйқы мен сергектік эпизодтары ретсіз қайталанды."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "15/cortisol-signal-pair": {
+    "moduleId": 15,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: После чего пациентка поступила на обследование?\nСопровождающий: Она поступила после потери сознания.\nВрач: О каких ощущениях до этого сообщалось?\nСопровождающий: В описании упоминаются сердцебиение, сонливость и холодный пот.",
+      "EN": "Clinician: What happened before the patient came in?\nCompanion: She was admitted after losing consciousness.\nClinician: What symptoms were reported before that?\nCompanion: The report mentions a racing heart, drowsiness and cold sweating.",
+      "KZ": "Дәрігер: Пациент тексеруге не себептен түскен?\nЕріп келген адам: Есінен танып қалғаннан кейін түскен.\nДәрігер: Оның алдында не байқалған?\nЕріп келген адам: Сипаттамада жүрек қағуы, ұйқышылдық және суық тер аталған."
+    },
+    "stageId": "vp-15-cortisol-signal-pair-mineral",
+    "file": "m15-cortisol-signal-pair-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Другие показатели",
+        "rows": [
+          "Активность ренина и альдостерон были описаны как нормальные."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Other markers",
+        "rows": [
+          "Renin activity and aldosterone were reported as normal."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Басқа көрсеткіштер",
+        "rows": [
+          "Ренин белсенділігі мен альдостерон қалыпты деп сипатталған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "15/cycle-and-central-signals": {
+    "moduleId": 15,
+    "expectedKind": "simulation",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что изменилось с циклом?\nПациент: Раньше месячные были регулярными, а теперь прекратились.\nВрач: Что изменилось в вашей жизни за несколько месяцев до этого?\nПациент: Нагрузка выросла, и я стала питаться менее регулярно.",
+      "EN": "Clinician: What changed with your cycle?\nPatient: My periods used to be regular, but now they have stopped.\nClinician: What changed in the preceding months?\nPatient: I was training more, and my meals became less regular.",
+      "KZ": "Дәрігер: Етеккір цикліңізде не өзгерді?\nПациент: Бұрын етеккірім тұрақты болатын, қазір тоқтап қалды.\nДәрігер: Оған дейінгі бірнеше айда не өзгерді?\nПациент: Жүктемем артты, тамақтану тәртібім бұзылды."
+    },
+    "stageId": "vp-15-cycle-and-central-signals-context",
+    "file": "m15-cycle-and-central-signals-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Нагрузка и питание",
+        "rows": [
+          "В её дневнике рост тренировок совпал с нерегулярными приёмами пищи; масса тела почти не менялась."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Activity and intake",
+        "rows": [
+          "Her diary shows increased training alongside irregular meals, with little change in body weight."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Жүктеме мен тамақтану",
+        "rows": [
+          "Күнделікте жаттығу көбейіп, тамақтану ретсіз болған; дене массасы аз өзгерген."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "15/spontaneous-temperature-episodes-r34": {
+    "moduleId": 15,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что заметили во время этих эпизодов?\nСопровождающий: Менялась температура, и человек иногда путался.\nВрач: Наблюдения записывали в разное время?\nСопровождающий: Да. Есть записи из разных периодов.",
+      "EN": "Clinician: What was noticed during these spells?\nCompanion: The person’s temperature changed, and they seemed confused.\nClinician: Were the observations recorded at different times?\nCompanion: Yes. There are records from separate periods.",
+      "KZ": "Дәрігер: Бұл жағдайлар кезінде не байқалған?\nЕріп келген адам: Дене қызуы өзгеріп, санасы шатасқан.\nДәрігер: Бақылаулар әртүрлі уақытта жазылды ма?\nЕріп келген адам: Иә, әр кезеңнен жазбалар бар."
+    },
+    "stageId": "vp-15-spontaneous-temperature-episodes-r34-episode",
+    "file": "m15-spontaneous-temperature-episodes-r34-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Что значат 30–34 °C?",
+        "rows": [
+          "При пяти поступлениях периферическая температура была 30–34 °C; при эпизодах отмечалась спутанность сознания."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "What does 30–34 °C mean?",
+        "rows": [
+          "Across five admissions, peripheral temperature ranged from 30 to 34 °C; confusion accompanied the episodes."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "30–34 °C нені білдіреді?",
+        "rows": [
+          "Бес рет ауруханаға түскенде шеткі температура 30–34 °C болды; эпизодтарда сана шатасуы байқалды."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "15/stalk-axis-pairs-r29": {
+    "moduleId": 15,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какие материалы будут в этом случае?\nСопровождающий: Авторы представили лабораторные данные.\nВрач: Можем ли мы заранее назвать их значения?\nСопровождающий: Нет. Откроем данные по ходу разбора.",
+      "EN": "Clinician: What material will we use in this case?\nCompanion: The authors presented laboratory data.\nClinician: Should we state the values beforehand?\nCompanion: No. The data will be opened during the case.",
+      "KZ": "Дәрігер: Бұл жағдайда қандай материалдар қолданылады?\nЕріп келген адам: Авторлар зертханалық деректерді ұсынған.\nДәрігер: Мәндерін алдын ала айту керек пе?\nЕріп келген адам: Жоқ. Деректерді талдау барысында ашамыз."
+    },
+    "stageId": "vp-15-stalk-axis-pairs-r29-thyroid",
+    "file": "m15-stalk-axis-pairs-r29-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Сочетание показателей",
+        "rows": [
+          "В таблице отдельно приведены тиреоидный гормон и тропный сигнал."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Reading the pair",
+        "rows": [
+          "The table lists a thyroid hormone and a tropic signal separately."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Көрсеткіштерді жұппен оқу",
+        "rows": [
+          "Кестеде қалқанша без гормоны мен троптық сигнал бөлек берілген."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "15/thirst-and-avp-r31": {
+    "moduleId": 15,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что в истории отмечено о жажде?\nСопровождающий: Человек жажды не ощущал.\nВрач: Это то, что он сам чувствовал?\nСопровождающий: Да, речь именно об ощущении жажды.",
+      "EN": "Clinician: What does the history say about thirst?\nCompanion: The person did not feel thirsty.\nClinician: Is that what the person felt?\nCompanion: Yes, it is about the sensation of thirst itself.",
+      "KZ": "Дәрігер: Анамнезде шөл туралы не айтылған?\nЕріп келген адам: Адам шөлдемеген.\nДәрігер: Бұл оның өз сезімі ме?\nЕріп келген адам: Иә, сөз адамның шөлді сезінуі туралы."
+    },
+    "stageId": "vp-15-thirst-and-avp-r31-thirst",
+    "file": "m15-thirst-and-avp-r31-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Ощущение и кровь",
+        "rows": [
+          "Осмоляльность плазмы была повышена, но человек не ощущал жажды."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Sensation and blood",
+        "rows": [
+          "Plasma osmolality was elevated, but the person did not feel thirsty."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Сезім және қан",
+        "rows": [
+          "Плазма осмоляльдығы жоғары болғанымен, адам шөл сезбеді."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "16/memory-around-a-spell": {
+    "moduleId": 16,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Почему человека начали обследовать?\nСопровождающий: В описании говорится о проблемах с памятью.\nВрач: Что случилось во время повторной оценки?\nСопровождающий: Возник короткий эпизод спутанности. Затем обычная речь вернулась.",
+      "EN": "Clinician: Why was the person being assessed?\nCompanion: The report describes memory difficulties.\nClinician: What happened at the follow-up assessment?\nCompanion: There was a brief spell of confusion. The person’s usual speech then returned.",
+      "KZ": "Дәрігер: Пациент неліктен тексерілген?\nЕріп келген адам: Сипаттамада есте сақтау қиындағаны айтылған.\nДәрігер: Қайта бағалау кезінде не болған?\nЕріп келген адам: Қысқа уақыт санасы шатасқан. Кейін сөйлеуі қалпына келген."
+    },
+    "stageId": "vp-16-memory-around-a-spell-spell",
+    "file": "m16-memory-around-a-spell-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Сам эпизод",
+        "rows": [
+          "В наблюдавшемся эпизоде отмечены бледность, повторное глотание, дезориентация и нарушение понимания."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "The observed spell",
+        "rows": [
+          "The observed episode included pallor, repetitive swallowing, disorientation, and impaired comprehension."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Бақыланған эпизод",
+        "rows": [
+          "Бақыланған эпизодта бозару, қайталама жұтыну, бағдарсыздық және түсіну қиындығы болған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "16/oral-exploration-after-illness": {
+    "moduleId": 16,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что происходило до обследования?\nСопровождающий: У него были высокая температура и головная боль.\nВрач: Что ещё отмечено в истории до обследования?\nСопровождающий: Он был спутан. После этого его обследовали.",
+      "EN": "Clinician: What happened before the assessment?\nCompanion: He had a fever and a headache.\nClinician: What else is noted before the assessment?\nCompanion: He was confused. He was assessed after this.",
+      "KZ": "Дәрігер: Тексеруге дейін не болды?\nЕріп келген адам: Оның дене қызуы көтеріліп, басы ауырды.\nДәрігер: Тексеруге дейін тағы не байқалған?\nЕріп келген адам: Санасы шатасқан. Содан кейін тексерілген."
+    },
+    "stageId": "vp-16-oral-exploration-after-illness-objects",
+    "file": "m16-oral-exploration-after-illness-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Предметы и еда",
+        "rows": [
+          "После улучшения бодрствования описаны усиленное пищевое поведение и кусание непищевых предметов."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Objects and food",
+        "rows": [
+          "After alertness improved, the report describes increased eating and biting nonfood objects."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Заттар мен тағам",
+        "rows": [
+          "Сергектік артқаннан кейін тамақтану күшейіп, тағам емес заттарды тістеу сипатталған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "16/recent-event-tract": {
+    "moduleId": 16,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какие трудности вас беспокоят?\nСопровождающий: Трудности с памятью о недавних событиях.\nВрач: Есть записи только об одном визите?\nСопровождающий: Нет. В истории есть наблюдения в разные сроки.",
+      "EN": "Clinician: What difficulty are you concerned about?\nCompanion: Trouble remembering recent events.\nClinician: Are there notes from only one visit?\nCompanion: No. The case includes observations from different times.",
+      "KZ": "Дәрігер: Қандай қиындық сізді алаңдатады?\nЕріп келген адам: Жақында болған оқиғаларды есінде сақтау қиын.\nДәрігер: Бір ғана қабылдаудың жазбасы бар ма?\nЕріп келген адам: Жоқ, бірнеше кезеңдегі бақылаулар бар."
+    },
+    "stageId": "vp-16-recent-event-tract-scan",
+    "file": "m16-recent-event-tract-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Первое изображение",
+        "rows": [
+          "Ранняя МРТ выявила небольшую область ограничения диффузии в обеих колоннах переднего свода."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Initial imaging",
+        "rows": [
+          "Early MRI showed a small focus of restricted diffusion involving both columns of the anterior fornix."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Алғашқы бейнелеу",
+        "rows": [
+          "Ерте МРТ алдыңғы күмбездің екі бағанында диффузия шектеуінің шағын ошағын көрсетті."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "17/knowing-without-conditioning": {
+    "moduleId": 17,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: О чём это опубликованное наблюдение?\nСопровождающий: Авторы разбирали, что для человека означали предъявленные сигналы.\nВрач: Результат сейчас уже известен студенту?\nСопровождающий: Нет. Записи будем разбирать позднее.",
+      "EN": "Clinician: What is this published case about?\nCompanion: The authors considered what the presented signals meant to the person.\nClinician: Will the learner see the result now?\nCompanion: No. We will look at the records later.",
+      "KZ": "Дәрігер: Бұл жарияланған жағдай не туралы?\nЕріп келген адам: Авторлар көрсетілген сигналдардың адам үшін нені білдіргенін қарастырған.\nДәрігер: Студент нәтижені қазір көре ме?\nЕріп келген адам: Жоқ. Жазбаларды кейін талдаймыз."
+    },
+    "stageId": "vp-17-knowing-without-conditioning-contrast",
+    "file": "m17-knowing-without-conditioning-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Знание есть, условный ответ не выявлен",
+        "rows": [
+          "Пациент усвоил явные сведения о сочетании зрительных или звуковых сигналов. Условные автономные ответы не выработались."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Knowledge without the measured conditioned response",
+        "rows": [
+          "The patient learned the explicit visual or auditory cue pairings but did not acquire conditioned autonomic responses."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Білім бар, шартты жауап анықталмаған",
+        "rows": [
+          "Пациент көру не есту белгілерінің жұптарын айқын меңгерген, бірақ шартты автономдық жауап қалыптаспаған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "17/laugh-without-joy-r38": {
+    "moduleId": 17,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: С чем пациентка обратилась?\nСопровождающий: У неё повторялись приступы смеха.\nВрач: Получалось их остановить?\nСопровождающий: Нет, она не могла остановиться.",
+      "EN": "Clinician: What brought the patient in?\nCompanion: She kept having bouts of laughter.\nClinician: Could she stop them?\nCompanion: No, she could not stop laughing.",
+      "KZ": "Дәрігер: Пациент дәрігерге қандай шағыммен келді?\nЕріп келген адам: Ол қайта-қайта күліп кететін.\nДәрігер: Күлкісін тоқтата алған ба?\nЕріп келген адам: Жоқ, күліп кеткенде тоқтай алмаған."
+    },
+    "stageId": "vp-17-laugh-without-joy-r38-functional",
+    "file": "m17-laugh-without-joy-r38-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Функциональная запись",
+        "rows": [
+          "При исходной фМРТ авторы описали усиленный сигнал в области моста в трёх разных заданиях."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Functional imaging",
+        "rows": [
+          "During the initial fMRI session, the authors reported an enhanced pontine response across three different tasks."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Функционалдық кескін",
+        "rows": [
+          "Алғашқы фМРТ-да авторлар үш түрлі тапсырмада ми көпірі аймағының жауабы күшейгенін сипаттаған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "17/listening-and-feeling-r36": {
+    "moduleId": 17,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Почему пациентка проходила обследование?\nСопровождающий: В описании сказано, что приступы продолжались на фоне лечения.\nВрач: Что врачи записывали во время наблюдения?\nСопровождающий: Отдельно записали её ответы на звуки и электрическую активность.",
+      "EN": "Clinician: Why was the patient being evaluated?\nCompanion: The report says the episodes continued despite treatment.\nClinician: What did the clinicians record during observation?\nCompanion: They recorded her responses to sounds and electrical activity separately.",
+      "KZ": "Дәрігер: Пациент неліктен тексеруден өткен?\nЕріп келген адам: Сипаттамада емге қарамастан ұстамалар жалғасқаны айтылған.\nДәрігер: Бақылау кезінде дәрігерлер нені тіркеген?\nЕріп келген адам: Оның дыбысқа берген жауаптары мен электрлік белсенділігін бөлек тіркеген."
+    },
+    "stageId": "vp-17-listening-and-feeling-r36-ratings",
+    "file": "m17-listening-and-feeling-r36-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Категория и предпочтение",
+        "rows": [
+          "Категории совпали с опубликованной сравнительной группой для 37 из 40 фрагментов. Фрагменты, отмеченные как гневные, пациентке не нравились."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Category and preference",
+        "rows": [
+          "Her categories matched the published reference for 37 of 40 excerpts. She disliked those she rated as angry."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Санат пен ұнату",
+        "rows": [
+          "40 үзіндінің 37-сінде пациент атаған санат жарияланған салыстыру тобымен сәйкес болды. Ашу сезімін білдіреді деп бағалаған үзінділерді ұнатпаған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "17/tone-expression-gap": {
+    "moduleId": 17,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Какое изменение стало поводом для наблюдения?\nСопровождающий: У человека изменилась речь.\nВрач: Как это началось, постепенно или внезапно?\nСопровождающий: Внезапно.",
+      "EN": "Clinician: What change prompted the observation?\nCompanion: The person’s speech changed.\nClinician: Did the change come on gradually or suddenly?\nCompanion: It happened suddenly.",
+      "KZ": "Дәрігер: Қандай өзгеріс назар аудартты?\nЕріп келген адам: Адамның сөйлеуі өзгерді.\nДәрігер: Бұл біртіндеп пе, әлде кенет пе?\nЕріп келген адам: Кенеттен."
+    },
+    "stageId": "vp-17-tone-expression-gap-contrast",
+    "file": "m17-tone-expression-gap-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Свой голос и чужой",
+        "rows": [
+          "Пациент не мог менять эмоциональную интонацию повторяемых предложений, но распознавал эмоциональное намерение в речи обследующего."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "One's voice and another’s",
+        "rows": [
+          "The patient could not alter emotional tone in repeated sentences but accurately interpreted the examiner’s emotional intent."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Өз дауысы мен өзгенің дауысы",
+        "rows": [
+          "Пациент қайталаған сөйлемнің эмоциялық үнін өзгерте алмаған, бірақ тексеруші сөзінің эмоциялық ниетін таныған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/exact-and-approximate-number": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: С чем возникла трудность?\nСопровождающий: С заданиями, в которых есть числа.\nВрач: В записи приведено одно задание?\nСопровождающий: Нет, в ней несколько разных заданий с числами.",
+      "EN": "Clinician: What was causing difficulty?\nCompanion: Tasks that involve numbers.\nClinician: Does the report describe just one task?\nCompanion: No. It includes several different number tasks.",
+      "KZ": "Дәрігер: Қандай нәрсе қиындық туғызған?\nЕріп келген адам: Сандар қолданылатын тапсырмалар.\nДәрігер: Жазбада бір ғана тапсырма сипатталған ба?\nЕріп келген адам: Жоқ, сандармен берілген бірнеше түрлі тапсырма бар."
+    },
+    "stageId": "vp-18-exact-and-approximate-number-contrast",
+    "file": "m18-exact-and-approximate-number-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Сопоставление двух задач",
+        "rows": [
+          "При одинаковых слагаемых ответ 5 приняли, а ответ 9 отвергли."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Comparing the two judgments",
+        "rows": [
+          "With the same operands, five was accepted and nine rejected."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Екі бағалауды салыстыру",
+        "rows": [
+          "Қосылғыштар бірдей болғанда бес қабылданып, тоғыз теріске шығарылды."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/handwriting-output": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: О чём опубликованный случай?\nСопровождающий: Авторы разбирали несколько заданий со словами.\nВрач: Посмотрим результаты сразу?\nСопровождающий: Нет. Сначала рассмотрим задания по отдельности.",
+      "EN": "Clinician: What is the published case about?\nCompanion: The authors considered several tasks involving words.\nClinician: Do we look at the results right away?\nCompanion: No. First we consider the tasks separately.",
+      "KZ": "Дәрігер: Жарияланған жағдай не туралы?\nЕріп келген адам: Авторлар сөздермен орындалатын бірнеше тапсырманы қарастырған.\nДәрігер: Нәтижелерді бірден көреміз бе?\nЕріп келген адам: Жоқ. Алдымен тапсырмаларды жеке-жеке қараймыз."
+    },
+    "stageId": "vp-18-handwriting-output-copy",
+    "file": "m18-handwriting-output-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Копирование",
+        "rows": [
+          "Копирование также было нарушено; образец письма был доступен."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Copying",
+        "rows": [
+          "Copying was impaired even with a written model available."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Көшіру",
+        "rows": [
+          "Жазу үлгісі болғанымен, көшіру де бұзылған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/letter-word-dissociation-r24": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Из-за чего человек обратился?\nСопровождающий: Стало трудно читать.\nВрач: Это было привычной трудностью?\nСопровождающий: Нет, трудность появилась недавно.",
+      "EN": "Clinician: What prompted the visit?\nCompanion: Reading had become difficult.\nClinician: Had reading always been a problem?\nCompanion: No, the difficulty was new.",
+      "KZ": "Дәрігер: Адам не үшін дәрігерге жүгінді?\nЕріп келген адам: Оқу қиындай бастаған.\nДәрігер: Бұрын да оқу қиын болған ба?\nЕріп келген адам: Жоқ, бұл қиындығы жаңадан пайда болған."
+    },
+    "stageId": "vp-18-letter-word-dissociation-r24-reading",
+    "file": "m18-letter-word-dissociation-r24-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Что именно нарушено?",
+        "rows": [
+          "В публикации описаны пробы с буквами, словами и письмом."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "What specifically is impaired?",
+        "rows": [
+          "The publication describes tests involving letters, words, and writing."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Нақты не бұзылған?",
+        "rows": [
+          "Мақалада әріп, сөз және жазу сынақтары сипатталған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/object-width-two-actions-r29": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что сопоставляли в опубликованном наблюдении?\nСопровождающий: Авторы сравнивали условия выполнения заданий у одной участницы.\nВрач: Что ей предлагали сделать в одном из условий?\nСопровождающий: Развести пальцы на расстояние, которое, по её мнению, соответствовало ширине.",
+      "EN": "Clinician: What did the published report compare?\nCompanion: The authors compared how one participant performed tasks under different conditions.\nClinician: What was she asked to do in one condition?\nCompanion: To spread her fingers by the distance she thought matched the width.",
+      "KZ": "Дәрігер: Жарияланған бақылауда нені салыстырған?\nЕріп келген адам: Бір қатысушының тапсырманы әртүрлі жағдайда орындауын салыстырған.\nДәрігер: Бір жағдайда одан не істеуді сұраған?\nЕріп келген адам: Саусақтарының арасын өзі болжаған енге тең етіп ашуды сұраған."
+    },
+    "stageId": "vp-18-object-width-two-actions-r29-no-vision",
+    "file": "m18-object-width-two-actions-r29-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Зрение во время движения",
+        "rows": [
+          "Ширина продолжала влиять на захват, даже когда зрение было полностью исключено во время самого движения."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Vision during movement",
+        "rows": [
+          "Width still scaled grasp when vision was fully suppressed during the movement itself."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Қимыл кезіндегі көру",
+        "rows": [
+          "Қимылдың өзінде көру толық шектелсе де, ен ұстау аралығына әсер еткен."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/scene-integration-posterior-r40": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что стало поводом для направления?\nСопровождающий: У человека возникли выраженные трудности со зрением.\nВрач: Почему здесь рассматривают отдельное обследование?\nСопровождающий: Именно из-за этих трудностей его и направили на обследование.",
+      "EN": "Clinician: What prompted the referral?\nCompanion: The person had marked visual difficulties.\nClinician: Why was this separate assessment arranged?\nCompanion: The visual difficulties were the reason for the referral.",
+      "KZ": "Дәрігер: Тексеруге жіберуге не себеп болды?\nЕріп келген адам: Көруде айқын қиындықтар пайда болған.\nДәрігер: Бұл адам неге арнайы тексеруге жіберілді?\nЕріп келген адам: Дәл сол көру қиындығына байланысты жіберілген."
+    },
+    "stageId": "vp-18-scene-integration-posterior-r40-imaging",
+    "file": "m18-scene-integration-posterior-r40-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Структура и обмен",
+        "rows": [
+          "МРТ выявила заднюю корковую атрофию, ФДГ-ПЭТ — задний гипометаболизм."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Structure and metabolism",
+        "rows": [
+          "MRI showed posterior cortical atrophy and FDG-PET showed posterior hypometabolism."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Құрылым мен алмасу",
+        "rows": [
+          "МРТ артқы қыртыс атрофиясын, ФДГ-ПЭТ артқы гипометаболизмді анықтаған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/spoken-signal-access-r34": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Откуда возникла жалоба?\nСопровождающий: Человеку было трудно воспринимать устные слова.\nВрач: Это возникло ненадолго?\nСопровождающий: Нет. Такая трудность сохранялась долго.",
+      "EN": "Clinician: What difficulty was reported?\nCompanion: The person had trouble picking out spoken words.\nClinician: Was it only temporary?\nCompanion: No. The difficulty persisted for a long time.",
+      "KZ": "Дәрігер: Қандай шағым айтылған?\nЕріп келген адам: Ауызша айтылған сөздерді қабылдау қиын болған.\nДәрігер: Бұл қысқа уақытқа ғана созылған ба?\nЕріп келген адам: Жоқ, бұл қиындық ұзақ сақталған."
+    },
+    "stageId": "vp-18-spoken-signal-access-r34-contrast",
+    "file": "m18-spoken-signal-access-r34-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Речь и прочие звуки",
+        "rows": [
+          "Узнавание музыки и окружающих звуков было нормальным в описанной оценке."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Speech and other sounds",
+        "rows": [
+          "Recognition of music and environmental sounds was normal in the reported assessment."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Сөйлеу мен басқа дыбыстар",
+        "rows": [
+          "Музыка мен орта дыбыстарын тану сипатталған бағалауда қалыпты болған."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
+  },
+  "18/two-hands-praxis": {
+    "moduleId": 18,
+    "expectedKind": "published-case",
+    "burnedCaptions": true,
+    "intro": {
+      "RU": "Врач: Что сравнивали в опубликованном случае?\nСопровождающий: Авторы сопоставляли выполнение знакомых действий.\nВрач: Сделаем вывод до просмотра записи?\nСопровождающий: Нет. Сначала познакомимся с отдельными заданиями.",
+      "EN": "Clinician: What was compared in the published case?\nCompanion: The authors compared performance of familiar actions.\nClinician: Should we draw a conclusion before seeing the record?\nCompanion: No. First we will look at the individual tasks.",
+      "KZ": "Дәрігер: Жарияланған жағдайда нені салыстырған?\nЕріп келген адам: Авторлар таныс әрекеттердің орындалуын салыстырған.\nДәрігер: Жазбаны көрместен қорытынды жасаймыз ба?\nЕріп келген адам: Жоқ. Алдымен тапсырмаларды жеке қараймыз."
+    },
+    "stageId": "vp-18-two-hands-praxis-disconnect",
+    "file": "m18-two-hands-praxis-early-clinic-v1",
+    "kind": "sequence",
+    "copy": {
+      "RU": {
+        "label": "Связи полушарий",
+        "rows": [
+          "В начале наблюдения авторы описали функционально полное разобщение полушарий через мозолистое тело."
+        ],
+        "note": "Учебная реконструкция. Видеокадры не являются документальной записью пациента."
+      },
+      "EN": {
+        "label": "Interhemispheric connections",
+        "rows": [
+          "Early in the case, the authors described functionally complete callosal disconnection."
+        ],
+        "note": "Teaching reconstruction; this footage is not an actual recording of the patient."
+      },
+      "KZ": {
+        "label": "Ми сыңарларының байланысы",
+        "rows": [
+          "Бастапқыда авторлар сүйелді дене арқылы ми сыңарларының қызметтік толық ажырауын сипаттады."
+        ],
+        "note": "Оқу реконструкциясы. Бұл бейне нақты пациенттің бейнежазбасы емес."
+      }
+    }
   }
 };
