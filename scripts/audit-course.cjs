@@ -72,6 +72,7 @@ expectedCases.push([4,"sodium-reversal-not-rest"],[9,"posterior-sensory-infarct-
 expectedCases.push([6, "same-inputs-different-branches"],[10, "brainstem-output-after-trauma-r23"],[14, "thalamic-facial-sensory-published"],[25, "sequence-transfer-r23"]);
 expectedCases.push([2, "averages-and-event-timing"],[11, "walk-tone-priority-r24"],[12, "gaze-neck-coupling-published"],[18, "letter-word-dissociation-r24"]);
 expectedCases.push([15, "same-reading-different-tonicity"],[16, "effort-points-choice-r25"],[17, "emotional-memory-delay-published"],[19, "pain-response-dissociation-r25"]);
+expectedCases.push([1, "before-and-after-muscle-onset"],[5, "same-input-receptor-r26"],[7, "startle-emg-sequence-r26"],[20, "visual-motion-selectivity-published"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {

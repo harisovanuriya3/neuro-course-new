@@ -56,6 +56,43 @@ def picture(i,p):
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
    draw_opening(d, draw, m["published"], p)
+  elif draw=="response-time":
+   starts=(180,) if i==0 else ((240,) if i==1 else (180,240))
+   yvals=(121,) if len(starts)==1 else (101,143)
+   for t,y in zip(starts,yvals):
+    x0=125; x1=x0+t*1.18; x2=x1+40*1.18
+    d.line((x0,y,x2,y),fill=(153,186,191),width=5)
+    d.line((x1,y,x2,y),fill=color,width=5)
+    for x in (x0,x1,x2):
+     d.ellipse((x-5,y-5,x+5,y+5),fill=color)
+    for x,n in ((x0,0),(x1,t),(x2,t+40)):
+     d.text((x-9,y+9),str(n),font=fm,fill=(24,61,71))
+   d.text((499,149),"ms" if l=="en" else "мс",font=fm,fill=color)
+  elif draw=="synapse-repeat":
+   for j,x in enumerate((190,365)):
+    h=38 if i<2 or j==0 else 22
+    bottom=149
+    d.line((x-54,bottom,x+54,bottom),fill=(141,171,179),width=2)
+    d.line([(x-30,bottom),(x,bottom-h*ease),(x+30,bottom)],fill=color,width=4)
+    if i:
+     v=(("1.00" if l=="en" else "1,00") if i==1 else ("95" if j==0 else "56"))
+     d.text((x-10,158),v,fill=(30,60,70),font=fm)
+   if i==2:
+    d.text((495,149),"pA" if l=="en" else "пА",fill=color,font=fm)
+  elif draw=="startle-resource":
+   draw_opening(d,"opening",True,p)
+   rr=(218,84,343,143)
+   d.rounded_rectangle(rr,9,fill=(242,249,247),outline=color,width=2)
+   for k in range(3):
+    d.arc((237+10*k,96+3*k,321-10*k,133-3*k),205,335,fill=color,width=2)
+  elif draw=="motion-vision":
+   d.rounded_rectangle((102,88,462,155),9,fill=(246,249,248),outline=(157,186,188))
+   for x in (174,280,386):
+    d.ellipse((x-11,109,x+11,131),outline=(153,183,189),width=2)
+   x=174 if i==0 else 280 if i==2 else 174+212*ease
+   d.ellipse((x-10,110,x+10,130),fill=color)
+   if i==2:
+    for r in (17,22): d.ellipse((280-r,120-r,280+r,120+r),outline=(150,178,183),width=2)
   elif draw=="osmotic-control":
    volumes=(100,97,100); indices=(100,140,100)
    for j,x in enumerate((175,360)):
