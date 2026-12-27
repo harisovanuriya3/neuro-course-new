@@ -147,6 +147,20 @@ def picture(i,p):
     y=86+63*j;x=398
     d.rounded_rectangle((x,y,x+54,y+31),7,outline=color,width=3)
     d.text((x+19,y+4),letter,fill=color,font=fm);arr(d,133,126,133+(x-146)*ease,126+(y-111)*ease,color if j==i%2 else (133,171,182))
+  elif draw=='hand':
+   # Symbols for onset and preserved sensation; the cortex appears only in the final panel.
+   d.rounded_rectangle((87,90,213,166),10,outline=(82,129,145),width=3)
+   d.rounded_rectangle((340,90,466,166),10,outline=(82,129,145),width=3)
+   for j,h in enumerate((23,35,40,33,24)):
+    x=105+16*j
+    d.line((x,148,x,148-h*ease),fill=color if j<3 else (127,163,174),width=6)
+   if i<2:
+    d.ellipse((374,104,434,153),outline=color,width=3)
+    d.line((404,128,404+17*ease,113),fill=color,width=3)
+   else:
+    d.arc((357,105,448,151),185,346,fill=color,width=4)
+    d.ellipse((375,114,389,128),fill=color)
+    arr(d,336,125,222,128,color)
   else:
    for j in range(2):
     c=color if j==i or i==2 else (151,178,187)

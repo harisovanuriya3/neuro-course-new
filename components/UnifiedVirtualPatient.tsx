@@ -10,6 +10,7 @@ import M21SupplementalVideo from "./M21SupplementalVideo";
 import { M21PatientVisual } from "./M21PatientVisual";
 import { PatientBatchFigure } from "./PatientBatchFigure";
 import VoiceTextarea from "./VoiceTextarea";
+import VirtualPatient from "./VirtualPatient";
 import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
@@ -80,7 +81,9 @@ function PatientCasePicker({ moduleId, language }: Props) {
         }}>{item.title}<small style={{display:"block"}}>{item.origin==="published-case" ? provenanceCopy[language].published : provenanceCopy[language].simulation}</small></button>)}
       </div><p>{scope}</p>
     </fieldset>}
-    {caseId && <PatientAttempt key={caseId} moduleId={moduleId} language={language} caseId={caseId} />}
+    {caseId && (moduleId === 1 && caseId === defaultVirtualPatientId
+      ? <VirtualPatient language={language} />
+      : <PatientAttempt key={caseId} moduleId={moduleId} language={language} caseId={caseId} />)}
   </>;
 }
 

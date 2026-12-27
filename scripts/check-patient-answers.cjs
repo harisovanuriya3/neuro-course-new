@@ -4,11 +4,11 @@ const { patientAnswerTextStatus: status } = load('lib/patientAnswerText.ts');
 const { emptyUnifiedPatient, commitUnifiedStage, advanceUnifiedStage, restoreUnifiedPatient, retryUnifiedStage } = load('lib/unifiedPatientState.ts');
 const { listVirtualPatientCases, getVirtualPatientScenario } = load('content/virtual-patients.ts');
 
-for (const input of ['', '   ', '   \u200B\u200D', '12 345', '!!! ???', '🤷🤷🤷', 'аааааааааааа', 'абабабаб абабабаб', 'йцукен фывапр', 'qwerty asdfgh', 'asdfghjklasdfghjkl', 'әәәәә әәәәә', 'қққққ өөөөө', 'test test', 'да нет', 'жоқ жоқ', 'привет ответ', 'lorem ipsum']) {
+for (const input of ['', '   ', '   \u200B\u200D', '12 345', '!!! ???', '🤷🤷🤷', 'аааааааааааа', 'абабабаб абабабаб', 'йцукен фывапр', 'qwerty asdfgh', 'asdfghjklasdfghjkl', 'әәәәә әәәәә', 'қққққ өөөөө', 'test test', 'да нет', 'жоқ жоқ', 'привет ответ', 'lorem ipsum', 'K⁺ Na⁺', 'Na⁺ qwerty', 'ЭЭГ фффффффф']) {
   assert.notEqual(status(input), 'ready', input);
 }
 for (const input of ['Артефакт', 'Artifact', 'Артефакт?']) assert.equal(status(input), 'too-short', input);
-for (const input of ['Сила есть', 'Нет ОАЭ', 'ОАЭ нет', 'МРТ без очага', 'Қол ұйиды', 'Күш сақталды', 'Sensor fault', 'No EMG', 'MRI showed no lesion', 'Vitamin B12 deficiency']) {
+for (const input of ['Сила есть', 'Нет ОАЭ', 'ОАЭ нет', 'МРТ без очага', 'Қол ұйиды', 'Күш сақталды', 'Sensor fault', 'No EMG', 'MRI showed no lesion', 'Vitamin B12 deficiency', 'K⁺ rises', 'K⁺ выше', 'K⁺ артты', 'Нет ЭЭГ', 'Ca²⁺ enters', 'Cl⁻ өтеді']) {
   assert.equal(status(input), 'ready', input);
 }
 for (const input of ['Пальцы?', 'Түнде?', 'Fingers?', 'Қай саусақ?', 'When at night?']) assert.equal(status(input, 'question'), 'ready', input);

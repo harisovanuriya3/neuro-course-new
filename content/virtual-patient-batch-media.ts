@@ -64,4 +64,9 @@ export const batchPatientMedia: Record<string,Media> = {
   EN:{label:"A shared cue changes recall",note:"Simulated values. List 2 intrusions fit retrieval competition; they do not demonstrate memory erasure.",rows:["Shared cue: 5/10 correct; 3/10 intrusions from List 2","Different cues: 8/10 correct"]},
   KZ:{label:"Ортақ белгі еске түсіруге қалай әсер етеді?",note:"Оқу мәндері. Екінші тізімнің жауаптары еске түсірудегі бәсекеге сәйкес келеді, бірақ естеліктің өшкенін дәлелдемейді.",rows:["Ортақ белгі: 5/10 дұрыс, 3/10 жауап екінші тізімнен","Бөлек белгілер: 8/10 дұрыс"]},
  }},
+ "median-pattern-cortical-published":{moduleId:1,stageId:"vp-1-median-pattern-cortical-published-pattern",file:"m01-hand-weakness-review",kind:"sequence",copy:{
+  RU:{label:"Сопоставьте два вида данных",note:"Карта слабости не устанавливает место нарушения. Следующие исследования пока не раскрыты.",rows:["При пробуждении стало заметно затруднение движения пальцев справа","Чувствительность при осмотре сохранена"]},
+  EN:{label:"Compare two types of findings",note:"The weakness map does not establish the site. Later test results are not yet shown.",rows:["Right finger movement difficulty was noticed on waking","Sensation was intact at examination"]},
+  KZ:{label:"Екі түрлі деректі салыстырыңыз",note:"Әлсіздік картасы бұзылыс орнын анықтамайды. Кейінгі сынамалар әзірге көрсетілмейді.",rows:["Оянғанда оң қол саусақтарын қозғалту қиындағаны байқалды","Тексергенде сезімталдық сақталған"]},
+ }},
 };

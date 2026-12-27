@@ -66,6 +66,7 @@ expectedCases.push([6,"feedforward-time-window"],[13,"cerebellar-network-publish
 expectedCases.push([11,"reaching-without-hand-vision"],[15,"evaporation-bottleneck-batch"],[17,"fear-two-inputs-published-r1"],[20,"blindsight-route-published"]);
 expectedCases.push([2,"wrist-emg-motion-check"],[12,"caudate-hemichorea-published"],[18,"face-identity-published-r1"],[25,"cursor-aftereffect-batch"]);
 expectedCases.push([5,"quantal-output-or-response"],[16,"vmfrontal-knowledge-action-published"],[19,"touch-temperature-published-r1"],[23,"paired-cue-interference-r19"]);
+expectedCases.push([1,"median-pattern-cortical-published"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
@@ -80,7 +81,7 @@ for(const [id,caseId] of cases)for(const language of ["RU","EN","KZ"]){
   for(const stage of scenario.stages){
     patientStages++;
     if(stage.options.length!==3||new Set(stage.options.map(o=>o.text)).size!==3||!stage.options[stage.correctOption])fail("invalid stage decisions: "+id+"/"+language+"/"+stage.id);
-    if(id>1){
+    if(id>1 || caseId!=="original"){
       leakChecks++;
       if(stage.options.some(option=>stage.task.includes(option.text)))fail("stage prompt repeats keyed alternatives: "+id+"/"+language+"/"+stage.id);
     }
@@ -114,7 +115,7 @@ const {batchPatientMedia}=load("content/virtual-patient-batch-media.ts");
 for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
   for (const [language,code] of [["RU","ru"],["EN","en"],["KZ","kk"]]) {
     const data=getVirtualPatientScenario(asset.moduleId,language,caseId);
-    const expectedKind=[12,16,17,18,19,20].includes(asset.moduleId) ? "published-case" : "simulation";
+    const expectedKind=[1,12,16,17,18,19,20].includes(asset.moduleId) ? "published-case" : "simulation";
     if (!data?.stages.some(s=>s.id===asset.stageId) || data?.provenance?.kind!==expectedKind ||
          !(data?.provenance?.citations.length>0) ||
          data?.stages.some(step=>["response","feedback"].some(field=>

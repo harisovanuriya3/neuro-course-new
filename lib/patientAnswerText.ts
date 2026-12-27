@@ -20,13 +20,17 @@ function obviousFiller(word: string): boolean {
 export function patientAnswerTextStatus(input: string, kind: PatientTextKind="explanation"): PatientTextStatus {
   const text=input.normalize("NFKC").replace(/[\u200B-\u200D\u2060\uFEFF]/g,"").trim();
   if (!text) return "empty";
-  const words=(text.toLowerCase().match(/[\p{L}][\p{L}\p{M}]*(?:[-’'][\p{L}][\p{L}\p{M}]*)*/gu) ?? []);
-  const relevant=words.filter(word=>[...word].length>=2&&!obviousFiller(word));
-  const plausible=relevant.some(word=>[...word].length>=3 && new Set(word).size>=3 && vowel.test(word));
-  if(!plausible) return "placeholder";
+  const words=(text.toLowerCase().match(/[\p{L}][\p{L}\p{M}]*(?:[-’'][\p{L}][\p{L}\p{M}]*)*(?:\d*[+−-])?/gu) ?? []);
+  const ion = (word: string) => /^(?:na|k|ca|mg|cl|h)(?:[12])?[+−-]$/.test(word);
+  const acronym = (word: string) => /^(?:ecg|ekg|eeg|emg|mri|abr|oae|экг|ээг|эмг|энмг|мрт|ксвп|оаэ|қсвп)$/.test(word);
+  const lexical=words.filter(word=>[...word].length>=2&&!ion(word)&&!acronym(word)&&!obviousFiller(word));
+  const plausible=lexical.some(word=>[...word].length>=3 && new Set(word).size>=3 && vowel.test(word));
+  const technical=words.filter(word=>ion(word)||acronym(word));
+  const explicitNegation=words.some(word=>negations.has(word));
+  if(!plausible && !(technical.length && explicitNegation)) return "placeholder";
   if(kind==="question") return "ready";
   if(words.length<2) return "too-short";
-  if(new Set(relevant).size<2 && !words.some(word=>negations.has(word))) return "placeholder";
+  if(new Set([...lexical,...technical]).size<2 && !explicitNegation) return "placeholder";
   return "ready";
 }
 

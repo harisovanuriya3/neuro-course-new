@@ -1,4 +1,5 @@
 import { modules, type Language } from "./course";
+import { m1PublishedId, m1Published } from "./virtual-patient-m1-published";
 import { pontineCase, pontineCaseId } from "./virtual-patient-pontine";
 import { m3Case, m3CaseId } from "./virtual-patient-m3-r2";
 import { m4Case, m4CaseId } from "./virtual-patient-m4-r2";
@@ -530,6 +531,7 @@ function subjectMentor(language: Language, stage: number, observation: string, c
 export const defaultVirtualPatientId = "original";
 
 const supplementalPatientCases: Record<number, { id:string; scenario:(language:Language)=>VirtualPatientScenario }[]> = {
+  1: [{ id:m1PublishedId, scenario:m1Published }],
   2: [{ id:m2BatchId, scenario:m2Batch }],
   12: [{ id:m12BatchId, scenario:m12Batch }],
   18: [{ id:m18BatchId, scenario:m18Batch }],

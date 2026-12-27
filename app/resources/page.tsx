@@ -4,7 +4,6 @@ import OrganizationAnimation from "../../components/OrganizationAnimation";
 import FoundationMediaAnimation from "../../components/FoundationMediaAnimation";
 import AnatomyReference from "../../components/AnatomyReference";
 import AdvancedAnatomyReference from "../../components/AdvancedAnatomyReference";
-import VirtualPatient from "../../components/VirtualPatient";
 import UnifiedVirtualPatient from "../../components/UnifiedVirtualPatient";
 import VisualPathwayLocalizer from "../../components/VisualPathwayLocalizer";
 import FoundationVisual from "../../components/FoundationVisual";
@@ -135,7 +134,7 @@ export default async function ResourcesPage({ searchParams }: PageProps) {
                   )}
                   <details className={styles.preview}>
                     <summary>{t.patientPreview}</summary>
-                    {moduleId === 1 ? <VirtualPatient language={lang} /> : <UnifiedVirtualPatient moduleId={moduleId} language={lang} />}
+                    <UnifiedVirtualPatient moduleId={moduleId} language={lang} />
                   </details>
                 </div>
               </details>

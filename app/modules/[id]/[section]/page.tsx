@@ -13,7 +13,6 @@ import AuthorRestoredVisuals from "../../../../components/AuthorRestoredVisuals"
 import CourseNavigation from "../../../../components/CourseNavigation";
 import SectionProgressStrip from "../../../../components/SectionProgressStrip";
 import DocumentLanguage from "../../../../components/DocumentLanguage";
-import VirtualPatient from "../../../../components/VirtualPatient";
 import VisualPathwayLocalizer from "../../../../components/VisualPathwayLocalizer";
 import UnifiedVirtualPatient from "../../../../components/UnifiedVirtualPatient";
 import ModuleProgress from "../../../../components/ModuleProgress";
@@ -253,9 +252,7 @@ export default async function SectionPage({
           )}
           {section === "theory" && <LecturerVideo language={lang} />}
           <div id="module1-page-content">
-          {moduleNumber === 1 && section === "virtual-patient" ? (
-            <VirtualPatient language={lang} />
-          ) : section === "virtual-patient" ? (
+          {section === "virtual-patient" ? (
             <>
               {moduleNumber === 20 && <VisualPathwayLocalizer language={lang} />}
               <UnifiedVirtualPatient moduleId={moduleNumber} language={lang} />
