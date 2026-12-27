@@ -1,5 +1,6 @@
 "use client";
 
+import VirtualPatientPreview from "./VirtualPatientPreview";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { useEffect, useId, useState } from "react";
 import Image from "next/image";
@@ -207,6 +208,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         : diagnosisCopy[language].note;
   return <article className={styles.patient}>
     <h1>{c.title}</h1><p>{c.intro}</p>
+    <VirtualPatientPreview key={language} caseId="original" language={language} />
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <details className={styles.voiceMixer}>
       <summary>🔊 {language === "RU" ? "Микшер голосов" : language === "KZ" ? "Дауыс микшері" : "Voice mixer"}</summary>

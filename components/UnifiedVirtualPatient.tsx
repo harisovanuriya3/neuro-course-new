@@ -12,6 +12,7 @@ import { PatientBatchFigure } from "./PatientBatchFigure";
 import {batchPatientMedia} from "../content/virtual-patient-batch-media";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
+import VirtualPatientPreview from "./VirtualPatientPreview";
 import VirtualPatientVisual from "./VirtualPatientVisual";
 import styles from "./UnifiedVirtualPatient.module.css";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
@@ -202,17 +203,8 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       </div>
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
-    {state.current === 0 && batchPatientMedia[caseId]?.intro && <details data-testid="vp-case-preview" className={styles.casePreview}>
-      <summary>
-        <span className={styles.previewPlay} aria-hidden="true">▶</span>
-        <span className={styles.previewCopy}>
-          <strong>{({RU:"Смотреть короткое видео",EN:"Watch the short preview",KZ:"Қысқа бейнені көру"})[language]}</strong>
-          <small>{({RU:"Без подсказок и ответов",EN:"No hints or answers",KZ:"Ишаралар мен жауаптар жоқ"})[language]}</small>
-        </span>
-        <span className={styles.previewChevron} aria-hidden="true">⌄</span>
-      </summary>
-      <M21SupplementalVideo key={language} previewIntro caseId={caseId} language={language} title={scenario.title} summary={batchPatientMedia[caseId].intro![language]} />
-    </details>}
+    <VirtualPatientPreview key={`${caseId}:${language}`} caseId={caseId} language={language}
+      published={evidence?.kind === "published-case"} />
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
     <progress value={state.current + 1} max={6} aria-label={`${c.stage} ${state.current + 1}/6`} />
     <nav className={styles.stageNav} aria-label={c.stage}>
