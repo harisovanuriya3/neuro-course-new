@@ -69,6 +69,7 @@ expectedCases.push([5,"quantal-output-or-response"],[16,"vmfrontal-knowledge-act
 expectedCases.push([1,"median-pattern-cortical-published"]);
 expectedCases.push([3,"potassium-return-to-baseline"],[7,"adie-separate-reflex-arcs-published"],[8,"crossed-cervical-published-r1"],[24,"two-sleep-pressures-r21"]);
 expectedCases.push([4,"sodium-reversal-not-rest"],[9,"posterior-sensory-infarct-r22"],[13,"reach-braking-dysmetria-r22"],[22,"afferent-pressure-coupling-published"]);
+expectedCases.push([6, "same-inputs-different-branches"],[10, "brainstem-output-after-trauma-r23"],[14, "thalamic-facial-sensory-published"],[25, "sequence-transfer-r23"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
@@ -117,7 +118,7 @@ const {batchPatientMedia}=load("content/virtual-patient-batch-media.ts");
 for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
   for (const [language,code] of [["RU","ru"],["EN","en"],["KZ","kk"]]) {
     const data=getVirtualPatientScenario(asset.moduleId,language,caseId);
-    const expectedKind=[1,7,8,9,12,16,17,18,19,20,22].includes(asset.moduleId) ? "published-case" : "simulation";
+    const expectedKind=[1,7,8,9,10,12,14,16,17,18,19,20,22].includes(asset.moduleId) ? "published-case" : "simulation";
     if (!data?.stages.some(s=>s.id===asset.stageId) || data?.provenance?.kind!==expectedKind ||
          !(data?.provenance?.citations.length>0) ||
          data?.stages.some(step=>["response","feedback"].some(field=>
@@ -127,7 +128,7 @@ for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
     const stem="public/media/patients/"+asset.file+"-"+code;
     if (asset.intro) {
       const intro="public/media/patients/"+asset.file+"-intro-"+code;
-      if (!asset.intro[language] || !fs.existsSync(path.join(root,intro+".mp4")) ||
+      if (!asset.intro[language] || !fs.existsSync(path.join(root,"public/media/patients/"+asset.file+"-intro-poster.webp")) || !fs.existsSync(path.join(root,intro+".mp4")) ||
           !fs.existsSync(path.join(root,intro+".vtt")) || !read(intro+".vtt").includes(asset.intro[language].slice(0,25))) {
         fail("missing localized neutral opening clip: "+caseId+"/"+language);
       }

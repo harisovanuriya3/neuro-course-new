@@ -56,6 +56,55 @@ def picture(i,p):
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
    draw_opening(d, draw, m["published"], p)
+  elif draw=="dendrite-pair":
+   # Illustrative soma and branch layout, with matched input locations distinguished by color.
+   d.ellipse((109,116,133,140),fill=color)
+   d.line([(131,128),(180,128),(216,104),(388,104)],fill=color,width=5)
+   d.line([(180,128),(216,153),(388,153)],fill=color,width=5)
+   d.line([(107,128),(76,128)],fill=color,width=5)
+   for j,(x,y) in enumerate(((277,104),(353,153 if i==1 else 104))):
+    if i or j==0:
+     r=5+2*ease
+     d.ellipse((x-r,y-r,x+r,y+r),fill=(236,153,44))
+   v=(0.8,1.6,2.7)[i]
+   number=f"{v:.1f}".replace(".", "," if l!="en" else ".")
+   d.text((430,116),number+" "+("mV" if l=="en" else "мВ"),fill=(17,41,48),font=fb)
+  elif draw=="response-timeline":
+   # The panel headline carries the timing. These cues depict observations, not reconstructions.
+   draw_opening(d,"opening",True,p)
+   tint=(19,93,107) if i else (88,120,126)
+   x=390
+   d.ellipse((x-38,92,x+38,154),fill=(248,252,252),outline=tint,width=2)
+   if i==0:
+    d.line((x-22,123,x+22,123),fill=tint,width=3)
+   elif i==1:
+    d.ellipse((x-8,116,x+8,132),fill=tint)
+   else:
+    d.arc((x-24,113,x+24,133),186,354,fill=tint,width=3)
+    d.arc((x-24,113,x+24,133),6,174,fill=tint,width=3)
+    if math.sin(p*math.pi) < .85: d.ellipse((x-4,119,x+4,127),fill=tint)
+  elif draw=="face-relay":
+   # Front-view sketch; the labels refer to the patient's left and right.
+   x=214
+   d.ellipse((x-35,81,x+35,169),fill=(233,195,175),outline=(125,113,106),width=2)
+   d.arc((x-17,113,x+17,143),0,180,fill=(111,93,86),width=2)
+   d.line((x,111,x,130),fill=(134,103,89),width=2)
+   d.ellipse((x-17,104,x-12,109),fill=(57,71,78));d.ellipse((x+12,104,x+17,109),fill=(57,71,78))
+   d.ellipse((x+2,135,x+22,153),fill=(173,99,72))
+   d.text((x+46,136),{"ru":"Слева","en":"Patient’s left","kk":"Науқастың сол жағы"}[l],fill=(36,65,77),font=fm)
+   if i>0:
+    x=425
+    d.ellipse((x-34,91,x+34,148),fill=(177,202,212),outline=(91,132,150),width=2)
+    d.line((x,94,x,145),fill=(107,147,158),width=2)
+    d.ellipse((x-19,112,x-8,123),fill=(173,99,72))
+    d.text((x-47,154),{"ru":"Правый таламус","en":"Right thalamus","kk":"Оң таламус"}[l],fill=(36,65,77),font=fm)
+  elif draw=="sequences":
+   # Keyboard layout with restrained movement instead of implied numerical performance.
+   for j in range(4):
+    x=157+j*59; on=(int(p*7)+j+i)%4==0
+    d.rounded_rectangle((x,110,x+46,150),7,fill=color if on else (199,218,222),outline=(51,104,117),width=2)
+    d.text((x+17,120),str(j+1),font=fm,fill="white" if on else (24,53,64))
+   d.line((144,163,395,163),fill=(137,166,179),width=2)
   elif draw=="reach":
    for j, v in enumerate((6,4,2)):
      x=196+j*82;y=165-v*10*ease

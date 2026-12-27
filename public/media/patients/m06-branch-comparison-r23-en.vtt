@@ -1,0 +1,12 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.596
+Each input gives +0.8 mV at the soma.
+
+00:00:05.807 --> 00:00:11.946
+Together: +1.6 mV, matching the sum of
+separate responses.
+
+00:00:13.164 --> 00:00:20.774
+Together +2.7 mV; +1.6 mV without the
+model’s NMDA component.

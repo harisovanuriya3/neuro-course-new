@@ -9,7 +9,7 @@ GOLD="#e7ac59"
 
 def draw_opening(d, kind, published, phase):
     """Wide illustrated vignette with low-amplitude motion, never clinical data."""
-    room = kind in {"column","pressure-pulse"} or (kind=="opening" and published)
+    room = kind in {"column","pressure-pulse","response-timeline","face-relay"} or (kind=="opening" and published)
     wall = "#e5eeea" if room else "#e7eff3"
     d.rounded_rectangle((16,64,544,189),11,fill=wall)
     for y in range(76,187,8):
@@ -57,7 +57,22 @@ def draw_opening(d, kind, published, phase):
         rr((x+w//2-3,y+48,x+w//2+3,y+58),2,"#627f87")
         rr((x+w//2-19,y+58,x+w//2+19,y+62),2,"#627f87")
     t=math.sin(2*math.pi*phase)
-    if kind=="voltage":
+    if kind=="sequences":
+        window(60); desk(109,153,343)
+        person(154,107,"#377f86","#444351")
+        limb([(172,134),(196,148),(251,142+t)],SKIN,8)
+        for j in range(4):
+            x=248+28*j
+            rr((x,136,x+24,151),3,"#5e8b92",outline=INK)
+            rr((x+5,139,x+19,143),2,"#e0e9ea")
+    elif kind=="dendrite-pair":
+        window(54); desk(125,153,338); monitor(331,88,88)
+        ellipse((176,134,284,156),"#adc8cc")
+        for x,y in ((187,140),(214,145),(245,139),(269,142)):
+            ellipse((x,y,x+10,y+5),"#c4e5de")
+        d.arc((210,92,357,144),183,340,fill=TEAL,width=2)
+        rr((209,126,217,144),2,INK)
+    elif kind=="voltage":
         window(57)
         desk(97,159,373)
         monitor(322,91)

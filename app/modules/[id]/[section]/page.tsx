@@ -168,6 +168,15 @@ export default async function SectionPage({
             {lang === "RU" ? "Медиатека этого модуля" : lang === "KZ" ? "Осы модульдің медиатекасы" : "Media library for this module"}
           </Link>
 
+          {["virtual-patient", "interactive", "media"].includes(section) && (
+            <nav data-testid="module-resource-links" aria-label={lang==="RU"?"Пациенты, лаборатория и медиа":lang==="EN"?"Patients, lab and media":"Пациенттер, зертхана және медиа"} style={{display:"flex",flexWrap:"wrap",gap:"8px 16px",margin:"12px 0"}}>
+              {section!=="virtual-patient" && <Link href={`/modules/${moduleNumber}/virtual-patient?lang=${lang}`}>{lang==="RU"?"Виртуальные пациенты":lang==="EN"?"Virtual patients":"Виртуалды пациенттер"}</Link>}
+              {section!=="interactive" && <Link href={`/modules/${moduleNumber}/interactive?lang=${lang}`}>{lang==="RU"?(moduleNumber===1?"Интерактивные схемы":"Лаборатория модуля"):lang==="EN"?(moduleNumber===1?"Interactive diagrams":"Module laboratory"):(moduleNumber===1?"Интерактивті сызбалар":"Модуль зертханасы")}</Link>}
+              {section!=="media" && <Link href={`/modules/${moduleNumber}/media?lang=${lang}`}>{lang==="RU"?"Медиа модуля":lang==="EN"?"Module media":"Модуль медиасы"}</Link>}
+              <Link href={`/resources?lang=${lang}#resource-types`}>{lang==="RU"?"Все учебные ресурсы":lang==="EN"?"All learning resources":"Барлық оқу ресурстары"}</Link>
+            </nav>
+          )}
+
           {/* ЯЗЫК */}
 
           <nav

@@ -1,0 +1,294 @@
+{
+  "m6": {
+    "media": "m06-branch-comparison-r23",
+    "draw": "dendrite-pair",
+    "published": false,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Polsky, Mel & Schiller (2004) · doi:10.1038/nn1253",
+    "name": {
+      "ru": "Два входа на дендритах",
+      "en": "Two dendritic inputs",
+      "kk": "Дендриттегі екі кіріс"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В симуляции два одинаковых входа можно разместить по-разному. Сравните записи."
+      ],
+      "en": [
+        "The opening scene",
+        "In the simulator, the same two inputs can be placed in different locations. Compare the traces."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Симуляторда бірдей екі кірісті әртүрлі жерге орналастыруға болады. Жазбаларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "По одному",
+        "Каждый вход даёт +0,8 мВ у сомы."
+      ],
+      [
+        "По разным ветвям",
+        "Вместе: +1,6 мВ, как в сумме отдельных ответов."
+      ],
+      [
+        "На одной ветви",
+        "Вместе +2,7 мВ; без модельного NMDA-звена +1,6 мВ."
+      ]
+    ],
+    "en": [
+      [
+        "One at a time",
+        "Each input gives +0.8 mV at the soma."
+      ],
+      [
+        "Separate branches",
+        "Together: +1.6 mV, matching the sum of separate responses."
+      ],
+      [
+        "Same branch",
+        "Together +2.7 mV; +1.6 mV without the model’s NMDA component."
+      ]
+    ],
+    "kk": [
+      [
+        "Жеке-жеке",
+        "Әр кіріс сомада +0,8 мВ береді."
+      ],
+      [
+        "Бөлек тармақтар",
+        "Бірге: +1,6 мВ, жеке жауаптар қосындысына тең."
+      ],
+      [
+        "Бір тармақта",
+        "Бірге +2,7 мВ; модельдегі NMDA құрамдасынсыз +1,6 мВ."
+      ]
+    ]
+  },
+  "m10": {
+    "media": "m10-response-timeline-r23",
+    "draw": "response-timeline",
+    "published": true,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Tung & Vivar-Cruz (2019) · PMID 31191813",
+    "name": {
+      "ru": "Наблюдения в разные моменты",
+      "en": "Observations over time",
+      "kk": "Әр кезеңдегі бақылаулар"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "После травмы взрослого сначала нашли без реакции. Сопоставьте наблюдения в разные моменты."
+      ],
+      "en": [
+        "The opening scene",
+        "An adult was initially unresponsive after trauma. Compare observations from different points in time."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарақаттан кейін ересек адам бастапқыда жауап бермеген. Әр кезеңдегі бақылауларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Первичная оценка",
+        "Реакция не отмечена."
+      ],
+      [
+        "Спустя 36 часов",
+        "После поступления сознание восстановилось."
+      ],
+      [
+        "Через неделю",
+        "На осмотре пациент моргал по команде."
+      ]
+    ],
+    "en": [
+      [
+        "Initial assessment",
+        "No response was recorded."
+      ],
+      [
+        "36 hours after admission",
+        "Consciousness returned."
+      ],
+      [
+        "At the one-week exam",
+        "The patient blinked on command."
+      ]
+    ],
+    "kk": [
+      [
+        "Алғашқы бағалау",
+        "Жауап тіркелмеген."
+      ],
+      [
+        "36 сағаттан кейін",
+        "Ауруханаға түскеннен кейін есі қалпына келді."
+      ],
+      [
+        "Бір аптадан кейінгі тексеру",
+        "Пациент нұсқау бойынша көзін жыпылықтатты."
+      ]
+    ]
+  },
+  "m14": {
+    "media": "m14-face-sensation-r23",
+    "draw": "face-relay",
+    "published": true,
+    "excerptPanel": 2,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Rimmele et al. (2019) · doi:10.1186/s12883-019-1525-x",
+    "name": {
+      "ru": "Изменение чувствительности",
+      "en": "A change in sensation",
+      "kk": "Сезімталдықтың өзгеруі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сопоставьте последовательные наблюдения из опубликованного случая."
+      ],
+      "en": [
+        "The opening scene",
+        "Compare findings as they become available in a published case."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған жағдайдың кезең-кезеңімен берілетін деректерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Участок чувствительности",
+        "Слева: нижняя губа и подбородок."
+      ],
+      [
+        "Очаг на МРТ",
+        "Справа: таламус."
+      ],
+      [
+        "Сенсорное реле",
+        "VPM передаёт сигналы от лица. Локализация — вывод авторов."
+      ]
+    ],
+    "en": [
+      [
+        "Sensory patch",
+        "Left: lower lip and chin."
+      ],
+      [
+        "MRI lesion",
+        "Right: thalamus."
+      ],
+      [
+        "Sensory relay",
+        "VPM relays facial input. Localization is the authors’ inference."
+      ]
+    ],
+    "kk": [
+      [
+        "Сезімталдық аймағы",
+        "Сол жақ: төменгі ерін мен иек."
+      ],
+      [
+        "МРТ-дағы ошақ",
+        "Оң жақ: таламус."
+      ],
+      [
+        "Сезімталдық релесі",
+        "VPM беттен сигнал өткізеді. Орналасуын авторлар деректерден тұжырымдаған."
+      ]
+    ]
+  },
+  "m25": {
+    "media": "m25-key-sequence-r23",
+    "draw": "sequences",
+    "published": false,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Wiestler & Diedrichsen (2013) · doi:10.7554/eLife.00801",
+    "name": {
+      "ru": "Порядок нажатий",
+      "en": "The order of keystrokes",
+      "kk": "Перне басу реті"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В учебной симуляции участник нажимает одни и те же клавиши в разном порядке."
+      ],
+      "en": [
+        "The opening scene",
+        "In this teaching simulation, a participant presses the same keys in different orders."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Оқу симуляциясында қатысушы бірдей пернелерді әртүрлі ретпен басады."
+      ]
+    },
+    "ru": [
+      [
+        "Два порядка, одна клавиатура",
+        "Сравните знакомую последовательность с новой."
+      ],
+      [
+        "Проверка на следующий день",
+        "Проверьте, сохраняется ли преимущество после паузы."
+      ],
+      [
+        "Другая рука",
+        "В модели: знакомый порядок быстрее на 0,5 с, новый — на 0,1 с, точность по 90%."
+      ]
+    ],
+    "en": [
+      [
+        "Two sequences, one keypad",
+        "Compare the familiar order with a new one."
+      ],
+      [
+        "Next-day check",
+        "Test whether the advantage persists after a break."
+      ],
+      [
+        "Other hand",
+        "In the simulation: familiar order 0.5 s faster, novel order 0.1 s faster; both 90% accurate."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі реттілік, бір пернетақта",
+        "Таныс ретті жаңасымен салыстырыңыз."
+      ],
+      [
+        "Келесі күнгі тексеру",
+        "Үзілістен соң артықшылықтың сақталуын тексеріңіз."
+      ],
+      [
+        "Екінші қол",
+        "Модельде таныс рет 0,5 с, жаңа рет 0,1 с жылдамдады. Екеуінің дәлдігі 90%."
+      ]
+    ]
+  }
+}

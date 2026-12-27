@@ -1,0 +1,17 @@
+.page { width: min(100%, 1130px); padding: 1.1rem clamp(.85rem, 3vw, 2rem) 2.5rem; margin: auto; color: #153848; }
+.hero { border-radius: 14px; background: #e8f4f5; padding: clamp(.85rem, 4vw, 2rem); }
+.hero h1 { font-size: clamp(1.7rem, 5vw, 2.55rem); margin: .65rem 0 .4rem; line-height: 1.13; }
+.hero p { margin: 0 0 .8rem; max-width: 64ch; }
+.links, .language, .jump { display: flex; align-items: center; flex-wrap: wrap; gap: .45rem; }
+.links { justify-content: space-between; }
+.language a, .jump a { display: grid; place-items: center; min-width: 42px; min-height: 42px; background: #fff; border: 1px solid #a8cacf; border-radius: 7px; color: #075668; }
+.language a[aria-current=page] { color: #fff; background: #075668; }
+.jump { padding: .8rem 0; }
+.grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fit,minmax(min(100%, 310px),1fr)); }
+.card { border: 1px solid #c5dce1; background: #fff; border-radius: 12px; padding: .85rem; scroll-margin-top: 5rem; }
+.card h2 { font-size: 1.08rem; line-height: 1.35; margin: 0 0 .5rem; }
+.card ul { padding: 0; margin: 0; list-style: none; }
+.card li + li { border-top: 1px solid #deeaed; }
+.card li a { display: grid; gap: .2rem; padding: .5rem 0; min-height: 44px; color: #075668; }
+.card small { color: #48666f; }
+.page a:focus-visible { outline: 3px solid #075668; outline-offset: 2px; border-radius: 4px; }

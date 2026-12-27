@@ -82,6 +82,7 @@ function PatientCasePicker({ moduleId, language }: Props) {
           if(url.href!==window.location.href)window.history.replaceState(null,"",url);
         }}>{item.title}<small style={{display:"block"}}>{item.origin==="published-case" ? provenanceCopy[language].published : provenanceCopy[language].simulation}</small></button>)}
       </div><p>{scope}</p>
+      <Link href={`/modules/virtual-patient?lang=${language}`}>{({RU:"Все виртуальные пациенты",EN:"All virtual patients",KZ:"Барлық виртуалды пациенттер"})[language]}</Link>
     </fieldset>}
     {caseId && (moduleId === 1 && caseId === defaultVirtualPatientId
       ? <VirtualPatient language={language} />
