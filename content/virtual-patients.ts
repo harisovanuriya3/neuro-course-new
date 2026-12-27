@@ -81,6 +81,36 @@ import { m17R28, m17R28Id } from "./virtual-patient-m17-r28";
 import { m18R28, m18R28Id } from "./virtual-patient-m18-r28";
 import { m19R28, m19R28Id } from "./virtual-patient-m19-r28";
 import { m25R28, m25R28Id } from "./virtual-patient-m25-r28";
+import { m1R29, m1R29Id } from "./virtual-patient-m1-r29";
+import { m2R29, m2R29Id } from "./virtual-patient-m2-r29";
+import { m3R29, m3R29Id } from "./virtual-patient-m3-r29";
+import { m4R29, m4R29Id } from "./virtual-patient-m4-r29";
+import { m5R29, m5R29Id } from "./virtual-patient-m5-r29";
+import { m8R29, m8R29Id } from "./virtual-patient-m8-r29";
+import { m11R29, m11R29Id } from "./virtual-patient-m11-r29";
+import { m12R29, m12R29Id } from "./virtual-patient-m12-r29";
+import { m13R29, m13R29Id } from "./virtual-patient-m13-r29";
+import { m15R29, m15R29Id } from "./virtual-patient-m15-r29";
+import { m16R29, m16R29Id } from "./virtual-patient-m16-r29";
+import { m17R29, m17R29Id } from "./virtual-patient-m17-r29";
+import { m18R29, m18R29Id } from "./virtual-patient-m18-r29";
+import { m19R29, m19R29Id } from "./virtual-patient-m19-r29";
+import { m20R29, m20R29Id } from "./virtual-patient-m20-r29";
+import { m21R29, m21R29Id } from "./virtual-patient-m21-r29";
+import { m22R29, m22R29Id } from "./virtual-patient-m22-r29";
+import { m23R29, m23R29Id } from "./virtual-patient-m23-r29";
+import { m24R29, m24R29Id } from "./virtual-patient-m24-r29";
+import { m25R29, m25R29Id } from "./virtual-patient-m25-r29";
+import { m1R30, m1R30Id } from "./virtual-patient-m1-r30";
+import { m6R30, m6R30Id } from "./virtual-patient-m6-r30";
+import { m7R30, m7R30Id } from "./virtual-patient-m7-r30";
+import { m8R30, m8R30Id } from "./virtual-patient-m8-r30";
+import { m9R30, m9R30Id } from "./virtual-patient-m9-r30";
+import { m10R30, m10R30Id } from "./virtual-patient-m10-r30";
+import { m14R30, m14R30Id } from "./virtual-patient-m14-r30";
+import { m20R30, m20R30Id } from "./virtual-patient-m20-r30";
+import { m21R30, m21R30Id } from "./virtual-patient-m21-r30";
+import { m22R30, m22R30Id } from "./virtual-patient-m22-r30";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -585,31 +615,31 @@ function subjectMentor(language: Language, stage: number, observation: string, c
 export const defaultVirtualPatientId = "original";
 
 const supplementalPatientCases: Record<number, { id:string; scenario:(language:Language)=>VirtualPatientScenario }[]> = {
-  1: [{ id:m1PublishedId, scenario:m1Published }, { id:m1R26Id, scenario:m1R26 }, { id:m1R28Id, scenario:m1R28 }],
-  2: [{ id:m2BatchId, scenario:m2Batch }, { id:m2R24Id, scenario:m2R24 }, { id:m2R27Id, scenario:m2R27 }, { id:m2R28Id, scenario:m2R28 }],
-  12: [{ id:m12BatchId, scenario:m12Batch }, { id:m12R24Id, scenario:m12R24 }, { id:m12R28Id, scenario:m12R28 }],
-  18: [{ id:m18BatchId, scenario:m18Batch }, { id:m18R24Id, scenario:m18R24 }, { id:m18R28Id, scenario:m18R28 }],
-  16: [{ id:m16R19Id, scenario:m16R19 }, { id:m16R25Id, scenario:m16R25 }, { id:m16R28Id, scenario:m16R28 }],
-  19: [{ id:m19R19Id, scenario:m19R19 }, { id:m19R25Id, scenario:m19R25 }, { id:m19R28Id, scenario:m19R28 }],
-  25: [{ id:m25BatchId, scenario:m25Batch }, { id:m25R23Id, scenario:m25R23 }, { id:m25R28Id, scenario:m25R28 }],
-  3: [{ id:m3CaseId, scenario:m3Case }, { id:m3R21Id, scenario:m3R21 }, { id:m3R27Id, scenario:m3R27 }, { id:m3R28Id, scenario:m3R28 }],
-  4: [{ id:m4CaseId, scenario:m4Case }, { id:m4R22Id, scenario:m4R22 }, { id:m4R27Id, scenario:m4R27 }, { id:m4R28Id, scenario:m4R28 }],
-  5: [{ id:m5CaseId, scenario:m5Case }, { id:m5R19Id, scenario:m5R19 }, { id:m5R26Id, scenario:m5R26 }, { id:m5R28Id, scenario:m5R28 }],
-  7: [{ id:m7CaseId, scenario:m7Case }, { id:m7R21Id, scenario:m7R21 }, { id:m7R26Id, scenario:m7R26 }, { id:m7R28Id, scenario:m7R28 }],
-  8: [{ id:m8CaseId, scenario:m8Case }, { id:m8R21Id, scenario:m8R21 }, { id:m8R28Id, scenario:m8R28 }],
-  9: [{ id:m9CaseId, scenario:m9Case }, { id:m9R22Id, scenario:m9R22 }, { id:m9R27Id, scenario:m9R27 }, { id:m9R28Id, scenario:m9R28 }],
-  10: [{ id:pontineCaseId, scenario:pontineCase }, { id:m10R23Id, scenario:m10R23 }, { id:m10R27Id, scenario:m10R27 }, { id:m10R28Id, scenario:m10R28 }],
-  11: [{ id:m11BatchId, scenario:m11Batch }, { id:m11R24Id, scenario:m11R24 }, { id:m11R28Id, scenario:m11R28 }],
-  15: [{ id:m15BatchId, scenario:m15Batch }, { id:m15R25Id, scenario:m15R25 }, { id:m15R28Id, scenario:m15R28 }],
-  17: [{ id:m17BatchId, scenario:m17Batch }, { id:m17R25Id, scenario:m17R25 }, { id:m17R28Id, scenario:m17R28 }],
-  20: [{ id:visualCaseId, scenario:visualCase }, { id:m20BatchId, scenario:m20Batch }, { id:m20R26Id, scenario:m20R26 }],
-  22: [{ id:autonomicCaseId, scenario:autonomicCase }, { id:m22R22Id, scenario:m22R22 }, { id:m22R27Id, scenario:m22R27 }],
-  6: [{ id:m6SimulationId, scenario:m6Simulation }, { id:m6R23Id, scenario:m6R23 }, { id:m6R27Id, scenario:m6R27 }, { id:m6R28Id, scenario:m6R28 }],
-  13: [{ id:m13RecordedId, scenario:m13Recorded }, { id:m13R22Id, scenario:m13R22 }, { id:m13R28Id, scenario:m13R28 }],
-  14: [{ id:m14SimulationId, scenario:m14Simulation }, { id:m14R23Id, scenario:m14R23 }, { id:m14R27Id, scenario:m14R27 }, { id:m14R28Id, scenario:m14R28 }],
-  21: [{ id:m21RecordedId, scenario:m21Recorded }, { id:m21SmellSimulationId, scenario:m21SmellSimulation }, { id:m21VestibularRecordedId, scenario:m21VestibularRecorded }],
-  23: [{ id:m23SimulationId, scenario:m23Simulation }, { id:m23R19Id, scenario:m23R19 }, { id:m23R27Id, scenario:m23R27 }],
-  24: [{ id:m24RecordedId, scenario:m24Recorded }, { id:m24R21Id, scenario:m24R21 }, { id:m24R27Id, scenario:m24R27 }],
+  1: [{ id:m1PublishedId, scenario:m1Published }, { id:m1R26Id, scenario:m1R26 }, { id:m1R28Id, scenario:m1R28 }, { id:m1R29Id, scenario:m1R29 }, { id:m1R30Id, scenario:m1R30 }],
+  2: [{ id:m2BatchId, scenario:m2Batch }, { id:m2R24Id, scenario:m2R24 }, { id:m2R27Id, scenario:m2R27 }, { id:m2R28Id, scenario:m2R28 }, { id:m2R29Id, scenario:m2R29 }],
+  12: [{ id:m12BatchId, scenario:m12Batch }, { id:m12R24Id, scenario:m12R24 }, { id:m12R28Id, scenario:m12R28 }, { id:m12R29Id, scenario:m12R29 }],
+  18: [{ id:m18BatchId, scenario:m18Batch }, { id:m18R24Id, scenario:m18R24 }, { id:m18R28Id, scenario:m18R28 }, { id:m18R29Id, scenario:m18R29 }],
+  16: [{ id:m16R19Id, scenario:m16R19 }, { id:m16R25Id, scenario:m16R25 }, { id:m16R28Id, scenario:m16R28 }, { id:m16R29Id, scenario:m16R29 }],
+  19: [{ id:m19R19Id, scenario:m19R19 }, { id:m19R25Id, scenario:m19R25 }, { id:m19R28Id, scenario:m19R28 }, { id:m19R29Id, scenario:m19R29 }],
+  25: [{ id:m25BatchId, scenario:m25Batch }, { id:m25R23Id, scenario:m25R23 }, { id:m25R28Id, scenario:m25R28 }, { id:m25R29Id, scenario:m25R29 }],
+  3: [{ id:m3CaseId, scenario:m3Case }, { id:m3R21Id, scenario:m3R21 }, { id:m3R27Id, scenario:m3R27 }, { id:m3R28Id, scenario:m3R28 }, { id:m3R29Id, scenario:m3R29 }],
+  4: [{ id:m4CaseId, scenario:m4Case }, { id:m4R22Id, scenario:m4R22 }, { id:m4R27Id, scenario:m4R27 }, { id:m4R28Id, scenario:m4R28 }, { id:m4R29Id, scenario:m4R29 }],
+  5: [{ id:m5CaseId, scenario:m5Case }, { id:m5R19Id, scenario:m5R19 }, { id:m5R26Id, scenario:m5R26 }, { id:m5R28Id, scenario:m5R28 }, { id:m5R29Id, scenario:m5R29 }],
+  7: [{ id:m7CaseId, scenario:m7Case }, { id:m7R21Id, scenario:m7R21 }, { id:m7R26Id, scenario:m7R26 }, { id:m7R28Id, scenario:m7R28 }, { id:m7R30Id, scenario:m7R30 }],
+  8: [{ id:m8CaseId, scenario:m8Case }, { id:m8R21Id, scenario:m8R21 }, { id:m8R28Id, scenario:m8R28 }, { id:m8R29Id, scenario:m8R29 }, { id:m8R30Id, scenario:m8R30 }],
+  9: [{ id:m9CaseId, scenario:m9Case }, { id:m9R22Id, scenario:m9R22 }, { id:m9R27Id, scenario:m9R27 }, { id:m9R28Id, scenario:m9R28 }, { id:m9R30Id, scenario:m9R30 }],
+  10: [{ id:pontineCaseId, scenario:pontineCase }, { id:m10R23Id, scenario:m10R23 }, { id:m10R27Id, scenario:m10R27 }, { id:m10R28Id, scenario:m10R28 }, { id:m10R30Id, scenario:m10R30 }],
+  11: [{ id:m11BatchId, scenario:m11Batch }, { id:m11R24Id, scenario:m11R24 }, { id:m11R28Id, scenario:m11R28 }, { id:m11R29Id, scenario:m11R29 }],
+  15: [{ id:m15BatchId, scenario:m15Batch }, { id:m15R25Id, scenario:m15R25 }, { id:m15R28Id, scenario:m15R28 }, { id:m15R29Id, scenario:m15R29 }],
+  17: [{ id:m17BatchId, scenario:m17Batch }, { id:m17R25Id, scenario:m17R25 }, { id:m17R28Id, scenario:m17R28 }, { id:m17R29Id, scenario:m17R29 }],
+  20: [{ id:visualCaseId, scenario:visualCase }, { id:m20BatchId, scenario:m20Batch }, { id:m20R26Id, scenario:m20R26 }, { id:m20R29Id, scenario:m20R29 }, { id:m20R30Id, scenario:m20R30 }],
+  22: [{ id:autonomicCaseId, scenario:autonomicCase }, { id:m22R22Id, scenario:m22R22 }, { id:m22R27Id, scenario:m22R27 }, { id:m22R29Id, scenario:m22R29 }, { id:m22R30Id, scenario:m22R30 }],
+  6: [{ id:m6SimulationId, scenario:m6Simulation }, { id:m6R23Id, scenario:m6R23 }, { id:m6R27Id, scenario:m6R27 }, { id:m6R28Id, scenario:m6R28 }, { id:m6R30Id, scenario:m6R30 }],
+  13: [{ id:m13RecordedId, scenario:m13Recorded }, { id:m13R22Id, scenario:m13R22 }, { id:m13R28Id, scenario:m13R28 }, { id:m13R29Id, scenario:m13R29 }],
+  14: [{ id:m14SimulationId, scenario:m14Simulation }, { id:m14R23Id, scenario:m14R23 }, { id:m14R27Id, scenario:m14R27 }, { id:m14R28Id, scenario:m14R28 }, { id:m14R30Id, scenario:m14R30 }],
+  21: [{ id:m21RecordedId, scenario:m21Recorded }, { id:m21SmellSimulationId, scenario:m21SmellSimulation }, { id:m21VestibularRecordedId, scenario:m21VestibularRecorded }, { id:m21R29Id, scenario:m21R29 }, { id:m21R30Id, scenario:m21R30 }],
+  23: [{ id:m23SimulationId, scenario:m23Simulation }, { id:m23R19Id, scenario:m23R19 }, { id:m23R27Id, scenario:m23R27 }, { id:m23R29Id, scenario:m23R29 }],
+  24: [{ id:m24RecordedId, scenario:m24Recorded }, { id:m24R21Id, scenario:m24R21 }, { id:m24R27Id, scenario:m24R27 }, { id:m24R29Id, scenario:m24R29 }],
 };
 
 export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string; origin?: VirtualPatientProvenance["kind"]}[] {

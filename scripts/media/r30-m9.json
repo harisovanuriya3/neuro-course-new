@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "recurrent-motor-brake-r30",
+  "stageId": "vp-09-recurrent-motor-brake-r30-cut",
+  "media": "m09-recurrent-motor-brake-r30",
+  "draw": "r28-m9",
+  "published": false,
+  "credit": "Eccles, Fatt & Koketsu (1954) · doi:10.1113/jphysiol.1954.sp005226",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два окна моторного выхода",
+    "en": "Two motor output windows",
+    "kk": "Моторлық шығыстың екі терезесі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Сравните раннюю и позднюю записи одной сети."
+    ],
+    "en": [
+      "Opening scene",
+      "Compare early and late records from one circuit."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Бір желінің ерте және кеш жазбаларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Ранний выход",
+      "0–10 мс: 6 из 10 · не меняется"
+    ],
+    [
+      "Поздний тормозный ток",
+      "44 → 0 пА при отключении коллатерали"
+    ],
+    [
+      "Поздний выход",
+      "20–40 мс: 3 → 6 из 10"
+    ]
+  ],
+  "en": [
+    [
+      "Early recruitment",
+      "0–10 ms: 6 of 10 · unchanged"
+    ],
+    [
+      "Late inhibitory current",
+      "44 → 0 pA with collateral off"
+    ],
+    [
+      "Late recruitment",
+      "20–40 ms: 3 → 6 of 10"
+    ]
+  ],
+  "kk": [
+    [
+      "Ерте іске қосылу",
+      "0–10 мс: 10-ның 6-сы · өзгермейді"
+    ],
+    [
+      "Кеш тежегіш ток",
+      "Тармақ өшкенде 44 → 0 пА"
+    ],
+    [
+      "Кеш іске қосылу",
+      "20–40 мс: 10-ның 3-інен 6-сына"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения условны.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән шартты."
+  }
+}

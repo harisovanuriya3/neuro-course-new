@@ -1,0 +1,77 @@
+{
+  "moduleId": 21,
+  "caseId": "spoken-written-dissociation",
+  "expectedKind": "published-case",
+  "stageId": "vp-21-spoken-written-dissociation-voice",
+  "media": "m21-spoken-written-dissociation-r29",
+  "draw": "r28-m21",
+  "published": true,
+  "credit": "I Can Hear the Noise, But Not the Voice: A Case of Bilateral Sylvian Fissure Infarct (2011)",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два способа предъявления",
+    "en": "Two ways of presenting language",
+    "kk": "Тілді ұсынудың екі тәсілі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В опубликованном случае описаны результаты нескольких языковых и слуховых заданий."
+    ],
+    "en": [
+      "Opening",
+      "A published case reports several language and hearing tasks."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған жағдайда бірнеше тілдік және есту тапсырмасының нәтижелері берілген."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Устная речь",
+      "Понимание и повторение услышанной речи были нарушены."
+    ],
+    [
+      "Письменная речь",
+      "Чтение и письмо были сохранены."
+    ],
+    [
+      "Самостоятельная речь",
+      "Некоторые компоненты спонтанной речи сохранялись."
+    ]
+  ],
+  "en": [
+    [
+      "Spoken language",
+      "Understanding and repeating heard speech were impaired."
+    ],
+    [
+      "Written language",
+      "Reading and writing were preserved."
+    ],
+    [
+      "Spontaneous speech",
+      "Some aspects of spontaneous speech were preserved."
+    ]
+  ],
+  "kk": [
+    [
+      "Ауызша сөйлеу",
+      "Естіген сөзді түсіну мен қайталау бұзылған."
+    ],
+    [
+      "Жазбаша тіл",
+      "Оқу және жазу сақталған."
+    ],
+    [
+      "Өздігінен сөйлеу",
+      "Өздігінен сөйлеудің кейбір құрамдастары сақталған."
+    ]
+  ]
+}

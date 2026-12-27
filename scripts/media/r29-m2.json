@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "two-channels-shared-source",
+  "stageId": "vp-2-two-channels-shared-source-contrast",
+  "media": "m02-two-channels-shared-source-r29",
+  "draw": "r28-m2",
+  "published": false,
+  "credit": "Nolte et al. (2004). Identifying true brain interaction from EEG data using the imaginary part of coherency · DOI 10.1016/j.clinph.2004.04.029 · https://pubmed.ncbi.nlm.nih.gov/15351371/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две дорожки",
+    "en": "Two channels",
+    "kk": "Екі арна"
+  },
+  "intro": {
+    "ru": [
+      "Две дорожки",
+      "На панели две условные записи. Сравните, что можно узнать из их совпадения."
+    ],
+    "en": [
+      "Two channels",
+      "Compare what the resemblance of two simulated traces tells you."
+    ],
+    "kk": [
+      "Екі арна",
+      "Екі шартты жазбаның ұқсастығы нені білдіретінін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Общий след",
+      "Обе дорожки получают один 10 Гц сигнал без задержки."
+    ],
+    [
+      "Совпадение фаз",
+      "У идеальной общей примеси когерентность 1, мнимая часть когерентности 0."
+    ],
+    [
+      "Сдвиг на четверть периода",
+      "25 мс при 10 Гц дают 90° и ненулевую мнимую часть."
+    ]
+  ],
+  "en": [
+    [
+      "A shared waveform",
+      "Both channels receive one 10 Hz signal without delay."
+    ],
+    [
+      "Phase match",
+      "For ideal shared mixing, coherence is 1 and imaginary coherency is 0."
+    ],
+    [
+      "Quarter-cycle lag",
+      "25 ms at 10 Hz gives 90° and nonzero imaginary coherency."
+    ]
+  ],
+  "kk": [
+    [
+      "Ортақ сигнал",
+      "Екі арна бір 10 Гц сигналды кідіріссіз алады."
+    ],
+    [
+      "Фазаның сәйкесуі",
+      "Мінсіз ортақ араласуда когеренттілік 1, жорамал бөлік 0."
+    ],
+    [
+      "Периодтың ширегіне ығысу",
+      "10 Гц-та 25 мс 90° береді және жорамал бөлік нөл емес."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

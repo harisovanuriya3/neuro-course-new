@@ -17,9 +17,9 @@ def review_art(d,kind,i,p,lang):
         line(points,c,w)
         if dot:
             x,y=points[-1];el((x-4,y-4,x+4,y+4),c)
-    if kind.startswith("r28-m"):
+    if kind.startswith(("r28-m","r29-m","r30-m")):
         # Original vignettes of the objects/setup; observations appear only in the reviewed captions.
-        if m==19:
+        if kind=="r28-m19":
             # Two original views of the same hands. No traces, ratings, or expected choices.
             d.rounded_rectangle((22,68,538,168),radius=10,fill="#e2efec")
             for x0,cross in ((142,False),(392,True)):
@@ -29,7 +29,7 @@ def review_art(d,kind,i,p,lang):
                     line([(x,148),(x0+j*18,124),(tx,108)],c,13)
                     el((tx-8,95,tx+8,114),c)
                     for dx in (-5,0,5):line([(tx+dx,105),(tx+dx,92)],c,2)
-        elif m==25:
+        elif kind=="r28-m25":
             # A stylized cursor workspace, not a data graph.
             d.rounded_rectangle((132,72,428,166),radius=10,fill="#284e61")
             d.rounded_rectangle((141,81,419,156),radius=6,fill="#e2eff0")

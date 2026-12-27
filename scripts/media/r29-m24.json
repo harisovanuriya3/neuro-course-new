@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "rem-tone-timing",
+  "stageId": "vp-24-rem-tone-timing-coincide",
+  "media": "m24-rem-tone-timing-r29",
+  "draw": "r28-m24",
+  "published": false,
+  "credit": "Schenck et al. (1986) · doi:10.1093/sleep/9.2.293",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Движение и стадия сна",
+    "en": "Movement and sleep stage",
+    "kk": "Қимыл және ұйқы кезеңі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "На экране условные дорожки ночной записи. Сопоставьте время физиологических и поведенческих событий."
+    ],
+    "en": [
+      "The opening scene",
+      "The display shows simulated overnight traces. Compare the timing of physiological and behavioral events."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Экранда түнгі жазбаның шартты жолақтары бар. Физиологиялық және мінез-құлық оқиғаларының уақытын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Три типа сигналов",
+      "Метки стадии, мышечный тонус и наблюдаемое движение — разные дорожки."
+    ],
+    [
+      "Совпадение во времени",
+      "В окне, отнесённом к REM, мышечная активность держится дольше краткого всплеска и совпадает с движением."
+    ],
+    [
+      "Предел вывода",
+      "Совпадение стадии, тонуса и движения иллюстрирует связанный с REM механизм; модель не даёт диагноза, причины или прогноза."
+    ]
+  ],
+  "en": [
+    [
+      "Three signal types",
+      "Sleep stage, muscle tone and observed movement are separate traces."
+    ],
+    [
+      "Timed coincidence",
+      "In a simulated REM window, muscle activity outlasts a brief twitch and overlaps movement."
+    ],
+    [
+      "Limit of inference",
+      "Co-occurring stage, tone and movement illustrate a REM-related mechanism; the simulation supplies no diagnosis, cause or forecast."
+    ]
+  ],
+  "kk": [
+    [
+      "Сигналдың үш түрі",
+      "Ұйқы кезеңі, бұлшықет тонусы және байқалған қозғалыс — бөлек жолақтар."
+    ],
+    [
+      "Уақыт бойынша сәйкестік",
+      "Шартты REM терезесінде бұлшықет белсенділігі қысқа жиырылудан ұзағырақ және қозғалыспен сәйкеседі."
+    ],
+    [
+      "Қорытынды шегі",
+      "Кезең, тонус және қозғалыс сәйкестігі REM-мен байланысты механизмді мысалдайды; модель диагноз, себеп немесе болжам бермейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

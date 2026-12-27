@@ -1,0 +1,75 @@
+{
+  "moduleId": 13,
+  "caseId": "pause-interval-timing-r29",
+  "stageId": "vp-13-pause-interval-timing-r29-interval",
+  "media": "m13-pause-interval-timing-r29",
+  "published": false,
+  "credit": "Spencer et al. (2003). Disrupted timing of discontinuous but not continuous movements by cerebellar lesions. https://pubmed.ncbi.nlm.nih.gov/12775842/",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Один темп, два движения",
+    "en": "One tempo, two movements",
+    "kk": "Бір қарқын, екі қозғалыс"
+  },
+  "intro": {
+    "ru": [
+      "Один темп, два движения",
+      "Сравните готовые записи ритмического движения. Все значения условны."
+    ],
+    "en": [
+      "One tempo, two movements",
+      "Compare saved recordings of rhythmic movement. All values are synthetic."
+    ],
+    "kk": [
+      "Бір қарқын, екі қозғалыс",
+      "Ырғақты қимылдың дайын жазбаларын салыстырыңыз. Барлық мән шартты."
+    ]
+  },
+  "note": {
+    "ru": "Учебные числа и персонаж вымышлены. Пробы не воспроизводятся.",
+    "en": "Teaching numbers and person are fictional. No procedures are reenacted.",
+    "kk": "Оқу сандары мен кейіпкер ойдан шығарылған. Сынақтар қайталанбайды."
+  },
+  "ru": [
+    [
+      "Один ориентир",
+      "Целевой интервал 500 мс."
+    ],
+    [
+      "Без пауз",
+      "490, 500 и 510 мс; среднее 500 мс."
+    ],
+    [
+      "С паузами",
+      "420, 500 и 580 мс; среднее тоже 500 мс."
+    ]
+  ],
+  "en": [
+    [
+      "One target",
+      "Target interval: 500 ms."
+    ],
+    [
+      "Continuous",
+      "490, 500, and 510 ms; mean 500 ms."
+    ],
+    [
+      "With pauses",
+      "420, 500, and 580 ms; mean also 500 ms."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір бағдар",
+      "Мақсатты аралық: 500 мс."
+    ],
+    [
+      "Үзіліссіз",
+      "490, 500 және 510 мс; орташа 500 мс."
+    ],
+    [
+      "Үзіліспен",
+      "420, 500 және 580 мс; орташа мәні де 500 мс."
+    ]
+  ]
+}

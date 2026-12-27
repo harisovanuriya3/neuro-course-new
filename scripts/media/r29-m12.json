@@ -1,0 +1,75 @@
+{
+  "moduleId": 12,
+  "caseId": "hand-task-contrast-r29",
+  "stageId": "vp-12-hand-task-contrast-r29-contrast",
+  "media": "m12-hand-task-contrast-r29",
+  "published": true,
+  "credit": "Two Task-Specific Dystonias in One Hand (2013), case and video caption. https://pmc.ncbi.nlm.nih.gov/articles/PMC3737436/",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Кисть в разных задачах",
+    "en": "The hand across tasks",
+    "kk": "Қол әртүрлі тапсырмада"
+  },
+  "intro": {
+    "ru": [
+      "Кисть в разных задачах",
+      "У взрослого менялись движения кисти в повседневных действиях. Сопоставьте наблюдения."
+    ],
+    "en": [
+      "The hand across tasks",
+      "An adult’s hand movements changed across everyday actions. Compare the observations."
+    ],
+    "kk": [
+      "Қол әртүрлі тапсырмада",
+      "Ересек адамның күнделікті әрекеттерінде қол қимылдары өзгерген. Бақылауларды салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Письмо",
+      "Необычный захват пера и поза правого запястья, без тремора."
+    ],
+    [
+      "Работа мышью",
+      "При работе правой рукой зарегистрирован тремор правой кисти."
+    ],
+    [
+      "Одна кисть",
+      "Проявления различались по задаче."
+    ]
+  ],
+  "en": [
+    [
+      "Writing",
+      "Abnormal pen grip and right wrist posture, without tremor."
+    ],
+    [
+      "Mouse use",
+      "Right-hand tremor appeared during right-handed mouse use."
+    ],
+    [
+      "Same hand",
+      "The findings differed by task."
+    ]
+  ],
+  "kk": [
+    [
+      "Жазу",
+      "Қалам ұстауы мен оң білезік қалпы өзгерген, тремор болмаған."
+    ],
+    [
+      "Тінтуірмен жұмыс",
+      "Тінтуірді оң қолмен қолданғанда оң қол треморы байқалған."
+    ],
+    [
+      "Бір қол",
+      "Белгілер тапсырмаға қарай өзгерген."
+    ]
+  ]
+}

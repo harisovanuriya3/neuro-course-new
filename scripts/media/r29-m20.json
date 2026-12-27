@@ -1,0 +1,77 @@
+{
+  "moduleId": 20,
+  "caseId": "two-temporal-fields",
+  "expectedKind": "published-case",
+  "stageId": "vp-20-two-temporal-fields-compare",
+  "media": "m20-two-temporal-fields-r29",
+  "draw": "r28-m20",
+  "published": true,
+  "credit": "Non-functioning Pituitary Macroadenoma Resection in Twin Pregnancy: A Case Report (2023)",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Карта полей зрения",
+    "en": "A visual field map",
+    "kk": "Көру өрісінің картасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В опубликованном наблюдении сопоставлены функциональная карта и МРТ."
+    ],
+    "en": [
+      "Opening",
+      "The published case compares a functional map with MRI."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған жағдайда қызмет картасы МРТ-мен салыстырылады."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Оба глаза",
+      "На периметрии отмечено выпадение височных половин поля обоих глаз."
+    ],
+    [
+      "Проекция",
+      "Описан височный дефект с обеих сторон."
+    ],
+    [
+      "Выраженность",
+      "Индекс поля зрения: справа 44%, слева 34%."
+    ]
+  ],
+  "en": [
+    [
+      "Both eyes",
+      "Perimetry showed temporal field loss in both eyes."
+    ],
+    [
+      "Projection",
+      "The report describes temporal loss on both sides."
+    ],
+    [
+      "Severity comparison",
+      "Visual field index: right 44%, left 34%."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі көз",
+      "Периметрия екі көздің де самай жақ көру өрісі жоғалғанын көрсетті."
+    ],
+    [
+      "Проекция",
+      "Есепте екі жақты самай өрісі ақауы сипатталған."
+    ],
+    [
+      "Айқындықты салыстыру",
+      "Көру өрісінің индексі: оң жақта 44%, сол жақта 34%."
+    ]
+  ]
+}

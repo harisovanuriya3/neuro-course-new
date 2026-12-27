@@ -1,0 +1,77 @@
+{
+  "moduleId": 19,
+  "caseId": "tactile-extinction-pair-r29",
+  "stageId": "vp-19-tactile-extinction-pair-r29-compare",
+  "media": "m19-tactile-extinction-pair-r29",
+  "published": true,
+  "credit": "Làdavas & Farnè (2004), individual observation, doi:10.1016/j.jphysparis.2004.03.007",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Один сигнал или два?",
+    "en": "One signal or two?",
+    "kk": "Бір сигнал ма, екеу ме?"
+  },
+  "intro": {
+    "ru": [
+      "Один сигнал или два?",
+      "Сопоставьте условия предъявления сигналов в опубликованном наблюдении."
+    ],
+    "en": [
+      "One signal or two?",
+      "Compare signal conditions in a published case."
+    ],
+    "kk": [
+      "Бір сигнал ма, екеу ме?",
+      "Жарияланған жағдайдағы сигнал беру шарттарын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Один сигнал",
+      "Слева обнаружено 90% одиночных касаний."
+    ],
+    [
+      "Два сигнала",
+      "При одновременном касании справа слева замечено 29%."
+    ],
+    [
+      "Разность",
+      "Обнаружение слева снизилось на 61 процентный пункт."
+    ]
+  ],
+  "en": [
+    [
+      "Single touch",
+      "90% of left touches were detected alone."
+    ],
+    [
+      "Two touches",
+      "With concurrent right touch, 29% of left touches were detected."
+    ],
+    [
+      "Difference",
+      "Left detection fell by 61 percentage points."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір белгі",
+      "Сол жақтағы жеке жанасудың 90%-ы анықталған."
+    ],
+    [
+      "Екі белгі",
+      "Оң жақта қатар жанасқанда сол жақ жанасуының 29%-ы анықталған."
+    ],
+    [
+      "Айырма",
+      "Сол жақты анықтау 61 пайыздық тармаққа төмендеген."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  },
+  "draw": "r29-m19",
+  "expectedKind": "published-case"
+}

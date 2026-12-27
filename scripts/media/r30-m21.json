@@ -1,0 +1,76 @@
+{
+  "moduleId": 21,
+  "caseId": "sound-pressure-window",
+  "stageId": "vp-21-sound-pressure-window-anatomy",
+  "media": "m21-sound-pressure-window-r30",
+  "draw": "r28-m21",
+  "published": true,
+  "credit": "Mong et al. (1999) · PMID 10588128",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Звук, давление и равновесие",
+    "en": "Sound, pressure and balance",
+    "kk": "Дыбыс, қысым және тепе-теңдік"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В опубликованном наблюдении сопоставили несколько типов записей внутреннего уха у одного человека."
+    ],
+    "en": [
+      "The opening scene",
+      "A published report compared different inner-ear observations in one adult."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жарияланған мақалада бір ересек адамның ішкі құлағына қатысты бірнеше дерек салыстырылған."
+    ]
+  },
+  "ru": [
+    [
+      "Два вида воздействия",
+      "В статье описаны короткие приступы головокружения, связанные со звуком или изменением давления."
+    ],
+    [
+      "Проекция и структура",
+      "В публикации движения глаз соответствовали плоскости верхнего канала; КТ выявила дефект его костной крыши справа."
+    ],
+    [
+      "Третье подвижное окно",
+      "Совместные данные одного случая согласуются с дополнительным путём передачи давления к вестибулярному аппарату; один симптом сам по себе не устанавливает источник."
+    ]
+  ],
+  "en": [
+    [
+      "Two kinds of inputs",
+      "The paper describes brief vertigo associated with sound or pressure changes."
+    ],
+    [
+      "Eye-movement plane and structure",
+      "Published eye movements followed the superior canal plane, and CT showed a right-sided defect in its bony roof."
+    ],
+    [
+      "A third mobile window",
+      "Findings from one case fit an extra pathway for pressure transmission into the vestibular apparatus; a single symptom does not identify the source by itself."
+    ]
+  ],
+  "kk": [
+    [
+      "Әсердің екі түрі",
+      "Мақалада дыбысқа не қысым өзгерісіне байланысты қысқа бас айналу сипатталған."
+    ],
+    [
+      "Көз қозғалысы жазықтығы мен құрылым",
+      "Жарияланған көз қимылы жоғарғы өзек жазықтығына сәйкес, КТ оң жақтағы сүйек төбесінің ақауын көрсетті."
+    ],
+    [
+      "Үшінші қозғалмалы терезе",
+      "Бір жағдайдағы деректер қысымның вестибулярлық аппаратқа қосымша жолмен берілуіне сай; бір симптом өздігінен себепті орынды анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

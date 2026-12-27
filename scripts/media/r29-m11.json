@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "two-hands-one-task-r29",
+  "stageId": "vp-11-two-hands-one-task-r29-strength",
+  "media": "m11-two-hands-one-task-r29",
+  "draw": "r28-m11",
+  "published": true,
+  "credit": "Gao et al. (2016) · doi:10.3892/etm.2016.3608",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две руки в одном действии",
+    "en": "Two hands in one action",
+    "kk": "Бір әрекеттегі екі қол"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Сравните наблюдение за действием и результат осмотра."
+    ],
+    "en": [
+      "Opening scene",
+      "Compare an observed action with an examination finding."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Бақыланған әрекет пен тексеру нәтижесін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Одевание",
+      "Левая рука выполняет действие"
+    ],
+    [
+      "Ответ правой руки",
+      "Непроизвольное противодействие"
+    ],
+    [
+      "Измеренная сила",
+      "Правая рука 5/5 · правая нога 4/5"
+    ]
+  ],
+  "en": [
+    [
+      "Dressing",
+      "Left hand performs the action"
+    ],
+    [
+      "Right hand response",
+      "Involuntary opposition"
+    ],
+    [
+      "Measured strength",
+      "Right arm 5/5 · right leg 4/5"
+    ]
+  ],
+  "kk": [
+    [
+      "Киіну",
+      "Сол қол әрекетті орындайды"
+    ],
+    [
+      "Оң қол жауабы",
+      "Еріксіз қарсы әрекет"
+    ],
+    [
+      "Өлшенген күш",
+      "Оң қол 5/5 · оң аяқ 4/5"
+    ]
+  ],
+  "note": {
+    "ru": "Данные опубликованного случая. Графика условная.",
+    "en": "Published case findings. Graphics are schematic.",
+    "kk": "Жарияланған жағдай деректері. Сурет шартты."
+  }
+}

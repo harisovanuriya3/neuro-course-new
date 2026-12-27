@@ -58,7 +58,7 @@ def picture(i,p):
   draw=m["draw"];ease=min(1,p*3)
   if args.intro:
    draw_opening(d, draw, m["published"], p)
-  elif draw.startswith(("r27-m","r28-m")):
+  elif draw.startswith(("r27-m","r28-m","r29-m","r30-m")):
    review_art(d,draw,i,p,l)
   elif draw=="response-time":
    starts=(180,) if i==0 else ((240,) if i==1 else (180,240))
@@ -421,7 +421,7 @@ def picture(i,p):
     arr(d,144,y,144+225*ease,y,c)
     d.ellipse((375,y-10,395,y+10),outline=c,width=3)
   title, text=preview[i]
-  if draw.startswith(("r27-m","r28-m")):
+  if draw.startswith(("r27-m","r28-m","r29-m","r30-m")):
    title_font=fb if fb.getlength(title)<=517 else bold(17)
    body_font=ft
    wrapped=lines(text,517,body_font)

@@ -1,0 +1,77 @@
+{
+  "moduleId": 22,
+  "caseId": "pupil-two-timescales",
+  "expectedKind": "simulation",
+  "stageId": "vp-22-pupil-two-timescales-later",
+  "media": "m22-pupil-two-timescales-r29",
+  "draw": "r28-m22",
+  "published": false,
+  "credit": "Pupillary dilation lag is intermittently present in patients with a stable oculosympathetic defect (2007), PMID 17386292",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две записи зрачков",
+    "en": "Two pupil recordings",
+    "kk": "Қарашықтың екі жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "На экране два ряда показаний модели зрачков."
+    ],
+    "en": [
+      "Opening",
+      "The display shows two rows of simulated pupil measurements."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Экранда қарашық өлшемдерінің екі модельдік қатары бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Светлая фаза",
+      "При освещении оба зрачка сужаются с 4 до 3 мм."
+    ],
+    [
+      "Ранний ответ",
+      "Через 5 с темноты левый зрачок 3,5 мм, правый 4,5 мм."
+    ],
+    [
+      "Поздний ответ",
+      "Через 15 с темноты левый диаметр 4,7 мм, правый 5,0 мм."
+    ]
+  ],
+  "en": [
+    [
+      "Light phase",
+      "In light both pupils constrict from 4 to 3 mm."
+    ],
+    [
+      "Early response",
+      "At 5 s in darkness the left pupil is 3.5 mm and the right is 4.5 mm."
+    ],
+    [
+      "Later response",
+      "After 15 s in darkness the left pupil is 4.7 mm and the right 5.0 mm."
+    ]
+  ],
+  "kk": [
+    [
+      "Жарық кезеңі",
+      "Жарықта екі қарашық та 4-тен 3 мм-ге тарылады."
+    ],
+    [
+      "Ерте жауап",
+      "Қараңғыда 5 с өткенде сол қарашық 3,5 мм, оң жақ 4,5 мм."
+    ],
+    [
+      "Кеш жауап",
+      "Қараңғыда 15 с өткенде сол диаметр 4,7 мм, оң жақ 5,0 мм."
+    ]
+  ]
+}

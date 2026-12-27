@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:06.560
+Two simulated inputs: 1 and 2 ms; steady-
+state rise +20 mV.
+
+00:00:07.807 --> 00:00:16.974
+At τ = 1 ms: +12.6 mV by 1 ms, +17.3 mV by
+2 ms.
+
+00:00:18.236 --> 00:00:25.882
+With illustrative threshold +15 mV, the
+short input fails; the long input triggers
+a spike.

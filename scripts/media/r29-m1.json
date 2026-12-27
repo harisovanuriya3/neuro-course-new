@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "same-distance-different-targets",
+  "stageId": "vp-1-same-distance-different-targets-paced",
+  "media": "m01-same-distance-different-targets-r29",
+  "draw": "r28-m1",
+  "published": false,
+  "credit": "Fitts (1954). The information capacity of the human motor system in controlling the amplitude of movement · DOI 10.1037/h0055392 · https://pubmed.ncbi.nlm.nih.gov/13174710/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две мишени",
+    "en": "Two targets",
+    "kk": "Екі нысана"
+  },
+  "intro": {
+    "ru": [
+      "Две мишени",
+      "На экране две условные серии попаданий. Сопоставьте условия."
+    ],
+    "en": [
+      "Two targets",
+      "Compare the conditions of two simulated target series."
+    ],
+    "kk": [
+      "Екі нысана",
+      "Екі шартты нысана сериясының жағдайларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Широкая мишень",
+      "4 см, 300 мс, 19/20 попаданий."
+    ],
+    [
+      "Узкая мишень",
+      "1 см, 480 мс, 19/20 попаданий."
+    ],
+    [
+      "Узкая мишень с лимитом",
+      "При 300 мс: 14/20 попаданий."
+    ]
+  ],
+  "en": [
+    [
+      "Wide target",
+      "4 cm, 300 ms, 19/20 hits."
+    ],
+    [
+      "Narrow target",
+      "1 cm, 480 ms, 19/20 hits."
+    ],
+    [
+      "Time-limited narrow target",
+      "At 300 ms: 14/20 hits."
+    ]
+  ],
+  "kk": [
+    [
+      "Кең нысана",
+      "4 см, 300 мс, 19/20 дәл тию."
+    ],
+    [
+      "Тар нысана",
+      "1 см, 480 мс, 19/20 дәл тию."
+    ],
+    [
+      "Уақыты шектеулі тар нысана",
+      "300 мс-та: 14/20 дәл тию."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "verbal-span-dissociation",
+  "stageId": "vp-23-verbal-span-dissociation-dissociation",
+  "media": "m23-verbal-span-dissociation-r29",
+  "draw": "r28-m23",
+  "published": true,
+  "credit": "Shallice & Warrington (1970) · doi:10.1080/00335557043000203",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Короткий список и долгая память",
+    "en": "A short list and lasting memory",
+    "kk": "Қысқа тізім және ұзақ мерзімді жад"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В статье одного участника проверяли несколько способов работы со словами. Сопоставьте, что измеряло каждое задание."
+    ],
+    "en": [
+      "The opening scene",
+      "A paper examined several verbal tasks in one participant. Compare what each task measured."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Мақалада бір қатысушыға бірнеше сөз тапсырмасы берілген. Әр тапсырманың нені өлшегенін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Мгновенное удержание",
+      "Словесный объём кратковременной памяти был резко снижен."
+    ],
+    [
+      "Два результата",
+      "Резко сниженный словесный объём сочетался с нормальными результатами проверенных задач долгой памяти."
+    ],
+    [
+      "Граница вывода",
+      "Один случай расходится с простой схемой общей обязательной системы; он не картирует зоны мозга и не доказывает единственную модель."
+    ]
+  ],
+  "en": [
+    [
+      "Immediate retention",
+      "Immediate verbal span was markedly reduced."
+    ],
+    [
+      "Two findings",
+      "Markedly reduced verbal span coexisted with normal performance on the long-term tasks administered."
+    ],
+    [
+      "Limit of inference",
+      "One case challenges a simple obligatory common system; it does not map brain areas or prove a unique model."
+    ]
+  ],
+  "kk": [
+    [
+      "Дереу есте ұстау",
+      "Қысқа мерзімді сөздік жад көлемі айқын төмен болды."
+    ],
+    [
+      "Екі нәтиже",
+      "Сөздік жад көлемінің айқын төмендеуі тексерілген ұзақ мерзімді жад тапсырмаларының қалыпты нәтижесімен қатар байқалды."
+    ],
+    [
+      "Қорытынды шегі",
+      "Бір жағдай қарапайым ортақ міндетті жүйе үлгісіне сай келмейді; ол ми аймақтарын картаға түсірмейді және жалғыз үлгіні дәлелдемейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

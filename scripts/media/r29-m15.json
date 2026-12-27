@@ -1,0 +1,75 @@
+{
+  "moduleId": 15,
+  "caseId": "stalk-axis-pairs-r29",
+  "stageId": "vp-15-stalk-axis-pairs-r29-thyroid",
+  "media": "m15-stalk-axis-pairs-r29",
+  "published": true,
+  "credit": "Choure & Shahla (2025). Pituitary Stalk Interruption Syndrome: A Case and Literature Review, case, Tables 1–2 and Figures 1–2. https://pmc.ncbi.nlm.nih.gov/articles/PMC11784625/",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Две строки анализа",
+    "en": "Two lines on a lab report",
+    "kk": "Талдаудағы екі жол"
+  },
+  "intro": {
+    "ru": [
+      "Две строки анализа",
+      "Рассмотрите опубликованные лабораторные данные и сопоставьте пары показателей."
+    ],
+    "en": [
+      "Two lines on a lab report",
+      "Review published laboratory findings and compare paired measurements."
+    ],
+    "kk": [
+      "Талдаудағы екі жол",
+      "Жарияланған зертханалық деректерді қарап, көрсеткіштер жұбын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Свободный T4",
+      "0,41 нг/дл, ниже приведённого диапазона 0,58–1,64."
+    ],
+    [
+      "ТТГ",
+      "10,33 мкМЕ/мл, выше приведённого диапазона 0,28–3,8."
+    ],
+    [
+      "Пара результатов",
+      "ТТГ отдельно не устанавливает уровень нарушения."
+    ]
+  ],
+  "en": [
+    [
+      "Free T4",
+      "0.41 ng/dL, below the reported 0.58–1.64 range."
+    ],
+    [
+      "TSH",
+      "10.33 µIU/mL, above the reported 0.28–3.8 range."
+    ],
+    [
+      "Read the pair",
+      "TSH alone does not establish the level of dysfunction."
+    ]
+  ],
+  "kk": [
+    [
+      "Бос T4",
+      "0,41 нг/дл, берілген 0,58–1,64 ауқымынан төмен."
+    ],
+    [
+      "ТТГ",
+      "10,33 мкХБ/мл, берілген 0,28–3,8 ауқымынан жоғары."
+    ],
+    [
+      "Нәтижелер жұбы",
+      "ТТГ-ның өзі бұзылыс деңгейін анықтамайды."
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "moduleId": 14,
+  "caseId": "thalamic-upright-balance-r30",
+  "stageId": "vp-14-thalamic-upright-balance-r30-posture",
+  "media": "m14-thalamic-upright-balance-r30",
+  "published": true,
+  "credit": "Misumi, Nishida & Araki (2006). Astasia in a patient with unilateral thalamic infarction: clinical and MRI study. https://pubmed.ncbi.nlm.nih.gov/17260808/",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Трудно удерживать положение",
+    "en": "Difficulty maintaining posture",
+    "kk": "Дене қалпын ұстау қиындады"
+  },
+  "intro": {
+    "ru": [
+      "Трудно удерживать положение",
+      "Взрослый сообщил о новой трудности при удержании положения тела. Сопоставьте результаты осмотра."
+    ],
+    "en": [
+      "Difficulty maintaining posture",
+      "An adult reported new difficulty maintaining posture. Compare the examination findings."
+    ],
+    "kk": [
+      "Дене қалпын ұстау қиындады",
+      "Ересек адам дене қалпын ұстау жаңадан қиындағанын хабарлады. Тексеру нәтижелерін салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Сидение",
+      "Возникла трудность удерживать положение сидя."
+    ],
+    [
+      "Стояние",
+      "Стоять также стало трудно."
+    ],
+    [
+      "Отдельная оценка",
+      "На описанном осмотре других моторных или сенсорных нарушений не нашли."
+    ]
+  ],
+  "en": [
+    [
+      "Sitting",
+      "Maintaining a seated posture became difficult."
+    ],
+    [
+      "Standing",
+      "Standing also became difficult."
+    ],
+    [
+      "Separate assessment",
+      "No other motor or sensory abnormalities were reported on examination."
+    ]
+  ],
+  "kk": [
+    [
+      "Отыру",
+      "Отырған қалыпты ұстау қиындаған."
+    ],
+    [
+      "Тұру",
+      "Тұру да қиындаған."
+    ],
+    [
+      "Бөлек бағалау",
+      "Сипатталған тексеруде басқа қозғалтқыш не сезім бұзылысы табылмаған."
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:08.097
+With illustrative threshold +15 mV, the
+short input fails; the long input triggers
+a spike.

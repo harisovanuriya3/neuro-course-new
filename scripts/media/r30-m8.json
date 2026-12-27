@@ -1,0 +1,77 @@
+{
+  "moduleId": 8,
+  "caseId": "opposed-axon-fronts",
+  "expectedKind": "simulation",
+  "stageId": "vp-8-opposed-axon-fronts-overlap",
+  "media": "m08-opposed-axon-fronts-r30",
+  "draw": "r28-m8",
+  "published": false,
+  "credit": "Superposition of antidromic responses in pyramidal tract cell clusters (1985), PMID 4029342",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две метки на схеме",
+    "en": "Two markers on a trace",
+    "kk": "Сызбадағы екі белгі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "На экране условные дорожки проведения между точками A и B."
+    ],
+    "en": [
+      "Opening",
+      "The display shows simulated conduction traces between points A and B."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Экранда A және B нүктелері арасындағы өткізу жазбалары көрсетілген."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Одна дорожка",
+      "В отдельном повторе фронт от A доходит до B за 8 мс."
+    ],
+    [
+      "Другой повтор",
+      "В другом повторе фронт от B достигает A за 8 мс."
+    ],
+    [
+      "Одновременная запись",
+      "В модели при одновременном старте фронтов из A и B ни один не достигает противоположного конца."
+    ]
+  ],
+  "en": [
+    [
+      "One trace",
+      "On a separate replay, a front from A reaches B after 8 ms."
+    ],
+    [
+      "Another replay",
+      "In another replay, a front from B reaches A after 8 ms."
+    ],
+    [
+      "Simultaneous replay",
+      "In the model, when fronts start simultaneously from A and B neither reaches the opposite endpoint."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір жолақ",
+      "Бөлек қайталауда A-дан шыққан фронт B-ға 8 мс-та жетеді."
+    ],
+    [
+      "Басқа қайталау",
+      "Басқа қайталауда B-дан шыққан фронт A-ға 8 мс-та жетеді."
+    ],
+    [
+      "Бір мезгілдегі жазба",
+      "Модельде фронттар A мен B-дан бір мезгілде шыққанда ешқайсысы қарсы шетке жетпейді."
+    ]
+  ]
+}

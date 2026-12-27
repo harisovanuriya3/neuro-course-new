@@ -1,0 +1,77 @@
+{
+  "moduleId": 17,
+  "caseId": "context-renewal-model-r29",
+  "stageId": "vp-17-context-renewal-model-r29-return",
+  "media": "m17-context-renewal-model-r29",
+  "published": false,
+  "credit": "Alvarez, Johnson & Grillon 2007, doi:10.1101/lm.493707; fictional",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Сигнал в разных местах",
+    "en": "A cue in different places",
+    "kk": "Әртүрлі ортадағы белгі"
+  },
+  "intro": {
+    "ru": [
+      "Сигнал в разных местах",
+      "Сравните ответы на условный сигнал в нескольких разделах модели."
+    ],
+    "en": [
+      "A cue in different places",
+      "Compare responses to a cue across several model conditions."
+    ],
+    "kk": [
+      "Әртүрлі ортадағы белгі",
+      "Модельдің бірнеше шартында белгіге берілген жауаптарды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Среда A",
+      "У знака появляется предупреждающий смысл."
+    ],
+    [
+      "Среда B",
+      "Без прежнего исхода реакция ослабевает."
+    ],
+    [
+      "Снова A",
+      "Реакция частично возвращается."
+    ]
+  ],
+  "en": [
+    [
+      "Context A",
+      "The cue acquires a warning meaning."
+    ],
+    [
+      "Context B",
+      "Without its former outcome the response weakens."
+    ],
+    [
+      "Back to A",
+      "Part of the response returns."
+    ]
+  ],
+  "kk": [
+    [
+      "A ортасы",
+      "Белгі ескерту мәнін алады."
+    ],
+    [
+      "B ортасы",
+      "Бұрынғы нәтиже болмаса, жауап әлсірейді."
+    ],
+    [
+      "Қайта A",
+      "Жауап ішінара қайтады."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  },
+  "draw": "r28-m17",
+  "expectedKind": "simulation"
+}

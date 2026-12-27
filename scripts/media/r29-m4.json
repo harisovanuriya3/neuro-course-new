@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "same-height-different-width",
+  "stageId": "vp-4-same-height-different-width-threshold",
+  "media": "m04-same-height-different-width-r29",
+  "draw": "r28-m4",
+  "published": false,
+  "credit": "Hodgkin & Rushton (1946). The electrical constants of a crustacean nerve fibre · DOI 10.1098/rspb.1946.0024 · https://pubmed.ncbi.nlm.nih.gov/20281590/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два прямоугольных сигнала",
+    "en": "Two rectangular signals",
+    "kk": "Екі тікбұрышты сигнал"
+  },
+  "intro": {
+    "ru": [
+      "Два прямоугольных сигнала",
+      "Два условных входа одинаковой высоты показаны рядом. Сопоставьте записи."
+    ],
+    "en": [
+      "Two rectangular signals",
+      "Two simulated inputs of the same height are shown. Compare the recordings."
+    ],
+    "kk": [
+      "Екі тікбұрышты сигнал",
+      "Биіктігі бірдей екі шартты кіріс қатар берілген. Жазбаларды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Одинаковая высота",
+      "Два условных входа: 1 и 2 мс; предельный подъём +20 мВ."
+    ],
+    [
+      "Пассивное накопление",
+      "При τ = 1 мс подъём: +12,6 мВ за 1 мс, +17,3 мВ за 2 мс."
+    ],
+    [
+      "Пороговая проверка",
+      "Для условного порога +15 мВ короткий вход не запускает импульс; длинный запускает."
+    ]
+  ],
+  "en": [
+    [
+      "Equal input height",
+      "Two simulated inputs: 1 and 2 ms; steady-state rise +20 mV."
+    ],
+    [
+      "Passive charging",
+      "At τ = 1 ms: +12.6 mV by 1 ms, +17.3 mV by 2 ms."
+    ],
+    [
+      "Threshold comparison",
+      "With illustrative threshold +15 mV, the short input fails; the long input triggers a spike."
+    ]
+  ],
+  "kk": [
+    [
+      "Кіріс биіктігі бірдей",
+      "Екі шартты кіріс: 1 және 2 мс; шекті жоғарылау +20 мВ."
+    ],
+    [
+      "Пассивті зарядталу",
+      "τ = 1 мс-та жоғарылау: 1 мс-та +12,6 мВ, 2 мс-та +17,3 мВ."
+    ],
+    [
+      "Табалдырықтық салыстыру",
+      "Шартты +15 мВ табалдырықта қысқа кіріс импульс бермейді, ұзағырақ кіріс береді."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "practice-order",
+  "stageId": "vp-25-practice-order-retention",
+  "media": "m25-practice-order-r29",
+  "draw": "r29-m25",
+  "published": false,
+  "credit": "Shea & Morgan (1979) · doi:10.1037/0278-7393.5.2.179",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Порядок практики и перенос",
+    "en": "Practice order and transfer",
+    "kk": "Жаттығу реті және дағдыны тасымалдау"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Виртуальная лаборатория сравнивает две последовательности упражнений. Позже доступны отдельные проверки."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual laboratory compares two practice schedules. Separate tests are available later."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды зертхана жаттығудың екі ретін салыстырады. Кейін бөлек тексерулер қолжетімді."
+    ]
+  },
+  "ru": [
+    [
+      "Порядок упражнений",
+      "Задания и число повторений одинаковы; меняется последовательность."
+    ],
+    [
+      "После паузы",
+      "В конце упражнения верны 16/20 и 12/20, после паузы без подсказок — 11/20 и 15/20. Числа вымышлены."
+    ],
+    [
+      "После практики и на новой задаче",
+      "Хорошее текущее выполнение не всегда предсказывает удержание или перенос; результаты одной модели не предписывают универсальный режим."
+    ]
+  ],
+  "en": [
+    [
+      "Practice order",
+      "Activities and repetitions match; their order changes."
+    ],
+    [
+      "After the delay",
+      "End-of-practice accuracy is 16/20 and 12/20; after a delay with no cues it is 11/20 and 15/20. Values are fictional."
+    ],
+    [
+      "After practice and on a new task",
+      "Strong immediate performance need not predict retention or transfer; the simulation does not prescribe a universal schedule."
+    ]
+  ],
+  "kk": [
+    [
+      "Жаттығу реті",
+      "Тапсырмалар мен қайталау саны бірдей; реті өзгереді."
+    ],
+    [
+      "Үзілістен кейін",
+      "Жаттығу соңында 16/20 және 12/20, үзілістен кейін ишарасыз 11/20 және 15/20 дұрыс. Сандар ойдан шығарылған."
+    ],
+    [
+      "Жаттығудан кейін және жаңа тапсырмада",
+      "Ағымдағы жақсы нәтиже сақталу не жаңа тапсырмаға тасымалды міндетті түрде болжамайды; симуляция әмбебап режим ұсынбайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

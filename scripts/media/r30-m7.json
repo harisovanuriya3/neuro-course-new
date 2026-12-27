@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "elbow-signal-r30",
+  "stageId": "vp-07-elbow-signal-r30-dissociation",
+  "media": "m07-elbow-signal-r30",
+  "draw": "r28-m7",
+  "published": false,
+  "credit": "Goodwin, McCloskey & Matthews (1972) · doi:10.1126/science.175.4028.1382",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Угол и ощущение",
+    "en": "An angle and a sensation",
+    "kk": "Бұрыш пен сезім"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Сравните показание датчика с оценкой положения."
+    ],
+    "en": [
+      "Opening scene",
+      "Compare an angle reading with a position estimate."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Датчик бұрышын қалып бағасымен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Система отсчёта",
+      "0° — разогнутый локоть"
+    ],
+    [
+      "Положение датчика",
+      "Механический угол 90°"
+    ],
+    [
+      "Оценка положения",
+      "70° · модельная ЭМГ без изменений"
+    ]
+  ],
+  "en": [
+    [
+      "Angle convention",
+      "0° means extension"
+    ],
+    [
+      "Sensor position",
+      "Mechanical angle 90°"
+    ],
+    [
+      "Estimated position",
+      "70° · unchanged simulated EMG"
+    ]
+  ],
+  "kk": [
+    [
+      "Бұрыш ережесі",
+      "0° — жазылған шынтақ"
+    ],
+    [
+      "Датчик қалпы",
+      "Нақты модель бұрышы 90°"
+    ],
+    [
+      "Қалып бағасы",
+      "70° · модельдік ЭМГ өзгермеген"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения условны.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән шартты."
+  }
+}
