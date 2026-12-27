@@ -10,7 +10,7 @@ import M21SupplementalVideo from "./M21SupplementalVideo";
 import { M21PatientVisual } from "./M21PatientVisual";
 import { PatientBatchFigure } from "./PatientBatchFigure";
 import { ExerciseEvidenceGraph } from "./ExerciseEvidenceGraph";
-import {batchPatientMedia} from "../content/virtual-patient-batch-media";
+import {batchPatientMedia, getEarlyClinicalMedia} from "../content/virtual-patient-batch-media";
 import VoiceTextarea from "./VoiceTextarea";
 import VirtualPatient from "./VirtualPatient";
 import VirtualPatientPreview, { VirtualPatientStagesHeading, focusPatientTask } from "./VirtualPatientPreview";
@@ -219,7 +219,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
       </div>
       <div className={styles.progressText}>{c.stage} {state.current + 1}/6</div>
     </header>
-    <VirtualPatientPreview key={`${caseId}:${language}`} caseId={caseId} language={language}
+    <VirtualPatientPreview key={`${caseId}:${language}`} moduleId={moduleId} caseId={caseId} language={language}
       taskHeadingRef={stageTaskRef} published={evidence?.kind === "published-case"} />
     <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
     {audioUnavailable && <p role="status">{missingBrowserVoice[language]}</p>}
@@ -269,7 +269,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
         {selectedOption && decisionCommitted && <div className={selected === stage.correctOption ? styles.feedbackGood : styles.feedbackReview}><h3>{c.feedback}</h3><strong>{selected === stage.correctOption ? c.correct : c.revise}</strong><p>{selectedOption.feedback}</p><h3>{c.why}</h3><p>{stage.mechanism}</p></div>}
         {decisionCommitted && <div className={styles.actions}><button type="button" data-testid="vp-retry" onClick={() => setState(retryUnifiedStage)}>{submitCopy.retry}</button>{state.current < 5 && <button type="button" data-testid="vp-next" onClick={() => { setState(advanceUnifiedStage); focusPatientTask(stageTaskRef.current); }}>{c.next}</button>}<p className={styles.saved}>{submitCopy.warning}</p></div>}
         {moduleId === 21 && ready && selectedOption && decisionCommitted && <M21PatientVisual stageId={stage.id} language={language} />}
-        {ready && selectedOption && decisionCommitted && <PatientBatchFigure caseId={caseId} stageId={stage.id} language={language} />}
+        {ready && selectedOption && decisionCommitted && <PatientBatchFigure moduleId={moduleId} caseId={caseId} stageId={stage.id} language={language} />}
         {ready && selectedOption && decisionCommitted && <ExerciseEvidenceGraph stageId={stage.id} language={language} />}
 
         {state.current === 5 && allStagesCompleted && <section className={styles.final} data-testid="virtual-patient-review">
@@ -283,7 +283,7 @@ function PatientAttempt({ moduleId, language, caseId }: Props & { caseId:string 
           </div>
           <p>{scenario.mechanismSummary}</p>
           {moduleId === 21 && caseId === "published-auditory-dissociation" && <AuditoryCaseVideo key={language} language={language} />}
-          {caseId !== "published-auditory-dissociation" && <M21SupplementalVideo key={language} caseId={caseId} language={language} title={scenario.title} summary={scenario.mechanismSummary} />}
+          {(caseId !== "published-auditory-dissociation" || getEarlyClinicalMedia(moduleId,caseId)) && <M21SupplementalVideo key={language} moduleId={moduleId} caseId={caseId} language={language} title={scenario.title} summary={scenario.mechanismSummary} />}
           {evidence && <section data-testid="vp-provenance" aria-label={pc.section}>
             <h4>{pc.section}</h4>
             {evidence.kind === "published-case" && <>

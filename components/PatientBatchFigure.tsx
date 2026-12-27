@@ -1,11 +1,12 @@
 import type { Language } from "../content/course";
-import { batchPatientMedia } from "../content/virtual-patient-batch-media";
+import { batchPatientMedia, getPatientMedia } from "../content/virtual-patient-batch-media";
 import M21SupplementalVideo from "./M21SupplementalVideo";
 import styles from "./UnifiedVirtualPatient.module.css";
 
-export function PatientBatchFigure({ caseId,stageId,language }: {caseId:string;stageId:string;language:Language}) {
- const media=batchPatientMedia[caseId];
- if(!media||media.stageId!==stageId) return null;
+export function PatientBatchFigure({ moduleId,caseId,stageId,language }: {moduleId:number;caseId:string;stageId:string;language:Language}) {
+ const asset=getPatientMedia(moduleId,caseId);
+ const media=batchPatientMedia[caseId] ?? asset;
+ if(!asset||!media||asset.stageId!==stageId) return null;
  const c=media.copy[language];
  const vals=media.values;
  const units=media.unit==="cm"?(language==="EN"?"cm":"см"):(language==="EN"?"g/min":"г/мин");
@@ -17,5 +18,5 @@ export function PatientBatchFigure({ caseId,stageId,language }: {caseId:string;s
      </li>)}</ul> : <ol className={styles.vpBatchCompare}>{c.rows.map((text,i)=>
       <li key={text}><span className={styles.m21Node} aria-hidden="true">{i+1}</span>{text}</li>)}</ol>}
    <p>{c.note}</p>
- </figure><M21SupplementalVideo key={language} stageExcerpt caseId={caseId} language={language} title={c.label} summary={c.note} /></>;
+ </figure><M21SupplementalVideo key={language} stageExcerpt moduleId={moduleId} caseId={caseId} language={language} title={c.label} summary={c.note} /></>;
 }

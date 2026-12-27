@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { batchPatientMedia } from "../content/virtual-patient-batch-media";
+import { getEarlyClinicalMedia, getPatientMedia } from "../content/virtual-patient-batch-media";
 import type { Language } from "../content/course";
 import openings from "../content/patient-preview-openings.json";
 import styles from "./UnifiedVirtualPatient.module.css";
@@ -19,13 +19,14 @@ const files: Record<string,string> = {
 
 const languageName = { RU:"Русский", EN:"English", KZ:"Қазақша" } as const;
 
-export default function M21SupplementalVideo({ caseId, language, title, summary, stageExcerpt = false, previewIntro = false, previewPublished = false }: {caseId:string; language:Language; title:string; summary:string; stageExcerpt?:boolean; previewIntro?:boolean; previewPublished?:boolean}) {
+export default function M21SupplementalVideo({ moduleId, caseId, language, title, summary, stageExcerpt = false, previewIntro = false, previewPublished = false }: {moduleId?:number; caseId:string; language:Language; title:string; summary:string; stageExcerpt?:boolean; previewIntro?:boolean; previewPublished?:boolean}) {
  const [audioLanguage,setAudioLanguage] = useState<Language>(language);
  const [failed,setFailed] = useState(false);
  const [started,setStarted] = useState(false);
- const batch=batchPatientMedia[caseId];
+ const early=getEarlyClinicalMedia(moduleId,caseId);
+ const batch=getPatientMedia(moduleId,caseId);
  const opening = previewPublished ? openings.published : openings.simulation;
- const name=previewIntro ? (batch?.intro ? batch.file : opening.media) : stageExcerpt ? batch?.file : (files[caseId] ?? batch?.file);
+ const name=previewIntro ? (batch?.intro ? batch.file : opening.media) : stageExcerpt ? batch?.file : (early?.file ?? files[caseId] ?? batch?.file);
  if (!name) return null;
  const c=copy[language];
  const label=(previewIntro ? c.intro : stageExcerpt ? c.clip : c.title)+": "+title;

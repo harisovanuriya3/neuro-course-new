@@ -1,5 +1,7 @@
 "use client";
 
+import M21SupplementalVideo from "./M21SupplementalVideo";
+import { getEarlyClinicalMedia } from "../content/virtual-patient-batch-media";
 import VirtualPatientPreview, { VirtualPatientStagesHeading, focusPatientTask } from "./VirtualPatientPreview";
 import { missingBrowserVoice, prepareCourseSpeech } from "../lib/speech";
 import { useEffect, useId, useRef, useState } from "react";
@@ -210,7 +212,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         : diagnosisCopy[language].note;
   return <article className={styles.patient}>
     <h1>{c.title}</h1><p>{c.intro}</p>
-    <VirtualPatientPreview key={language} caseId="original" language={language} taskHeadingRef={stageTaskRef} />
+    <VirtualPatientPreview key={language} moduleId={1} caseId="original" language={language} taskHeadingRef={stageTaskRef} />
     <VirtualPatientStagesHeading language={language} id={stageHeadingId} />
     <nav className={styles.stageNav} aria-label={c.stage}>{stages.map((name,i)=>{const locked=!ready||i>unlockedStage;return <button key={name} type="button" className={i===stage?styles.activeStage:undefined} data-locked={locked||undefined} aria-disabled={locked} aria-current={i===stage ? "step" : undefined} title={locked?(language==="RU"?"Сначала завершите предыдущий этап":language==="KZ"?"Алдымен алдыңғы кезеңді аяқтаңыз":"Complete the previous stage first"):undefined} onClick={() => {
       if (locked) return;
@@ -262,6 +264,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
             <input type="radio" name={`patient-${stage}`} checked={selected === index} onChange={() => select(index)} /> {branchOptions[stage][index]}
           </label>)}
         </fieldset>}
+        {ready && stage === 2 && selected !== null && getEarlyClinicalMedia(1,"original")?.stageId === "vp-1-stage-3" && <M21SupplementalVideo moduleId={1} caseId="original" language={language} stageExcerpt title={c.examTitle} summary="" />}
         {stage >= 1 && stage <= 3 && selected === 0 && <section className={styles.examMap}><h3>{c.examTitle}</h3>
           <div className={styles.handVisual} aria-label={d.handMap}>
             <svg className={styles.handSvg} viewBox="0 0 300 360" role="img" aria-label={d.handMap}>
@@ -296,6 +299,7 @@ export default function VirtualPatient({ language }: { language: Language }) {
         </div>
       </aside>
     </div>
+    {ready && answered === 6 && getEarlyClinicalMedia(1,"original") && <M21SupplementalVideo moduleId={1} caseId="original" language={language} title={d.summary} summary={c.saved} />}
     {answered === 6 && <section role="status" className={styles.finished}><h3>{d.summary}</h3><p>{diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong}</p><button type="button" onClick={() => speakTeacher(diagnosisAssessment === "good" ? d.diagGood : diagnosisAssessment === "partial" ? d.diagPartial : d.diagWrong)}>🔊 {d.voiceTeacher}</button><p>{c.independent}: {progress.firstTryCorrect.filter(Boolean).length} / 6. {c.saved}</p><div className={styles.actions}><button type="button" onClick={() => { const firstWrong = progress.firstTryCorrect.findIndex(value => !value); const restart = firstWrong < 0 ? 0 : firstWrong; const cleared = emptyPatientProgress(); update({...cleared, asked: restart > 0 ? progress.asked : [], answers: progress.answers.map((value,index) => index < restart ? value : null), firstTryCorrect: progress.firstTryCorrect.map((value,index) => index < restart && value), diagnosisText:restart>4 ? progress.diagnosisText : ""}); setStage(restart); setShowOptions(false); if(restart<=4)setDiagnosisAssessment(null); }}>{d.retry}</button><Link href={`/modules/1/theory?lang=${language}`}>{d.theory}</Link><Link href={`/modules/1/progress?lang=${language}`}>{c.progress}</Link></div></section>}
     <button type="button" className={styles.reset} onClick={reset}>{c.reset}</button>
     <p className={styles.sources}>{c.sources}: <a href="https://www.niams.nih.gov/health-topics/carpal-tunnel-syndrome" target="_blank" rel="noopener noreferrer">NIAMS</a> · <a href="https://orthoinfo.aaos.org/globalassets/pdfs/plain-language-summary_carpal-tunnel-syndrome-2024.pdf" target="_blank" rel="noopener noreferrer">AAOS</a></p>

@@ -1,9 +1,10 @@
 import type { Language } from "./course";
+import { earlyClinicalVideoMedia } from "./early-clinical-video-media";
 
 type Kind="comparison"|"sequence";
 type Local={label:string;note:string;rows:readonly string[]};
-type Media={moduleId:number;burnedCaptions?:boolean;expectedKind?:"simulation"|"published-case";intro?:Record<Language,string>;stageId:string;file:string;kind:Kind;values?:readonly number[];max?:number;unit?:string;copy:Record<Language,Local>};
-export const batchPatientMedia: Record<string,Media> = {
+export type PatientMedia={moduleId:number;burnedCaptions?:boolean;expectedKind?:"simulation"|"published-case";intro?:Record<Language,string>;stageId:string;file:string;kind:Kind;values?:readonly number[];max?:number;unit?:string;copy:Record<Language,Local>};
+export const batchPatientMedia: Record<string,PatientMedia> = {
  "reaching-without-hand-vision": {moduleId:11,stageId:"vp-11-reaching-without-hand-vision-online",file:"m11-reaching-review",kind:"comparison",values:[6,4,2],max:6,unit:"cm",copy:{
   RU:{label:"Как зрительная обратная связь меняет точность",note:"Учебные данные: ошибка конечного положения, см. Меньшее значение означает более точное движение.",rows:["Без курсора","Предварительный показ","Курсор виден в движении"]},
   EN:{label:"How visual feedback affects accuracy",note:"Simulated endpoint errors, in centimeters. Lower values indicate more accurate reaching.",rows:["No cursor","Preview only","Cursor visible during movement"]},
@@ -422,3 +423,11 @@ export const batchPatientMedia: Record<string,Media> = {
  "exercise-paired-times-control":{"moduleId":6,"expectedKind":"simulation","intro":{"RU":"В учебной лаборатории сопоставляют амплитуды мышечного ответа в нескольких режимах стимуляции.","EN":"A teaching lab compares muscle-response amplitudes across several stimulation conditions.","KZ":"Оқу зертханасы бірнеше стимуляция режиміндегі бұлшықет жауабының амплитудасын салыстырады."},"stageId":"vp-06-exercise-paired-times-control-directions","file":"m06-exercise-paired-times-control-r59","kind":"sequence","copy":{"RU":{"label":"Три режима","note":"Синтетические данные. График или таблица иллюстрируют только это упражнение.","rows":["X: интервал (мс); Y: амплитуда (мВ)","Тест: 1,00; 3 мс: 0,48; 12 мс: 1,27 мВ"]},"EN":{"label":"Three conditions","note":"Synthetic data. The graph or table illustrates this exercise only.","rows":["X: interval (ms); Y: amplitude (mV)","Test: 1.00; 3 ms: 0.48; 12 ms: 1.27 mV"]},"KZ":{"label":"Үш режим","note":"Синтетикалық деректер. График не кесте осы жаттығуды ғана сипаттайды.","rows":["X: аралық (мс); Y: амплитуда (мВ)","Тест: 1,00; 3 мс: 0,48; 12 мс: 1,27 мВ"]}}},
  "exercise-test-movement-artifact":{"moduleId":22,"expectedKind":"simulation","intro":{"RU":"На учебном стенде синхронно записали кожную проводимость и движение датчика. Сопоставьте два сигнала.","EN":"A teaching rig records skin conductance and sensor motion on a shared time axis. Compare the two signals.","KZ":"Оқу стендінде тері өткізгіштігі мен сенсор қозғалысы бір уақыт осінде жазылды. Екі сигналды салыстырыңыз."},"stageId":"vp-22-exercise-test-movement-artifact-flag","file":"m22-exercise-test-movement-artifact-r59","kind":"sequence","copy":{"RU":{"label":"Метка 4,0 с","note":"Синтетические данные. График или таблица иллюстрируют только это упражнение.","rows":["X: время (с); Y: мкСм и g на разных шкалах","2,0→3,1 мкСм; движение 0,0→0,7 g"]},"EN":{"label":"The 4.0 s marker","note":"Synthetic data. The graph or table illustrates this exercise only.","rows":["X: time (s); separate Y axes in µS and g","2.0→3.1 µS; motion 0.0→0.7 g"]},"KZ":{"label":"4,0 с белгісі","note":"Синтетикалық деректер. График не кесте осы жаттығуды ғана сипаттайды.","rows":["X: уақыт (с); Y: мкСм және g, бөлек шкалалар","2,0→3,1 мкСм; қозғалыс 0,0→0,7 g"]}}},
 };
+
+// The default case ID is reused in every module. Prefer a module-scoped video.
+export function getEarlyClinicalMedia(moduleId:number|undefined, caseId:string) {
+ return moduleId==null ? undefined : earlyClinicalVideoMedia[`${moduleId}/${caseId}`];
+}
+export function getPatientMedia(moduleId:number|undefined, caseId:string) {
+ return getEarlyClinicalMedia(moduleId,caseId) ?? batchPatientMedia[caseId];
+}

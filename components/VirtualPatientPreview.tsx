@@ -35,7 +35,8 @@ export function VirtualPatientStagesHeading({ language, id }: { language: Langua
   </>;
 }
 
-export default function VirtualPatientPreview({ caseId, language, taskHeadingRef, published = false }: {
+export default function VirtualPatientPreview({ moduleId, caseId, language, taskHeadingRef, published = false }: {
+  moduleId: number;
   caseId: string;
   language: Language;
   taskHeadingRef: RefObject<HTMLHeadingElement | null>;
@@ -63,7 +64,7 @@ export default function VirtualPatientPreview({ caseId, language, taskHeadingRef
       <span className={styles.previewChevron} aria-hidden="true">⌄</span>
     </summary>
     {open && <>
-      <M21SupplementalVideo caseId={caseId} language={language} title={c.title}
+      <M21SupplementalVideo moduleId={moduleId} caseId={caseId} language={language} title={c.title}
         summary="" previewIntro previewPublished={published} />
       <div className={styles.previewAction}>
         <button type="button" data-testid="vp-preview-to-stages" onClick={goToTask}>{c.go} <span aria-hidden="true">↓</span></button>

@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:06.491
+In the fictional chart, the target stays visible while a screen hides the moving arm.
+
+00:00:06.851 --> 00:00:17.991
+Fictional mean endpoint errors: 6 cm without a cursor, 4 cm with preview, 2 cm with continuous cursor. Trial durations are comparable.
+
+00:00:18.351 --> 00:00:29.269
+Tested strength is preserved. Position estimates and reaches worsen without vision. Preview and continuous cursor feedback help to different degrees.
