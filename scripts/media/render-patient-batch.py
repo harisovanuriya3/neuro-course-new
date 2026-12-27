@@ -161,6 +161,45 @@ def picture(i,p):
     d.arc((357,105,448,151),185,346,fill=color,width=4)
     d.ellipse((375,114,389,128),fill=color)
     arr(d,336,125,222,128,color)
+  elif draw=='potassium':
+   # Sampled fictional points only; line intervals are schematic.
+   d.line((99,151,474,151),fill=(132,160,168),width=2)
+   d.line((99,89,99,151),fill=(132,160,168),width=2)
+   choices=[(3.0,5.0,3.3),(3.0,5.0,4.2)]
+   for k,values in enumerate(choices):
+    c=color if k==0 else (102,105,165)
+    pxy=[(125+145*j,151-30*(v-3)) for j,v in enumerate(values)]
+    for j in range(i):
+      x0,y0=pxy[j];x1,y1=pxy[j+1];p=ease if j==i-1 else 1
+      d.line((x0,y0,x0+(x1-x0)*p,y0+(y1-y0)*p),fill=c,width=3)
+    for x,y in pxy[:i+1]:d.ellipse((x-4,y-4,x+4,y+4),fill=c)
+   d.text((24,104),'K⁺',fill=color,font=bold(16))
+  elif draw=='pupils':
+   if i<2:
+    for j,x in enumerate((165,386)):
+     d.ellipse((x-45,92,x+45,160),outline=(93,138,149),width=3)
+     retina=16 if j==0 and i==0 else max(7,16-9*ease)
+     d.ellipse((x-retina,126-retina,x+retina,126+retina),fill=color)
+   else:
+    for x in [170,390]:
+     d.line((x-27,93,x-8,151,x+32,156),fill=(91,131,145),width=4)
+     d.line((x+5,102,x+43,140),fill=color,width=3)
+     d.line((x+43,102,x+5,140),fill=color,width=3)
+  elif draw=='spinal':
+   for k in range(2):
+    x=159+240*k
+    d.rounded_rectangle((x-65,94,x+65,163),19,outline=(113,155,165),width=3)
+    dy=44 if (i%2)==k else 24
+    arr(d,x-45,152,x-45+(85*ease),152-dy*ease,color if (i%2)==k else (155,178,189))
+    d.ellipse((x+27,100,x+48,121),outline=(113,155,165),width=2)
+  elif draw=='clock':
+   d.ellipse((110,91,183,164),outline=color,width=4)
+   d.line((146,128,146,104),fill=color,width=3)
+   arr(d,146,128,146+21*math.cos(i*1.5)*ease,128+21*math.sin(i*1.5)*ease,color)
+   for k in range(2):
+    x=269+76*k
+    height=18+int((20+12*((i+k)%2))*ease)
+    d.rounded_rectangle((x,161-height,x+44,161),4,fill=color if k==0 else (111,134,168))
   else:
    for j in range(2):
     c=color if j==i or i==2 else (151,178,187)

@@ -67,6 +67,7 @@ expectedCases.push([11,"reaching-without-hand-vision"],[15,"evaporation-bottlene
 expectedCases.push([2,"wrist-emg-motion-check"],[12,"caudate-hemichorea-published"],[18,"face-identity-published-r1"],[25,"cursor-aftereffect-batch"]);
 expectedCases.push([5,"quantal-output-or-response"],[16,"vmfrontal-knowledge-action-published"],[19,"touch-temperature-published-r1"],[23,"paired-cue-interference-r19"]);
 expectedCases.push([1,"median-pattern-cortical-published"]);
+expectedCases.push([3,"potassium-return-to-baseline"],[7,"adie-separate-reflex-arcs-published"],[8,"crossed-cervical-published-r1"],[24,"two-sleep-pressures-r21"]);
 const caseKey=([id,caseId])=>id+"/"+caseId;
 if(cases.length!==expectedCases.length||new Set(cases.map(caseKey)).size!==cases.length||
     !expectedCases.every(entry=>cases.some(actual=>caseKey(actual)===caseKey(entry)))) {
@@ -115,7 +116,7 @@ const {batchPatientMedia}=load("content/virtual-patient-batch-media.ts");
 for (const [caseId,asset] of Object.entries(batchPatientMedia)) {
   for (const [language,code] of [["RU","ru"],["EN","en"],["KZ","kk"]]) {
     const data=getVirtualPatientScenario(asset.moduleId,language,caseId);
-    const expectedKind=[1,12,16,17,18,19,20].includes(asset.moduleId) ? "published-case" : "simulation";
+    const expectedKind=[1,7,8,12,16,17,18,19,20].includes(asset.moduleId) ? "published-case" : "simulation";
     if (!data?.stages.some(s=>s.id===asset.stageId) || data?.provenance?.kind!==expectedKind ||
          !(data?.provenance?.citations.length>0) ||
          data?.stages.some(step=>["response","feedback"].some(field=>

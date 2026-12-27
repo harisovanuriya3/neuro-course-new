@@ -27,6 +27,10 @@ import { m5R19, m5R19Id } from "./virtual-patient-m5-r19";
 import { m16R19, m16R19Id } from "./virtual-patient-m16-r19";
 import { m19R19, m19R19Id } from "./virtual-patient-m19-r19";
 import { m23R19, m23R19Id } from "./virtual-patient-m23-r19";
+import { m3R21, m3R21Id } from "./virtual-patient-m3-r21";
+import { m7R21, m7R21Id } from "./virtual-patient-m7-r21";
+import { m8R21, m8R21Id } from "./virtual-patient-m8-r21";
+import { m24R21, m24R21Id } from "./virtual-patient-m24-r21";
 import { m23Simulation, m23SimulationId } from "./virtual-patient-m23-simulation";
 import { m24Recorded, m24RecordedId } from "./virtual-patient-m24-recorded";
 import { withSimulationReferences } from "./virtual-patient-simulation-references";
@@ -538,11 +542,11 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   16: [{ id:m16R19Id, scenario:m16R19 }],
   19: [{ id:m19R19Id, scenario:m19R19 }],
   25: [{ id:m25BatchId, scenario:m25Batch }],
-  3: [{ id:m3CaseId, scenario:m3Case }],
+  3: [{ id:m3CaseId, scenario:m3Case }, { id:m3R21Id, scenario:m3R21 }],
   4: [{ id:m4CaseId, scenario:m4Case }],
   5: [{ id:m5CaseId, scenario:m5Case }, { id:m5R19Id, scenario:m5R19 }],
-  7: [{ id:m7CaseId, scenario:m7Case }],
-  8: [{ id:m8CaseId, scenario:m8Case }],
+  7: [{ id:m7CaseId, scenario:m7Case }, { id:m7R21Id, scenario:m7R21 }],
+  8: [{ id:m8CaseId, scenario:m8Case }, { id:m8R21Id, scenario:m8R21 }],
   9: [{ id:m9CaseId, scenario:m9Case }],
   10: [{ id:pontineCaseId, scenario:pontineCase }],
   11: [{ id:m11BatchId, scenario:m11Batch }],
@@ -555,7 +559,7 @@ const supplementalPatientCases: Record<number, { id:string; scenario:(language:L
   14: [{ id:m14SimulationId, scenario:m14Simulation }],
   21: [{ id:m21RecordedId, scenario:m21Recorded }, { id:m21SmellSimulationId, scenario:m21SmellSimulation }, { id:m21VestibularRecordedId, scenario:m21VestibularRecorded }],
   23: [{ id:m23SimulationId, scenario:m23Simulation }, { id:m23R19Id, scenario:m23R19 }],
-  24: [{ id:m24RecordedId, scenario:m24Recorded }],
+  24: [{ id:m24RecordedId, scenario:m24Recorded }, { id:m24R21Id, scenario:m24R21 }],
 };
 
 export function listVirtualPatientCases(moduleId: number, language: Language): {id:string; title:string; origin?: VirtualPatientProvenance["kind"]}[] {

@@ -69,4 +69,24 @@ export const batchPatientMedia: Record<string,Media> = {
   EN:{label:"Compare two types of findings",note:"The weakness map does not establish the site. Later test results are not yet shown.",rows:["Right finger movement difficulty was noticed on waking","Sensation was intact at examination"]},
   KZ:{label:"Екі түрлі деректі салыстырыңыз",note:"Әлсіздік картасы бұзылыс орнын анықтамайды. Кейінгі сынамалар әзірге көрсетілмейді.",rows:["Оянғанда оң қол саусақтарын қозғалту қиындағаны байқалды","Тексергенде сезімталдық сақталған"]},
  }},
+ "potassium-return-to-baseline":{moduleId:3,stageId:"vp-3-potassium-return-to-baseline-recovery",file:"m03-potassium-recovery-review",kind:"sequence",copy:{
+  RU:{label:"От одинакового пика к разным результатам",note:"Все значения модельные. Сравнивается доля исчезнувшего избытка относительно фона, а не процент всего калия.",rows:["Фон 3,0 мМ; пик 5,0 мМ в обеих моделях","Через 10 с: 3,3 и 4,2 мМ","Исчезло 85% и 40% первоначального избытка"]},
+  EN:{label:"Same peak, different recovery",note:"Simulated values. The percentages refer to the initial excess above baseline, not all potassium.",rows:["3.0 mM baseline and 5.0 mM peak in both models","At 10 s: 3.3 versus 4.2 mM","85% versus 40% of the initial excess cleared"]},
+  KZ:{label:"Шың мәні бірдей, қалпына келуі әртүрлі",note:"Мәндер модельдік. Пайыз барлық калийді емес, бастапқы деңгейден артық мөлшерді көрсетеді.",rows:["Екі үлгіде де бастапқы мән 3,0 мМ, шың мәні 5,0 мМ","10 секундта: 3,3 және 4,2 мМ","Бастапқы артық мөлшер 85% және 40% азайды"]},
+ }},
+ "adie-separate-reflex-arcs-published":{moduleId:7,stageId:"vp-7-adie-separate-reflex-arcs-published-arcs",file:"m07-separate-reflexes-review",kind:"sequence",copy:{
+  RU:{label:"Разные пробы проверяют разные связи",note:"Сопоставлены наблюдения из статьи; это не инструкция по диагностике.",rows:["На свет левый зрачок не сузился","При взгляде вблизи сузились оба зрачка","Ахиллов рефлекс отсутствовал с обеих сторон"]},
+  EN:{label:"Different tests probe different pathways",note:"The figures summarize published observations; they are not diagnostic instructions.",rows:["The left pupil did not constrict to light","Both pupils constricted on near gaze","The Achilles reflex was absent bilaterally"]},
+  KZ:{label:"Әртүрлі сынама әртүрлі жолдарды тексереді",note:"Мақаладағы бақылаулар салыстырылған. Бұл диагноз қою нұсқаулығы емес.",rows:["Жарыққа жауап ретінде сол қарашық тарылмады","Жақынға қарағанда екі қарашық та тарылды","Ахилл рефлексі екі жақта да болмады"]},
+ }},
+ "crossed-cervical-published-r1":{moduleId:8,stageId:"vp-08-crossed-cervical-published-r1-localization",file:"m08-crossed-tracts-review",kind:"sequence",copy:{
+  RU:{label:"Двигательные и чувствительные признаки по разным сторонам",note:"Это данные описанного осмотра. О состоянии задних столбов по этому отчёту судить нельзя.",rows:["Справа: слабость, спастичность и повышенные рефлексы","Слева: снижение болевой и температурной чувствительности ниже C5"]},
+  EN:{label:"Motor and sensory findings on opposite sides",note:"These are findings from the reported examination. Posterior-column function was not reported.",rows:["Right: weakness, spasticity and brisk reflexes","Left: reduced pain and temperature sensation below C5"]},
+  KZ:{label:"Қимыл және сезімталдық белгілері екі бөлек жақта",note:"Бұл сипатталған тексеру деректері. Артқы бағандардың қызметі мақалада көрсетілмеген.",rows:["Оң жақ: әлсіздік, спастика және рефлекстердің күшеюі","Сол жақ: C5 деңгейінен төмен ауырсыну мен температураны сезу төмендеген"]},
+ }},
+ "two-sleep-pressures-r21":{moduleId:24,stageId:"vp-24-two-sleep-pressures-r21-matrix",file:"m24-sleep-timing-review",kind:"sequence",copy:{
+  RU:{label:"Раздельное сравнение фазы суток и времени бодрствования",note:"Время засыпания модельное; это не рекомендации по режиму сна.",rows:["Биологический вечер: 29 мин после 8 ч и 16 мин после 16 ч бодрствования","Биологическая ночь: 17 мин после 8 ч и 7 мин после 16 ч"]},
+  EN:{label:"Separate the circadian phase from time awake",note:"The sleep-onset values are simulated; these are not sleep schedule recommendations.",rows:["Biological evening: 29 min after 8 h awake and 16 min after 16 h","Biological night: 17 min after 8 h and 7 min after 16 h"]},
+  KZ:{label:"Тәуліктік фазаны сергектік уақытынан ажырату",note:"Ұйқыға кету уақыты модельдік. Бұл ұйқы кестесіне қатысты кеңес емес.",rows:["Биологиялық кеш: 8 сағаттан кейін 29 мин, 16 сағаттан кейін 16 мин","Биологиялық түн: 8 сағаттан кейін 17 мин, 16 сағаттан кейін 7 мин"]},
+ }},
 };
