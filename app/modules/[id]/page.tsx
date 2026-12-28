@@ -1,3 +1,4 @@
+import TaskProgressLink from "../../../components/TaskProgressLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import CourseNavigation from "../../../components/CourseNavigation";
@@ -139,6 +140,7 @@ export default async function ModulePage({
       >
         <ModuleSidebar moduleNumber={moduleNumber} lang={lang} />
         <div style={{minWidth:0}}>
+        <TaskProgressLink moduleId={moduleNumber} language={lang} />
         {/* Верхняя строка */}
 
         <div

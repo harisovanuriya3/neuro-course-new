@@ -124,10 +124,6 @@ export default async function HomePage({
           ))}
         </nav>
 
-        <div style={{display:"grid",gridTemplateColumns:"repeat(2, minmax(0, 1fr))",gap:"clamp(6px, 1.5vw, 12px)",width:"100%",maxWidth:480,margin:"0 auto 24px"}}>
-          <Link href={loginHref(lang)} style={{padding:"12px 5px",minWidth:0,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#005b96",color:"#fff",fontWeight:800,textDecoration:"none"}}>{t.login}</Link>
-          <Link href={`/dashboard?lang=${lang}`} style={{padding:"12px 5px",minWidth:0,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#fff",color:"#005b96",border:"1px solid #b9d3e6",fontWeight:800,textDecoration:"none"}}>{t.dashboard}</Link>
-        </div>
 
         {/* Заголовок */}
         <div
@@ -157,9 +153,16 @@ export default async function HomePage({
             {t.subtitle}
           </p>
           <p>{interfaceText[lang].author}: {interfaceText[lang].authorName}</p>
-          <Link href={`/modules/1/objectives?lang=${lang}`} data-testid="guest-entry" style={{display:"inline-block",padding:"12px 16px",borderRadius:10,background:"#075681",color:"#fff",fontWeight:700,textDecoration:"none"}}>
-            {lang==="RU"?"Начать учиться без входа":lang==="KZ"?"Кірмей оқуды бастау":"Start learning without signing in"}
-          </Link>
+          <div className={styles.entryCards} data-testid="course-entries">
+            <Link href={`/modules/1/objectives?lang=${lang}`} data-testid="guest-entry">
+              <strong>{lang==="RU"?"Гостевой вход":lang==="KZ"?"Қонақ ретінде кіру":"Guest access"}</strong>
+              <span>{lang==="RU"?"Открыть учебник без регистрации":lang==="KZ"?"Оқулықты тіркелмей ашу":"Open the textbook without signing in"}</span>
+            </Link>
+            <Link href={loginHref(lang)} data-testid="student-entry">
+              <strong>{lang==="RU"?"Вход для студентов":lang==="KZ"?"Студенттерге кіру":"Student sign-in"}</strong>
+              <span>{lang==="RU"?"Войти в личный кабинет":lang==="KZ"?"Жеке кабинетке кіру":"Sign in to your dashboard"}</span>
+            </Link>
+          </div>
         </div>
 
         <section id="preface" className={styles.preface} aria-labelledby="preface-heading" data-testid="course-preface">
@@ -186,6 +189,11 @@ export default async function HomePage({
           <Link href={`/resources?lang=${lang}`} style={{padding:"14px 22px",minWidth:220,textAlign:"center",display:"flex",alignItems:"center",justifyContent:"center",fontSize:"clamp(12px, 2.8vw, 17px)",lineHeight:1.25,borderRadius:"10px",background:"#eaf7fb",color:"#005b96",border:"1px solid #8fc2d7",fontWeight:800,textDecoration:"none"}}>{lang === "RU" ? "Медиатека" : lang === "KZ" ? "Медиатека" : "Media library"}</Link>
         </nav>
 
+        <nav className={styles.modeLinks} aria-label={lang==="RU"?"Способ навигации":lang==="KZ"?"Навигация тәсілі":"Ways to browse"}>
+          <a href="#course">{lang==="RU"?"По модулям":lang==="KZ"?"Модульдер бойынша":"By module"}</a>
+          <Link href={`/sections?lang=${lang}`} data-testid="sections-entry">{lang==="RU"?"По разделам: теория, практика, задачи…":lang==="KZ"?"Бөлімдер бойынша: теория, практика, есептер…":"By section: theory, practice, cases…"}</Link>
+          <Link href={`/modules/1/progress?lang=${lang}`} data-testid="course-progress-entry">{lang==="RU"?"Панель выполнения заданий":lang==="KZ"?"Тапсырмалардың орындалуы":"Task progress"}</Link>
+        </nav>
         <section id="course" aria-labelledby="course-contents">
         <header className={styles.prefaceContents}>
           <h2 id="course-contents">{intro.contents}</h2>

@@ -1,0 +1,9 @@
+.panel { margin: 12px 0; padding: 12px; border: 1px solid #9bbdb4; border-radius: 12px; background: #f5faf7; min-width: 0; max-width: 100%; box-sizing: border-box; }
+.summary { cursor: pointer; font-weight: 750; color: #20594e; min-height: 35px; }
+.body { min-width: 0; overflow-wrap: anywhere; margin-top: .55rem; font-size: .92rem; line-height: 1.55; color: #294a40; }
+.body p { margin-block: .4rem .68rem; }
+.language { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-block: .5rem; }
+.language a, .language select { padding: .35rem .55rem; border: 1px solid #78968d; border-radius: .4rem; background: white; color: #153b32; }
+.language a[aria-current=page] { font-weight: 750; background: #d7efe6; }
+.video { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 3/2; object-fit: contain; border-radius: 8px; background: #eef4f1; }
+.portrait { display: block; width: min(100%, 170px); height: auto; border-radius: .4rem; }

@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import type { Language } from "../content/course";
 
+import AccessibleVideoFrame from "./AccessibleVideoFrame";
+
 type Clip = {
   file: string;
   title: Record<Language, string>;
@@ -100,9 +102,9 @@ export default function TeacherVideoGallery({ moduleId, language }: { moduleId: 
       <p>{labels[language].captions}</p>
       {visible.map(clip => (
         <figure key={clip.file} style={{ margin: "1rem 0" }}>
-          <video controls playsInline preload="metadata" aria-label={clip.title[language]} style={{ width: "100%", maxWidth: 720, borderRadius: 12 }} src={`/media/teacher/${clip.file}`}>
+          <AccessibleVideoFrame language={language} sourceKey={clip.file}><video controls playsInline preload="metadata" aria-label={clip.title[language]} style={{ width: "100%", maxWidth: 720, borderRadius: 12 }} src={`/media/teacher/${clip.file}`}>
             {labels[language].play}
-          </video>
+          </video></AccessibleVideoFrame>
           <figcaption>
             <strong>{clip.title[language]}</strong>
             <p><strong>{labels[language].explanation}: </strong>{clip.explanation[language]}</p>

@@ -9,26 +9,27 @@ import styles from "./MediaContent.module.css";
 import OrganizationAnimation from "./OrganizationAnimation";
 import FoundationMediaAnimation from "./FoundationMediaAnimation";
 import TeacherVideoGallery from "./TeacherVideoGallery";
+import AccessibleVideoFrame from "./AccessibleVideoFrame";
 
 function durationLabel(seconds?: number) {
   if (seconds === undefined || !Number.isFinite(seconds) || seconds <= 0) return null;
   return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, "0")}`;
 }
 
-function Player({ block, ui }: { block: MediaBlock; ui: MediaLesson["ui"] }) {
+function Player({ block, ui, language }: { block: MediaBlock; ui: MediaLesson["ui"]; language: Language }) {
   const [failed, setFailed] = useState(false);
   const [duration, setDuration] = useState(block.source?.durationSeconds);
   const source = block.source;
   const hasVideo = Boolean(source?.videoUrl?.trim());
   return <>
     <div className={styles.player} data-player={hasVideo ? (failed ? "error" : "video") : "pending"}>
-      {hasVideo && !failed ? <video controls playsInline preload="metadata" src={source!.videoUrl} poster={source?.poster}
+      {hasVideo && !failed ? <AccessibleVideoFrame language={language} sourceKey={source?.videoUrl}><video controls playsInline preload="metadata" src={source!.videoUrl} poster={source?.poster}
         crossOrigin={source?.captions?.length ? "anonymous" : undefined}
         aria-label={block.title} aria-describedby={`${block.id}-transcript-label`}
         onError={() => setFailed(true)} onLoadedMetadata={event => setDuration(event.currentTarget.duration)}>
         {source?.captions?.map(track => <track key={`${track.srcLang}-${track.src}`} kind={track.kind ?? "captions"} src={track.src} srcLang={track.srcLang} label={track.label} default={track.default} />)}
         {ui.alternative}
-      </video> : <div className={styles.placeholder} role="group" aria-label={block.title}>
+      </video></AccessibleVideoFrame> : <div className={styles.placeholder} role="group" aria-label={block.title}>
         {source?.poster && <img src={source.poster} alt="" className={styles.poster} />}
         <p className={styles.status} role={failed ? "status" : undefined}>{failed ? ui.unavailable : ui.pending}</p>
         <p>{ui.alternative}</p>
@@ -85,7 +86,7 @@ export default function MediaContent({ lesson, moduleId, language }: { lesson: M
       {block.animation === "organization" ? <OrganizationAnimation key={language} language={language} />
         : block.animation === "foundation" ? <FoundationMediaAnimation key={`${moduleId}-${language}-${block.id}`} moduleId={Number(moduleId)} language={language} />
         : moduleId === "1" && !block.source?.videoUrl?.trim() ? <FoundationMediaAnimation key={`1-${language}-${block.id}`} moduleId={block.id === "synapse" ? 5 : block.id === "integration" ? 6 : 7} language={language} />
-        : <Player key={block.source?.videoUrl ?? "pending"} block={block} ui={ui} />}
+        : <Player key={block.source?.videoUrl ?? "pending"} block={block} ui={ui} language={language} />}
       <details className={styles.transcript}>
         <summary id={`${block.id}-transcript-label`}>{ui.transcript}</summary>
         {block.transcript.map((paragraph, i) => <p key={i}>{paragraph}</p>)}

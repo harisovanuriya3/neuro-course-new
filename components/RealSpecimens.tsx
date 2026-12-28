@@ -1,3 +1,4 @@
+import { FigureZoom } from "./FigureZoom";
 import Image from "next/image";
 import type { Language } from "../content/course";
 import styles from "./RealSpecimens.module.css";
@@ -62,13 +63,13 @@ export function OrganizationSpecimens({ language }: { language: Language }) {
     <h3>{c.title}</h3><p>{c.note}</p>
     <div className={styles.grid}>
       <figure className={styles.specimen}>
-        <Image src="/images/anatomy/brain-spinal-cord.jpg" width={1003} height={3232} alt={c.centralAlt} sizes="(max-width: 760px) 90vw, 360px" />
+        <FigureZoom language={language} clickToZoom><Image src="/images/anatomy/brain-spinal-cord.jpg" width={1003} height={3232} alt={c.centralAlt} sizes="(max-width: 760px) 90vw, 360px" /></FigureZoom>
         <figcaption><strong>{c.central}</strong><span>{c.centralDetail}</span>
           <a href={specimenSources.central} target="_blank" rel="noopener noreferrer">{c.source}: Z22, CC BY-SA 4.0</a>
         </figcaption>
       </figure>
       <figure className={styles.specimen}>
-        <Image src="/images/anatomy/peripheral-nerve.jpg" width={709} height={532} alt={c.peripheralAlt} sizes="(max-width: 760px) 90vw, 360px" />
+        <FigureZoom language={language} clickToZoom><Image src="/images/anatomy/peripheral-nerve.jpg" width={709} height={532} alt={c.peripheralAlt} sizes="(max-width: 760px) 90vw, 360px" /></FigureZoom>
         <figcaption><strong>{c.peripheral}</strong><span>{c.peripheralDetail}</span>
           <a href={specimenSources.peripheral} target="_blank" rel="noopener noreferrer">{c.source}: Jagiellonian University Medical College, CC BY-SA 3.0</a>
         </figcaption>
@@ -82,7 +83,7 @@ export function SynapseSpecimen({ language }: { language: Language }) {
   return <aside className={styles.panel} aria-label={c.synapseTitle}>
     <h3>{c.synapseTitle}</h3>
     <div className={styles.synapse}>
-      <Image src="/images/anatomy/neuromuscular-junction.jpg" width={433} height={289} alt={c.synapseAlt} sizes="(max-width: 760px) 90vw, 430px" />
+      <FigureZoom language={language} clickToZoom><Image src="/images/anatomy/neuromuscular-junction.jpg" width={433} height={289} alt={c.synapseAlt} sizes="(max-width: 760px) 90vw, 430px" /></FigureZoom>
       <div><p>{c.synapseDetail}</p><p><strong>{c.labels}</strong></p>
         <a href={specimenSources.synapse} target="_blank" rel="noopener noreferrer">{c.source}: National Institute of Mental Health, public domain</a>
       </div>

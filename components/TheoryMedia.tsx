@@ -3,6 +3,7 @@ import type { Language } from "../content/course";
 import OrganizationAnimation from "./OrganizationAnimation";
 import FoundationMediaAnimation from "./FoundationMediaAnimation";
 import EvokedPotentialInfographic from "./EvokedPotentialInfographic";
+import AccessibleVideoFrame from "./AccessibleVideoFrame";
 
 const copy = {
   RU: { title: "Увидеть механизм", intro: "Сначала рассмотрите последовательность событий, затем сопоставьте её с объяснением в тексте.", animation: "Открыть пошаговую анимацию", images: "Анатомия и лаборатория ниже", media: "Все медиаматериалы модуля", video: "Учебное видео", note: "Khan Academy · на английском языке. Подписи и пошаговое объяснение в учебнике доступны на выбранном языке.", watch: "Открыть видео и расшифровку у автора", unavailable: "Если встроенный проигрыватель недоступен, откройте видео у автора.", brain: "Препарат головного и спинного мозга: сравните их расположение и непрерывность. На этом обзорном фото отдельные ядра не размечены.", source: "Источник и лицензия", neuron: "Как работает нейрон", potential: "Как возникает и распространяется потенциал действия", synapse: "Передача сигнала через химический синапс" },
@@ -36,7 +37,7 @@ export default function TheoryMedia({ moduleId, language }: { moduleId: number; 
     </details>
     {video && <details style={{ marginTop: 18 }}><summary style={{ cursor: "pointer", fontWeight: 700 }}>{c.video}: {video.title}</summary>
       <p>{c.note}</p>
-      {moduleId === 4 && <iframe title={video.title} src="https://www.youtube-nocookie.com/embed/MZz4OUOyFvg" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" style={{ width: "100%", aspectRatio: "16/9", border: 0, borderRadius: 12 }} />}
+      {moduleId === 4 && <AccessibleVideoFrame language={language} sourceKey="khan-activity-potential"><iframe title={video.title} src="https://www.youtube-nocookie.com/embed/MZz4OUOyFvg" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" style={{ width: "100%", aspectRatio: "16/9", border: 0, borderRadius: 12 }} /></AccessibleVideoFrame>}
       <p><a href={video.url} target="_blank" rel="noopener noreferrer">{c.watch}</a></p>
       {moduleId === 4 && <p>{c.unavailable}</p>}
     </details>}

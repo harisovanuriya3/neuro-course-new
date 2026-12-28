@@ -1,3 +1,4 @@
+import { FigureZoom } from "./FigureZoom";
 import Link from "next/link";
 import type { Language, SectionLesson } from "../content/types";
 import TheoryMedia from "./TheoryMedia";
@@ -53,33 +54,21 @@ export default function SectionContent({ lesson, moduleId, language }: Props) {
           const src=selected.src;
           const caption=selected[language];
           return <figure id={Number(moduleId)===1?"theory-visuals":undefined} style={{margin:"12px 0 28px",padding:"clamp(12px,2vw,20px)",border:"1px solid #dce4eb",borderRadius:12,display:"grid",gridTemplateColumns:"minmax(0,1fr)",gap:14,alignItems:"start",background:"#f8fbfd"}}>
-            <a href={src} target="_blank" rel="noopener noreferrer" aria-label={caption} style={{display:"flex",justifyContent:"center",alignItems:"center",background:"#e9f3f7",borderRadius:10,padding:12,maxWidth:"100%"}}>
-              <img src={src} alt={caption} loading="lazy" style={{display:"block",width:"auto",maxWidth:"100%",height:"min(52vw,440px)",minHeight:240,objectFit:"contain",borderRadius:8}} />
-            </a>
+            <FigureZoom language={language} clickToZoom><img src={src} alt={caption} loading="lazy" decoding="async" style={{maxHeight:440,objectFit:"contain",borderRadius:8,background:"#e9f3f7"}} /></FigureZoom>
             <figcaption style={{fontSize:16,lineHeight:1.7,color:"#28495f"}}>
               <strong>{caption}</strong>
-              <p style={{margin:"12px 0 0"}}>{language==="RU"?"Рассмотрите препарат в увеличенном виде. Определите головной мозг, спинной мозг и их непрерывность. Изображение служит анатомическим ориентиром, а не схемой электрических сигналов.":language==="EN"?"Inspect the specimen at a larger scale. Identify the brain, spinal cord and their continuity. The image is an anatomical reference, not a map of electrical signaling.":"Препаратты үлкейтіп қараңыз. Бас миын, жұлынды және олардың жалғасуын анықтаңыз. Бұл электр сигналдарының сызбасы емес, анатомиялық бағдар."}</p>
+              <p style={{margin:"12px 0 0"}}>{({
+                1:{RU:"Найдите головной и спинной мозг и проследите, где они переходят друг в друга. Это анатомический препарат, а не схема проведения сигнала.",EN:"Identify the brain and spinal cord and trace their continuity. This is an anatomical specimen, not a diagram of signal conduction.",KZ:"Бас миы мен жұлынды тауып, олардың жалғасқан жерін белгілеңіз. Бұл сигналдың өткізілу сызбасы емес, анатомиялық препарат."},
+                2:{RU:"На поверхности головы видны электроды ЭЭГ. Они регистрируют разности потенциалов между точками отведения. На фото показана установка электродов, а не сама запись ЭЭГ.",EN:"The EEG electrodes on the scalp record potential differences between recording sites. The photograph shows electrode placement, not an EEG trace.",KZ:"Бас терісіндегі ЭЭГ электродтары тіркеу нүктелері арасындағы потенциалдар айырмасын өлшейді. Фотода ЭЭГ жазбасы емес, электродтардың орналасуы көрсетілген."},
+                3:{RU:"Рассмотрите пучки нервных волокон на поперечном срезе. Один пучок содержит множество аксонов; на снимке не показано тело отдельного нейрона.",EN:"Examine the bundles of nerve fibres in cross-section. Each bundle contains many axons; the image does not show the cell body of a single neuron.",KZ:"Көлденең кесіндідегі жүйке талшықтарының шоғырларын қараңыз. Әр шоғырда көптеген аксон бар; фотода жеке нейронның денесі көрсетілмеген."},
+                5:{RU:"Сопоставьте окончание аксона и мембрану мышечного волокна. Это периферический нервно-мышечный синапс. По микрофотографии нельзя судить о ходе потенциала действия.",EN:"Compare the axon terminal with the muscle-fibre membrane. This is a peripheral neuromuscular synapse. The micrograph does not show the time course of an action potential.",KZ:"Аксон ұшын және бұлшықет талшығының мембранасын салыстырыңыз. Бұл — шеткі жүйке-бұлшықет синапсы. Микрофотосурет әрекет потенциалының уақыт бойынша өзгеруін көрсетпейді."},
+              } as const)[Number(moduleId) as 1|2|3|5][language]}</p>
               {Number(moduleId) === 1 && <p style={{fontSize:13}}><a href="https://commons.wikimedia.org/wiki/File:Human_brain_and_spinal_cord.jpg" target="_blank" rel="noopener noreferrer">Z22 / Wikimedia Commons · CC BY-SA 4.0</a></p>}
               {Number(moduleId) === 2 && <p style={{fontSize:13}}><a href="https://commons.wikimedia.org/wiki/File:EEG_recording.jpg" target="_blank" rel="noopener noreferrer">Petter Kallioinen / Wikimedia Commons · CC BY-SA 3.0</a></p>}
             </figcaption>
           </figure>;
         })()}
-        {Number(moduleId) === 2 && (
-          <figure style={{margin:"12px 0 28px",padding:12,border:"1px solid #dce4eb",borderRadius:12}}>
-            <a href={`/images/module2/evoked-averaging-${language.toLowerCase()}.png`} target="_blank" rel="noopener noreferrer">
-              <img
-                src={`/images/module2/evoked-averaging-${language.toLowerCase()}.png`}
-                alt={language === "RU" ? "Схема усреднения вызванных потенциалов" : language === "EN" ? "Evoked potential averaging diagram" : "Шақырылған потенциалдарды орташалау сызбасы"}
-                loading="lazy"
-                style={{display:"block",width:"100%",height:"auto",maxHeight:520,objectFit:"contain",borderRadius:8}}
-              />
-            </a>
-            <figcaption style={{fontSize:14,marginTop:10,color:"#3c566a"}}>
-              {language === "RU" ? "Схема усреднения вызванных потенциалов" : language === "EN" ? "Evoked potential averaging diagram" : "Шақырылған потенциалдарды орташалау сызбасы"}
-            </figcaption>
-          </figure>
-        )}
-        <section id="theory-visuals" aria-label={language === "RU" ? "Анатомические изображения по теме" : language === "EN" ? "Anatomical images for this topic" : "Тақырыпқа қатысты анатомиялық суреттер"} style={{margin:"18px 0 28px"}}>
+        <section id={Number(moduleId)===1?"theory-anatomical-references":undefined} aria-label={language === "RU" ? "Анатомические изображения по теме" : language === "EN" ? "Anatomical images for this topic" : "Тақырыпқа қатысты анатомиялық суреттер"} style={{margin:"18px 0 28px"}}>
           <AnatomyReference moduleId={Number(moduleId)} language={language} />
           <AdvancedAnatomyReference moduleId={Number(moduleId)} language={language} />
         </section>

@@ -34,5 +34,5 @@ export function proxy(request: NextRequest) {
 export const config = {
   matcher: ["/_next/image", "/images/module1/virtual-patient-real.webp", "/images/module1/virtual-teacher-real.webp",
     "/neuro_recovery_verified_assets/:path*", "/", "/modules/:path*", "/modules-dynamic/:path*",
-    "/login", "/dashboard", "/calendar", "/resources", "/draw", "/exam", "/module-15-lab", "/module-16-lab", "/module-17-lab", "/module-18-lab"],
+    "/login", "/dashboard", "/calendar", "/resources", "/sections", "/draw", "/exam", "/module-15-lab", "/module-16-lab", "/module-17-lab", "/module-18-lab"],
 };

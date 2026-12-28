@@ -8,9 +8,11 @@ export type ContentBlock =
   | { type: "subheading"; text: string }
   | { type: "callout"; title: string; text: string };
 
+export type TheoryBlock = ContentBlock | { type: "theory-links"; items: { href: string; label: string }[] };
+
 export type Lesson = {
   title: string;
-  sections: { id?: string; title: string; blocks: ContentBlock[] }[];
+  sections: { id?: string; title: string; blocks: TheoryBlock[] }[];
   outcomes: { title: string; introduction: string; items: string[] };
   terms: { title: string; items: string[] };
 };

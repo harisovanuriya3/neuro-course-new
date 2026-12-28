@@ -1,0 +1,9 @@
+.panel{scroll-margin-top:150px;min-width:0;overflow-wrap:anywhere}
+.panel :is(button,select){max-width:100%;font:inherit}
+.panel button:not(:disabled){cursor:pointer}
+.panel :is(button,select,textarea,input):focus-visible{outline:3px solid #a94e09;outline-offset:3px}
+.panel button[aria-pressed=true],.primary{color:#fff;background:#085b81;border:2px solid #085b81;font-weight:750}
+.primary:disabled{opacity:.58;cursor:wait}
+.progress{position:sticky;top:74px;z-index:2;background:#fff;border:1px solid #ccd9e3;border-radius:12px;padding:12px;margin-bottom:18px;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.panel article{scroll-margin-block:140px 60px;min-width:0;overflow-wrap:anywhere}
+@media(max-width:780px){.progress{position:static}}

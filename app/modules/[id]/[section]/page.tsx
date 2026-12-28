@@ -1,3 +1,4 @@
+import TaskProgressLink from "../../../../components/TaskProgressLink";
 import StretchReflexFigure from "../../../../components/StretchReflexFigure";
 import OneMinuteRecall from "../../../../components/OneMinuteRecall";
 import { moduleOutcomes } from "../../../../content/preface";
@@ -139,6 +140,7 @@ export default async function SectionPage({
       >
         <ModuleSidebar moduleNumber={moduleNumber} currentSection={section} currentSectionTitle={getSectionTitle(section, lang)} lang={lang} />
         <div style={{ minWidth: 0 }}>
+        {section !== "progress" && <TaskProgressLink moduleId={moduleNumber} language={lang} />}
         <SectionProgressStrip moduleId={moduleNumber} current={section} language={lang} />
         <div
           style={{
@@ -344,7 +346,7 @@ export default async function SectionPage({
               )}
               {section === 'theory' && moduleNumber === 2 && <EvokedAveragingLab language={lang} />}
               {(section === 'theory' || section === 'practice' || section === 'media') && (
-                <div id="theory-visuals">
+                <div id={section === "theory" && moduleNumber === 1 ? "additional-theory-visuals" : "theory-visuals"}>
                   <FoundationVisual moduleId={moduleNumber} language={lang} />
                   <AnatomyReference moduleId={moduleNumber} language={lang} />
                   <AdvancedAnatomyReference moduleId={moduleNumber} language={lang} />
