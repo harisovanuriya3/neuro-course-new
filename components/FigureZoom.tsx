@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type ReactNode } from "react";
 import type { Language } from "../content/types";
 import styles from "./FigureZoom.module.css";
 
@@ -15,6 +15,8 @@ const labels = {
 export function FigureZoom({ language, children, clickToZoom = false }:{language:Language; children:ReactNode; clickToZoom?:boolean}) {
   const t = labels[language];
   const [step, setStep] = useState(0);
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setReady(true); }, []);
   const view = useRef<HTMLDivElement>(null);
   const isEnlarged = step > 0;
   const zoomIn = () => setStep(s => Math.min(s+1, scales.length-1));
@@ -31,15 +33,15 @@ export function FigureZoom({ language, children, clickToZoom = false }:{language
   }
   return <div className={styles.wrapper}>
     <div role="group" aria-label={t.tools} className={styles.controls}>
-      <button type="button" aria-label={t.less} title={t.less} onClick={zoomOut} disabled={!isEnlarged}>−</button>
+      <button type="button" aria-label={t.less} title={t.less} onClick={zoomOut} disabled={!ready || !isEnlarged}>−</button>
       <output aria-label={t.level} aria-live="polite">{scales[step]}%</output>
-      <button type="button" aria-label={t.more} title={t.more} onClick={zoomIn} disabled={step===scales.length-1}>+</button>
-      <button type="button" onClick={reset} disabled={!isEnlarged}>{t.reset}</button>
+      <button type="button" aria-label={t.more} title={t.more} onClick={zoomIn} disabled={!ready || step===scales.length-1}>+</button>
+      <button type="button" onClick={reset} disabled={!ready || !isEnlarged}>{t.reset}</button>
     </div>
     <div ref={view} className={styles.viewport} data-enlarged={isEnlarged} role="region" aria-label={t.view} tabIndex={0} onKeyDown={keyboard}>
       <div className={styles.canvas} style={{"--figure-width":`${scales[step]}%`} as CSSProperties}>
         {children}
-        {clickToZoom && !isEnlarged && <button type="button" className={styles.tap} aria-label={t.more} title={t.more} onClick={() => { zoomIn(); view.current?.focus({preventScroll:true}); }} />}
+        {clickToZoom && !isEnlarged && <button type="button" className={styles.tap} disabled={!ready} aria-label={t.more} title={t.more} onClick={() => { zoomIn(); view.current?.focus({preventScroll:true}); }} />}
       </div>
     </div>
     <small className={styles.help}>{t.help}</small>

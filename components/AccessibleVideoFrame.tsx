@@ -26,6 +26,8 @@ export default function AccessibleVideoFrame({ language, children, initialSize =
   const [speed, setSpeed] = useState(1);
   const [volume, setVolume] = useState(1);
   const [failed, setFailed] = useState(false);
+  const [ready, setReady] = useState(false);
+  useEffect(() => { setReady(true); }, []);
   const getVideo = useCallback(() => frame.current?.querySelector<HTMLVideoElement>("video") ?? null, []);
   useEffect(() => {
     const video = getVideo();
@@ -69,9 +71,9 @@ export default function AccessibleVideoFrame({ language, children, initialSize =
 
   return <div ref={frame} className={[styles.frame, className].filter(Boolean).join(" ")} data-video-size={size}>
     <div className={styles.bar} role="group" aria-label={t.controls} data-no-narration>
-      <button type="button" aria-pressed={size === "compact"} onClick={() => setSize("compact")}>{t.compact}</button>
-      <button type="button" aria-pressed={size === "normal"} onClick={() => setSize("normal")}>{t.normal}</button>
-      <button type="button" onClick={() => void fullscreen()}>{t.fullscreen}</button>
+      <button type="button" disabled={!ready} aria-pressed={size === "compact"} onClick={() => setSize("compact")}>{t.compact}</button>
+      <button type="button" disabled={!ready} aria-pressed={size === "normal"} onClick={() => setSize("normal")}>{t.normal}</button>
+      <button type="button" disabled={!ready} onClick={() => void fullscreen()}>{t.fullscreen}</button>
       {playbackControls && <>
         <label>{t.speed}{" "}<select value={speed} onChange={event => {
           const player = getVideo();

@@ -17,10 +17,11 @@ export default function PrefaceNarration({ language, lines, label }: {
 }) {
   const [voice, setVoice] = useState(language);
   const [failed, setFailed] = useState(false);
+  const [ready, setReady] = useState(false);
   const audio = useRef<HTMLAudioElement>(null);
   const isStarting = useRef(false);
   const t = copy[language];
-  useEffect(() => { setVoice(language); setFailed(false); }, [language]);
+  useEffect(() => { setVoice(language); setFailed(false); setReady(true); }, [language]);
   useEffect(() => {
     const pause = () => { if (!isStarting.current) audio.current?.pause(); };
     window.addEventListener("neuro-preface-audio-stop", pause);
@@ -32,7 +33,7 @@ export default function PrefaceNarration({ language, lines, label }: {
   const code = narrationTag[voice];
   return <section id="preface-narration" aria-label={label} data-testid="preface-narration" data-no-narration>
     <label className={styles.language}>{t.select}
-      <select aria-label={t.select} value={voice} onChange={event => {
+      <select aria-label={t.select} disabled={!ready} value={voice} onChange={event => {
         const next = event.currentTarget.value;
         if (next === "RU" || next === "EN" || next === "KZ") { audio.current?.pause(); setVoice(next); setFailed(false); }
       }}>{supportedNarrationLanguages.map(lang => <option key={lang} value={lang} lang={narrationTag[lang]}>{languageName[lang]}</option>)}</select>

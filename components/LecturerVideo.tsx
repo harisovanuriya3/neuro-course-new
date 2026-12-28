@@ -43,8 +43,9 @@ export default function LecturerVideo({ language = "RU", full = false }: { langu
   const t = labels[language];
   const [voice, setVoice] = useState<Language>(language);
   const [failed, setFailed] = useState(false);
+  const [ready, setReady] = useState(false);
   const video = useRef<HTMLVideoElement>(null);
-  useEffect(() => { setVoice(language); setFailed(false); }, [language]);
+  useEffect(() => { setVoice(language); setFailed(false); setReady(true); }, [language]);
   useEffect(() => {
     const pause = () => video.current?.pause();
     window.addEventListener("neuro-video-stop", pause);
@@ -60,7 +61,7 @@ export default function LecturerVideo({ language = "RU", full = false }: { langu
       <p>{full ? t.note : t.theoryNote}</p>
       {full ? <>
         <label className={styles.language}>{t.language}
-          <select aria-label={t.language} value={voice} onChange={event => {
+          <select aria-label={t.language} disabled={!ready} value={voice} onChange={event => {
             const next = event.currentTarget.value;
             if (next === "RU" || next === "EN" || next === "KZ") { video.current?.pause(); setVoice(next); setFailed(false); }
           }}>{supportedNarrationLanguages.map(lang => <option key={lang} value={lang} lang={narrationTag[lang]}>{languageName[lang]}</option>)}</select>
