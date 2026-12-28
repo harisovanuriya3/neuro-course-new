@@ -1,3 +1,4 @@
+import StretchReflexFigure from "../../components/StretchReflexFigure";
 import Link from "next/link";
 import ResourceLab from "../../components/ResourceLab";
 import DocumentLanguage from "../../components/DocumentLanguage";
@@ -148,6 +149,7 @@ export default async function ResourcesPage({ searchParams }: PageProps) {
                 <Link href={`/modules/${moduleId}/virtual-patient?lang=${lang}`}>{t.patient}</Link>
               </div>
 
+              {moduleId === 9 && <StretchReflexFigure language={lang} library />}
               <section className={styles.anatomyPanel} aria-label={t.anatomy}>
                 <AnatomyReference moduleId={moduleId} language={lang} />
                 <AdvancedAnatomyReference moduleId={moduleId} language={lang} />

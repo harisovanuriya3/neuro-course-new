@@ -1,3 +1,4 @@
+import StretchReflexFigure from "../../../../components/StretchReflexFigure";
 import OneMinuteRecall from "../../../../components/OneMinuteRecall";
 import { moduleOutcomes } from "../../../../content/preface";
 import LecturerVideo from "../../../../components/LecturerVideo";
@@ -334,6 +335,7 @@ export default async function SectionPage({
                 language={lang}
               />
               )}
+              {section === "theory" && moduleNumber === 9 && <StretchReflexFigure language={lang} />}
               {section === "theory" && moduleNumber <= 10 && <AuthorRestoredVisuals moduleId={moduleNumber} language={lang} />}
               {moduleNumber === 2 && ["theory","practice","cases","clinical"].includes(section) && (
                 <section aria-label={lang === "RU" ? "Восстановленные материалы модуля 2" : lang === "EN" ? "Restored module 2 materials" : "2-модульдің қалпына келтірілген материалдары"} style={{marginTop:28}}>
