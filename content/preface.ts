@@ -46,7 +46,7 @@ export const preface: Record<Language, PrefaceCopy> = {
       "В этом учебнике вы проследите, как нервная система воспринимает сигналы, объединяет их и управляет движением, ощущениями и поведением. Начните с темы, которая вам нужна, или откройте первый модуль.",
       "Сначала разберите механизм, затем проверьте его в лаборатории или на примере виртуального пациента. В тренировочных задачах дайте свой ответ до просмотра объяснения.",
     ],
-    speaker: "Иллюстрация виртуального наставника", voiceNote: "Предисловие читает голос вашего устройства, не запись автора.", listen: "Прослушать предисловие",
+    speaker: "Иллюстрация виртуального наставника", voiceNote: "Предисловие доступно на русском, казахском и английском. Это синтетическая озвучка, не запись голоса автора.", listen: "Прослушать предисловие",
     contents: "25 основных модулей", contentsHint: "Внутри каждого модуля сохранены 17 вспомогательных учебных разделов. Выберите тему, чтобы увидеть их.",
   },
   EN: {
@@ -55,7 +55,7 @@ export const preface: Record<Language, PrefaceCopy> = {
       "In this textbook, you’ll trace how the nervous system detects and integrates signals and controls movement, sensation, and behavior. Start with the topic you need, or open Module 1.",
       "Study the mechanism first, then test it in a lab or explore it with a virtual patient. In practice cases, try your own answer before opening the explanation.",
     ],
-    speaker: "Illustration of the virtual mentor", voiceNote: "Your device reads the preface aloud. This is not a recording of the author.", listen: "Listen to the preface",
+    speaker: "Illustration of the virtual mentor", voiceNote: "The preface is available in Russian, Kazakh and English. The narration is synthesized, not a recording of the author.", listen: "Listen to the preface",
     contents: "25 core modules", contentsHint: "Each module keeps its 17 supporting learning sections. Choose a topic to explore them.",
   },
   KZ: {
@@ -64,7 +64,7 @@ export const preface: Record<Language, PrefaceCopy> = {
       "Бұл оқулықта жүйке жүйесінің сигналдарды қабылдап, біріктіріп, қозғалысты, сезінуді және мінез-құлықты қалай басқаратынын қарастырасыз. Қажетті тақырыпты таңдаңыз немесе бірінші модульден бастаңыз.",
       "Алдымен механизмді түсініп алыңыз, содан кейін оны зертханада тексеріңіз немесе виртуалды пациент мысалында қарастырыңыз. Жаттығу тапсырмасында түсіндірмені ашпас бұрын өз жауабыңызды беріп көріңіз.",
     ],
-    speaker: "Виртуалды тәлімгердің иллюстрациясы", voiceNote: "Алғы сөзді құрылғыңыздың дауысы оқиды. Бұл автордың дауыс жазбасы емес.", listen: "Алғы сөзді тыңдау",
+    speaker: "Виртуалды тәлімгердің иллюстрациясы", voiceNote: "Алғы сөз қазақша, орысша және ағылшынша қолжетімді. Бұл автордың дауыс жазбасы емес, синтезделген дауыс.", listen: "Алғы сөзді тыңдау",
     contents: "25 негізгі модуль", contentsHint: "Әр модульдегі 17 қосымша оқу бөлімі сақталған. Оларды ашу үшін тақырыпты таңдаңыз.",
   },
 };

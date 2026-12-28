@@ -1,3 +1,6 @@
+import EEGSignalPath from "../../components/EEGSignalPath";
+import EvokedPotentialInfographic from "../../components/EvokedPotentialInfographic";
+import ReflexArcFigure from "../../components/ReflexArcFigure";
 import StretchReflexFigure from "../../components/StretchReflexFigure";
 import Link from "next/link";
 import ResourceLab from "../../components/ResourceLab";
@@ -149,6 +152,8 @@ export default async function ResourcesPage({ searchParams }: PageProps) {
                 <Link href={`/modules/${moduleId}/virtual-patient?lang=${lang}`}>{t.patient}</Link>
               </div>
 
+              {moduleId === 2 && <><EEGSignalPath language={lang} media/><EvokedPotentialInfographic language={lang} library/></>}
+              {moduleId === 7 && <ReflexArcFigure language={lang} library />}
               {moduleId === 9 && <StretchReflexFigure language={lang} library />}
               <section className={styles.anatomyPanel} aria-label={t.anatomy}>
                 <AnatomyReference moduleId={moduleId} language={lang} />

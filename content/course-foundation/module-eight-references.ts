@@ -43,7 +43,13 @@ export function createModuleEightReferences(language: Language, base: ReadingLes
   if (base.kind !== "references" || !base.sources) throw new Error("Module 8 references base missing");
   const copy = guidance[language];
   const sources = base.sources.map(item => {
-    if (item.title.startsWith("Guyton & Hall")) return { ...item, description: copy.guyton, links: [{ section: "theory" as const }] };
+    if (item.title.startsWith("Guyton & Hall")) return {
+      ...item,
+      title: "Guyton & Hall · Textbook of Medical Physiology, 13th ed.",
+      href: "https://books.google.com/books?vid=ISBN9781455770052",
+      description: copy.guyton + (language === "RU" ? " По ссылке карточка издания и ограниченный просмотр." : language === "EN" ? " The link is to an edition record with limited preview." : " Сілтеме басылым жазбасына және шектеулі алдын ала қарауға апарады."),
+      links: [{ section: "theory" as const }],
+    };
     if (item.title.startsWith("Ganong")) return { ...item, description: copy.ganong, links: [{ section: "theory" as const }] };
     if (item.title.startsWith("OpenStax · Sensory Perception")) return { ...item, description: copy.sensory, links: [{ section: "interactive" as const }] };
     if (item.title.startsWith("OpenStax · Motor Responses")) return { ...item, description: copy.motor, links: [{ section: "cases" as const }] };

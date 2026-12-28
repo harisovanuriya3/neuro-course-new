@@ -84,3 +84,14 @@
   .preface { grid-template-columns: minmax(0, 1fr); }
   .prefaceFigure { max-width: 240px; }
 }
+
+.entryCards{max-width:720px;margin:18px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
+.entryCards a{display:grid;gap:5px;align-content:center;min-height:84px;padding:10px 15px;border-radius:13px;border:2px solid #095981;color:#07476c;background:#f8fdff;text-decoration:none}
+.entryCards a:first-child{color:#fff;background:#095981}
+.entryCards strong{font-size:1.12rem}.entryCards span{font-size:.9rem}
+.entryCards a:focus-visible,.modeLinks a:focus-visible{outline:3px solid #aa500c;outline-offset:3px}
+.modeLinks{max-width:1080px;display:flex;flex-wrap:wrap;gap:8px;margin:18px auto}
+.modeLinks a{padding:10px 14px;border:1px solid #b8cfdd;background:#fff;border-radius:10px;color:#07476c;font-weight:700;text-decoration:none}
+.sectionShell article :is(table,pre){max-width:100%}
+.sectionShell article p{line-height:1.68}
+@media(max-width:780px){.sectionShell{padding-bottom:52px}}

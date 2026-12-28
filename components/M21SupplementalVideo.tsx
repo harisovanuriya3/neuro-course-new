@@ -4,6 +4,7 @@ import { useState } from "react";
 import { getEarlyClinicalMedia, getPatientMedia } from "../content/virtual-patient-batch-media";
 import type { Language } from "../content/course";
 import openings from "../content/patient-preview-openings.json";
+import AccessibleVideoFrame from "./AccessibleVideoFrame";
 import styles from "./UnifiedVirtualPatient.module.css";
 
 const copy = {
@@ -47,10 +48,12 @@ export default function M21SupplementalVideo({ moduleId, caseId, language, title
        {(["RU","EN","KZ"] as const).map(lang=><option key={lang} value={lang}>{languageName[lang]}</option>)}
      </select>
    </label>
+   <AccessibleVideoFrame language={language} sourceKey={path} burnedCaptions={batch?.burnedCaptions}>
    {previewIntro ? <div className={styles.previewFrame}>
      {!started && !failed && <span className={styles.previewCoverTitle} aria-hidden="true">{c.intro}</span>}
      {player}
    </div> : player}
+   </AccessibleVideoFrame>
    {failed&&<p role="status">{previewIntro ? c.previewFailed : c.failed}</p>}
    <details><summary>{previewIntro ? c.previewTranscript : c.transcript}</summary><p lang={previewIntro ? code : undefined} style={batch?.burnedCaptions ? {whiteSpace:"pre-line"} : undefined}>{transcript}</p></details>
  </section>;

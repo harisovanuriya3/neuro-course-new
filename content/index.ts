@@ -1,3 +1,5 @@
+import { applyModuleOneCentresPrimer } from "./course-foundation/module-one-centres-primer";
+import { revisedReadingSources } from "./course-foundation/revised-reading-sources";
 import { applyAuditedSpinalQuestions } from "./course-foundation/audited-spinal";
 import { fillSituationalCases } from "./course-foundation/case-gap-revisions";
 import { repairExplainedRoutes } from "./course-foundation/repair-explained-routes";
@@ -190,6 +192,8 @@ export function getLessonBeforeR14(moduleId: number, section: Section, language:
 
 export function getLesson(moduleId: number, section: Section, language: Language) {
   const original = getLessonBeforeR14(moduleId, section, language);
+  if (section === "references" && original?.kind === "references") return revisedReadingSources(original, moduleId, language);
+  if (moduleId === 1 && section === "theory" && original?.kind === "theory") return applyModuleOneCentresPrimer(original, language);
   if(section==="cases"&&original?.kind==="cases")return fillSituationalCases(original,moduleId,language);
   if(section==="tests"&&original?.kind==="tests"){
     const active=hasExplainedRevision(moduleId)

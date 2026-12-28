@@ -1,0 +1,13 @@
+.frame { width: 100%; max-width: 100%; min-width: 0; }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin-block-end: .55rem; }
+.bar button, .bar select { min-height: 38px; max-width: 100%; padding: .32rem .65rem; border: 1px solid #607982; border-radius: .4rem; background: #fff; color: #162e37; font: inherit; cursor: pointer; }
+.bar button[aria-pressed=true] { background: #124f5a; color: #fff; border-color: #124f5a; }
+.bar button:focus-visible, .bar select:focus-visible { outline: 3px solid #2451a0; outline-offset: 2px; }
+.picture { min-width: 0; max-width: 100%; }
+.frame[data-video-size=compact] .picture { max-width: min(75%, 270px); }
+.frame[data-video-size=compact] .picture video { max-height: 235px !important; }
+.frame[data-video-size=normal] .picture video { max-width: 100%; }
+.frame video:fullscreen { width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; object-fit: contain; }
+.note { font-size: .92em; margin-block: .45rem 0; }
+.bar input[type=range] { max-width: min(100%, 105px); vertical-align: middle; }
+.frame iframe:fullscreen { max-height: none; width: 100%; height: 100%; }

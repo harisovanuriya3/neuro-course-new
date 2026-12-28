@@ -1,0 +1,15 @@
+.figure {min-width:0; max-width:100%; margin:1.5rem 0; padding:clamp(.65rem,2.4vw,1.3rem); scroll-margin-top:6rem; border:1px solid #b8cdd8; border-radius:1rem; color:#173a50; background:#f9fcfe}
+.title {font-size:clamp(1.1rem,2.2vw,1.45rem); font-weight:800; line-height:1.3}
+.intro {margin:.4rem 0 .85rem; color:#3c5e70; line-height:1.5}
+.key,.signals {display:flex; flex-wrap:wrap; gap:.55rem 1.05rem; margin:.8rem 0; padding:0; list-style:none}
+.key li,.signals li {display:flex; gap:.38rem; align-items:baseline; min-width:0; font-size:.93rem; line-height:1.4}
+.key li span {flex:none; display:inline-grid; place-items:center; border:1px solid #476274; border-radius:50%; width:1.25rem; height:1.25rem; font-size:.77rem; font-weight:750}
+.signals li b {font-size:1.1rem; color:#1267a0}
+.signals li b[data-signal="1"] {color:#106e55}
+.signals li b[data-signal="2"] {color:#8e3f65}
+.signals li b[data-signal="3"] {color:#53677f}
+.notes {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:.6rem}
+.notes p {margin:.15rem 0; padding:.7rem; background:#edf6f4; border-left:3px solid #106e55; border-radius:.45rem; line-height:1.55}
+.notes p:nth-child(even) {background:#f9eff5; border-color:#8e3f65}
+.links {display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin-top:.8rem}
+.links a {color:#075583; text-decoration:underline; overflow-wrap:anywhere}

@@ -1,8 +1,8 @@
 import Link from "next/link";
-import type { ContentBlock, Lesson } from "../content/types";
+import type { TheoryBlock, Lesson } from "../content/types";
 import styles from "./LessonContent.module.css";
 
-function Block({ block }: { block: ContentBlock }) {
+function Block({ block }: { block: TheoryBlock }) {
   switch (block.type) {
     case "paragraph":
       return <p>{block.text}</p>;
@@ -12,6 +12,10 @@ function Block({ block }: { block: ContentBlock }) {
       return <ul>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>;
     case "callout":
       return <aside className={styles.idea}><h3>{block.title}</h3><p>{block.text}</p></aside>;
+    case "theory-links":
+      return <ul>{block.items.map(({ href, label }) => <li key={href}>
+        {href.startsWith("https://") ? <a href={href}>{label}</a> : <Link href={href}>{label}</Link>}
+      </li>)}</ul>;
   }
 }
 

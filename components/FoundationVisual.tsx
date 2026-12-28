@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { FigureZoom } from './FigureZoom';
 import type { Language } from '../content/course';
 import { createInteractiveLesson } from '../content/modules/1/interactive';
 import BalanceDiagram from './BalanceDiagram';
@@ -77,7 +78,7 @@ export default function FoundationVisual({ moduleId, language }: { moduleId: num
   if (moduleId === 9) return <div className={styles.visual}><SpinalRegulationLab language={language} /></div>;
   if (moduleId === 8) return <div className={styles.visual}><PathwayLab language={language} /></div>;
   if (moduleId === 7) return <div className={styles.visual}><ReflexLab language={language} /></div>;
-  if (moduleId === 6) return <div className={styles.visual}><IntegrationExperimentLab language={language} /><section><h2>{c.specimen}</h2><figure><div className={styles.photo}><Image src="/images/anatomy/neuromuscular-junction.jpg" alt={c.junction} fill sizes="(max-width: 600px) 80vw, 520px" /></div><figcaption><p>{c.junction}</p><a href="https://commons.wikimedia.org/wiki/File:Electron_micrograph_of_neuromuscular_junction_(cross-section).jpg">{c.source}</a> · National Institute of Mental Health · Public domain (US)</figcaption></figure></section></div>;
+  if (moduleId === 6) return <div className={styles.visual}><IntegrationExperimentLab language={language} /><section><h2>{c.specimen}</h2><figure><FigureZoom language={language} clickToZoom><Image src="/images/anatomy/neuromuscular-junction.jpg" alt={c.junction} width={433} height={289} sizes="(max-width: 600px) 80vw, 520px" style={{maxHeight:340,objectFit:"contain"}} /></FigureZoom><figcaption><p>{c.junction}</p><a href="https://commons.wikimedia.org/wiki/File:Electron_micrograph_of_neuromuscular_junction_(cross-section).jpg">{c.source}</a> · National Institute of Mental Health · Public domain (US)</figcaption></figure></section></div>;
   if (moduleId === 5) return <div className={styles.visual}><SynapseExperimentLab language={language} /></div>;
   if (moduleId === 4) return <div className={styles.visual}><MembraneElectrophysiologyLab language={language} /></div>;
   return null;

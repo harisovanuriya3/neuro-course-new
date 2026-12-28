@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { Language } from "../content/course";
+import AccessibleVideoFrame from "./AccessibleVideoFrame";
 import styles from "./UnifiedVirtualPatient.module.css";
 
 const clip = "/media/patients/m21-auditory-review-ru.mp4";
@@ -39,14 +40,14 @@ export default function AuditoryCaseVideo({ language }: { language: Language }) 
   return <section data-testid="vp-case-video" aria-label={c.title} className={styles.caseVideo}>
     <h4>{c.title}</h4>
     <p>{c.language}</p>
-    <video aria-label={c.title} controls playsInline preload="none" width={720} height={1280} onError={() => setFailed(true)}>
+    <AccessibleVideoFrame language={language} sourceKey={clip}><video aria-label={c.title} controls playsInline preload="none" width={720} height={1280} onError={() => setFailed(true)}>
       <source src={clip} type="video/mp4" onError={() => setFailed(true)} />
       {(["RU", "EN", "KZ"] as const).map((lang) => {
         const code = lang === "KZ" ? "kk" : lang.toLowerCase();
         return <track key={lang} kind={lang === "RU" ? "captions" : "subtitles"} srcLang={code}
           label={copy[lang].captions} src={`/media/patients/m21-auditory-review-${code}.vtt`} default={language === lang} />;
       })}
-    </video>
+    </video></AccessibleVideoFrame>
     {failed && <p role="status">{c.error}</p>}
     <details><summary>{c.text}</summary><p>{c.takeaway}</p></details>
   </section>;

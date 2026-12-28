@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {buildVersion} from "../lib/examVersion";
 import { objectiveExamResult } from "../lib/examResult";
 import type { Language } from "../content/course";
+import styles from "./ExamCenter.module.css";
 
 export type ExamQuestion = {
   id: string;
@@ -38,12 +39,15 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
  const [warning,setWarning]=useState("");
  const [hydrated,setHydrated]=useState(false);
  const [restored,setRestored]=useState(false);
+ const focusOnStart=useRef(false);
+ const statusCopy={RU:{loading:"Подготавливаю задания…",none:"Для выбранного блока нет заданий."},EN:{loading:"Getting the questions ready…",none:"No questions are available for this block."},KZ:{loading:"Тапсырмалар дайындалып жатыр…",none:"Таңдалған блокта тапсырма жоқ."}}[lang];
+ const count=bank.filter(q=>selectedModule===0||q.moduleId===selectedModule).length;
  const storageKey=`neuro-course:exam:${lang}:v4`;
  const {objective,correct,percent,pending,blocks:analysis}=useMemo(()=>objectiveExamResult(version??[],answers,written,sequences),[version,answers,written,sequences]);
  const resultCopy={
-  RU:{objective:"Результат по тестовым заданиям и последовательностям",pending:"Предварительный итог: письменные ответы требуют проверки преподавателем.",excluded:"Эти ответы не входят в автоматический результат.",noObjective:"Нет заданий с автоматической проверкой.",analysis:"Разбор автоматически проверенных заданий по блокам",model:"Модельный ответ для сравнения",review:"Ожидает проверки преподавателем"},
-  EN:{objective:"Result for multiple-choice and sequence items",pending:"Provisional result: written answers require teacher review.",excluded:"Written answers are not included in the automatically checked result.",noObjective:"There are no automatically checked items.",analysis:"Automatically checked items by block",model:"Model answer for comparison",review:"Awaiting teacher review"},
-  KZ:{objective:"Нұсқа таңдау және реттілік тапсырмаларының нәтижесі",pending:"Алдын ала қорытынды: жазбаша жауаптарды оқытушы тексеруі қажет.",excluded:"Жазбаша жауаптар автоматты нәтижеге кірмейді.",noObjective:"Автоматты тексерілетін тапсырмалар жоқ.",analysis:"Автоматты тексерілген тапсырмаларды блоктар бойынша талдау",model:"Салыстыруға арналған үлгі жауап",review:"Оқытушының тексеруін күтуде"},
+  RU:{objective:"Результат по тестовым заданиям и последовательностям",pending:"Предварительный итог: письменные ответы сохранены в этом браузере, но не отправлены преподавателю.",excluded:"Эти ответы не входят в автоматический результат.",noObjective:"Нет заданий с автоматической проверкой.",analysis:"Разбор автоматически проверенных заданий по блокам",model:"Модельный ответ для сравнения",review:"Требует проверки преподавателем"},
+  EN:{objective:"Result for multiple-choice and sequence items",pending:"Provisional result: written answers are saved in this browser but have not been sent to a teacher.",excluded:"Written answers are not included in the automatically checked result.",noObjective:"There are no automatically checked items.",analysis:"Automatically checked items by block",model:"Model answer for comparison",review:"Requires teacher review"},
+  KZ:{objective:"Нұсқа таңдау және реттілік тапсырмаларының нәтижесі",pending:"Алдын ала қорытынды: жазбаша жауаптар осы браузерде сақталды, бірақ оқытушыға жіберілген жоқ.",excluded:"Жазбаша жауаптар автоматты нәтижеге кірмейді.",noObjective:"Автоматты тексерілетін тапсырмалар жоқ.",analysis:"Автоматты тексерілген тапсырмаларды блоктар бойынша талдау",model:"Салыстыруға арналған үлгі жауап",review:"Оқытушының тексеруі қажет"},
  }[lang];
  useEffect(()=>{
    try{
@@ -68,15 +72,16 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
      else localStorage.setItem(storageKey,JSON.stringify({version,selectedModule,examSize,answers,written,sequences,finished}));
    }catch{/* Optional local storage */}
  },[hydrated,storageKey,version,selectedModule,examSize,answers,written,sequences,finished]);
+ function focusQuestion(id:string){
+   const card=document.getElementById(`exam-${id}`);
+   if(card instanceof HTMLElement){card.focus({preventScroll:true});card.scrollIntoView({block:"center"});}
+ }
  useEffect(()=>{
-   if(!hydrated||!version||finished)return;
-   const missing=version.find(q=>q.responseType==="written"?!written[q.id]?.trim():q.responseType==="sequence"?(sequences[q.id]?.length??0)!==(q.sequenceItems?.length??0):!answers[q.id]);
-   if(!missing)return;
-   const id=`exam-${missing.id}`;
-   requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({block:"center"}));
- },[hydrated,version,finished,answers,written,sequences]);
-
-
+   if(!focusOnStart.current||!version?.length)return;
+   focusOnStart.current=false;
+   const frame=requestAnimationFrame(()=>focusQuestion(version[0].id));
+   return ()=>cancelAnimationFrame(frame);
+ },[version]);
  const firstMissing=version?.find(q=>q.responseType==="written"?!written[q.id]?.trim():q.responseType==="sequence"?(sequences[q.id]?.length??0)!==(q.sequenceItems?.length??0):!answers[q.id]);
  const saveAttempt=()=>{
    if(!version)return;
@@ -89,25 +94,34 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
  };
  const finishAttempt=()=>{
    const missing=version?.find(q=>q.responseType==="written"?!written[q.id]?.trim():q.responseType==="sequence"?(sequences[q.id]?.length??0)!==(q.sequenceItems?.length??0):!answers[q.id]);
-   if(missing){setWarning(t.finishWarn);document.getElementById(`exam-${missing.id}`)?.scrollIntoView({behavior:"smooth",block:"center"});return;}
+   if(missing){setWarning(t.finishWarn);focusQuestion(missing.id);return;}
    setFinished(true);saveAttempt();window.scrollTo({top:0,behavior:"smooth"});
  };
- const begin=()=>{const pool=selectedModule===0?bank:bank.filter(q=>q.moduleId===selectedModule);setVersion(buildVersion(pool,Math.min(examSize,pool.length)));setAnswers({});setWritten({});setSequences({});setFinished(false);setWarning("");setRestored(false);window.scrollTo({top:0,behavior:"smooth"});};
- if(!version) return <section style={{marginTop:24,border:"2px solid #86aac4",borderRadius:16,padding:22}}>
-   <p><strong>{t.bank}: {bank.length} {t.items}.</strong></p><p>{lang==="RU"?"Доступно для выбранного блока:":lang==="EN"?"Available for the selected block:":"Таңдалған блок үшін қолжетімді:"} {bank.filter(q=>selectedModule===0||q.moduleId===selectedModule).length}</p><p>{t.format}</p>
+ const begin=()=>{
+   if(!hydrated||!count)return;
+   const pool=selectedModule===0?bank:bank.filter(q=>q.moduleId===selectedModule);
+   const next=buildVersion(pool,Math.min(examSize,pool.length));
+   if(!next.length){setWarning(statusCopy.none);return;}
+   focusOnStart.current=true;
+   setVersion(next);setAnswers({});setWritten({});setSequences({});setFinished(false);setWarning("");setRestored(false);
+ };
+
+ if(!version) return <section id="exam-setup" className={styles.panel} style={{marginTop:24,border:"2px solid #86aac4",borderRadius:16,padding:22}}>
+   <p><strong>{t.bank}: {bank.length} {t.items}.</strong></p><p>{lang==="RU"?"Доступно для выбранного блока:":lang==="EN"?"Available for the selected block:":"Таңдалған блок үшін қолжетімді:"} {count}</p><p>{t.format}</p>
    <label style={{display:"block",fontWeight:700,margin:"18px 0 8px"}}>{t.size}</label>
    <div style={{display:"flex",gap:10,flexWrap:"wrap",marginBottom:14}}>
-    <button type="button" aria-pressed={examSize===10} onClick={()=>setExamSize(10)} style={{padding:"9px 12px",borderRadius:9}}>{t.quick}</button>
-    <button type="button" aria-pressed={examSize===25} onClick={()=>setExamSize(25)} style={{padding:"9px 12px",borderRadius:9}}>{t.full}</button>
+    <button type="button" disabled={!hydrated} aria-pressed={examSize===10} onClick={()=>setExamSize(10)} style={{padding:"9px 12px",borderRadius:9}}>{t.quick}</button>
+    <button type="button" disabled={!hydrated} aria-pressed={examSize===25} onClick={()=>setExamSize(25)} style={{padding:"9px 12px",borderRadius:9}}>{t.full}</button>
    </div>
-   <label style={{display:"block",fontWeight:700,margin:"18px 0 8px"}}>{t.choose}</label>
-   <select value={selectedModule} onChange={e=>setSelectedModule(Number(e.target.value))} style={{width:"100%",maxWidth:760,padding:"12px",borderRadius:10,marginBottom:16}}>
+   <label htmlFor="exam-module" style={{display:"block",fontWeight:700,margin:"18px 0 8px"}}>{t.choose}</label>
+   <select id="exam-module" disabled={!hydrated} value={selectedModule} onChange={e=>setSelectedModule(Number(e.target.value))} style={{width:"100%",maxWidth:760,padding:"12px",borderRadius:10,marginBottom:16}}>
     <option value={0}>{t.all}</option>
     {[...new Map(bank.map(q=>[q.moduleId,q.moduleTitle])).entries()].sort((a,b)=>a[0]-b[0]).map(([id,title])=><option key={id} value={id}>{id}. {title}</option>)}
    </select><br/>
-   <button onClick={begin} style={{padding:"12px 18px",borderRadius:10,cursor:"pointer",fontWeight:700}}>{t.start}</button>
+   <button type="button" className={styles.primary} data-testid="exam-start" onClick={begin} disabled={!hydrated||!count} style={{padding:"12px 18px",borderRadius:10}}>{t.start}</button>
+   {(!hydrated||(!count)||warning)&&<p role="status">{!hydrated?statusCopy.loading:warning||statusCopy.none}</p>}
  </section>;
- if(finished) return <section style={{marginTop:24}}>
+ if(finished) return <section id="exam-setup" className={styles.panel} style={{marginTop:24}}>
    <div style={{border:"2px solid #86aac4",borderRadius:16,padding:22}}>
     <h2>{t.result}</h2>
     <p data-testid="exam-objective-result"><strong>{resultCopy.objective}:</strong> {percent===null?resultCopy.noObjective:`${correct}/${objective} (${percent}%)`}</p>
@@ -120,7 +134,7 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
    </div>
    <h2 style={{marginTop:30}}>{t.review}</h2>
    {version.map((q,i)=>{const a=answers[q.id]; const ok=a===q.correctAnswer; const find=(id:string)=>q.options.find(o=>o.id===id)?.text;
-    return <article id={`exam-${q.id}`} key={q.id} style={{border:"1px solid #ccd9e3",borderRadius:14,padding:18,margin:"14px 0",overflowWrap:"anywhere",minWidth:0}}>
+    return <article id={`exam-${q.id}`} tabIndex={-1} key={q.id} style={{border:"1px solid #ccd9e3",borderRadius:14,padding:18,margin:"14px 0",overflowWrap:"anywhere",minWidth:0}}>
       <div style={{fontSize:14,opacity:.75}}>{t.question} {i+1} · {t.module} {q.moduleId}: {q.moduleTitle}{q.taskType==="situation"?` · ${t.situation}`:""}</div>
       <h3>{q.prompt}</h3>
       {q.responseType==="written"?<>
@@ -144,13 +158,13 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
       </>}
     </article>})}
  </section>;
- return <section style={{marginTop:24}}>
+ return <section id="exam-setup" className={styles.panel} style={{marginTop:24}}>
    {hydrated&&restored&&<p role="status" style={{fontWeight:700,color:"#49697c"}}>{t.resume}</p>}
-   <div style={{position:"sticky",top:0,zIndex:2,background:"white",border:"1px solid #ccd9e3",borderRadius:12,padding:12,marginBottom:18}}>
+   <div className={styles.progress}>
     <strong>{t.answered}: {version.filter(q=>q.responseType==="written"?Boolean(written[q.id]?.trim()):q.responseType==="sequence"?(sequences[q.id]?.length??0)===(q.sequenceItems?.length??0):Boolean(answers[q.id])).length}/{version.length}</strong>
-    {firstMissing&&<button type="button" onClick={()=>document.getElementById(`exam-${firstMissing.id}`)?.scrollIntoView({behavior:"smooth",block:"center"})} style={{marginLeft:12,padding:"7px 10px",borderRadius:8,cursor:"pointer"}}>{t.jump}</button>}
+    {firstMissing&&<button type="button" onClick={()=>focusQuestion(firstMissing.id)} style={{marginLeft:12,padding:"7px 10px",borderRadius:8,cursor:"pointer"}}>{t.jump}</button>}
    </div>
-   {version.map((q,i)=><article id={`exam-${q.id}`} key={q.id} style={{border:"1px solid #ccd9e3",borderRadius:14,padding:18,margin:"14px 0"}}>
+   {version.map((q,i)=><article id={`exam-${q.id}`} tabIndex={-1} key={q.id} style={{border:"1px solid #ccd9e3",borderRadius:14,padding:18,margin:"14px 0"}}>
     <div style={{fontSize:14,opacity:.75}}>{t.question} {i+1} {t.of} {version.length} · {t.module} {q.moduleId}: {q.moduleTitle}{q.taskType==="situation"?` · ${t.situation}`:""}</div>
     <h3>{q.prompt}</h3>
     {q.responseType==="written"?<><p><strong>{lang==="RU"?"Письменный ответ: напишите простыми шагами — что изменилось, почему и что получилось.":lang==="EN"?"Written answer: explain in simple steps — what changed, why, and what happened.":"Жазбаша жауап: қарапайым қадамдармен жазыңыз — не өзгерді, неліктен және не болды."}</strong></p><textarea aria-label={lang==="RU"?`Письменный ответ на вопрос ${i+1}`:lang==="EN"?`Written answer to question ${i+1}`:`${i+1}-сұраққа жазбаша жауап`} rows={7} value={written[q.id]??""} onChange={e=>setWritten(v=>({...v,[q.id]:e.target.value}))} style={{width:"100%",maxWidth:"100%",boxSizing:"border-box",padding:12,borderRadius:10,resize:"vertical"}} /></>:q.responseType==="sequence"?<div>

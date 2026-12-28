@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AccessibleVideoFrame from "./AccessibleVideoFrame";
 import type { Language } from "../content/course";
 import { listVirtualPatientCases } from "../content/virtual-patients";
 import { batchPatientMedia } from "../content/virtual-patient-batch-media";
@@ -35,10 +36,10 @@ export default function ExerciseVideoShelf({language}:{language:Language}){
     <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(min(100%,230px),1fr))",gap:14}}>
       {cards.map(c=><article key={c.id} style={{padding:10,background:"white",borderRadius:10,border:"1px solid #c8ddd5"}}>
         <h3 style={{marginTop:0}}>{c.title}</h3>
-        <video aria-label={c.title} controls playsInline preload="none" poster={`/media/patients/${c.stem}-intro-poster.webp`} style={{width:"100%",aspectRatio:"16/9",display:"block",background:"#193c4a"}}>
+        <AccessibleVideoFrame language={language} sourceKey={c.stem+"-"+code}><video aria-label={c.title} controls playsInline preload="none" poster={`/media/patients/${c.stem}-intro-poster.webp`} style={{width:"100%",aspectRatio:"16/9",display:"block",background:"#193c4a"}}>
           <source src={`/media/patients/${c.stem}-intro-${code}.mp4`} type="video/mp4"/>
           <track kind="captions" srcLang={code} label={t.cc} src={`/media/patients/${c.stem}-intro-${code}.vtt`} />
-        </video>
+        </video></AccessibleVideoFrame>
         <p><Link href={`/modules/${c.moduleId}/virtual-patient?lang=${language}&case=${c.id}`}>{t.link}</Link></p>
       </article>)}
     </div>
