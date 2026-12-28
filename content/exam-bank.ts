@@ -1,3 +1,4 @@
+import { examAnchorParity } from "./exam-anchor-parity";
 import {physiologicalRelations} from "./physiological-relations";
 import type { Language } from "./course";
 import { modules } from "./course";
@@ -41,6 +42,22 @@ function firstModule(lang:Language){
   return q;
  });
 }
+
+// M2 anchor item uses the same observation, construct and distractor order in each language.
+const EEG_OCULAR_TRANSLATIONS = {
+ EN: {
+  p:"On an EEG, large slow deflections appear at the same time as eye movements and disappear when the gaze is fixed. Which conclusion is best supported?",
+  c:"First check for an ocular artifact, because the change is linked to eye movement.",
+  w:["The waves must be cortical delta activity because they are slow.","They indicate epileptiform activity regardless of recording conditions.","They are normal alpha activity that increases with eye movement."],
+  e:"The timing with eye movement and disappearance during fixation warrant checking for an ocular artifact before interpreting the deflections as brain activity.",
+ },
+ KZ: {
+  p:"ЭЭГ-де ірі баяу ауытқулар көз қимылымен қатар пайда болып, көзқарас бір нүктеге бекітілгенде жоғалады. Қай қорытынды неғұрлым негізді?",
+  c:"Алдымен көз қимылынан туындайтын артефактіні тексеру керек, өйткені өзгеріс көз қимылымен байланысты.",
+  w:["Толқындар баяу болғандықтан, бұл міндетті түрде ми қыртысының дельта-белсенділігі.","Тіркеу жағдайына қарамастан, бұл эпилептиформалық белсенділіктің белгісі.","Бұл көз қимылы кезінде күшейетін қалыпты альфа-ырғақ."],
+  e:"Ауытқулар көз қимылымен бір мезгілде пайда болып, көзқарас бекітілгенде жоғалады. Сондықтан оларды ми белсенділігі деп түсіндірмей тұрып, көз қимылынан болған артефактіні тексеру керек.",
+ },
+} as const;
 
 const RU_CORE:Record<number,{p:string;c:string;w:[string,string,string];e:string}>={
 2:{p:"На ЭЭГ крупные медленные отклонения появляются одновременно с движением глаз и исчезают при фиксации взгляда. Какой вывод наиболее обоснован?",c:"Сначала следует исключить окулографический артефакт, поскольку изменение связано с движением глаз.",w:["Это обязательно дельта-активность коры, потому что волны медленные.","Это признак эпилептиформной активности независимо от условий регистрации.","Это нормальный альфа-ритм, который усиливается при движении глаз."],e:"Связь отклонений с движением глаз и их исчезновение при фиксации взгляда указывают на необходимость проверки артефакта до физиологической интерпретации."},
@@ -93,20 +110,37 @@ export function sequenceQuestions(lang:Language):ExamBankQuestion[]{
    [["receptor",L("Рецептор","Receptor","Рецептор")],["afferent",L("Афферентное волокно","Afferent fiber","Афференттік талшық")],["center",L("Центральная интеграция","Central integration","Орталық интеграция")],["efferent",L("Эфферентное волокно","Efferent fiber","Эфференттік талшық")],["effector",L("Эффектор","Effector","Эффектор")]],
    L("Рефлекс требует рецепторного входа, афферентного пути, центральной обработки, эфферентного выхода и эффектора.","A reflex requires receptor input, an afferent pathway, central processing, efferent output, and an effector.","Рефлекс рецепторлық кірісті, афференттік жолды, орталық өңдеуді, эфференттік шығысты және эффекторды қажет етеді.")
   ),
-  makeSeq(10,"pupil",
-   L("Соберите дугу светового зрачкового рефлекса.","Build the pupillary light reflex pathway.","Қарашықтың жарық рефлексі доғасын құрастырыңыз."),
-   [["retina",L("Сетчатка","Retina","Торқабық")],["ii",L("Зрительный нерв II","Optic nerve II","Көру нерві II")],["pre",L("Претектальная область","Pretectal area","Претекталдық аймақ")],["ew",L("Ядро Эдингера–Вестфаля","Edinger–Westphal nucleus","Эдингер–Вестфаль ядросы")],["iii",L("Глазодвигательный нерв III","Oculomotor nerve III","Көз қимылдатқыш нерв III")],["pupil",L("Сужение зрачка","Pupil constriction","Қарашықтың тарылуы")]],
-   L("Афферентное звено идёт через II нерв к претектальной области, а парасимпатическое эфферентное — через ядро Эдингера–Вестфаля и III нерв.","The afferent limb travels through CN II to the pretectal area; the parasympathetic efferent limb passes through the Edinger–Westphal nucleus and CN III.","Афференттік бөлік II нерв арқылы претекталдық аймаққа, ал парасимпатикалық эфференттік бөлік Эдингер–Вестфаль ядросы және III нерв арқылы өтеді.")
+  makeSeq(10,"pupil-r2",
+   L("Расположите звенья светового зрачкового рефлекса: от освещения сетчатки до сужения зрачка освещённого глаза. Соберите одну эфферентную ветвь.","Order the pupillary light reflex from retinal illumination to constriction of the illuminated eye. Trace just one efferent branch.","Қарашықтың жарық рефлексі буындарын торқабыққа жарық түсуден бастап жарық түскен көздің қарашығы тарылғанға дейін реттеңіз. Бір эфференттік тармақты ғана көрсетіңіз."),
+   [
+    ["retina",L("Активация ганглиозных клеток сетчатки световым сигналом","Light-driven activation of retinal ganglion cells","Жарық сигналының торқабық ганглиоздық жасушаларын белсендіруі")],
+    ["ii",L("Зрительный нерв (II), перекрёст и зрительный тракт","Optic nerve (II), chiasm and optic tract","Көру жүйкесі (II), көру айқасы және көру тракты")],
+    ["pre",L("Претектальные ядра среднего мозга","Midbrain pretectal nuclei","Ортаңғы мидың претекталдық ядролары")],
+    ["ew",L("Преганглионарные нейроны ядра Эдингера–Вестфаля на стороне освещённого глаза","Preganglionic Edinger–Westphal neurons on the side of the illuminated eye","Жарық түскен көз жағындағы Эдингер–Вестфаль ядросының преганглионарлық нейрондары")],
+    ["iii",L("Преганглионарные волокна в составе глазодвигательного нерва (III)","Preganglionic fibers in the oculomotor nerve (III)","Көзқимылдатқыш жүйкенің (III) құрамындағы преганглионарлық талшықтар")],
+    ["ciliary-ganglion",L("Синапс в ресничном ганглии","Synapse in the ciliary ganglion","Кірпікшелі түйіндегі синапс")],
+    ["short-ciliary",L("Постганглионарные волокна в коротких ресничных нервах","Postganglionic fibers in the short ciliary nerves","Қысқа кірпікшелі жүйкелердегі постганглионарлық талшықтар")],
+    ["pupil",L("Сокращение сфинктера радужки и сужение зрачка","Iris sphincter contraction and pupil constriction","Нұрлы қабық сфинктерінің жиырылуы және қарашықтың тарылуы")]
+   ],
+   L("Претектальные ядра передают сигнал к ядрам Эдингера–Вестфаля с обеих сторон. От каждого ядра преганглионарные волокна идут в составе своего III нерва к ресничному ганглию, а постганглионарные идут по коротким ресничным нервам к сфинктеру. Поэтому в норме сужаются оба зрачка: освещённого глаза (прямая реакция) и второго глаза (содружественная реакция). Две эфферентные ветви работают параллельно, а не последовательно.","Pretectal nuclei relay the signal to Edinger–Westphal nuclei on both sides. On each side, preganglionic fibers travel in CN III to the ciliary ganglion, and postganglionic fibers reach the sphincter through the short ciliary nerves. Both pupils therefore normally constrict: in the illuminated eye (direct response) and in the other eye (consensual response). The two efferent branches act in parallel, not in series.","Претекталдық ядролар сигналды екі жақтағы Эдингер–Вестфаль ядроларына береді. Әр жақта преганглионарлық талшықтар III жүйкенің құрамында кірпікшелі түйінге жетеді, ал постганглионарлық талшықтар қысқа кірпікшелі жүйкелер арқылы сфинктерге барады. Сондықтан қалыптыда екі қарашық та тарылады: жарық түскен көзде тікелей жауап, екінші көзде қосарлас жауап байқалады. Екі эфференттік тармақ бірінен кейін бірі емес, қатар жұмыс істейді.")
   ),
   makeSeq(18,"language",
    L("Соберите упрощённую последовательность от понимания слова к его произнесению.","Build a simplified sequence from understanding a word to saying it.","Сөзді түсінуден оны айтуға дейінгі қарапайым ретті құрастырыңыз."),
    [["input",L("Слышим или читаем слово","Hear or read the word","Сөзді естиміз немесе оқимыз")],["meaning",L("Обрабатываем смысл","Process meaning","Мағынасын өңдейміз")],["plan",L("Формируем речевой план","Form a speech plan","Сөйлеу жоспарын құрамыз")],["motor",L("Создаём моторную программу речи","Create a motor speech program","Сөйлеудің моторлық бағдарламасын жасаймыз")],["output",L("Произносим слово","Produce the word","Сөзді айтамыз")]],
    L("Речь опирается на распределённую сеть: сенсорный анализ, смысловую обработку, планирование и моторную реализацию.","Language depends on a distributed network linking sensory analysis, meaning, planning, and motor output.","Сөйлеу сенсорлық талдау, мағыналық өңдеу, жоспарлау және моторлық орындауды байланыстыратын таралған желіге сүйенеді.")
   ),
-  makeSeq(22,"autonomic",
-   L("Соберите типичный вегетативный путь от рецептора до органа-мишени.","Build a typical autonomic pathway from receptor to target organ.","Рецептордан нысана мүшеге дейінгі типтік вегетативтік жолды құрастырыңыз."),
-   [["receptor",L("Висцеральный рецептор","Visceral receptor","Висцералдық рецептор")],["afferent",L("Висцеральный афферент","Visceral afferent","Висцералдық афферент")],["cns",L("Центральная интеграция","Central integration","Орталық интеграция")],["pre",L("Преганглионарный нейрон","Preganglionic neuron","Преганглионарлық нейрон")],["ganglion",L("Вегетативный ганглий","Autonomic ganglion","Вегетативтік ганглий")],["target",L("Орган-мишень","Target organ","Нысана мүше")]],
-   L("Вегетативный эфферентный путь обычно включает преганглионарный и постганглионарный этапы, в отличие от прямого соматического выхода к скелетной мышце.","Autonomic efferent output usually includes preganglionic and postganglionic stages, unlike direct somatic motor output to skeletal muscle.","Вегетативтік эфференттік жол әдетте преганглионарлық және постганглионарлық кезеңдерді қамтиды, бұл қаңқа бұлшықетіне тікелей соматикалық шығудан өзгеше.")
+  makeSeq(22,"autonomic-r2",
+   L("Расположите звенья типичного вегетативного рефлекса от висцерального рецептора до органа-мишени. Используйте обычный двухнейронный эфферентный путь.","Order a typical autonomic reflex from visceral receptor to target organ, using the usual two-neuron efferent pathway.","Висцералдық рецептордан нысана мүшеге дейінгі типтік вегетативтік рефлекс буындарын реттеңіз. Әдеттегі екі нейроннан тұратын эфференттік жолды қолданыңыз."),
+   [
+    ["receptor",L("Висцеральный рецептор","Visceral receptor","Висцералдық рецептор")],
+    ["afferent",L("Висцеральный афферент","Visceral afferent","Висцералдық афферент")],
+    ["cns",L("Центральная интеграция","Central integration","Орталық интеграция")],
+    ["pre",L("Преганглионарный нейрон и его аксон из ЦНС","Preganglionic neuron and its axon from the CNS","Преганглионарлық нейрон және оның ОЖЖ-ден шығатын аксоны")],
+    ["ganglion",L("Синапс в вегетативном ганглии","Synapse in an autonomic ganglion","Вегетативтік түйіндегі синапс")],
+    ["post",L("Аксон постганглионарного нейрона","Postganglionic neuron's axon","Постганглионарлық нейронның аксоны")],
+    ["target",L("Ответ органа-мишени","Target-organ response","Нысана мүшенің жауабы")]
+   ],
+   L("Тело преганглионарного нейрона находится в ЦНС. Его аксон образует синапс с постганглионарным нейроном в периферическом ганглии. Аксон второго нейрона передаёт сигнал к органу-мишени. Это типовая схема, а не правило для всех органов: мозговое вещество надпочечника получает прямой преганглионарный вход к хромаффинным клеткам.","The preganglionic neuron's cell body is in the CNS. Its axon synapses onto a postganglionic neuron in a peripheral ganglion. That second neuron's axon carries the signal to the target organ. This is the usual pattern, not a rule for every organ: preganglionic fibers act directly on chromaffin cells in the adrenal medulla.","Преганглионарлық нейронның денесі ОЖЖ-де орналасады. Оның аксоны шеткі түйінде постганглионарлық нейронмен синапс түзеді. Екінші нейронның аксоны сигналды нысана мүшеге жеткізеді. Бұл әдеттегі сызба, бірақ ол барлық мүшеге бірдей қолданылмайды: бүйрекүсті безінің милы қабатында преганглионарлық талшықтар хромаффиндік жасушаларға тікелей әсер етеді.")
   ),
   makeSeq(23,"conditioning",
    L("Соберите последовательность формирования простого условного рефлекса.","Build the sequence for forming a simple conditioned reflex.","Қарапайым шартты рефлекстің қалыптасу ретін құрастырыңыз."),
@@ -288,7 +322,8 @@ export function createExamBank(lang:Language):ExamBankQuestion[]{
   ]);
   for(let n=0;n<4;n++){
    const mode=n%4;
-   const core=lang==="RU" && n===0 ? RU_CORE[topic.id] : undefined;
+   const localized=n===0 && lang!=="RU" ? examAnchorParity[topic.id]?.[lang] : undefined;
+   const core=n!==0 ? undefined : lang==="RU" ? RU_CORE[topic.id] : topic.id===2 ? EEG_OCULAR_TRANSLATIONS[lang] : localized ? {p:localized[0],c:localized[1],w:localized.slice(2,5),e:localized[5]} : undefined;
    const q=core ? make(topic.id,title,n,core.p,core.c,[...core.w],core.e) : make(topic.id,title,n,prompts[mode],corrects[mode],wrongSets[mode],explanations[mode]);
    const lead=lang==="RU"?"Объясните простыми шагами: что изменилось, почему и к какому результату это приводит. ":lang==="EN"?"Explain in simple steps: what changed, why, and what result follows. ":"Қарапайым қадамдармен түсіндіріңіз: не өзгерді, неліктен және қандай нәтижеге әкеледі. ";
    q.writtenPrompt=lead+q.prompt;

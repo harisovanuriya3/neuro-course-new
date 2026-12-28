@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "rectifying-junction-r28",
+  "stageId": "vp-05-rectifying-junction-r28-swap",
+  "media": "m05-rectifying-junction-r28",
+  "draw": "r28-m5",
+  "published": false,
+  "credit": "Furshpan & Potter (1959) · doi:10.1113/jphysiol.1959.sp006143",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Сигнал между двумя клетками",
+    "en": "A signal between two cells",
+    "kk": "Екі жасуша арасындағы сигнал"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В двух пробах меняется сторона входного сигнала."
+    ],
+    "en": [
+      "Opening scene",
+      "The side receiving the input changes between two tests."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Екі сынамада кіріс сигналы берілетін жақ өзгереді."
+    ]
+  },
+  "ru": [
+    [
+      "Общий вход",
+      "Сдвиг 10 мВ в каждой пробе"
+    ],
+    [
+      "Клетка A → B",
+      "Ответ B: 4,0 мВ"
+    ],
+    [
+      "Клетка B → A",
+      "Ответ A: 0,5 мВ"
+    ]
+  ],
+  "en": [
+    [
+      "Matched input",
+      "10 mV step in each test"
+    ],
+    [
+      "Cell A → B",
+      "B response: 4.0 mV"
+    ],
+    [
+      "Cell B → A",
+      "A response: 0.5 mV"
+    ]
+  ],
+  "kk": [
+    [
+      "Бірдей кіріс",
+      "Әр сынамада 10 мВ ығысу"
+    ],
+    [
+      "A → B жасушасы",
+      "B жауабы: 4,0 мВ"
+    ],
+    [
+      "B → A жасушасы",
+      "A жауабы: 0,5 мВ"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения условны.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән шартты."
+  }
+}

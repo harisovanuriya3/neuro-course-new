@@ -1,0 +1,77 @@
+{
+  "moduleId": 18,
+  "caseId": "exact-and-approximate-number",
+  "expectedKind": "published-case",
+  "stageId": "vp-18-exact-and-approximate-number-contrast",
+  "media": "m18-exact-and-approximate-number-r35",
+  "draw": "r29-m18",
+  "published": true,
+  "credit": "Dehaene & Cohen (1991). Two mental calculation systems: a case study of severe acalculia with preserved approximation. PMID 1723179",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Решения и проверки чисел",
+    "en": "Solving and checking numbers",
+    "kk": "Сандарды есептеу және тексеру"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В опубликованном наблюдении сопоставляются ответы на разные задания с числами."
+    ],
+    "en": [
+      "Opening",
+      "A published case compares responses across different number tasks."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған жағдайда сандармен орындалған әртүрлі тапсырмалардың жауаптары салыстырылады."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Проверка равенства",
+      "В отчёте пациент ошибочно принял равенство 2 + 2 = 5 за верное."
+    ],
+    [
+      "Сильно отличающийся результат",
+      "В том же случае равенство 2 + 2 = 9 было легко отвергнуто."
+    ],
+    [
+      "Сопоставление двух задач",
+      "При одинаковых слагаемых ответ 5 приняли, а ответ 9 отвергли."
+    ]
+  ],
+  "en": [
+    [
+      "Checking an equation",
+      "In the report, the patient incorrectly accepted 2 + 2 = 5 as true."
+    ],
+    [
+      "A grossly discrepant answer",
+      "In the same case, 2 + 2 = 9 was readily rejected."
+    ],
+    [
+      "Comparing the two judgments",
+      "With the same operands, five was accepted and nine rejected."
+    ]
+  ],
+  "kk": [
+    [
+      "Теңдікті тексеру",
+      "Есепте пациент 2 + 2 = 5 теңдігін қателесіп дұрыс деп қабылдаған."
+    ],
+    [
+      "Айқын алшақ жауап",
+      "Сол жағдайда 2 + 2 = 9 теңдігі оңай теріске шығарылған."
+    ],
+    [
+      "Екі бағалауды салыстыру",
+      "Қосылғыштар бірдей болғанда бес қабылданып, тоғыз теріске шығарылды."
+    ]
+  ]
+}

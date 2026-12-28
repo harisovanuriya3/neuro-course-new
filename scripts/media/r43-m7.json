@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "the-return-of-the-heel",
+  "stageId": "vp-7-the-return-of-the-heel-timing",
+  "media": "m07-the-return-of-the-heel-r43",
+  "draw": "clinic-m7",
+  "published": false,
+  "credit": "Khurana et al., Ankle reflex photomotogram in thyroid dysfunctions (1990) · https://pubmed.ncbi.nlm.nih.gov/2391297/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Когда пятка возвращается",
+    "en": "When the heel returns",
+    "kk": "Өкше қайтқан кезде"
+  },
+  "intro": {
+    "ru": [
+      "Когда пятка возвращается",
+      "49-летняя женщина несколько месяцев мёрзнет и замечает, что стала медленнее ходить. При осмотре врач записывает движения обеих стоп."
+    ],
+    "en": [
+      "When the heel returns",
+      "A 49-year-old woman has felt cold for several months and walks more slowly. The clinician records movement of both ankles."
+    ],
+    "kk": [
+      "Өкше қайтқан кезде",
+      "49 жастағы әйел бірнеше айдан бері тоңғыш болып, баяу жүретінін байқаған. Дәрігер екі аяқ басының қимылын жазады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Нарастание жалоб",
+      "Зябкость, сухость кожи и утомление нарастали постепенно; резкой односторонней слабости не было."
+    ],
+    [
+      "Первая фаза движения",
+      "После удара по ахиллову сухожилию стопа быстро движется вниз, но затем возвращается медленно с обеих сторон."
+    ],
+    [
+      "Сопоставимые записи",
+      "При одинаковом положении и согревании начальная задержка сопоставима, а время до половины расслабления у пациентки дольше контрольного."
+    ]
+  ],
+  "en": [
+    [
+      "Symptom progression",
+      "Cold intolerance, dry skin and fatigue progressed gradually, without abrupt unilateral weakness."
+    ],
+    [
+      "First movement phase",
+      "After Achilles percussion the foot moves down quickly, then returns slowly on both sides."
+    ],
+    [
+      "Matched recordings",
+      "With matched posture and warming, onset latency is comparable but the time to half relaxation is longer for the patient."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағымның күшеюі",
+      "Тоңғыштық, тері құрғауы және шаршау біртіндеп артқан; кенет біржақты әлсіздік болмаған."
+    ],
+    [
+      "Қимылдың бірінші кезеңі",
+      "Ахилл сіңірін соққанда аяқ басы тез төмен түседі, кейін екі жақта да баяу қайтады."
+    ],
+    [
+      "Салыстырмалы жазбалар",
+      "Қалып пен жылылық теңестірілгенде бастапқы кідіріс шамалас, ал пациенттің жартылай босаңсу уақыты ұзағырақ."
+    ]
+  ]
+}

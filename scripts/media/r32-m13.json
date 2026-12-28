@@ -1,0 +1,77 @@
+{
+  "moduleId": 13,
+  "caseId": "split-belt-reactive-predictive-r32",
+  "stageId": "vp-13-split-belt-reactive-predictive-r32-restore",
+  "media": "m13-split-belt-reactive-predictive-r32",
+  "draw": "r29-m13",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Morton & Bastian (2006), PMID 16957067; fictional model",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два ряда шагов",
+    "en": "Two rows of steps",
+    "kk": "Екі қадам қатары"
+  },
+  "intro": {
+    "ru": [
+      "Два ряда шагов",
+      "Проследите, как меняются несколько показателей шага в учебной модели."
+    ],
+    "en": [
+      "Two rows of steps",
+      "Track several stepping measures as conditions change in a teaching model."
+    ],
+    "kk": [
+      "Екі қадам қатары",
+      "Оқу моделінде қадам көрсеткіштерінің өзгерісін бақылаңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Сразу",
+      "Опорная фаза быстро меняется."
+    ],
+    [
+      "Повторение",
+      "Асимметрия длины шагов уменьшается постепенно."
+    ],
+    [
+      "Равные скорости",
+      "Возникает временная обратная асимметрия."
+    ]
+  ],
+  "en": [
+    [
+      "Immediately",
+      "Stance timing changes rapidly."
+    ],
+    [
+      "Practice",
+      "Step-length asymmetry gradually shrinks."
+    ],
+    [
+      "Equal speeds",
+      "A transient opposite asymmetry appears."
+    ]
+  ],
+  "kk": [
+    [
+      "Бірден",
+      "Тірек фазасы жылдам өзгереді."
+    ],
+    [
+      "Қайталау",
+      "Қадам ұзындығының теңсіздігі біртіндеп азаяды."
+    ],
+    [
+      "Бірдей жылдамдық",
+      "Қарама-қарсы уақытша асимметрия пайда болады."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

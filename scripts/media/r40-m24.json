@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "cycling-insomnia-phase",
+  "stageId": "vp-24-cycling-insomnia-phase-drift",
+  "media": "m24-cycling-insomnia-phase-r40",
+  "draw": "r29-m24",
+  "published": true,
+  "credit": "Klein et al. (1993) · doi:10.1093/sleep/16.4.333",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Когда возвращается бессонница",
+    "en": "When insomnia returns",
+    "kk": "Ұйқысыздық қашан қайтады?"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Пациент без световосприятия много лет отмечал повторяющиеся периоды бессонницы, хотя час сна оставался регулярным."
+    ],
+    "en": [
+      "The opening scene",
+      "A patient without light perception reported years of cyclic insomnia despite keeping regular sleep hours."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жарықты қабылдамайтын пациент бірнеше жыл бойы тұрақты ұйқы кестесіне қарамастан қайталанатын ұйқысыздықты айтқан."
+    ]
+  },
+  "ru": [
+    [
+      "График и жалоба",
+      "При регулярном времени сна пациент переживал повторяющиеся периоды бессонницы."
+    ],
+    [
+      "Регулярное поведение, подвижная фаза",
+      "Физиологические ритмы имели периоды 24,22–24,27 часа при фиксированном 24-часовом расписании."
+    ],
+    [
+      "Зависимость сна от фазы",
+      "При одном времени сна его структура и выраженность жалоб менялись с внутренней фазой. Это наблюдение одного пациента, не указание для лечения."
+    ]
+  ],
+  "en": [
+    [
+      "Schedule and complaint",
+      "Insomnia recurred despite regular sleep hours."
+    ],
+    [
+      "Regular behavior, drifting phase",
+      "Physiological markers had periods of 24.22–24.27 hours despite a fixed 24-hour schedule."
+    ],
+    [
+      "Sleep depends on phase",
+      "At fixed sleep timing, sleep structure and symptom severity changed with internal phase. This is one observed patient, not treatment advice."
+    ]
+  ],
+  "kk": [
+    [
+      "Кесте және шағым",
+      "Ұйқы уақыты тұрақты болса да, ұйқысыздық қайталанған."
+    ],
+    [
+      "Тұрақты мінез-құлық, ығысатын фаза",
+      "Физиологиялық көрсеткіштердің кезеңі тұрақты 24 сағаттық кестеге қарамастан 24,22–24,27 сағат болған."
+    ],
+    [
+      "Ұйқының фазаға тәуелділігі",
+      "Ұйқы уақыты бірдей болса да, құрылымы мен шағым күші ішкі фазамен өзгерген. Бұл бір пациенттің бақылауы, емдеу нұсқауы емес."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

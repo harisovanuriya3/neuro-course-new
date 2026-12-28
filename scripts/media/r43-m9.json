@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "balance-with-eyes-closed",
+  "stageId": "vp-9-balance-with-eyes-closed-cervical",
+  "media": "m09-balance-with-eyes-closed-r43",
+  "draw": "clinic-m9",
+  "published": true,
+  "credit": "Gürsoy et al., Subacute Combined Degeneration of the Spinal Cord due to Different Etiologies and Improvement of MRI Findings (2013), case 3 · https://pmc.ncbi.nlm.nih.gov/articles/PMC3623262/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Равновесие без зрительной опоры",
+    "en": "Balance without visual support",
+    "kk": "Көру тірегінсіз тепе-теңдік"
+  },
+  "intro": {
+    "ru": [
+      "Равновесие без зрительной опоры",
+      "44-летняя женщина обратилась из-за усиливающегося покалывания в кистях и стопах. В карте есть пробы чувствительности, анализы и МРТ шеи."
+    ],
+    "en": [
+      "Balance without visual support",
+      "A 44-year-old woman presented with worsening tingling in hands and feet. Her record includes sensory testing, laboratory tests and cervical MRI."
+    ],
+    "kk": [
+      "Көру тірегінсіз тепе-теңдік",
+      "44 жастағы әйел қол мен аяқ басындағы үдей түскен шаншуға байланысты келген. Картада сезім сынақтары, талдаулар және мойын МРТ-сы бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "Динамика",
+      "Парестезии усиливались шесть недель; вовлечены кисти и стопы."
+    ],
+    [
+      "Что трудно почувствовать",
+      "В кистях и стопах снижены вибрационная и суставно-мышечная чувствительность; проба Ромберга положительна."
+    ],
+    [
+      "Шейная МРТ",
+      "На Т2 изображении шейного отдела сигнал повышен в задних столбах."
+    ]
+  ],
+  "en": [
+    [
+      "Time course",
+      "Paresthesias progressed over six weeks in hands and feet."
+    ],
+    [
+      "What is hard to sense",
+      "Vibration and joint-position sense were impaired in hands and feet; Romberg testing was positive."
+    ],
+    [
+      "Cervical MRI",
+      "On cervical T2 imaging, signal is increased in the posterior columns."
+    ]
+  ],
+  "kk": [
+    [
+      "Ағым",
+      "Парестезия алты апта үдеп, қол мен аяқ ұшын қамтыды."
+    ],
+    [
+      "Нені сезу қиын",
+      "Қол мен аяқта діріл және буын қалпы сезуі төмен; Ромберг сынағы оң."
+    ],
+    [
+      "Мойын МРТ-сы",
+      "Мойын T2 кескінінде артқы бағандар сигналы жоғары."
+    ]
+  ]
+}

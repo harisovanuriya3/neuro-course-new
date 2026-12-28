@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "following-the-moving-dot",
+  "stageId": "vp-13-following-the-moving-dot-dark",
+  "media": "m13-following-the-moving-dot-r51",
+  "draw": "clinic-m13",
+  "published": false,
+  "credit": "Waterston et al. (1992), A quantitative study of eye and head movements during smooth pursuit in patients with cerebellar disease · https://pubmed.ncbi.nlm.nih.gov/1422792/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Уходящая цель",
+    "en": "The moving target",
+    "kk": "Жылжымалы нысана"
+  },
+  "intro": {
+    "ru": [
+      "Уходящая цель",
+      "Вымышленная пациентка, 48 лет, теряет плавность взгляда при наблюдении за медленной целью."
+    ],
+    "en": [
+      "The moving target",
+      "A fictional 48-year-old loses smooth visual tracking of a slowly moving target."
+    ],
+    "kk": [
+      "Жылжымалы нысана",
+      "Ойдан шығарылған 48 жастағы пациент баяу нысананы бірқалыпты көзбен қадағалай алмайды."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Неподвижное и движущееся",
+      "Неподвижная метка чёткая, при её движении взгляд идёт рывками."
+    ],
+    [
+      "Голова неподвижна",
+      "С закреплённой головой глаз отстаёт от цели, затем догоняет её скачками."
+    ],
+    [
+      "Вращение без видимой цели",
+      "При повороте головы в темноте компенсаторное движение глаз сохраняется."
+    ]
+  ],
+  "en": [
+    [
+      "Still and moving",
+      "A still marker is clear, but tracking it in motion is jerky."
+    ],
+    [
+      "Head held still",
+      "With the head still, the eye lags and catches up in jumps."
+    ],
+    [
+      "Rotation without a visible target",
+      "Compensatory eye movement during head turns in darkness is preserved."
+    ]
+  ],
+  "kk": [
+    [
+      "Қозғалмайтын және қозғалатын",
+      "Тұрақты белгі анық, қозғалғанда көз селкілдеп ілеседі."
+    ],
+    [
+      "Бас қозғалмайды",
+      "Бас қозғалмағанда көз қалып, кейін нысанаға секіріп жетеді."
+    ],
+    [
+      "Көрінетін нысанасыз бұрылу",
+      "Қараңғыда бас бұрылғанда көздің өтемдік қимылы сақталады."
+    ]
+  ]
+}

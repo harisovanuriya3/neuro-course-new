@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "missed-one-side",
+  "stageId": "vp-14-missed-one-side-perfusion",
+  "media": "m14-missed-one-side-r43",
+  "draw": "clinic-m14",
+  "published": false,
+  "credit": "Sebastian et al., Aphasia or neglect after thalamic stroke and cortical hypoperfusion (2014) · https://pubmed.ncbi.nlm.nih.gov/25477859/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Не замечает слева",
+    "en": "Missing things on the left",
+    "kk": "Сол жақты байқамау"
+  },
+  "intro": {
+    "ru": [
+      "Не замечает слева",
+      "67-летний мужчина после острого события не замечает предметы слева от тарелки. Невролог сравнивает задания на внимание и два вида изображений."
+    ],
+    "en": [
+      "Missing things on the left",
+      "A 67-year-old man misses objects to the left of his plate after an acute event. The neurologist compares attention tasks and two types of imaging."
+    ],
+    "kk": [
+      "Сол жақты байқамау",
+      "67 жастағы ер адам жедел оқиғадан кейін табақтың сол жағындағы заттарды байқамайды. Невролог зейін сынақтары мен кескіннің екі түрін салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Жалоба семьи",
+      "Дома мужчина взял ложку справа, хотя нужная находилась слева; похожие пропуски слева повторяются."
+    ],
+    [
+      "Структурная запись",
+      "DWI показывает малый острый очаг в правом таламусе; острого коркового очага на этой последовательности не видят."
+    ],
+    [
+      "Сведения о кровотоке",
+      "Отдельная карта показывает задержку перфузии в правой теменной коре."
+    ]
+  ],
+  "en": [
+    [
+      "Family observation",
+      "At home he reached only to the right although the requested spoon was on the left; similar left-sided omissions recur."
+    ],
+    [
+      "Structural imaging",
+      "DWI shows a small acute right-thalamic lesion; no acute cortical lesion is seen on that sequence."
+    ],
+    [
+      "Perfusion findings",
+      "A separate map shows perfusion delay in right parietal cortex."
+    ]
+  ],
+  "kk": [
+    [
+      "Отбасының байқауы",
+      "Үйде керек қасық сол жақта болса да тек оңға қол созған; сол жақты өткізіп алуы қайталанады."
+    ],
+    [
+      "Құрылымдық кескін",
+      "DWI оң таламуста кіші жедел ошақты көрсетеді; бұл реттілікте жедел қыртыс ошағы көрінбейді."
+    ],
+    [
+      "Қан ағымы туралы дерек",
+      "Бөлек карта оң төбе қыртысында перфузияның кешігуін көрсетеді."
+    ]
+  ]
+}

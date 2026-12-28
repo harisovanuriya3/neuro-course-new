@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-07",
+  "stageId": "vp-4-vp42plus-m04-07-compare",
+  "media": "m04-vp42plus-m04-07-r54",
+  "draw": "clinic-m4",
+  "published": true,
+  "credit": "Karalok et al. (2018), Identification of a New de Novo Mutation Underlying Regressive Episodic Ataxia Type I. DOI 10.3389/fneur.2018.00587 · https://pmc.ncbi.nlm.nih.gov/articles/PMC6094999/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две минуты неустойчивой походки",
+    "en": "Two minutes of unsteady walking",
+    "kk": "Екі минуттық теңселген жүріс"
+  },
+  "intro": {
+    "ru": [
+      "Две минуты неустойчивой походки",
+      "Десятилетний мальчик во время некоторых коротких эпизодов внезапно начинает шататься, оставаясь в сознании. Семья принесла видеозаписи."
+    ],
+    "en": [
+      "Two minutes of unsteady walking",
+      "A 10-year-old boy has brief episodes of sudden unsteadiness while remaining responsive. His family brought home videos."
+    ],
+    "kk": [
+      "Екі минуттық теңселген жүріс",
+      "10 жастағы бала қысқа эпизодтарда кенет теңселеді, бірақ есі сақталады. Отбасы бейнежазба әкелген."
+    ]
+  },
+  "note": {
+    "ru": "Адаптация описанного случая: стадии и вопросы добавлены для обучения.",
+    "en": "Adapted from the published case; stages and questions are teaching additions.",
+    "kk": "Жарияланған жағдайға бейімделген; кезеңдер мен сұрақтар оқу үшін қосылған."
+  },
+  "ru": [
+    [
+      "Время события",
+      "Эпизоды начинались внезапно, продолжались 2–3 минуты; ребёнок мог отвечать."
+    ],
+    [
+      "Осмотр вне приступов",
+      "Вне приступов неврологический осмотр был нормальным; рутинные МРТ и ЭЭГ не показали отклонений."
+    ],
+    [
+      "Сопоставление с клеточным экспериментом",
+      "Вариант KCNA1 p.Gly311Asp даёт значительно меньший калиевый ток, чем канал сравнения."
+    ]
+  ],
+  "en": [
+    [
+      "Episode duration",
+      "Events began abruptly, lasted 2–3 minutes and allowed appropriate responses."
+    ],
+    [
+      "Between events",
+      "Interval examination was normal, and routine MRI and EEG were unremarkable."
+    ],
+    [
+      "Correlating with the cell experiment",
+      "KCNA1 p.Gly311Asp yields markedly smaller potassium current than the reference channel."
+    ]
+  ],
+  "kk": [
+    [
+      "Оқиға ұзақтығы",
+      "Оқиға кенет басталып, 2–3 минутта аяқталған; бала жауап бере алған."
+    ],
+    [
+      "Ұстама арасы",
+      "Ұстама арасы неврологиялық тексеру қалыпты; әдеттегі МРТ мен ЭЭГ ауытқу көрсетпеген."
+    ],
+    [
+      "Жасушалық тәжірибемен салыстыру",
+      "KCNA1 p.Gly311Asp қалыпты арнадан әлдеқайда аз калий тогын өткізген."
+    ]
+  ]
+}

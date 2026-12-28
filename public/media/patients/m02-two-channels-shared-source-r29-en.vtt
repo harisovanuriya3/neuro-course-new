@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.511
+Both channels receive one 10 Hz signal
+without delay.
+
+00:00:05.736 --> 00:00:11.662
+For ideal shared mixing, coherence is 1
+and imaginary coherency is 0.
+
+00:00:12.879 --> 00:00:19.426
+25 ms at 10 Hz gives 90° and nonzero
+imaginary coherency.

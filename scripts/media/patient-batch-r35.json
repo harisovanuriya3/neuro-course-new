@@ -1,0 +1,732 @@
+{
+  "m8": {
+    "media": "m08-side-of-weakness-r35",
+    "published": true,
+    "credit": "Yamada et al. (2015) · doi:10.1186/s12883-015-0286-4",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Сторона слабости",
+      "en": "Side of weakness",
+      "kk": "Әлсіздік байқалған жақ"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сопоставьте две независимые записи."
+      ],
+      "en": [
+        "Opening",
+        "Compare two independent records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Екі тәуелсіз жазбаны салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Клиника",
+        "Слабость слева"
+      ],
+      [
+        "КТ и МРТ",
+        "Кровоизлияние в левую скорлупу"
+      ],
+      [
+        "Сравнение",
+        "Оба результата слева"
+      ]
+    ],
+    "en": [
+      [
+        "Clinical finding",
+        "Weakness on the left"
+      ],
+      [
+        "CT and MRI",
+        "Left putaminal hemorrhage"
+      ],
+      [
+        "Comparison",
+        "Both findings on the left"
+      ]
+    ],
+    "kk": [
+      [
+        "Клиникалық белгі",
+        "Сол жақтағы әлсіздік"
+      ],
+      [
+        "КТ және МРТ",
+        "Сол путаменге қан құйылу"
+      ],
+      [
+        "Салыстыру",
+        "Екі нәтиже де сол жақта"
+      ]
+    ],
+    "draw": "r29-m8",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m10": {
+    "media": "m10-facial-motion-in-context-r35",
+    "published": true,
+    "credit": "Töpper et al. (1995) · doi:10.1136/jnnp.58.6.732",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Движение лица в разных ситуациях",
+      "en": "Facial movement in context",
+      "kk": "Әртүрлі жағдайдағы бет қимылы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Сравните записи движения."
+      ],
+      "en": [
+        "Opening",
+        "Compare the movement records."
+      ],
+      "kk": [
+        "Басталуы",
+        "Қимыл жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Движение по просьбе",
+        "Левый угол рта опускался"
+      ],
+      [
+        "Верхняя часть лица",
+        "Движения относительно сохранены"
+      ],
+      [
+        "Непроизвольное сокращение",
+        "Мышцы рта активировались симметрично"
+      ]
+    ],
+    "en": [
+      [
+        "Movement on request",
+        "Left mouth corner drooped"
+      ],
+      [
+        "Upper face",
+        "Movement relatively spared"
+      ],
+      [
+        "Involuntary contraction",
+        "Symmetric mouth muscle activation"
+      ]
+    ],
+    "kk": [
+      [
+        "Өтініш бойынша қимыл",
+        "Ауыздың сол бұрышы салбырады"
+      ],
+      [
+        "Беттің жоғарғы бөлігі",
+        "Қимыл салыстырмалы сақталды"
+      ],
+      [
+        "Еріксіз жиырылу",
+        "Ауыз бұлшықеттері симметриялы белсенген"
+      ]
+    ],
+    "draw": "r29-m10",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "m12-handwriting-scale-speed-r35",
+    "published": true,
+    "credit": "Meenakshisundaram, Velmurugendran & Prabash (2013). Fast micrographia: An unusual but distinctive sign. https://doi.org/10.4103/0972-2327.112459",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Как менялась строка?",
+      "en": "How did the line change?",
+      "kk": "Жазу жолы қалай өзгерді?"
+    },
+    "intro": {
+      "ru": [
+        "Как менялась строка?",
+        "Сравните признаки письма с результатами других двигательных проб."
+      ],
+      "en": [
+        "How did the line change?",
+        "Compare handwriting findings with other movement observations."
+      ],
+      "kk": [
+        "Жазу жолы қалай өзгерді?",
+        "Жазу белгілерін басқа қимыл сынақтарының нәтижелерімен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Размер",
+        "Буквы были мелкими уже в начале."
+      ],
+      [
+        "Скорость",
+        "Письмо описано как быстрое."
+      ],
+      [
+        "По ходу строки",
+        "Буквы дальше не уменьшались."
+      ]
+    ],
+    "en": [
+      [
+        "Size",
+        "Letters were small from the start."
+      ],
+      [
+        "Speed",
+        "Writing was described as fast."
+      ],
+      [
+        "Across the line",
+        "Letters did not get progressively smaller."
+      ]
+    ],
+    "kk": [
+      [
+        "Өлшем",
+        "Әріптер басынан-ақ ұсақ болды."
+      ],
+      [
+        "Жылдамдық",
+        "Жазу жылдам деп сипатталды."
+      ],
+      [
+        "Жол бойымен",
+        "Әріптер әрі қарай біртіндеп кішіреймеген."
+      ]
+    ],
+    "draw": "r29-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-auditory-stages-r35",
+    "published": true,
+    "credit": "Lee, Park, Ahn & Heo (2017). Bilateral Sudden Hearing Difficulty Caused by Bilateral Thalamic Infarction. https://doi.org/10.3988/jcn.2017.13.1.107",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Две записи слуха",
+      "en": "Two hearing records",
+      "kk": "Естудің екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Две записи слуха",
+        "Сопоставьте ответы человека и вызванную электрическую запись."
+      ],
+      "en": [
+        "Two hearing records",
+        "Compare a person’s hearing responses with an evoked electrical record."
+      ],
+      "kk": [
+        "Естудің екі жазбасы",
+        "Адамның есту жауаптарын шақырылған электрлік жазбамен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Тоны",
+        "Выраженное снижение слуха с обеих сторон."
+      ],
+      [
+        "Речь",
+        "В речевой аудиометрии ответа не наблюдали."
+      ],
+      [
+        "Вызванная запись",
+        "Стволовые слуховые ответы были нормальными."
+      ]
+    ],
+    "en": [
+      [
+        "Tones",
+        "Marked bilateral hearing impairment."
+      ],
+      [
+        "Speech",
+        "No response in speech audiometry."
+      ],
+      [
+        "Evoked recording",
+        "Auditory brainstem responses were normal."
+      ]
+    ],
+    "kk": [
+      [
+        "Тондар",
+        "Екі жақтағы есту айқын төмендеген."
+      ],
+      [
+        "Сөйлеу",
+        "Сөйлеу аудиометриясында жауап байқалмаған."
+      ],
+      [
+        "Шақырылған жауап",
+        "Ми бағанының есту жауаптары қалыпты болған."
+      ]
+    ],
+    "draw": "r29-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-cue-similarity-gradient-r35",
+    "published": false,
+    "credit": "Lissek et al. (2008). Generalization of conditioned fear-potentiated startle in humans. PMID 18394587",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Серия фигур",
+      "en": "A series of shapes",
+      "kk": "Пішіндер қатары"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "На экране виртуальные пробы с фигурами разной величины."
+      ],
+      "en": [
+        "Opening",
+        "The display shows simulated trials with different-sized shapes."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Экранда көлемі әртүрлі пішіндермен виртуалды сынамалар көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "До обучения",
+        "До обучения все размеры дают показатель 2."
+      ],
+      [
+        "Два условных сигнала",
+        "Большой круг связан с условным неприятным исходом, малый — нет; после обучения значения 8 и 2 соответственно."
+      ],
+      [
+        "Три новых размера",
+        "От близкого к большому до близкого к малому кругу три новых размера дают 7, 5 и 3."
+      ]
+    ],
+    "en": [
+      [
+        "Before learning",
+        "Before learning, every size yields a value of 2."
+      ],
+      [
+        "Two learned cues",
+        "The large circle predicts a simulated adverse outcome, the small does not; post-training values are 8 and 2 respectively."
+      ],
+      [
+        "Three novel sizes",
+        "From closest to the large cue to closest to the small cue, three novel sizes yield 7, 5, and 3."
+      ]
+    ],
+    "kk": [
+      [
+        "Үйренуге дейін",
+        "Үйренуге дейін барлық көлем 2 мәнін береді."
+      ],
+      [
+        "Үйретілген екі белгі",
+        "Үлкен шеңбер шартты жағымсыз нәтижені болжайды, кіші шеңбер болжамайды; үйренуден кейінгі мәндер тиісінше 8 және 2."
+      ],
+      [
+        "Үш жаңа көлем",
+        "Үлкен белгіге ең жақыннан кішіге ең жақынға дейін үш жаңа көлем 7, 5 және 3 береді."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-exact-and-approximate-number-r35",
+    "published": true,
+    "credit": "Dehaene & Cohen (1991). Two mental calculation systems: a case study of severe acalculia with preserved approximation. PMID 1723179",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Решения и проверки чисел",
+      "en": "Solving and checking numbers",
+      "kk": "Сандарды есептеу және тексеру"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В опубликованном наблюдении сопоставляются ответы на разные задания с числами."
+      ],
+      "en": [
+        "Opening",
+        "A published case compares responses across different number tasks."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған жағдайда сандармен орындалған әртүрлі тапсырмалардың жауаптары салыстырылады."
+      ]
+    },
+    "ru": [
+      [
+        "Проверка равенства",
+        "В отчёте пациент ошибочно принял равенство 2 + 2 = 5 за верное."
+      ],
+      [
+        "Сильно отличающийся результат",
+        "В том же случае равенство 2 + 2 = 9 было легко отвергнуто."
+      ],
+      [
+        "Сопоставление двух задач",
+        "При одинаковых слагаемых ответ 5 приняли, а ответ 9 отвергли."
+      ]
+    ],
+    "en": [
+      [
+        "Checking an equation",
+        "In the report, the patient incorrectly accepted 2 + 2 = 5 as true."
+      ],
+      [
+        "A grossly discrepant answer",
+        "In the same case, 2 + 2 = 9 was readily rejected."
+      ],
+      [
+        "Comparing the two judgments",
+        "With the same operands, five was accepted and nine rejected."
+      ]
+    ],
+    "kk": [
+      [
+        "Теңдікті тексеру",
+        "Есепте пациент 2 + 2 = 5 теңдігін қателесіп дұрыс деп қабылдаған."
+      ],
+      [
+        "Айқын алшақ жауап",
+        "Сол жағдайда 2 + 2 = 9 теңдігі оңай теріске шығарылған."
+      ],
+      [
+        "Екі бағалауды салыстыру",
+        "Қосылғыштар бірдей болғанда бес қабылданып, тоғыз теріске шығарылды."
+      ]
+    ],
+    "draw": "r29-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-weight-and-feedback-r35",
+    "published": true,
+    "credit": "Cole & Sedgwick (1992), J Physiol 449:503–515, doi:10.1113/jphysiol.1992.sp019099",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Сравнение двух условий",
+      "en": "Comparing two conditions",
+      "kk": "Екі шартты салыстыру"
+    },
+    "intro": {
+      "ru": [
+        "Сравнение двух условий",
+        "Сопоставьте сенсорные находки и результаты двух условий из опубликованного наблюдения."
+      ],
+      "en": [
+        "Comparing two conditions",
+        "Compare sensory findings and results from two conditions in a published case."
+      ],
+      "kk": [
+        "Екі шартты салыстыру",
+        "Жарияланған жағдайдағы сезімталдық деректері мен екі шарттың нәтижесін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Профиль",
+        "Проприоцепция нарушена, ощущение тепла и холода сохранено."
+      ],
+      [
+        "Со зрением",
+        "Различалась разница порядка 20 г при 200 г в описанном условии."
+      ],
+      [
+        "Без зрения",
+        "Различались 200 и 400 г, более тонкое различение не показано."
+      ]
+    ],
+    "en": [
+      [
+        "Sensory profile",
+        "Proprioception was lost; warmth and cold remained perceptible."
+      ],
+      [
+        "With vision",
+        "A difference around 20 g at 200 g was discriminated in the reported condition."
+      ],
+      [
+        "Without vision",
+        "200 and 400 g were distinguished; finer performance was not shown."
+      ]
+    ],
+    "kk": [
+      [
+        "Сезімталдық",
+        "Проприоцепция жоғалған, жылу мен суықты сезу сақталған."
+      ],
+      [
+        "Көрумен",
+        "Сипатталған шартта 200 г маңында шамамен 20 г айырманы ажыратқан."
+      ],
+      [
+        "Көрусіз",
+        "200 және 400 г ажыратылған, кіші айырма көрсетілмеген."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-crowded-letter-r35",
+    "published": false,
+    "credit": "Bouma (1970) · doi:10.1038/226177a0",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Буква среди соседей",
+      "en": "A letter among neighbors",
+      "kk": "Көршілер арасындағы әріп"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Виртуальная лаборатория показывает буквы в разных местах экрана. Сравните результаты нескольких условий."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual lab shows letters at different screen positions. Compare performance across several conditions."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды зертхана экранның әр жерінде әріптер көрсетеді. Бірнеше жағдайдың нәтижесін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Буква и место",
+        "Одна и та же цель может появляться отдельно или рядом с другими символами."
+      ],
+      [
+        "Расстояние между символами",
+        "В условных парафовеальных пробах: отдельно 18/20, близкие соседи 9/20, далёкие соседи 17/20."
+      ],
+      [
+        "Контекст и пространственное узнавание",
+        "Близкие соседи могут затруднять распознавание видимой цели. Такой результат не доказывает утрату остроты, один механизм или клинический дефект поля."
+      ]
+    ],
+    "en": [
+      [
+        "Letter and location",
+        "The same target can appear alone or near other symbols."
+      ],
+      [
+        "Spacing between symbols",
+        "In simulated parafoveal trials: isolated 18/20, near flankers 9/20, wide flankers 17/20."
+      ],
+      [
+        "Context and spatial identification",
+        "Near neighbors can impair identification of a visible target. This does not establish reduced acuity, one mechanism, or a clinical field deficit."
+      ]
+    ],
+    "kk": [
+      [
+        "Әріп және орны",
+        "Бір нысана жеке не басқа таңбалардың жанында көрсетілуі мүмкін."
+      ],
+      [
+        "Таңбалар аралығы",
+        "Шартты парафовеалды сынамалар: жалғыз 18/20, жақын көршілер 9/20, алыс көршілер 17/20."
+      ],
+      [
+        "Контекст және кеңістікте тану",
+        "Жақын көршілер көрінетін нысананы тануды қиындатуы мүмкін. Бұл өткірліктің төмендеуін, жалғыз механизмді немесе өріс ақауын дәлелдемейді."
+      ]
+    ],
+    "draw": "r29-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-auditory-stream-order-r35",
+    "published": false,
+    "credit": "Bregman & Campbell (1971) · doi:10.1037/h0031163",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Один ряд звуков или два потока?",
+      "en": "One sound sequence or two streams?",
+      "kk": "Бір дыбыс қатары ма, әлде екі ағын ба?"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В виртуальной лаборатории сравнивают короткие ряды высоких и низких тонов. В журнале отдельно видны ответы о порядке и обнаружении."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual lab compares short sequences of high and low tones. Detection and order responses appear separately in the log."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды зертхана жоғары және төмен тондардың қысқа қатарларын салыстырады. Журналда байқау мен рет жауаптары бөлек көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "Слышимый тон и порядок",
+        "Тоны могут обнаруживаться, даже если порядок между группами ответить трудно."
+      ],
+      [
+        "Сравнение порядка",
+        "В условном быстром ряду: обнаружение 19/20, порядок внутри группы 16/20, порядок между группами 10/20."
+      ],
+      [
+        "Перцептивная группировка",
+        "Порядок внутри потока может быть доступнее порядка между потоками даже при слышимых тонах; это не доказывает потерю слуха или единственный механизм."
+      ]
+    ],
+    "en": [
+      [
+        "Detecting tones and reporting order",
+        "Tones can be detected even when order across groups is hard to judge."
+      ],
+      [
+        "Order comparison",
+        "In the simulated fast sequence: detection 19/20, within-group order 16/20, across-group order 10/20."
+      ],
+      [
+        "Perceptual grouping",
+        "Within-stream order may be easier than across-stream order despite audible tones; this does not establish hearing loss or a unique mechanism."
+      ]
+    ],
+    "kk": [
+      [
+        "Тонды байқау және ретін айту",
+        "Тондар естілсе де, топтар арасындағы ретті айту қиын болуы мүмкін."
+      ],
+      [
+        "Ретті салыстыру",
+        "Шартты жылдам қатарда: байқау 19/20, топ ішіндегі рет 16/20, топтар арасындағы рет 10/20."
+      ],
+      [
+        "Қабылдаудағы топтасу",
+        "Тондар естілгенде де ағын ішіндегі рет ағындар арасындағы реттен оңайырақ болуы мүмкін; бұл есту қабілетінің жоғалуын не жалғыз механизмді дәлелдемейді."
+      ]
+    ],
+    "draw": "r29-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-same-keys-new-order-r35",
+    "published": false,
+    "credit": "Willingham, Nissen & Bullemer (1989), On the development of procedural knowledge · DOI 10.1037/0278-7393.15.6.1047 · https://pubmed.ncbi.nlm.nih.gov/2530305/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Четыре одинаковые клавиши",
+      "en": "Four Identical Keys",
+      "kk": "Бірдей төрт перне"
+    },
+    "intro": {
+      "ru": [
+        "Четыре одинаковые клавиши",
+        "Учебная симуляция показывает результаты нескольких блоков одной задачи с четырьмя клавишами."
+      ],
+      "en": [
+        "Four Identical Keys",
+        "A teaching simulation displays results from several blocks of one four-key task."
+      ],
+      "kk": [
+        "Бірдей төрт перне",
+        "Оқу симуляциясы төрт пернелі бір тапсырманың бірнеше блогының нәтижесін көрсетеді."
+      ]
+    },
+    "ru": [
+      [
+        "Начало и практика",
+        "Знакомый порядок: медиана уменьшается с 390 до 295 мс."
+      ],
+      [
+        "Уравненные условия",
+        "Клавиши, частота каждой позиции и доля ошибок сопоставимы."
+      ],
+      [
+        "Смена и возврат",
+        "Знакомый → новый → знакомый: 295 → 345 → 300 мс."
+      ]
+    ],
+    "en": [
+      [
+        "Start and practice",
+        "Familiar order: median falls from 390 to 295 ms."
+      ],
+      [
+        "Matched conditions",
+        "Keys, location frequency and error rates are comparable."
+      ],
+      [
+        "Switch and return",
+        "Familiar → new → familiar: 295 → 345 → 300 ms."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы және жаттығу",
+        "Таныс ретте медиана 390-нан 295 мс-қа төмендейді."
+      ],
+      [
+        "Теңестірілген жағдайлар",
+        "Пернелер, әр орынның жиілігі және қате үлесі салыстырмалы."
+      ],
+      [
+        "Ауыстыру және қайтару",
+        "Таныс → жаңа → таныс: 295 → 345 → 300 мс."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

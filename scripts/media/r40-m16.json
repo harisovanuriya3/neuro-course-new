@@ -1,0 +1,77 @@
+{
+  "moduleId": 16,
+  "caseId": "memory-around-a-spell",
+  "expectedKind": "published-case",
+  "stageId": "vp-16-memory-around-a-spell-spell",
+  "media": "m16-memory-around-a-spell-r40",
+  "draw": "r29-m16",
+  "published": true,
+  "credit": "Case Report: Cognitive Assessment Before an Amnesic Seizure in Transient Epileptic Amnesia Syndrome (2022), PMC9289512",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изменение памяти во времени",
+    "en": "Memory over time",
+    "kk": "Жадтың уақыт бойынша өзгеруі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациента обследовали из-за проблем памяти. Во время повторной оценки возник короткий эпизод спутанности, после которого обычная речь вернулась."
+    ],
+    "en": [
+      "Opening",
+      "The patient was having memory difficulties evaluated. During repeat assessment he became briefly confused, and ordinary speech returned after the event."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациент жад қиындығына байланысты тексерілген. Қайталама бағалауда қысқа шатасу эпизоды болып, кейін әдеттегі сөйлеуі қайтқан."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Запись до эпизода",
+      "Во второй оценке до клинически наблюдаемого эпизода обнаружили нарушение кодирования и хранения словесных и зрительных событий."
+    ],
+    [
+      "Изменение в беседе",
+      "К концу беседы появились неясные ответы и повторение объяснений."
+    ],
+    [
+      "Сам эпизод",
+      "В наблюдавшемся эпизоде отмечены бледность, повторное глотание, дезориентация и нарушение понимания."
+    ]
+  ],
+  "en": [
+    [
+      "Before the observed episode",
+      "Before the observed episode, the second assessment found impaired encoding and storage of verbal and visual episodic material."
+    ],
+    [
+      "Change in conversation",
+      "Near the end of the discussion, replies became unclear and explanations repeated."
+    ],
+    [
+      "The observed spell",
+      "The observed episode included pallor, repetitive swallowing, disorientation, and impaired comprehension."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизодқа дейін",
+      "Бақыланған эпизодқа дейін екінші бағалау сөздік және көру эпизодтық материалын кодтау мен сақтау бұзылысын көрсетті."
+    ],
+    [
+      "Әңгімедегі өзгеріс",
+      "Әңгіме соңына қарай түсініксіз жауаптар мен түсіндірмелерді қайталау байқалған."
+    ],
+    [
+      "Бақыланған эпизод",
+      "Бақыланған эпизодта бозару, қайталама жұтыну, бағдарсыздық және түсіну қиындығы болған."
+    ]
+  ]
+}

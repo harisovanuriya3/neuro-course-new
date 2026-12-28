@@ -1,0 +1,77 @@
+{
+  "moduleId": 13,
+  "caseId": "gait-between-spells",
+  "expectedKind": "published-case",
+  "stageId": "vp-13-gait-between-spells-between",
+  "media": "m13-gait-between-spells-r40",
+  "draw": "r29-m13",
+  "published": true,
+  "credit": "Pearls & Oy-sters: Episodic ataxia type 2: Case report and review (2016), PMC4898315",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Повторные периоды неустойчивости",
+    "en": "Recurring unsteadiness",
+    "kk": "Қайталанатын тұрақсыздық"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациента беспокоили всё более частые приступы неустойчивости, двоения и головокружения; история началась ещё в подростковом возрасте."
+    ],
+    "en": [
+      "Opening",
+      "The patient sought care for increasingly frequent spells of unsteadiness, double vision and vertigo dating back to adolescence."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациентті жасөспірім кезінен басталған, жиілей түскен теңселу, қос көріну және бас айналу ұстамалары мазалаған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Ход жалоб",
+      "В начале истории периоды головокружения возникали без других отмеченных симптомов."
+    ],
+    [
+      "В приступе",
+      "Поздние приступы включали двоение, головокружение и неустойчивость; типичные описанные эпизоды длились 2–8 часов."
+    ],
+    [
+      "Между приступами",
+      "Между приступами пациент возвращался к обычному состоянию, кроме лёгкого сохраняющегося двоения."
+    ]
+  ],
+  "en": [
+    [
+      "Symptom course",
+      "Early episodes involved vertigo without other reported symptoms."
+    ],
+    [
+      "During a spell",
+      "Later spells included diplopia, vertigo, and gait instability; the described episodes lasted 2–8 hours."
+    ],
+    [
+      "Between spells",
+      "Between spells he returned to baseline except for persistent mild diplopia."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым барысы",
+      "Алғашқы эпизодтарда бас айналу басқа сипатталған белгілерсіз болған."
+    ],
+    [
+      "Ұстама кезінде",
+      "Кейінгі ұстамаларда қос көріну, бас айналу, жүріс тұрақсыздығы болған; сипатталған эпизодтар 2–8 сағатқа созылған."
+    ],
+    [
+      "Ұстамалар арасында",
+      "Ұстамалар арасында жеңіл қос көріну қалып, басқа күйі бастапқы деңгейге қайтқан."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "several-autonomic-systems-at-once",
+  "stageId": "vp-22-several-autonomic-systems-at-once-s4",
+  "media": "m22-several-autonomic-systems-at-once-r51",
+  "draw": "clinic-m22",
+  "published": false,
+  "credit": "Vernino et al. Autoantibodies to ganglionic acetylcholine receptors in autoimmune autonomic neuropathies. · https://pubmed.ncbi.nlm.nih.gov/10995864/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Сухость и непереносимость стояния",
+    "en": "Dryness and difficulty standing",
+    "kk": "Құрғақтық және тік тұру қиындығы"
+  },
+  "intro": {
+    "ru": [
+      "Сухость и непереносимость стояния",
+      "55-летний пациент за несколько недель стал плохо переносить стояние, заметил сухость во рту и раннее насыщение едой."
+    ],
+    "en": [
+      "Dryness and difficulty standing",
+      "Over several weeks, a 55-year-old developed difficulty standing, dry mouth and early satiety."
+    ],
+    "kk": [
+      "Құрғақтық және тік тұру қиындығы",
+      "55 жастағы пациент бірнеше апта бойы тік тұруды нашар көтеріп, аузы құрғап, тамаққа ерте тоя бастаған."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "При вставании",
+      "Темнеет в глазах, давление снижается."
+    ],
+    [
+      "Другие жалобы",
+      "Сухость во рту и раннее насыщение."
+    ],
+    [
+      "Зрачки и проба",
+      "Световой ответ замедлен, потоотделение снижено."
+    ]
+  ],
+  "en": [
+    [
+      "On standing",
+      "Vision dims as blood pressure falls."
+    ],
+    [
+      "Other symptoms",
+      "Dry mouth and early satiety."
+    ],
+    [
+      "Pupils and testing",
+      "Light response is sluggish and sweating is reduced."
+    ]
+  ],
+  "kk": [
+    [
+      "Тұрған кезде",
+      "Көзі қарауытып, қан қысымы төмендейді."
+    ],
+    [
+      "Өзге шағымдар",
+      "Аузы құрғайды, ерте тояды."
+    ],
+    [
+      "Қарашық және сынама",
+      "Жарық жауабы баяу, терлеу төмен."
+    ]
+  ]
+}

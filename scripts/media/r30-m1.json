@@ -1,0 +1,77 @@
+{
+  "moduleId": 1,
+  "caseId": "matched-background-reflex-r30",
+  "stageId": "vp-1-matched-background-reflex-r30-matched",
+  "media": "m01-matched-background-reflex-r30",
+  "published": false,
+  "credit": "Capaday & Stein 1986, PMID 3711981; fictional",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Две записи, два условия",
+    "en": "Two traces, two conditions",
+    "kk": "Екі жазба, екі шарт"
+  },
+  "intro": {
+    "ru": [
+      "Две записи, два условия",
+      "Сопоставьте условные записи в двух моделируемых двигательных задачах."
+    ],
+    "en": [
+      "Two traces, two conditions",
+      "Compare simulated recordings in two motor tasks."
+    ],
+    "kk": [
+      "Екі жазба, екі шарт",
+      "Екі модельдік қимыл тапсырмасындағы шартты жазбаларды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Фон",
+      "Сопоставлен уровень активности мышцы."
+    ],
+    [
+      "Вход",
+      "Команда вызванного ответа одинакова."
+    ],
+    [
+      "Рефлекс",
+      "Условный вызванный ответ всё же отличается."
+    ]
+  ],
+  "en": [
+    [
+      "Background",
+      "Muscle activity level is matched."
+    ],
+    [
+      "Input",
+      "The evoked-response input is held fixed."
+    ],
+    [
+      "Reflex",
+      "The simulated evoked response still differs."
+    ]
+  ],
+  "kk": [
+    [
+      "Фон",
+      "Бұлшықет белсенділігі теңестірілген."
+    ],
+    [
+      "Кіріс",
+      "Шақырылған жауап кірісі бірдей."
+    ],
+    [
+      "Рефлекс",
+      "Шартты шақырылған жауап бәрібір әртүрлі."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  },
+  "draw": "r28-m1",
+  "expectedKind": "simulation"
+}

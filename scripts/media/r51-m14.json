@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "cold-cloth-after-stroke",
+  "stageId": "vp-14-cold-cloth-after-stroke-mapping",
+  "media": "m14-cold-cloth-after-stroke-r51",
+  "draw": "clinic-m14",
+  "published": false,
+  "credit": "Bowsher, Allodynia in relation to lesion site in central post-stroke pain (2005) · https://pubmed.ncbi.nlm.nih.gov/16275597/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Холодная ткань",
+    "en": "The cool cloth",
+    "kk": "Салқын мата"
+  },
+  "intro": {
+    "ru": [
+      "Холодная ткань",
+      "62-летняя женщина через несколько месяцев после инсульта отмечает жжение в левой руке. Даже обычное прохладное полотенце стало неприятным."
+    ],
+    "en": [
+      "The cool cloth",
+      "A 62-year-old woman experiences burning in her left arm months after a stroke. Even an ordinarily cool towel has become painful."
+    ],
+    "kk": [
+      "Салқын мата",
+      "62 жастағы әйел инсульттен бірнеше ай өткен соң сол қолы күйдіріп ауыратынын айтады. Кәдімгі салқын сүлгі де ауырсындырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Время жалобы",
+      "В острой фазе рука хуже чувствовала тепло; жжение появилось через несколько месяцев."
+    ],
+    [
+      "Необычный ответ",
+      "Прохладная, обычно безболезненная ткань вызывает боль на левой руке, но не на правой."
+    ],
+    [
+      "Карта ощущений",
+      "Слева хуже различаются температура и укол, но лёгкий прохладный контакт болезнен. Изменения выходят за границы одного периферического нерва."
+    ]
+  ],
+  "en": [
+    [
+      "Timing of pain",
+      "During the acute phase, the arm sensed warmth poorly; burning started months later."
+    ],
+    [
+      "An unusual response",
+      "Ordinarily painless cool cloth is painful on the left arm, not on the right."
+    ],
+    [
+      "Sensory map",
+      "Temperature and pinprick are less distinct on the left, yet cool contact hurts. The area exceeds one peripheral nerve territory."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым уақыты",
+      "Жедел кезеңде қол жылуды нашар сезген; күйдірген ауырсыну бірнеше айдан кейін басталған."
+    ],
+    [
+      "Әдеттен тыс жауап",
+      "Әдетте ауыртпайтын салқын мата сол қолда ауыртады, оң жақта ауырмайды."
+    ],
+    [
+      "Сезім картасы",
+      "Сол жақта температура мен шаншуды ажырату нашар, бірақ жеңіл салқын жанасу ауыртады. Аймақ бір шеткі жүйке аумағынан кең."
+    ]
+  ]
+}

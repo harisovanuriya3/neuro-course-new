@@ -1,0 +1,76 @@
+{
+  "moduleId": 20,
+  "caseId": "exercise-display-contrast-calibration",
+  "stageId": "vp-20-exercise-display-contrast-calibration-match",
+  "media": "m20-exercise-display-contrast-calibration-r61",
+  "draw": "r29-m20",
+  "published": false,
+  "credit": "Pelli & Zhang (1991), Vision Res. doi:10.1016/0042-6989(91)90055-A",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Контраст: настройка или измерение?",
+    "en": "Contrast: setting or measurement?",
+    "kk": "Контраст: баптау ма, өлшеу ме?"
+  },
+  "note": {
+    "ru": "Синтетические данные. График иллюстрирует только учебную модель.",
+    "en": "Synthetic data. The chart illustrates the teaching model only.",
+    "kk": "Синтетикалық деректер. График тек оқу моделін сипаттайды."
+  },
+  "intro": {
+    "ru": [
+      "Условие задачи",
+      "В зрительной лаборатории готовят одинаковый стимул для двух мониторов. Сверьте настройки и условные измерения."
+    ],
+    "en": [
+      "Exercise setup",
+      "A vision lab prepares matching stimuli for two displays. Compare settings with simulated measurements."
+    ],
+    "kk": [
+      "Тапсырма шарты",
+      "Көру зертханасы екі мониторға бірдей стимул дайындайды. Баптауларды шартты өлшемдермен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Коды и свет",
+      "Вход: коды. Выход: яркость в кд/м²."
+    ],
+    [
+      "Согласование стимулов",
+      "A: 60/20; B: 70/10 без калибровки, 60/20 после неё."
+    ],
+    [
+      "Контроль предъявления",
+      "Согласуйте угол, свет и порядок предъявления."
+    ]
+  ],
+  "en": [
+    [
+      "Codes and light",
+      "Input: codes. Output: luminance in cd/m²."
+    ],
+    [
+      "Stimulus matching",
+      "A: 60/20; B: 70/10 before and 60/20 after calibration."
+    ],
+    [
+      "Presentation controls",
+      "Match visual angle and lighting; balance order."
+    ]
+  ],
+  "kk": [
+    [
+      "Кодтар және жарық",
+      "Кіріс: кодтар. Шығыс: жарықтық, кд/м²."
+    ],
+    [
+      "Стимулдарды сәйкестендіру",
+      "A: 60/20; B: калибрлеуге дейін 70/10, кейін 60/20."
+    ],
+    [
+      "Көрсету шарттары",
+      "Көру бұрышы мен жарықты, көрсету ретін теңгеріңіз."
+    ]
+  ]
+}

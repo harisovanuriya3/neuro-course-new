@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "left-leg-jerks-r40",
+  "stageId": "vp-06-left-leg-jerks-r40-exam",
+  "media": "m06-left-leg-jerks-r40",
+  "draw": "r29-m6",
+  "published": true,
+  "credit": "Ashby et al. (1999) · doi:10.1016/S1388-2457(99)00101-7",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Непроизвольные движения ноги",
+    "en": "Involuntary leg movements",
+    "kk": "Аяқтың еріксіз қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "У взрослой пациентки подёргивания левой ноги сначала возникали при движении, затем также при обычном прикосновении; со временем они мешали стоять и ходить."
+    ],
+    "en": [
+      "Opening",
+      "An adult first noticed left leg jerks during movement. Later ordinary touch could also bring them on, and the jerks eventually interfered with standing and walking."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адам сол аяғының алғаш қимыл кезінде жұлқынғанын, кейін кәдімгі жанасуда да қайталанып, ақырында тұру мен жүруге кедергі келтіргенін байқаған."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "Анамнез",
+      "Рывки левой ноги при движении и касании"
+    ],
+    [
+      "Осмотр",
+      "Непроизвольные движения стопы и ноги"
+    ],
+    [
+      "Другие конечности",
+      "Сила, тонус и координация сохранены"
+    ]
+  ],
+  "en": [
+    [
+      "History",
+      "Left leg jerks with movement and touch"
+    ],
+    [
+      "Examination",
+      "Involuntary foot and leg movements"
+    ],
+    [
+      "Other limbs",
+      "Normal strength, tone and coordination"
+    ]
+  ],
+  "kk": [
+    [
+      "Анамнез",
+      "Қимыл мен жанасуда сол аяқ жұлқынады"
+    ],
+    [
+      "Тексеру",
+      "Табан мен аяқтың еріксіз қимылы"
+    ],
+    [
+      "Басқа аяқ-қол",
+      "Күші, тонусы және үйлесімі қалыпты"
+    ]
+  ]
+}

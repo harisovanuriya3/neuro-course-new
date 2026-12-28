@@ -1,0 +1,87 @@
+{
+  "moduleId": 5,
+  "caseId": "two-sites-after-one-release-r33",
+  "stageId": "vp-5-two-sites-after-one-release-r33-clearance",
+  "media": "m05-two-recording-locations-r33",
+  "published": false,
+  "credit": "Asztely, Erdemli & Kullmann (1997) · PMID 9052798",
+  "excerptPanel": 2,
+  "draw": "r29-m5",
+  "name": {
+    "ru": "Две точки регистрации",
+    "en": "Two recording locations",
+    "kk": "Екі тіркеу нүктесі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В учебной программе доступны записи из двух точек около одного синапса."
+    ],
+    "en": [
+      "Opening",
+      "A teaching program shows recordings at two locations near one synapse."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Оқу бағдарламасында бір синапс маңындағы екі нүктенің жазбасы бар."
+    ]
+  },
+  "ru": [
+    [
+      "Первый пик",
+      "При одинаковом выбросе ранние локальные пики в модели одинаковы: 1,00 условной единицы."
+    ],
+    [
+      "Изменение захвата",
+      "При меньшем захвате спад до 0,25 занимает 12 вместо 4 миллисекунд. Пик в соседней точке 0,16 вместо 0,04."
+    ],
+    [
+      "Контроль ответа",
+      "При одинаковом заданном профиле глутамата ток 18 пикоампер в обоих режимах. Цифры не являются нормативами."
+    ]
+  ],
+  "en": [
+    [
+      "The first peak",
+      "Matched release produces equal early local peaks of one arbitrary unit in the model."
+    ],
+    [
+      "Changing uptake",
+      "Reducing uptake lengthens decay to 0.25 from four to twelve milliseconds. The nearby peak rises from 0.04 to 0.16."
+    ],
+    [
+      "Response control",
+      "The same imposed glutamate profile evokes an 18 picoampere peak in both conditions. The numbers are not reference values."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы шың",
+      "Бірдей бөлінуде модельдегі ерте жергілікті шыңдар тең: 1,00 шартты бірлік."
+    ],
+    [
+      "Қайта қармауды өзгерту",
+      "Қайта қармау азайғанда 0,25-ке төмендеу 4 емес, 12 миллисекунд. Көрші шың 0,04 орнына 0,16."
+    ],
+    [
+      "Жауапты бақылау",
+      "Бірдей глутамат бейінінде екі режимде де ток шыңы 18 пикоампер. Мәндер норма емес."
+    ]
+  ],
+  "note": {
+    "ru": "Числа вымышлены; исследование обосновывает общий принцип.",
+    "en": "Values are fictional; the research supports the general principle.",
+    "kk": "Сандар ойдан шығарылған; зерттеу жалпы қағиданы негіздейді."
+  },
+  "gateRows": {
+    "ru": [
+      "При меньшем захвате спад до 0,25 занимает 12 вместо 4 миллисекунд. Пик в соседней точке 0,16 вместо 0,04."
+    ],
+    "en": [
+      "Reducing uptake lengthens decay to 0.25 from four to twelve milliseconds. The nearby peak rises from 0.04 to 0.16."
+    ],
+    "kk": [
+      "Қайта қармау азайғанда 0,25-ке төмендеу 4 емес, 12 миллисекунд. Көрші шың 0,04 орнына 0,16."
+    ]
+  }
+}

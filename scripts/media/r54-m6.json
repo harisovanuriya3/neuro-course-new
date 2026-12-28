@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "speech-and-face-changed",
+  "stageId": "vp-6-speech-and-face-changed-fluid",
+  "media": "m06-speech-and-face-changed-r54",
+  "draw": "clinic-m6",
+  "published": true,
+  "credit": "Garbin Di Luca & Margolesky, Severe tooth loss secondary to orofacial dyskinesias in anti-NMDA receptor encephalitis (2019) · https://pmc.ncbi.nlm.nih.gov/articles/PMC6424236/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изменились речь и движения лица",
+    "en": "Changes in speech and facial movements",
+    "kk": "Сөйлеу мен бет қимылы өзгерді"
+  },
+  "intro": {
+    "ru": [
+      "Изменились речь и движения лица",
+      "Близкие доставили 24-летнюю женщину в стационар после новых изменений поведения и резкого уменьшения речи."
+    ],
+    "en": [
+      "Changes in speech and facial movements",
+      "Friends brought a 24-year-old woman to hospital after new behavioral changes and marked loss of speech."
+    ],
+    "kk": [
+      "Сөйлеу мен бет қимылы өзгерді",
+      "Жақындары 24 жастағы әйелді мінез-құлқы жаңадан өзгеріп, сөйлеуі айқын азайған соң ауруханаға әкелді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "От изменений поведения к речи",
+      "Новые изменения поведения появились за несколько дней; речь постепенно сократилась до мутизма."
+    ],
+    [
+      "Электрический рисунок",
+      "В ЭЭГ на медленном ритме отмечена наложенная быстрая активность — extreme delta brush."
+    ],
+    [
+      "Независимое подтверждение",
+      "КТ и МРТ не выявили ясной причины; в ликворе описан лимфоцитарный плеоцитоз и найдены антитела к NMDA-рецептору."
+    ]
+  ],
+  "en": [
+    [
+      "From behavior to speech",
+      "New behavioral changes appeared over several days and speech fell to mutism."
+    ],
+    [
+      "Electrical pattern",
+      "EEG showed fast activity superimposed on slow waves, termed extreme delta brush."
+    ],
+    [
+      "Independent corroboration",
+      "CT and MRI did not identify a clear cause; CSF showed lymphocytic pleocytosis and NMDA receptor antibodies."
+    ]
+  ],
+  "kk": [
+    [
+      "Мінез-құлықтан сөйлеуге",
+      "Жаңа мінез-құлық өзгерісі бірнеше күнде басталып, сөйлеу мутизмге дейін азайған."
+    ],
+    [
+      "Электрлік үлгі",
+      "ЭЭГ-де баяу толқындарға қабаттасқан жылдам белсенділік, extreme delta brush, байқалған."
+    ],
+    [
+      "Тәуелсіз растау",
+      "КТ мен МРТ айқын себеп көрсетпеді; жұлын сұйықтығында лимфоциттік плеоцитоз және NMDA-рецептор антиденелері табылды."
+    ]
+  ]
+}

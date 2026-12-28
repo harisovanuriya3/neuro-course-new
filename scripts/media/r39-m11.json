@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "gesture-command-copy-r39",
+  "stageId": "vp-11-gesture-command-copy-r39-copy",
+  "media": "m11-gesture-command-copy-r39",
+  "published": true,
+  "credit": "Ochipa, Rothi & Heilman (1994). Conduction apraxia. https://doi.org/10.1136/jnnp.57.10.1241",
+  "excerptPanel": 1,
+  "draw": "r29-m11",
+  "name": {
+    "ru": "Один жест, разные задачи",
+    "en": "One gesture, different tasks",
+    "kk": "Бір ым, бірнеше тапсырма"
+  },
+  "intro": {
+    "ru": [
+      "Один жест, разные задачи",
+      "После острого эпизода спутанности пациента госпитализировали. В карте отмечены речевые и сенсорные нарушения; отдельно исследовали действия левой руки."
+    ],
+    "en": [
+      "One gesture, different tasks",
+      "A patient was admitted after acute confusion. The chart documents language and sensory difficulties, with a separate assessment of left-hand skilled actions."
+    ],
+    "kk": [
+      "Бір ым, бірнеше тапсырма",
+      "Жедел сана шатасуынан кейін пациент ауруханаға түсті. Картада тіл және сезім бұзылыстары көрсетіліп, сол қолдың әрекеттері бөлек бағаланған."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Распознавание",
+      "Узнаны 14 из 14 жестов."
+    ],
+    [
+      "Словесная команда",
+      "Без предмета правильно 1 из 14."
+    ],
+    [
+      "Подражание",
+      "При копировании стало хуже в 8 из 14 заданий."
+    ]
+  ],
+  "en": [
+    [
+      "Recognition",
+      "14 of 14 gestures were recognized."
+    ],
+    [
+      "Verbal command",
+      "1 of 14 pantomimes was correct."
+    ],
+    [
+      "Imitation",
+      "Copying made performance worse in 8 of 14 items."
+    ]
+  ],
+  "kk": [
+    [
+      "Тану",
+      "14 ымның 14-і танылды."
+    ],
+    [
+      "Ауызша нұсқау",
+      "Затсыз көрсетуде 14-тің 1-еуі дұрыс."
+    ],
+    [
+      "Қайталау",
+      "Қайталағанда 14 тапсырманың 8-інде нәтиже нашарлады."
+    ]
+  ]
+}

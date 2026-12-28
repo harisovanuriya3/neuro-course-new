@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "the-other-thumb-follows",
+  "stageId": "vp-11-the-other-thumb-follows-s4",
+  "media": "m11-the-other-thumb-follows-r51",
+  "draw": "clinic-m11",
+  "published": false,
+  "credit": "Srour et al. Mutations in DCC cause congenital mirror movements. · https://pubmed.ncbi.nlm.nih.gov/20431009/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Второй большой палец повторяет",
+    "en": "The other thumb follows",
+    "kk": "Екінші бас бармақ қайталайды"
+  },
+  "intro": {
+    "ru": [
+      "Второй большой палец повторяет",
+      "23-летняя девушка с детства замечает: когда правой рукой перебирает мелкие предметы, большой палец левой непроизвольно повторяет движение."
+    ],
+    "en": [
+      "The other thumb follows",
+      "Since childhood, a 23-year-old has noticed that her left thumb involuntarily follows movements made while sorting objects with the right hand."
+    ],
+    "kk": [
+      "Екінші бас бармақ қайталайды",
+      "23 жастағы қыз бала кезінен оң қолымен ұсақ заттарды сұрыптағанда сол бас бармағы сол қимылды еріксіз қайталайтынын байқайды."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Одна задача",
+      "Произвольная работа правой руки."
+    ],
+    [
+      "Непроизвольное повторение",
+      "Левый палец повторяет форму правого."
+    ],
+    [
+      "Мышечная запись",
+      "При односторонней команде ЭМГ есть в обеих руках."
+    ]
+  ],
+  "en": [
+    [
+      "One task",
+      "Intentional right-hand action."
+    ],
+    [
+      "Involuntary mirroring",
+      "The left thumb mirrors the right."
+    ],
+    [
+      "Muscle recording",
+      "Unilateral intent is accompanied by bilateral EMG."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір тапсырма",
+      "Оң қолдың ерікті әрекеті."
+    ],
+    [
+      "Еріксіз қайталау",
+      "Сол бас бармақ оңындағыны қайталайды."
+    ],
+    [
+      "Бұлшықет жазбасы",
+      "Бір жақты пәрменде екі қолда ЭМГ бар."
+    ]
+  ]
+}

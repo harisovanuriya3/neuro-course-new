@@ -1,0 +1,76 @@
+{
+  "moduleId": 9,
+  "caseId": "early-normal-spine-image",
+  "stageId": "vp-9-early-normal-spine-image-conduction",
+  "media": "m09-early-normal-spine-image-r51",
+  "draw": "clinic-m9",
+  "published": true,
+  "credit": "Electrophysiologic testing aids early diagnosis of anterior spinal cord infarction (2026), doi 10.1080/10790268.2026.2639845 · https://pubmed.ncbi.nlm.nih.gov/42127276/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Первые снимки без очага",
+    "en": "Early images without a lesion",
+    "kk": "Алғашқы кескіндерде ошақ жоқ"
+  },
+  "intro": {
+    "ru": [
+      "Первые снимки без очага",
+      "У 62-летнего мужчины внезапно отказали обе ноги. Первое исследование спинного мозга не показало явного очага."
+    ],
+    "en": [
+      "Early images without a lesion",
+      "A 62-year-old man suddenly lost function in both legs. Initial spinal MRI did not show a clear lesion."
+    ],
+    "kk": [
+      "Алғашқы кескіндерде ошақ жоқ",
+      "62 жастағы ер адамның екі аяғы кенет қимылдамай қалған. Алғашқы жұлын МРТ-сы айқын ошақ көрсетпеген."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "Начало",
+      "Слабость обеих ног возникла остро и была выраженной."
+    ],
+    [
+      "Что сохранено",
+      "Боль и температура ниже бёдер не ощущаются, вибрация сохранена."
+    ],
+    [
+      "Два электрофизиологических ответа",
+      "F-волны большеберцового нерва отсутствовали; тибиальные соматосенсорные вызванные потенциалы были сохранены."
+    ]
+  ],
+  "en": [
+    [
+      "Onset",
+      "Weakness of both legs was abrupt and profound."
+    ],
+    [
+      "What is preserved",
+      "Pain and temperature were lost below the hips; vibration was preserved."
+    ],
+    [
+      "Two electrophysiological responses",
+      "Tibial F-waves were absent, while tibial somatosensory evoked potentials were preserved."
+    ]
+  ],
+  "kk": [
+    [
+      "Басталу",
+      "Екі аяқ әлсіздігі жедел және айқын басталған."
+    ],
+    [
+      "Не сақталған",
+      "Жамбастан төмен ауырсыну мен температура сезілмейді; діріл сақталған."
+    ],
+    [
+      "Екі электрофизиологиялық жауап",
+      "Асықты жілік жүйкесінің F-толқыны жоқ, ал соматосезім шақырылған потенциалдары сақталған."
+    ]
+  ]
+}

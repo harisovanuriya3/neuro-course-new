@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "vp42plus-m24-01",
+  "stageId": "vp-24-vp42plus-m24-01-compare",
+  "media": "m24-vp42plus-m24-01-r43",
+  "draw": "clinic-m24",
+  "published": false,
+  "credit": "Schenck et al. (1986), Chronic behavioral disorders of human REM sleep. DOI 10.1093/sleep/9.2.293 · https://pubmed.ncbi.nlm.nih.gov/3505730/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Рука движется во сне",
+    "en": "An arm moves during sleep",
+    "kk": "Ұйқыда қол қимылдайды"
+  },
+  "intro": {
+    "ru": [
+      "Рука движется во сне",
+      "Партнёр 69-летнего мужчины замечает повторные разговоры и движения рук во сне. Пациент иногда помнит яркие сны."
+    ],
+    "en": [
+      "An arm moves during sleep",
+      "The partner of a fictional 69-year-old man repeatedly notices talking and arm movements during sleep. He sometimes remembers vivid dreams."
+    ],
+    "kk": [
+      "Ұйқыда қол қимылдайды",
+      "Ойдан шығарылған 69 жастағы ер адамның серігі ұйқыда жиі сөйлеп, қолын қимылдататынын байқаған. Кейде ол айқын түсін есіне алады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Что видел партнёр",
+      "Партнёр видит целенаправленные взмахи и слышит слова; движения повторялись несколько месяцев."
+    ],
+    [
+      "Мышечный тонус",
+      "В нескольких REM-отрезках сохраняется повышенный тонус подбородка."
+    ],
+    [
+      "Сравнение временных меток",
+      "В этом отрывке взмах не следует за дыхательной паузой; при движении запись сохраняет REM-картину."
+    ]
+  ],
+  "en": [
+    [
+      "Witness history",
+      "His partner sees purposeful arm movements and hears speech; episodes recurred over several months."
+    ],
+    [
+      "Muscle tone",
+      "Chin EMG activity remains elevated in several REM segments."
+    ],
+    [
+      "Comparing event timestamps",
+      "In this segment the arm movement does not follow a breathing pause, and the REM pattern persists."
+    ]
+  ],
+  "kk": [
+    [
+      "Серігінің байқағаны",
+      "Серігі қол қимылы мен сөз естиді; эпизодтар бірнеше ай қайталанған."
+    ],
+    [
+      "Бұлшықет тонусы",
+      "Бірнеше REM бөлігінде иек тонусы жоғары күйде қалды."
+    ],
+    [
+      "Уақыт белгілерін салыстыру",
+      "Бұл бөлікте қол қимылы тыныс үзілісінен кейін емес; REM үлгісі сақталды."
+    ]
+  ]
+}

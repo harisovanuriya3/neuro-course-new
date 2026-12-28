@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "speech-effort-writing-spared",
+  "stageId": "vp-1-speech-effort-writing-spared-exam",
+  "media": "m01-speech-effort-writing-spared-r43",
+  "draw": "clinic-m1",
+  "published": true,
+  "credit": "Tabuchi et al. The left central gyral lesion and pure anarthria. · https://pubmed.ncbi.nlm.nih.gov/11002729/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слова требуют усилия",
+    "en": "Speaking takes effort",
+    "kk": "Сөйлеуге күш керек"
+  },
+  "intro": {
+    "ru": [
+      "Слова требуют усилия",
+      "После неврологического эпизода мужчина с трудом говорит. Доступны наблюдения за речью и письмом."
+    ],
+    "en": [
+      "Speaking takes effort",
+      "A man finds speaking effortful after a neurological event. Speech and writing observations are available."
+    ],
+    "kk": [
+      "Сөйлеуге күш керек",
+      "Неврологиялық оқиғадан кейін ер адам қиналып сөйлейді. Сөзі мен жазуына бақылаулар бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "После инфаркта мозга появились лёгкая правосторонняя слабость и нарушение речи."
+    ],
+    [
+      "Характер речи",
+      "Спонтанная речь через месяц оставалась трудной и с нарушенной просодией."
+    ],
+    [
+      "Сравнение навыков",
+      "Понимание, повторение и называние сохранены; письмом левой рукой пациент владел нормально."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Mild right weakness and impaired speech followed an infarct."
+    ],
+    [
+      "Speech pattern",
+      "Spontaneous speech remained effortful and dysprosodic after one month."
+    ],
+    [
+      "Comparing language functions",
+      "Comprehension, repetition and naming were intact; left-handed writing was unimpaired."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Ми инфарктынан кейін оң жақтың жеңіл әлсіздігі және сөйлеу бұзылысы пайда болған."
+    ],
+    [
+      "Сөз сипаты",
+      "Бір айдан кейін өздігінен сөйлеуі қиын, просодиясы бұзылған."
+    ],
+    [
+      "Тіл қызметтерін салыстыру",
+      "Түсіну, қайталау және атау сақталған; сол қолмен жазуы бұзылмаған."
+    ]
+  ]
+}

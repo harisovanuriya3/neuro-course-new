@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "exercise-sleep-log-clock-and-motion",
+  "stageId": "vp-24-exercise-sleep-log-clock-and-motion-validate",
+  "media": "m24-exercise-sleep-log-clock-and-motion-r61",
+  "draw": "r29-m24",
+  "published": false,
+  "credit": "Marino et al. (2013), Sleep. doi:10.5665/sleep.3142",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два журнала одной ночи",
+    "en": "Two logs from one night",
+    "kk": "Бір түннің екі журналы"
+  },
+  "note": {
+    "ru": "Синтетические данные. График иллюстрирует только учебную модель.",
+    "en": "Synthetic data. The chart illustrates the teaching model only.",
+    "kk": "Синтетикалық деректер. График тек оқу моделін сипаттайды."
+  },
+  "intro": {
+    "ru": [
+      "Условие задачи",
+      "В виртуальной лаборатории сравнивают записи движений запястья с учебными метками полисомнографии."
+    ],
+    "en": [
+      "Exercise setup",
+      "A virtual lab compares wrist movement with simulated polysomnography labels."
+    ],
+    "kk": [
+      "Тапсырма шарты",
+      "Виртуалды зертханада білек қозғалысын полисомнографияның шартты белгілерімен салыстырады."
+    ]
+  },
+  "ru": [
+    [
+      "Общая временная шкала",
+      "Одна метка: эталон 22:40, браслет 22:42."
+    ],
+    [
+      "Сравнение интервалов",
+      "Эталон: бодр., бодр., сон, сон. Браслет: сон, сон, сон, бодр."
+    ],
+    [
+      "Время и ошибка",
+      "30 мин по браслету, 20 мин по эталону; разница +10 мин."
+    ]
+  ],
+  "en": [
+    [
+      "A shared timeline",
+      "One marker: reference 22:40, wrist 22:42."
+    ],
+    [
+      "Interval comparison",
+      "Reference: wake, wake, sleep, sleep. Wrist: sleep, sleep, sleep, wake."
+    ],
+    [
+      "Duration and error",
+      "30 min by wrist, 20 min by reference; difference +10 min."
+    ]
+  ],
+  "kk": [
+    [
+      "Ортақ уақыт шкаласы",
+      "Бір белгі: эталон 22:40, білезік 22:42."
+    ],
+    [
+      "Аралықтарды салыстыру",
+      "Эталон: сергек, сергек, ұйқы, ұйқы. Білезік: ұйқы, ұйқы, ұйқы, сергек."
+    ],
+    [
+      "Уақыт және қате",
+      "Білезік — 30 мин, эталон — 20 мин; айырма +10 мин."
+    ]
+  ]
+}

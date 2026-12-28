@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "between-two-fast-peaks",
+  "stageId": "vp-4-between-two-fast-peaks-next-node",
+  "media": "m04-between-two-fast-peaks-r31",
+  "draw": "r29-m4",
+  "published": false,
+  "credit": "Huxley & Stämpfli (1949). Evidence for saltatory conduction in peripheral myelinated nerve fibres · DOI 10.1113/jphysiol.1949.sp004335 · https://pubmed.ncbi.nlm.nih.gov/18144923/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Метки вдоль волокна",
+    "en": "Markers along a fiber",
+    "kk": "Талшық бойындағы белгілер"
+  },
+  "intro": {
+    "ru": [
+      "Метки вдоль волокна",
+      "На условной схеме волокна несколько датчиков. Сопоставьте записи в разных точках."
+    ],
+    "en": [
+      "Markers along a fiber",
+      "A simulated fiber has several sensors. Compare their recordings."
+    ],
+    "kk": [
+      "Талшық бойындағы белгілер",
+      "Шартты талшықта бірнеше датчик бар. Олардың жазбаларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Активные узлы",
+      "N0, N1 и N2: быстрые отметки 0,0 / 0,3 / 0,6 мс."
+    ],
+    [
+      "Между узлами",
+      "Межузловой датчик: плавный подъём примерно +21 мВ."
+    ],
+    [
+      "N1 без регенерации",
+      "В N2 +5 мВ, ниже условного порога +15 мВ."
+    ]
+  ],
+  "en": [
+    [
+      "Active nodes",
+      "N0, N1 and N2: rapid events at 0.0 / 0.3 / 0.6 ms."
+    ],
+    [
+      "Between nodes",
+      "Internodal sensor: graded rise of about +21 mV."
+    ],
+    [
+      "N1 without regeneration",
+      "N2 reaches +5 mV, below the +15 mV model threshold."
+    ]
+  ],
+  "kk": [
+    [
+      "Белсенді түйіндер",
+      "N0, N1 және N2: жылдам оқиғалар 0,0 / 0,3 / 0,6 мс."
+    ],
+    [
+      "Түйіндер арасында",
+      "Түйінаралық датчик: шамамен +21 мВ баяу жоғарылау."
+    ],
+    [
+      "N1 регенерациясыз",
+      "N2-де +5 мВ, шартты +15 мВ табалдырықтан төмен."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

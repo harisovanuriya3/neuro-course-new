@@ -1,0 +1,26 @@
+{
+  "simulation": {
+    "media": "vp-opening-simulation",
+    "draw": "opening",
+    "published": false,
+    "color": [8, 110, 123],
+    "name": { "ru": "Виртуальный пациент", "en": "Virtual patient", "kk": "Виртуалды пациент" },
+    "intro": {
+      "ru": ["Перед первым решением", "Это учебная симуляция. Сначала прочитайте описание ситуации, затем выберите первый шаг и обоснуйте его."],
+      "en": ["Before the first decision", "This is a teaching simulation. Read the opening scenario, then choose your first step and explain your reasoning."],
+      "kk": ["Алғашқы шешім алдында", "Бұл оқу симуляциясы. Алдымен жағдай сипаттамасын оқыңыз, содан кейін алғашқы қадамды таңдап, себебін түсіндіріңіз."]
+    }
+  },
+  "published": {
+    "media": "vp-opening-published",
+    "draw": "opening",
+    "published": true,
+    "color": [8, 110, 123],
+    "name": { "ru": "Виртуальный пациент", "en": "Virtual patient", "kk": "Виртуалды пациент" },
+    "intro": {
+      "ru": ["Знакомство со случаем", "Этот учебный сценарий основан на публикации. Начните с описания ситуации. Подробности случая и разбор откроются позже."],
+      "en": ["Meet the case", "This teaching scenario is based on a published report. Start with the opening situation. Case details and the review will appear later."],
+      "kk": ["Жағдаймен танысу", "Бұл оқу сценарийі жарияланған дерекке негізделген. Алдымен жағдай сипаттамасын оқыңыз. Толық деректер мен талдау кейін ашылады."]
+    }
+  }
+}

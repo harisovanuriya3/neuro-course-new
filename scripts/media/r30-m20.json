@@ -1,0 +1,77 @@
+{
+  "moduleId": 20,
+  "caseId": "retinal-border-contrast",
+  "expectedKind": "simulation",
+  "stageId": "vp-20-retinal-border-contrast-full",
+  "media": "m20-retinal-border-contrast-r30",
+  "draw": "r28-m20",
+  "published": false,
+  "credit": "Kuffler (1953). Discharge patterns and functional organization of mammalian retina. PMID 13035466",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Световые пятна",
+    "en": "Light patches",
+    "kk": "Жарық дақтары"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Тренажёр сравнивает ответ клетки при разных световых рисунках."
+    ],
+    "en": [
+      "Opening",
+      "A simulator compares cell responses to different light patterns."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Симулятор жасушаның әртүрлі жарық үлгісіне жауабын салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Малое пятно",
+      "Фон 10 имп/с; свет в центре даёт 25 имп/с."
+    ],
+    [
+      "Кольцо",
+      "Световое кольцо вокруг центра даёт 4 имп/с при фоне 10 имп/с."
+    ],
+    [
+      "Всё поле",
+      "Всё поле даёт 13 имп/с, центр отдельно — 25 имп/с."
+    ]
+  ],
+  "en": [
+    [
+      "Small spot",
+      "Baseline 10 spikes/s; center light gives 25 spikes/s."
+    ],
+    [
+      "Annulus",
+      "A bright ring around the center gives 4 spikes/s from a 10 spikes/s baseline."
+    ],
+    [
+      "Full field",
+      "Full-field light gives 13 spikes/s versus 25 for center alone."
+    ]
+  ],
+  "kk": [
+    [
+      "Кіші дақ",
+      "Фон 10 имп/с; орталық жарығы 25 имп/с береді."
+    ],
+    [
+      "Сақина",
+      "Орталық айналасындағы жарық сақина 10 имп/с фоннан 4 имп/с береді."
+    ],
+    [
+      "Бүкіл өріс",
+      "Бүкіл өрісте 13 имп/с, тек орталықта 25 имп/с."
+    ]
+  ]
+}

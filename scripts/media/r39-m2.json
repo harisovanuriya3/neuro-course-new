@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "the-repeating-mark",
+  "stageId": "vp-2-the-repeating-mark-lock",
+  "media": "m02-the-repeating-mark-r39",
+  "draw": "r29-m2",
+  "published": false,
+  "credit": "Rhythmic heart beat artefacts mimicking an ictal EEG pattern (2011) · DOI 10.1684/epd.2011.0431 · https://pubmed.ncbi.nlm.nih.gov/21561833/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Повторяющаяся отметка",
+    "en": "The Repeating Mark",
+    "kk": "Қайталанатын белгі"
+  },
+  "intro": {
+    "ru": [
+      "Повторяющаяся отметка",
+      "Вымышленный пациент, 41 год, обратился из-за кратких пауз в разговоре. В архивном отчёте между эпизодами отмечены повторяющиеся острые волны."
+    ],
+    "en": [
+      "The Repeating Mark",
+      "A fictional 41-year-old patient reports brief pauses in conversation. An archived report mentions recurrent sharp waves between spells."
+    ],
+    "kk": [
+      "Қайталанатын белгі",
+      "Ойдан шығарылған 41 жастағы пациент әңгімеде қысқа үзілістер болатынын айтады. Архивтік қорытындыда эпизодтар арасында қайталанатын өткір толқындар бар."
+    ]
+  },
+  "ru": [
+    [
+      "Событие не записано",
+      "Острые волны обнаружены между жалобами."
+    ],
+    [
+      "Два канала",
+      "Карта содержит ЭЭГ и ЭКГ с общими временными метками."
+    ],
+    [
+      "Совпадение",
+      "Все 12 острых отметок совпали с 12 комплексами QRS."
+    ]
+  ],
+  "en": [
+    [
+      "Spell not captured",
+      "Sharp waves appear between reported spells."
+    ],
+    [
+      "Two channels",
+      "The chart contains EEG and ECG with shared time markers."
+    ],
+    [
+      "Alignment",
+      "All 12 sharp marks match 12 QRS complexes."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизод жазылмады",
+      "Өткір толқындар эпизодтар арасында көрінеді."
+    ],
+    [
+      "Екі арна",
+      "Картада ортақ уақыт белгілері бар ЭЭГ мен ЭКГ тұр."
+    ],
+    [
+      "Сәйкестік",
+      "12 өткір белгі 12 QRS кешенімен сәйкес."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

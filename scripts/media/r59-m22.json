@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "exercise-test-movement-artifact",
+  "stageId": "vp-22-exercise-test-movement-artifact-flag",
+  "media": "m22-exercise-test-movement-artifact-r59",
+  "draw": "r29-m22",
+  "published": false,
+  "credit": "Chen et al. (2015), IEEE EMBC. doi:10.1109/EMBC.2015.7319814",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Скачок на записи",
+    "en": "A jump in the recording",
+    "kk": "Жазбадағы секіріс"
+  },
+  "note": {
+    "ru": "Синтетические данные. График или таблица иллюстрируют только это упражнение.",
+    "en": "Synthetic data. The graph or table illustrates this exercise only.",
+    "kk": "Синтетикалық деректер. График не кесте осы жаттығуды ғана сипаттайды."
+  },
+  "intro": {
+    "ru": [
+      "Условие задачи",
+      "На учебном стенде синхронно записали кожную проводимость и движение датчика. Сопоставьте два сигнала."
+    ],
+    "en": [
+      "Exercise setup",
+      "A teaching rig records skin conductance and sensor motion on a shared time axis. Compare the two signals."
+    ],
+    "kk": [
+      "Тапсырма шарты",
+      "Оқу стендінде тері өткізгіштігі мен сенсор қозғалысы бір уақыт осінде жазылды. Екі сигналды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Оси",
+      "X: время (с); Y: мкСм и g на разных шкалах"
+    ],
+    [
+      "Метка 4,0 с",
+      "2,0→3,1 мкСм; движение 0,0→0,7 g"
+    ],
+    [
+      "Метка 12,0 с",
+      "2,0→2,2 мкСм без всплеска движения"
+    ]
+  ],
+  "en": [
+    [
+      "Axes",
+      "X: time (s); separate Y axes in µS and g"
+    ],
+    [
+      "The 4.0 s marker",
+      "2.0→3.1 µS; motion 0.0→0.7 g"
+    ],
+    [
+      "The 12.0 s marker",
+      "2.0→2.2 µS without a motion spike"
+    ]
+  ],
+  "kk": [
+    [
+      "Осьтер",
+      "X: уақыт (с); Y: мкСм және g, бөлек шкалалар"
+    ],
+    [
+      "4,0 с белгісі",
+      "2,0→3,1 мкСм; қозғалыс 0,0→0,7 g"
+    ],
+    [
+      "12,0 с белгісі",
+      "2,0→2,2 мкСм, қозғалыс шыңы жоқ"
+    ]
+  ]
+}

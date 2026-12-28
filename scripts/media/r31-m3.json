@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "three-sites-one-spike",
+  "stageId": "vp-3-three-sites-one-spike-switch",
+  "media": "m03-three-sites-one-spike-r31",
+  "draw": "r29-m3",
+  "published": false,
+  "credit": "Palmer & Stuart (2006). Site of action potential initiation in layer 5 pyramidal neurons · DOI 10.1523/JNEUROSCI.4812-05.2006 · https://pubmed.ncbi.nlm.nih.gov/16467534/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Три точки записи",
+    "en": "Three recording sites",
+    "kk": "Үш тіркеу нүктесі"
+  },
+  "intro": {
+    "ru": [
+      "Три точки записи",
+      "На экране три записи одной условной клетки. Сравните порядок событий."
+    ],
+    "en": [
+      "Three recording sites",
+      "The display shows three traces from one simulated cell. Compare the event order."
+    ],
+    "kk": [
+      "Үш тіркеу нүктесі",
+      "Экранда бір шартты жасушаның үш жазбасы бар. Оқиғалар ретін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Медленный подъём",
+      "Сома с 0,5 мс; это не быстрый импульс."
+    ],
+    [
+      "Быстрый подъём",
+      "Начальный сегмент 2,0 мс; сома 2,4; дальний аксон 3,6 мс."
+    ],
+    [
+      "Цифровой контроль",
+      "Без местного усиления медленный подъём остаётся, быстрый импульс исчезает."
+    ]
+  ],
+  "en": [
+    [
+      "Graded rise",
+      "Soma from 0.5 ms; this is not the rapid spike."
+    ],
+    [
+      "Rapid rise",
+      "Initial segment 2.0 ms; soma 2.4; distal axon 3.6 ms."
+    ],
+    [
+      "Digital control",
+      "Without local amplification, the graded rise remains and the rapid spike disappears."
+    ]
+  ],
+  "kk": [
+    [
+      "Градуалды көтерілу",
+      "Сома 0,5 мс-тан; бұл жылдам импульс емес."
+    ],
+    [
+      "Жылдам көтерілу",
+      "Бастапқы сегмент 2,0 мс; сома 2,4; алыс аксон 3,6 мс."
+    ],
+    [
+      "Цифрлық бақылау",
+      "Жергілікті күшейтусіз градуалды көтерілу сақталады, жылдам импульс жоғалады."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

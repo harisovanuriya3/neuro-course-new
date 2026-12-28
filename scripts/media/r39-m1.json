@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "the-unmoved-sleeve",
+  "stageId": "vp-1-the-unmoved-sleeve-compare",
+  "media": "m01-the-unmoved-sleeve-r39",
+  "draw": "r29-m1",
+  "published": false,
+  "credit": "Berti, Làdavas & Della Corte (1996), Anosognosia for hemiplegia, neglect dyslexia, and drawing neglect · DOI 10.1017/s135561770000151x · https://pubmed.ncbi.nlm.nih.gov/9375168/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Рукав рубашки",
+    "en": "The Shirt Sleeve",
+    "kk": "Жейде жеңі"
+  },
+  "intro": {
+    "ru": [
+      "Рукав рубашки",
+      "Вымышленный пациент, 64 года, после правополушарного инсульта при одевании считает, что уже поднял левую руку, хотя она осталась внизу."
+    ],
+    "en": [
+      "The Shirt Sleeve",
+      "A fictional 64-year-old patient recovering from a right-hemisphere stroke believes he has lifted his left arm while dressing, although it stays down."
+    ],
+    "kk": [
+      "Жейде жеңі",
+      "Ойдан шығарылған 64 жастағы пациент оң ми сыңарының инсультінен кейін киінгенде сол қолын көтердім деп ойлайды, бірақ қолы төменде қалады."
+    ]
+  },
+  "ru": [
+    [
+      "При одевании",
+      "Левый рукав остаётся внизу."
+    ],
+    [
+      "Слова",
+      "Простые указания поняты и повторены."
+    ],
+    [
+      "Отчёт и движение",
+      "Пациент говорит, что поднял руку; левая рука остаётся на опоре."
+    ]
+  ],
+  "en": [
+    [
+      "While dressing",
+      "The left sleeve stays down."
+    ],
+    [
+      "Words",
+      "Simple instructions are understood and repeated."
+    ],
+    [
+      "Report and motion",
+      "He reports lifting the arm; it remains supported."
+    ]
+  ],
+  "kk": [
+    [
+      "Киіну кезінде",
+      "Сол жақ жең төменде қалады."
+    ],
+    [
+      "Сөздер",
+      "Қарапайым нұсқау түсініліп, қайталанды."
+    ],
+    [
+      "Айтқаны және қимылы",
+      "Пациент қолын көтердім дейді; сол қолы тіректе қалады."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "a-note-in-the-eeg",
+  "stageId": "vp-2-a-note-in-the-eeg-map",
+  "media": "m02-a-note-in-the-eeg-r36",
+  "draw": "r29-m2",
+  "published": false,
+  "credit": "Cobb, Guiloff & Cast (1979), Breach rhythm: the EEG related to skull defects · DOI 10.1016/0013-4694(79)90278-5 · https://pubmed.ncbi.nlm.nih.gov/90597/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Пометка в записи",
+    "en": "A Note in the Recording",
+    "kk": "Жазбадағы белгі"
+  },
+  "intro": {
+    "ru": [
+      "Пометка в записи",
+      "Вымышленный мужчина, 46 лет, сообщает о коротких эпизодах головокружения. После давней травмы у него остался послеоперационный дефект кости; в карте есть ЭЭГ между эпизодами."
+    ],
+    "en": [
+      "A Note in the Recording",
+      "A fictional 46-year-old man reports brief dizzy spells. A skull defect remains from surgery after an old injury; his chart includes an EEG recorded between spells."
+    ],
+    "kk": [
+      "Жазбадағы белгі",
+      "Ойдан шығарылған 46 жастағы ер адам қысқа бас айналу эпизодтарын айтады. Бұрын жарақаттан кейін жасалған операциядан сүйек ақауы қалған; картада эпизодтар арасындағы ЭЭГ бар."
+    ]
+  },
+  "ru": [
+    [
+      "Между жалобами",
+      "Головокружение при записи не отмечено."
+    ],
+    [
+      "Форма записи",
+      "Ритмичный фон с более острым контуром слева."
+    ],
+    [
+      "Сопоставление с изображением",
+      "Участок изменённого фона совпадает с зоной давнего костного дефекта."
+    ]
+  ],
+  "en": [
+    [
+      "Between spells",
+      "No dizziness was noted during recording."
+    ],
+    [
+      "Trace contour",
+      "Rhythmic background with a sharper contour on the left."
+    ],
+    [
+      "Comparison with imaging",
+      "The altered background overlies the longstanding skull defect."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизодтар арасында",
+      "Жазба кезінде бас айналу белгіленбеген."
+    ],
+    [
+      "Жазба пішіні",
+      "Сол жақтағы ырғақты фонның пішіні өткірлеу."
+    ],
+    [
+      "Кескінмен салыстыру",
+      "Фон өзгерген аймақ бұрынғы сүйек ақауымен сәйкес."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

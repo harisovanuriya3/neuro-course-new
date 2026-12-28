@@ -1,0 +1,77 @@
+{
+  "moduleId": 14,
+  "caseId": "thalamic-formed-images",
+  "expectedKind": "published-case",
+  "stageId": "vp-14-thalamic-formed-images-attention",
+  "media": "m14-thalamic-formed-images-r39",
+  "draw": "r29-m14",
+  "published": true,
+  "credit": "Peduncular hallucinosis after a thalamic stroke (2021), PMC8126318",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Необычные зрительные образы",
+    "en": "Unexpected visual images",
+    "kk": "Әдеттен тыс көру бейнелері"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациент поступил после преходящей левосторонней слабости лица и конечностей. Во время наблюдения появились яркие зрительные образы без соответствующих внешних объектов."
+    ],
+    "en": [
+      "Opening",
+      "The patient presented after transient left facial and limb weakness. During observation he experienced vivid images without corresponding external objects."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациент бетінің және аяқ-қолының сол жақтағы уақытша әлсіздігінен кейін түскен. Бақылауда сыртқы затқа сәйкес келмейтін айқын бейнелер көрінген."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Последовательность",
+      "Левая лицевая слабость и слабость конечностей разрешились к поступлению."
+    ],
+    [
+      "Что воспринималось",
+      "Пациент видел знакомые предметы и сцены без соответствующего зрительного стимула, например передачу на выключенном телевизоре."
+    ],
+    [
+      "Реакция в беседе",
+      "По отчёту внимание пациента можно было легко переключить."
+    ]
+  ],
+  "en": [
+    [
+      "Sequence",
+      "Left facial and limb weakness resolved by arrival."
+    ],
+    [
+      "What was perceived",
+      "He perceived familiar objects and scenes without a matching stimulus, including a program on a switched-off television."
+    ],
+    [
+      "Response in conversation",
+      "The report says the patient was easily redirected."
+    ]
+  ],
+  "kk": [
+    [
+      "Реті",
+      "Бет пен аяқ-қолдың сол жақ әлсіздігі келгенге дейін басылған."
+    ],
+    [
+      "Не қабылданды",
+      "Пациент сәйкес көру стимулы жоқта таныс заттар мен көріністерді, мысалы өшірілген теледидардағы бағдарламаны көрген."
+    ],
+    [
+      "Әңгімедегі реакция",
+      "Есепте пациенттің зейінін оңай басқаға бұруға болатыны айтылған."
+    ]
+  ]
+}

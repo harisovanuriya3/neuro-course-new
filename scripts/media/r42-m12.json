@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "standing-spell-fang",
+  "stageId": "vp-12-standing-spell-fang-exam",
+  "media": "m12-standing-spell-fang-r42",
+  "draw": "clinic-m12",
+  "published": true,
+  "credit": "Fang et al. Novel mutation of PRRT2 in two cases of paroxysmal kinesigenic dyskinesia; case 1. · https://pmc.ncbi.nlm.nih.gov/articles/PMC7184952/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Несколько секунд после подъёма",
+    "en": "Seconds after standing up",
+    "kk": "Тұрғаннан кейінгі бірнеше секунд"
+  },
+  "intro": {
+    "ru": [
+      "Несколько секунд после подъёма",
+      "Пациент рассказывает о коротких эпизодах, при которых его движения внезапно меняются."
+    ],
+    "en": [
+      "Seconds after standing up",
+      "A patient reports short spells in which his movements suddenly change."
+    ],
+    "kk": [
+      "Тұрғаннан кейінгі бірнеше секунд",
+      "Пациент қимылы кенет өзгеретін қысқа эпизодтарды сипаттайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Форма эпизода",
+      "Во время эпизода левые конечности поворачиваются наружу, кисть и стопа изгибаются."
+    ],
+    [
+      "Пусковой момент",
+      "Описано внезапное вставание, иногда испуг; сознание сохранено."
+    ],
+    [
+      "Короткая проба",
+      "Эпизоды краткие, с поворотом головы и временным затруднением речи."
+    ]
+  ],
+  "en": [
+    [
+      "Spell appearance",
+      "The left limbs turn outward and the wrist and ankle bend during spells."
+    ],
+    [
+      "Trigger",
+      "Sudden rising was a trigger; sometimes startle was, and awareness was preserved."
+    ],
+    [
+      "Brief event",
+      "Spells are brief, with head turning and transient speech difficulty."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизод сипаты",
+      "Эпизодта сол аяқ-қол сыртқа бұрылып, білезік пен тобық бүгіледі."
+    ],
+    [
+      "Түрткі",
+      "Кенет тұру, кейде шошу түрткі болды; сана сақталған."
+    ],
+    [
+      "Қысқа оқиға",
+      "Эпизод қысқа, бас бұрылады және сөйлеу уақытша қиындайды."
+    ]
+  ]
+}

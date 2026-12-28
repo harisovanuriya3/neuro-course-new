@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "the-two-hand-maps",
+  "stageId": "vp-2-the-two-hand-maps-maps",
+  "media": "m02-the-two-hand-maps-r54",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Picht et al. (2011), Preoperative functional mapping for rolandic brain tumor surgery: comparison of navigated transcranial magnetic stimulation to direct cortical stimulation · https://pubmed.ncbi.nlm.nih.gov/21430587/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две карты движения кисти",
+    "en": "Two maps of hand movement",
+    "kk": "Қол қимылының екі картасы"
+  },
+  "intro": {
+    "ru": [
+      "Две карты движения кисти",
+      "Вымышленная пациентка с образованием рядом с моторной областью отмечает неловкость кисти."
+    ],
+    "en": [
+      "Two maps of hand movement",
+      "A fictional patient with a mass near the motor area reports hand clumsiness."
+    ],
+    "kk": [
+      "Қол қимылының екі картасы",
+      "Ойдан шығарылған пациентте мотор аймаққа жақын түзіліс бар, қолының икемсіздігін айтады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Жалоба и снимок",
+      "На МРТ видно образование вблизи центральной борозды; при осмотре отмечена неловкость противоположной кисти."
+    ],
+    [
+      "Что измерила первая карта?",
+      "При навигированной стимуляции регистрировали вызванный ответ целевой мышцы кисти через ЭМГ."
+    ],
+    [
+      "Две точки на извилине",
+      "В учебной записи максимальные ответы относятся к одной извилине, но координаты не совпадают точно."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint and image",
+      "MRI shows a mass near the central sulcus; examination notes contralateral hand clumsiness."
+    ],
+    [
+      "What did the first map measure?",
+      "Navigated stimulation was paired with EMG of the evoked target hand-muscle response."
+    ],
+    [
+      "Two points on a gyrus",
+      "In the teaching record maximal responses fall on one gyrus but do not share exact coordinates."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым мен бейне",
+      "МРТ орталық жүлге маңында түзілісті, тексеру қарама-қарсы қол икемсіздігін көрсетті."
+    ],
+    [
+      "Алғашқы карта нені өлшеді?",
+      "Навигациялық қоздыруда қолдың нысаналы бұлшықетінің шақырылған ЭМГ жауабы жазылды."
+    ],
+    [
+      "Иірімдегі екі нүкте",
+      "Оқу жазбасында ең жоғары жауаптар бір иірімде, бірақ координаттары дәл бірдей емес."
+    ]
+  ]
+}

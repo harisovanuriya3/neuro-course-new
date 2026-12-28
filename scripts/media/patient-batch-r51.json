@@ -1,0 +1,1316 @@
+{
+  "m1": {
+    "media": "m01-sound-before-the-cortex-r51",
+    "published": true,
+    "credit": "Cortical Deafness Due to Ischaemic Strokes in Both Temporal Lobes. · https://pubmed.ncbi.nlm.nih.gov/33327707/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Сигнал есть, слуха нет",
+      "en": "Signal without hearing",
+      "kk": "Сигнал бар, есту жоқ"
+    },
+    "intro": {
+      "ru": [
+        "Сигнал есть, слуха нет",
+        "Человек внезапно перестал слышать; в карте есть несколько разных слуховых исследований."
+      ],
+      "en": [
+        "Signal without hearing",
+        "A person suddenly loses hearing; several auditory tests are in the record."
+      ],
+      "kk": [
+        "Сигнал бар, есту жоқ",
+        "Адам кенет естімей қалды; картада бірнеше есту сынамасы бар."
+      ]
+    },
+    "ru": [
+      [
+        "Начало",
+        "Потеря слуха появилась внезапно; другие неврологические нарушения не описаны."
+      ],
+      [
+        "Временной контекст",
+        "Двусторонняя потеря совпала по анамнезу с ишемическими очагами височных долей."
+      ],
+      [
+        "Объективные ответы",
+        "Отоакустические эмиссии и стволовые ответы были нормальными."
+      ]
+    ],
+    "en": [
+      [
+        "Onset",
+        "Hearing loss was sudden; no other neurological deficits were reported."
+      ],
+      [
+        "Time course",
+        "Bilateral loss occurred in the setting of ischemic lesions in both temporal lobes."
+      ],
+      [
+        "Objective responses",
+        "Otoacoustic emissions and brainstem responses were normal."
+      ]
+    ],
+    "kk": [
+      [
+        "Басталуы",
+        "Есту кенет жоғалған; басқа неврологиялық тапшылық сипатталмаған."
+      ],
+      [
+        "Уақыт реті",
+        "Екіжақты есту жоғалуы екі самай бөлігіндегі ишемиялық ошақтармен қатар болған."
+      ],
+      [
+        "Объективті жауаптар",
+        "Отоакустикалық эмиссия мен ми бағаны жауаптары қалыпты болды."
+      ]
+    ],
+    "draw": "clinic-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-signal-along-three-levels-r51",
+    "published": false,
+    "credit": "Restuccia et al. (1992), Segmental dysfunction of the cervical cord revealed by abnormalities of the spinal N13 potential in cervical spondylotic myelopathy · https://pubmed.ncbi.nlm.nih.gov/1579229/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Три точки записи",
+      "en": "Three recording levels",
+      "kk": "Үш тіркеу деңгейі"
+    },
+    "intro": {
+      "ru": [
+        "Три точки записи",
+        "Вымышленный пациент, 64 года, после месяцев неловкости рук обследует чувствительные пути."
+      ],
+      "en": [
+        "Three recording levels",
+        "A fictional 64-year-old with months of hand clumsiness has sensory pathways assessed."
+      ],
+      "kk": [
+        "Үш тіркеу деңгейі",
+        "Ойдан шығарылған 64 жастағы пациент қол икемсіздігі бірнеше айға созылған соң сезім жолдарын тексертті."
+      ]
+    },
+    "ru": [
+      [
+        "Бытовая неловкость",
+        "Пациент медленнее застёгивает пуговицы и хуже чувствует положение пальцев."
+      ],
+      [
+        "Первый зарегистрированный ответ",
+        "После стимуляции срединного нерва периферический ответ у плеча повторяем и симметричен."
+      ],
+      [
+        "Повтор при стабильном контакте",
+        "После проверки контактов асимметрия N13 сохраняется; корковый N20 воспроизводится с обеих сторон."
+      ]
+    ],
+    "en": [
+      [
+        "Everyday clumsiness",
+        "Buttoning is slower, and finger position is less clear."
+      ],
+      [
+        "First recorded response",
+        "After median-nerve stimulation the peripheral response near the shoulder is repeatable and symmetric."
+      ],
+      [
+        "Repeat with stable contacts",
+        "After checking contacts, N13 asymmetry persists; cortical N20 repeats bilaterally."
+      ]
+    ],
+    "kk": [
+      [
+        "Күнделікті икемсіздік",
+        "Түйме баяу салынады, саусақ қалпы нашар сезіледі."
+      ],
+      [
+        "Алғашқы жазылған жауап",
+        "Ортаңғы жүйке қоздырылған соң иық маңындағы шеткі жауап қайталанады және симметриялы."
+      ],
+      [
+        "Тұрақты жанасумен қайталау",
+        "Электрод байланысын тексергенде N13 асимметриясы сақталады; қыртыстық N20 екі жақта қайталанады."
+      ]
+    ],
+    "draw": "clinic-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-mood-and-white-matter-course-r51",
+    "published": true,
+    "credit": "Metelmann et al. Psychological Framing of Illness: Early Family Trauma and Diagnostic Delay in Adult-Onset Metachromatic Leukodystrophy. · https://pubmed.ncbi.nlm.nih.gov/41293478/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Изменения настроения и поведения",
+      "en": "Changes in mood and behavior",
+      "kk": "Көңіл күй мен мінез өзгерістері"
+    },
+    "intro": {
+      "ru": [
+        "Изменения настроения и поведения",
+        "Женщину 53 лет госпитализировали с депрессивными жалобами. Беседа с близким человеком прояснила, как её поведение и повседневные навыки менялись со временем."
+      ],
+      "en": [
+        "Changes in mood and behavior",
+        "A 53-year-old was admitted with depressive symptoms. Collateral history clarified how her behavior and everyday abilities had changed over time."
+      ],
+      "kk": [
+        "Көңіл күй мен мінез өзгерістері",
+        "53 жастағы әйел депрессиялық шағыммен түсті. Жақынымен әңгіме мінезі мен күнделікті дағдылары уақыт өте қалай өзгергенін нақтылады."
+      ]
+    },
+    "ru": [
+      [
+        "Госпитализация",
+        "Сначала на первом плане депрессивные жалобы."
+      ],
+      [
+        "Анамнез",
+        "Со временем снижались когнитивные и бытовые функции."
+      ],
+      [
+        "МРТ",
+        "Отмечен аномальный сигнал белого вещества."
+      ]
+    ],
+    "en": [
+      [
+        "Admission",
+        "Depressive symptoms dominated at admission."
+      ],
+      [
+        "History",
+        "Cognition and daily functioning declined over time."
+      ],
+      [
+        "MRI",
+        "Abnormal white matter signal was reported."
+      ]
+    ],
+    "kk": [
+      [
+        "Қабылдау",
+        "Алғашында депрессиялық шағым басым болды."
+      ],
+      [
+        "Анамнез",
+        "Уақыт өте таным мен тұрмыстық қызмет төмендеді."
+      ],
+      [
+        "МРТ",
+        "Ақ зат сигналының ауытқуы тіркелді."
+      ]
+    ],
+    "draw": "clinic-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-vp42plus-m04-04-r51",
+    "published": false,
+    "credit": "Cox et al. (2006), An SCN9A channelopathy causes congenital inability to experience pain. DOI 10.1038/nature05413 · https://pubmed.ncbi.nlm.nih.gov/17167479/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Травмы почти без боли",
+      "en": "Injuries with almost no pain",
+      "kk": "Жарақат бар, ауырсыну жоқ"
+    },
+    "intro": {
+      "ru": [
+        "Травмы почти без боли",
+        "Пятнадцатилетняя пациентка с детства редко сообщает о боли, в том числе после подтверждённой травмы. Прикосновения она чувствует."
+      ],
+      "en": [
+        "Injuries with almost no pain",
+        "A fictional 15-year-old girl rarely reports pain, even after a documented injury. She can feel touch."
+      ],
+      "kk": [
+        "Жарақат бар, ауырсыну жоқ",
+        "Ойдан шығарылған 15 жастағы қыз бала кезінен, анықталған жарақаттан кейін де сирек ауырсынған. Жанасуды сезеді."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба семьи",
+        "Рентген подтвердил прежний перелом, хотя пациентка тогда почти не чувствовала боли."
+      ],
+      [
+        "Временной профиль",
+        "Признаки заметны с раннего детства и не начались после одного недавнего события."
+      ],
+      [
+        "Что кодирует результат",
+        "Два патогенных варианта SCN9A согласуются с потерей функции NaV1.7."
+      ]
+    ],
+    "en": [
+      [
+        "Family history",
+        "Imaging confirmed an earlier fracture that caused her little pain."
+      ],
+      [
+        "Time course",
+        "The signs date back to early childhood rather than a recent isolated event."
+      ],
+      [
+        "What the result encodes",
+        "Two pathogenic SCN9A variants are consistent with loss of NaV1.7 function."
+      ]
+    ],
+    "kk": [
+      [
+        "Отбасы байқағаны",
+        "Рентген бұрынғы сынықты растаған, бірақ пациент ауырсынуды дерлік сезбеген."
+      ],
+      [
+        "Уақыттық көрініс",
+        "Белгі ерте балалық шақтан байқалған, бір жуырдағы оқиғадан басталмаған."
+      ],
+      [
+        "Нәтиже нені кодтайды?",
+        "SCN9A генінің екі патогенді нұсқасы NaV1.7 қызметінің жоғалуына сай."
+      ]
+    ],
+    "draw": "clinic-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-tremor-after-med-change-r51",
+    "published": false,
+    "credit": "Dunkley et al. The Hunter Serotonin Toxicity Criteria. · https://pubmed.ncbi.nlm.nih.gov/12925718/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Дрожь и потливость",
+      "en": "Tremor and sweating",
+      "kk": "Діріл мен тершеңдік"
+    },
+    "intro": {
+      "ru": [
+        "Дрожь и потливость",
+        "Вымышленный взрослый после недавней перемены в списке лекарств стал беспокойным и дрожит."
+      ],
+      "en": [
+        "Tremor and sweating",
+        "A fictional adult becomes restless and tremulous after a recent medication change."
+      ],
+      "kk": [
+        "Діріл мен тершеңдік",
+        "Ойдан шығарылған ересек адам дәрі тізімі өзгергеннен кейін мазасызданып, дірілдейді."
+      ]
+    },
+    "ru": [
+      [
+        "Группы симптомов",
+        "Одновременно появились дрожь, возбуждение и потливость."
+      ],
+      [
+        "Лекарственный контекст",
+        "В учебной карте недавнее изменение серотонинергической терапии; подробности назначения не приводятся."
+      ],
+      [
+        "Рефлексы",
+        "В учебном осмотре клонус стопы и оживлённые рефлексы вместе с тремором."
+      ]
+    ],
+    "en": [
+      [
+        "Symptom domains",
+        "Tremor, agitation, and sweating appeared together."
+      ],
+      [
+        "Medication context",
+        "The teaching chart gives a recent serotonergic medication change without prescribing details."
+      ],
+      [
+        "Reflexes",
+        "Simulated exam shows ankle clonus and brisk reflexes with tremor."
+      ]
+    ],
+    "kk": [
+      [
+        "Белгі топтары",
+        "Діріл, қозу және тершеңдік бірге шықты."
+      ],
+      [
+        "Дәрілік мәнмәтін",
+        "Оқу картасында серотониндік дәрінің жақында өзгеруі бар, тағайындау мәліметі берілмейді."
+      ],
+      [
+        "Рефлекстер",
+        "Оқу тексеруінде тобық клонусы, күшейген рефлекс және діріл бар."
+      ]
+    ],
+    "draw": "clinic-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-foot-flexors-overlap-r51",
+    "published": false,
+    "credit": "Crone et al., Appearance of reciprocal facilitation after stroke or spinal cord injury (2003) · https://pubmed.ncbi.nlm.nih.gov/12538415/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Стопа мешает сделать шаг",
+      "en": "The foot interrupts the step",
+      "kk": "Аяқ басы қадамға кедергі"
+    },
+    "intro": {
+      "ru": [
+        "Стопа мешает сделать шаг",
+        "58-летний мужчина после инсульта затрудняется поднять носок перед шагом. Во время реабилитации сравнили осмотр и запись ответа мышц голени."
+      ],
+      "en": [
+        "The foot interrupts the step",
+        "A 58-year-old man struggles to raise his forefoot before stepping after a stroke. Rehabilitation assessment includes examination and a calf response recording."
+      ],
+      "kk": [
+        "Аяқ басы қадамға кедергі",
+        "58 жастағы ер адам инсульттен кейін қадам алдында аяқ ұшын көтере алмай қиналады. Оңалуда қарау мен балтыр жауабының жазбасы салыстырылды."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба при шаге",
+        "Носок задевает пол на поражённой стороне, хотя сидя малое движение вверх ещё возможно."
+      ],
+      [
+        "Скорость осмотра",
+        "При быстром пассивном подъёме стопы сопротивление сильнее, чем при медленном. Ахиллов ответ живее на поражённой ноге."
+      ],
+      [
+        "Вход перед тестовым ответом",
+        "В учебной записи предварительный вход от малоберцового нерва уменьшает H-ответ камбаловидной мышцы в контроле, но увеличивает его на поражённой стороне."
+      ]
+    ],
+    "en": [
+      [
+        "Complaint while stepping",
+        "The forefoot catches on the affected side, although a small lift is possible while seated."
+      ],
+      [
+        "Examination speed",
+        "Passive dorsiflexion meets more resistance when fast than slow. The affected ankle jerk is brisker."
+      ],
+      [
+        "Input before a test response",
+        "In a teaching record, prior peroneal input reduces the soleus H-response in the comparison condition but increases it on the affected side."
+      ]
+    ],
+    "kk": [
+      [
+        "Қадам кезіндегі шағым",
+        "Зақым жағында аяқ ұшы еденге тиеді, бірақ отырғанда сәл көтеріледі."
+      ],
+      [
+        "Қарау жылдамдығы",
+        "Аяқ басын пассив тез көтергенде қарсылық баяудан күшті. Зақым жақта Ахилл рефлексі айқынырақ."
+      ],
+      [
+        "Сынақ жауабының алдындағы кіріс",
+        "Оқу жазбасында алдын ала шыбық жүйкесінің кірісі бақылауда камбала бұлшықетінің H-жауабын азайтады, зақым жағында күшейтеді."
+      ]
+    ],
+    "draw": "clinic-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-cough-on-cue-r51",
+    "published": false,
+    "credit": "Smith Hammond et al., Predicting aspiration in patients with ischemic stroke (2009) · https://pubmed.ncbi.nlm.nih.gov/19017886/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Кашель по команде",
+      "en": "Cough on cue",
+      "kk": "Нұсқаумен жөтелу"
+    },
+    "intro": {
+      "ru": [
+        "Кашель по команде",
+        "72-летний мужчина после инсульта иногда говорит о «влажном» голосе после еды. Он способен сильно кашлянуть по просьбе, но это не отвечает на все вопросы о глотании."
+      ],
+      "en": [
+        "Cough on cue",
+        "A 72-year-old man after stroke sometimes notices a wet voice after eating. He can produce a strong cough on cue, but that does not settle the swallowing evaluation."
+      ],
+      "kk": [
+        "Нұсқаумен жөтелу",
+        "72 жастағы ер адам инсульттен кейін ас ішкен соң кейде дауысы «ылғалды» шығатынын айтады. Нұсқаумен күшті жөтеле алады, бірақ бұл жұтуды толық бағаламайды."
+      ]
+    },
+    "ru": [
+      [
+        "После еды",
+        "Пациент не ощущает удушья, но близкий замечает изменение голоса. Кашель во время этих эпизодов не отмечен."
+      ],
+      [
+        "Произвольная проба",
+        "Кашель по команде даёт отчётливый быстрый воздушный выброс."
+      ],
+      [
+        "Инструментальный эпизод",
+        "При проведённой специалистом видеопробе глотания материал наблюдали ниже голосовых складок. Немедленного кашля не было."
+      ]
+    ],
+    "en": [
+      [
+        "After eating",
+        "He reports no choking, but a relative notices a voice change. No cough was noted during these events."
+      ],
+      [
+        "Voluntary task",
+        "A commanded cough produces a clear rapid expiratory burst."
+      ],
+      [
+        "Instrumental event",
+        "During clinician-performed swallow imaging, material moved below the vocal folds. No immediate cough occurred."
+      ]
+    ],
+    "kk": [
+      [
+        "Тамақтан кейін",
+        "Пациент тұншығуды сезбейді, жақыны дауыс өзгерісін байқайды. Сол сәттерде жөтел тіркелмеген."
+      ],
+      [
+        "Ерікті сынақ",
+        "Нұсқаумен жөтелгенде ауа тез әрі айқын шығады."
+      ],
+      [
+        "Аспаптық эпизод",
+        "Маман жүргізген бейнежұту сынағында зат дауыс қатпарынан төмен өткен. Дереу жөтел болмаған."
+      ]
+    ],
+    "draw": "clinic-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-early-normal-spine-image-r51",
+    "published": true,
+    "credit": "Electrophysiologic testing aids early diagnosis of anterior spinal cord infarction (2026), doi 10.1080/10790268.2026.2639845 · https://pubmed.ncbi.nlm.nih.gov/42127276/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Первые снимки без очага",
+      "en": "Early images without a lesion",
+      "kk": "Алғашқы кескіндерде ошақ жоқ"
+    },
+    "intro": {
+      "ru": [
+        "Первые снимки без очага",
+        "У 62-летнего мужчины внезапно отказали обе ноги. Первое исследование спинного мозга не показало явного очага."
+      ],
+      "en": [
+        "Early images without a lesion",
+        "A 62-year-old man suddenly lost function in both legs. Initial spinal MRI did not show a clear lesion."
+      ],
+      "kk": [
+        "Алғашқы кескіндерде ошақ жоқ",
+        "62 жастағы ер адамның екі аяғы кенет қимылдамай қалған. Алғашқы жұлын МРТ-сы айқын ошақ көрсетпеген."
+      ]
+    },
+    "ru": [
+      [
+        "Начало",
+        "Слабость обеих ног возникла остро и была выраженной."
+      ],
+      [
+        "Что сохранено",
+        "Боль и температура ниже бёдер не ощущаются, вибрация сохранена."
+      ],
+      [
+        "Два электрофизиологических ответа",
+        "F-волны большеберцового нерва отсутствовали; тибиальные соматосенсорные вызванные потенциалы были сохранены."
+      ]
+    ],
+    "en": [
+      [
+        "Onset",
+        "Weakness of both legs was abrupt and profound."
+      ],
+      [
+        "What is preserved",
+        "Pain and temperature were lost below the hips; vibration was preserved."
+      ],
+      [
+        "Two electrophysiological responses",
+        "Tibial F-waves were absent, while tibial somatosensory evoked potentials were preserved."
+      ]
+    ],
+    "kk": [
+      [
+        "Басталу",
+        "Екі аяқ әлсіздігі жедел және айқын басталған."
+      ],
+      [
+        "Не сақталған",
+        "Жамбастан төмен ауырсыну мен температура сезілмейді; діріл сақталған."
+      ],
+      [
+        "Екі электрофизиологиялық жауап",
+        "Асықты жілік жүйкесінің F-толқыны жоқ, ал соматосезім шақырылған потенциалдары сақталған."
+      ]
+    ],
+    "draw": "clinic-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-the-other-thumb-follows-r51",
+    "published": false,
+    "credit": "Srour et al. Mutations in DCC cause congenital mirror movements. · https://pubmed.ncbi.nlm.nih.gov/20431009/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Второй большой палец повторяет",
+      "en": "The other thumb follows",
+      "kk": "Екінші бас бармақ қайталайды"
+    },
+    "intro": {
+      "ru": [
+        "Второй большой палец повторяет",
+        "23-летняя девушка с детства замечает: когда правой рукой перебирает мелкие предметы, большой палец левой непроизвольно повторяет движение."
+      ],
+      "en": [
+        "The other thumb follows",
+        "Since childhood, a 23-year-old has noticed that her left thumb involuntarily follows movements made while sorting objects with the right hand."
+      ],
+      "kk": [
+        "Екінші бас бармақ қайталайды",
+        "23 жастағы қыз бала кезінен оң қолымен ұсақ заттарды сұрыптағанда сол бас бармағы сол қимылды еріксіз қайталайтынын байқайды."
+      ]
+    },
+    "ru": [
+      [
+        "Одна задача",
+        "Произвольная работа правой руки."
+      ],
+      [
+        "Непроизвольное повторение",
+        "Левый палец повторяет форму правого."
+      ],
+      [
+        "Мышечная запись",
+        "При односторонней команде ЭМГ есть в обеих руках."
+      ]
+    ],
+    "en": [
+      [
+        "One task",
+        "Intentional right-hand action."
+      ],
+      [
+        "Involuntary mirroring",
+        "The left thumb mirrors the right."
+      ],
+      [
+        "Muscle recording",
+        "Unilateral intent is accompanied by bilateral EMG."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір тапсырма",
+        "Оң қолдың ерікті әрекеті."
+      ],
+      [
+        "Еріксіз қайталау",
+        "Сол бас бармақ оңындағыны қайталайды."
+      ],
+      [
+        "Бұлшықет жазбасы",
+        "Бір жақты пәрменде екі қолда ЭМГ бар."
+      ]
+    ],
+    "draw": "clinic-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-following-the-moving-dot-r51",
+    "published": false,
+    "credit": "Waterston et al. (1992), A quantitative study of eye and head movements during smooth pursuit in patients with cerebellar disease · https://pubmed.ncbi.nlm.nih.gov/1422792/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Уходящая цель",
+      "en": "The moving target",
+      "kk": "Жылжымалы нысана"
+    },
+    "intro": {
+      "ru": [
+        "Уходящая цель",
+        "Вымышленная пациентка, 48 лет, теряет плавность взгляда при наблюдении за медленной целью."
+      ],
+      "en": [
+        "The moving target",
+        "A fictional 48-year-old loses smooth visual tracking of a slowly moving target."
+      ],
+      "kk": [
+        "Жылжымалы нысана",
+        "Ойдан шығарылған 48 жастағы пациент баяу нысананы бірқалыпты көзбен қадағалай алмайды."
+      ]
+    },
+    "ru": [
+      [
+        "Неподвижное и движущееся",
+        "Неподвижная метка чёткая, при её движении взгляд идёт рывками."
+      ],
+      [
+        "Голова неподвижна",
+        "С закреплённой головой глаз отстаёт от цели, затем догоняет её скачками."
+      ],
+      [
+        "Вращение без видимой цели",
+        "При повороте головы в темноте компенсаторное движение глаз сохраняется."
+      ]
+    ],
+    "en": [
+      [
+        "Still and moving",
+        "A still marker is clear, but tracking it in motion is jerky."
+      ],
+      [
+        "Head held still",
+        "With the head still, the eye lags and catches up in jumps."
+      ],
+      [
+        "Rotation without a visible target",
+        "Compensatory eye movement during head turns in darkness is preserved."
+      ]
+    ],
+    "kk": [
+      [
+        "Қозғалмайтын және қозғалатын",
+        "Тұрақты белгі анық, қозғалғанда көз селкілдеп ілеседі."
+      ],
+      [
+        "Бас қозғалмайды",
+        "Бас қозғалмағанда көз қалып, кейін нысанаға секіріп жетеді."
+      ],
+      [
+        "Көрінетін нысанасыз бұрылу",
+        "Қараңғыда бас бұрылғанда көздің өтемдік қимылы сақталады."
+      ]
+    ],
+    "draw": "clinic-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-cold-cloth-after-stroke-r51",
+    "published": false,
+    "credit": "Bowsher, Allodynia in relation to lesion site in central post-stroke pain (2005) · https://pubmed.ncbi.nlm.nih.gov/16275597/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Холодная ткань",
+      "en": "The cool cloth",
+      "kk": "Салқын мата"
+    },
+    "intro": {
+      "ru": [
+        "Холодная ткань",
+        "62-летняя женщина через несколько месяцев после инсульта отмечает жжение в левой руке. Даже обычное прохладное полотенце стало неприятным."
+      ],
+      "en": [
+        "The cool cloth",
+        "A 62-year-old woman experiences burning in her left arm months after a stroke. Even an ordinarily cool towel has become painful."
+      ],
+      "kk": [
+        "Салқын мата",
+        "62 жастағы әйел инсульттен бірнеше ай өткен соң сол қолы күйдіріп ауыратынын айтады. Кәдімгі салқын сүлгі де ауырсындырады."
+      ]
+    },
+    "ru": [
+      [
+        "Время жалобы",
+        "В острой фазе рука хуже чувствовала тепло; жжение появилось через несколько месяцев."
+      ],
+      [
+        "Необычный ответ",
+        "Прохладная, обычно безболезненная ткань вызывает боль на левой руке, но не на правой."
+      ],
+      [
+        "Карта ощущений",
+        "Слева хуже различаются температура и укол, но лёгкий прохладный контакт болезнен. Изменения выходят за границы одного периферического нерва."
+      ]
+    ],
+    "en": [
+      [
+        "Timing of pain",
+        "During the acute phase, the arm sensed warmth poorly; burning started months later."
+      ],
+      [
+        "An unusual response",
+        "Ordinarily painless cool cloth is painful on the left arm, not on the right."
+      ],
+      [
+        "Sensory map",
+        "Temperature and pinprick are less distinct on the left, yet cool contact hurts. The area exceeds one peripheral nerve territory."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым уақыты",
+        "Жедел кезеңде қол жылуды нашар сезген; күйдірген ауырсыну бірнеше айдан кейін басталған."
+      ],
+      [
+        "Әдеттен тыс жауап",
+        "Әдетте ауыртпайтын салқын мата сол қолда ауыртады, оң жақта ауырмайды."
+      ],
+      [
+        "Сезім картасы",
+        "Сол жақта температура мен шаншуды ажырату нашар, бірақ жеңіл салқын жанасу ауыртады. Аймақ бір шеткі жүйке аумағынан кең."
+      ]
+    ],
+    "draw": "clinic-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-no-thirst-with-water-loss-r51",
+    "published": false,
+    "credit": "Heterogenous patterns of recovery of thirst in adult patients with adipsic diabetes insipidus. · https://pmc.ncbi.nlm.nih.gov/articles/PMC4888324/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Жажда не предупреждает",
+      "en": "No warning from thirst",
+      "kk": "Шөл сезімі ескертпейді"
+    },
+    "intro": {
+      "ru": [
+        "Жажда не предупреждает",
+        "После нейрохирургического вмешательства вымышленная пациентка много мочится, но не просит воды."
+      ],
+      "en": [
+        "No warning from thirst",
+        "After neurosurgery, a fictional patient passes large amounts of urine but never asks for water."
+      ],
+      "kk": [
+        "Шөл сезімі ескертпейді",
+        "Нейрохирургиядан кейін ойдан шығарылған пациент көп зәр шығарады, бірақ су сұрамайды."
+      ]
+    },
+    "ru": [
+      [
+        "Два сигнала",
+        "Объём мочи заметно вырос, питьё не увеличилось."
+      ],
+      [
+        "Временная связь",
+        "Сочетание новое, появилось после вмешательства в передней срединной области."
+      ],
+      [
+        "Плазма и моча",
+        "Плазма гиперосмолярна; моча остаётся разбавленной."
+      ]
+    ],
+    "en": [
+      [
+        "Two signals",
+        "Urine output rose markedly without increased drinking."
+      ],
+      [
+        "Timing",
+        "The combination is new after an anterior midline procedure."
+      ],
+      [
+        "Plasma and urine",
+        "Plasma is hyperosmolar while urine remains dilute."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі сигнал",
+        "Зәр көлемі өсті, су ішу көбеймеді."
+      ],
+      [
+        "Уақыттық байланыс",
+        "Белгілер алдыңғы орта сызық аймағындағы операциядан кейін жаңа пайда болды."
+      ],
+      [
+        "Плазма мен зәр",
+        "Плазма гиперосмостық, зәр сұйық күйде."
+      ]
+    ],
+    "draw": "clinic-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-when-a-familiar-sign-triggers-urge-r51",
+    "published": false,
+    "credit": "Subcortical correlates of craving in recently abstinent alcoholic patients. · https://pubmed.ncbi.nlm.nih.gov/11431229/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Позыв при знакомой вывеске",
+      "en": "An urge at a familiar sign",
+      "kk": "Таныс маңдайша көргендегі құмарлық"
+    },
+    "intro": {
+      "ru": [
+        "Позыв при знакомой вывеске",
+        "42-летний пациент после прекращения употребления алкоголя замечает, что внезапное желание возвращается только в некоторых привычных местах. В кабинете обсудили два разных контекста."
+      ],
+      "en": [
+        "An urge at a familiar sign",
+        "A 42-year-old who has stopped drinking describes brief urges in specific familiar places. The visit compares two settings."
+      ],
+      "kk": [
+        "Таныс маңдайша көргендегі құмарлық",
+        "Алкоголь тұтынуды тоқтатқан 42 жастағы пациент таныс жерлерде қысқа құмарлықты айтады. Қабылдауда екі орта салыстырылды."
+      ]
+    },
+    "ru": [
+      [
+        "Маршрут",
+        "В знакомом месте позыв внезапно усиливается."
+      ],
+      [
+        "Для сравнения",
+        "На нейтральном маршруте позыв слабее."
+      ],
+      [
+        "До и после",
+        "Уровень меняется после появления контекстного сигнала."
+      ]
+    ],
+    "en": [
+      [
+        "Route",
+        "Urge briefly intensifies in a familiar setting."
+      ],
+      [
+        "Comparison",
+        "Urge is lower on a neutral route."
+      ],
+      [
+        "Before and after",
+        "Rating changes after a contextual cue."
+      ]
+    ],
+    "kk": [
+      [
+        "Бағыт",
+        "Таныс жерде құмарлық кенет күшейген."
+      ],
+      [
+        "Салыстыру",
+        "Бейтарап бағытта құмарлық әлсіз."
+      ],
+      [
+        "Дейін және кейін",
+        "Мәнмәтін белгісінен кейін баға өзгереді."
+      ]
+    ],
+    "draw": "clinic-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-face-beside-a-house-r51",
+    "published": true,
+    "credit": "Vuilleumier et al. (2002), Neural response to emotional faces with and without awareness · https://pubmed.ncbi.nlm.nih.gov/12208011/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Лицо рядом с домом",
+      "en": "A face beside a house",
+      "kk": "Үй қасындағы бет"
+    },
+    "intro": {
+      "ru": [
+        "Лицо рядом с домом",
+        "В опубликованном наблюдении после теменного поражения один из двух одновременно показанных объектов иногда не замечался."
+      ],
+      "en": [
+        "A face beside a house",
+        "In the published case, a patient with parietal injury sometimes missed one of two simultaneously shown objects."
+      ],
+      "kk": [
+        "Үй қасындағы бет",
+        "Жарияланған жағдайда төбе аймағы зақымданған пациент қатар көрсетілген екі нысанның бірін кейде байқамады."
+      ]
+    },
+    "ru": [
+      [
+        "Условие конкуренции",
+        "Слева показывали лицо, справа дом; при парном предъявлении лицо могло исчезнуть из отчёта."
+      ],
+      [
+        "Два типа выражений",
+        "В левом поле предъявляли нейтральное или испуганное лицо."
+      ],
+      [
+        "Ответ на испуганное лицо",
+        "Левая миндалина активировалась на испуганные лица и когда их замечали, и когда не замечали."
+      ]
+    ],
+    "en": [
+      [
+        "Competition condition",
+        "Left face and right house appeared together; the face could be omitted from the report."
+      ],
+      [
+        "Two expressions",
+        "A neutral or fearful face was presented in the left field."
+      ],
+      [
+        "Response to a fearful face",
+        "The left amygdala responded to fearful faces both when reported and when unreported."
+      ]
+    ],
+    "kk": [
+      [
+        "Бәсеке жағдайы",
+        "Солда бет, оңда үй қатар берілді; бет есепке енбей қалуы мүмкін."
+      ],
+      [
+        "Әлпеттің екі түрі",
+        "Сол өрісте бейтарап не қорыққан жүз көрсетілді."
+      ],
+      [
+        "Қорыққан жүзге жауап",
+        "Сол бадамша қорыққан жүз есепке түскенде де, түспегенде де жауап берді."
+      ]
+    ],
+    "draw": "clinic-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-several-autonomic-systems-at-once-r51",
+    "published": false,
+    "credit": "Vernino et al. Autoantibodies to ganglionic acetylcholine receptors in autoimmune autonomic neuropathies. · https://pubmed.ncbi.nlm.nih.gov/10995864/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Сухость и непереносимость стояния",
+      "en": "Dryness and difficulty standing",
+      "kk": "Құрғақтық және тік тұру қиындығы"
+    },
+    "intro": {
+      "ru": [
+        "Сухость и непереносимость стояния",
+        "55-летний пациент за несколько недель стал плохо переносить стояние, заметил сухость во рту и раннее насыщение едой."
+      ],
+      "en": [
+        "Dryness and difficulty standing",
+        "Over several weeks, a 55-year-old developed difficulty standing, dry mouth and early satiety."
+      ],
+      "kk": [
+        "Құрғақтық және тік тұру қиындығы",
+        "55 жастағы пациент бірнеше апта бойы тік тұруды нашар көтеріп, аузы құрғап, тамаққа ерте тоя бастаған."
+      ]
+    },
+    "ru": [
+      [
+        "При вставании",
+        "Темнеет в глазах, давление снижается."
+      ],
+      [
+        "Другие жалобы",
+        "Сухость во рту и раннее насыщение."
+      ],
+      [
+        "Зрачки и проба",
+        "Световой ответ замедлен, потоотделение снижено."
+      ]
+    ],
+    "en": [
+      [
+        "On standing",
+        "Vision dims as blood pressure falls."
+      ],
+      [
+        "Other symptoms",
+        "Dry mouth and early satiety."
+      ],
+      [
+        "Pupils and testing",
+        "Light response is sluggish and sweating is reduced."
+      ]
+    ],
+    "kk": [
+      [
+        "Тұрған кезде",
+        "Көзі қарауытып, қан қысымы төмендейді."
+      ],
+      [
+        "Өзге шағымдар",
+        "Аузы құрғайды, ерте тояды."
+      ],
+      [
+        "Қарашық және сынама",
+        "Жарық жауабы баяу, терлеу төмен."
+      ]
+    ],
+    "draw": "clinic-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-the-word-for-a-pear-r51",
+    "published": false,
+    "credit": "Category-specific naming deficit following cerebral infarction (1985), primary case report · https://pubmed.ncbi.nlm.nih.gov/4022134/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Как назвать грушу?",
+      "en": "What is this fruit called?",
+      "kk": "Алмұрттың аты қандай?"
+    },
+    "intro": {
+      "ru": [
+        "Как назвать грушу?",
+        "Вымышленная пациентка, 59 лет, после инсульта узнаёт продукты на кухне, но стала искать названия некоторых из них."
+      ],
+      "en": [
+        "What is this fruit called?",
+        "A fictional 59-year-old recognizes foods after stroke, but now struggles to name some of them."
+      ],
+      "kk": [
+        "Алмұрттың аты қандай?",
+        "Ойдан шығарылған 59 жастағы пациент инсульттен кейін тағамдарды таниды, бірақ кейбірінің атауын таба алмайды."
+      ]
+    },
+    "ru": [
+      [
+        "Знакомое без названия",
+        "Пациентка берёт нужный фрукт по просьбе, но сама не называет его."
+      ],
+      [
+        "Парные наборы",
+        "На снимках сопоставили похожие по знакомости предметы, овощи и фрукты."
+      ],
+      [
+        "Название по предъявлению",
+        "На просьбу показать фрукт по слову отвечает лучше, чем при назывании того же изображения."
+      ]
+    ],
+    "en": [
+      [
+        "Familiar but unnamed",
+        "She selects the requested fruit but does not name it spontaneously."
+      ],
+      [
+        "Matched sets",
+        "Pictures compare objects, vegetables and fruits of similar familiarity."
+      ],
+      [
+        "Given a name",
+        "Matching the spoken fruit name to its picture is better than naming that same image."
+      ]
+    ],
+    "kk": [
+      [
+        "Таныс, бірақ атаусыз",
+        "Пациент сұралған жемісті алады, бірақ өзі атай алмайды."
+      ],
+      [
+        "Салыстырмалы жиындар",
+        "Суреттерде бірдей таныс заттар, көкөністер және жемістер салыстырылды."
+      ],
+      [
+        "Атау берілгенде",
+        "Сөзбен аталған жемісті көрсету сол суретті өзі атаудан жақсы орындалады."
+      ]
+    ],
+    "draw": "clinic-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-vp42plus-m24-03-r51",
+    "published": false,
+    "credit": "Vernet and Arnulf (2009), Idiopathic hypersomnia with and without long sleep time. DOI 10.1093/sleep/32.6.753 · https://pubmed.ncbi.nlm.nih.gov/19544751/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Долгий сон, трудное пробуждение",
+      "en": "Long sleep, hard awakening",
+      "kk": "Ұзақ ұйқы, қиын ояну"
+    },
+    "intro": {
+      "ru": [
+        "Долгий сон, трудное пробуждение",
+        "Двадцатипятилетней женщине нужно несколько будильников. Она остаётся сонной днём даже после длительного ночного сна."
+      ],
+      "en": [
+        "Long sleep, hard awakening",
+        "A fictional 25-year-old woman needs several alarms and remains sleepy by day after long nights of sleep."
+      ],
+      "kk": [
+        "Ұзақ ұйқы, қиын ояну",
+        "Ойдан шығарылған 25 жастағы әйел бірнеше оятқыш қояды. Ұзақ түнгі ұйқыдан кейін де күндіз ұйқышыл."
+      ]
+    },
+    "ru": [
+      [
+        "Утренняя жалоба",
+        "После звука будильника долго остаётся спутанной и малоактивной."
+      ],
+      [
+        "Лабораторная ночь",
+        "В этой ночи не выявлено частых дыхательных событий, способных объяснить степень жалоб."
+      ],
+      [
+        "Разные методы",
+        "Средняя дневная латентность составила 10 минут; в отдельной 24-часовой записи сон превысил 11 часов."
+      ]
+    ],
+    "en": [
+      [
+        "Morning complaint",
+        "After the alarm she remains confused and sluggish for a long time."
+      ],
+      [
+        "The overnight recording",
+        "This night showed no frequent respiratory events to explain the degree of sleepiness."
+      ],
+      [
+        "Different measures",
+        "Mean daytime latency was 10 minutes; another 24-hour recording showed more than 11 hours of sleep."
+      ]
+    ],
+    "kk": [
+      [
+        "Таңғы шағым",
+        "Оятқыштан кейін ұзақ уақыт мең-зең және енжар болады."
+      ],
+      [
+        "Түнгі зертханалық жазба",
+        "Осы түні ұйқышылдық деңгейін түсіндіретін жиі тыныс оқиғасы табылмады."
+      ],
+      [
+        "Бөлек өлшемдер",
+        "Күндіз орташа латенттілік 10 минут; бөлек 24 сағаттық жазбада ұйқы 11 сағаттан асты."
+      ]
+    ],
+    "draw": "clinic-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-vp42plus-m25-03-r51",
+    "published": false,
+    "credit": "Li and Levi (2004), Characterizing the mechanisms of improvement for position discrimination in adult amblyopia. DOI 10.1167/4.6.7 · https://pubmed.ncbi.nlm.nih.gov/15330715/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Различить положение линии",
+      "en": "Judging the position of a line",
+      "kk": "Сызық орнын ажырату"
+    },
+    "intro": {
+      "ru": [
+        "Различить положение линии",
+        "У 31-летней женщины с детства левый глаз передаёт менее чёткое изображение. Даже с коррекцией она неточно совмещает мелкие отметки."
+      ],
+      "en": [
+        "Judging the position of a line",
+        "A fictional 31-year-old woman with longstanding left amblyopia still misaligns small marks even with optical correction."
+      ],
+      "kk": [
+        "Сызық орнын ажырату",
+        "Ойдан шығарылған 31 жастағы әйелдің сол көзі бала кезінен көмескі көреді. Оптикалық түзетумен де ұсақ белгілерді дәл келтіре алмайды."
+      ]
+    },
+    "ru": [
+      [
+        "Функциональная трудность",
+        "Очки обновлены; сравнение двух глаз всё ещё даёт различие."
+      ],
+      [
+        "Повторная проба",
+        "В той же конфигурации после практики порог смещения уменьшился."
+      ],
+      [
+        "Проверка ориентации",
+        "Точность вертикального шаблона выросла сильнее, чем горизонтального."
+      ]
+    ],
+    "en": [
+      [
+        "Functional difficulty",
+        "Optical correction is up to date, but performance still differs between eyes."
+      ],
+      [
+        "Repeated assessment",
+        "After practice, the offset threshold fell in the same configuration."
+      ],
+      [
+        "Testing another orientation",
+        "The vertical pattern improved more than the horizontal one."
+      ]
+    ],
+    "kk": [
+      [
+        "Күнделікті қиындық",
+        "Көзілдірік түзетілген, бірақ екі көздің нәтижесі әлі әртүрлі."
+      ],
+      [
+        "Қайталама сынама",
+        "Жаттығудан кейін сол конфигурацияда ығысу табалдырығы төмендеді."
+      ],
+      [
+        "Басқа бағытты тексеру",
+        "Тік үлгідегі дәлдік көлденең үлгіден көбірек жақсарды."
+      ]
+    ],
+    "draw": "clinic-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

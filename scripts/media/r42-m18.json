@@ -1,0 +1,76 @@
+{
+  "moduleId": 18,
+  "caseId": "voice-pitch-and-words",
+  "stageId": "vp-18-voice-pitch-and-words-testing",
+  "media": "m18-voice-pitch-and-words-r42",
+  "draw": "clinic-m18",
+  "published": true,
+  "credit": "Uetsuki et al., A case of expressive-vocal amusia after left hemispheric cerebral infarction (2016) · https://pubmed.ncbi.nlm.nih.gov/26808450/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Голос и высота звука",
+    "en": "Voice and pitch",
+    "kk": "Дауыс және дыбыс биіктігі"
+  },
+  "intro": {
+    "ru": [
+      "Голос и высота звука",
+      "53-летняя женщина после поражения левого полушария жалуется на стойкие трудности при пении. Авторы отдельно проверили речь и музыкальные функции."
+    ],
+    "en": [
+      "Voice and pitch",
+      "A 53-year-old woman has persistent difficulty singing after a left-hemisphere injury. The authors examined speech and musical function separately."
+    ],
+    "kk": [
+      "Дауыс және дыбыс биіктігі",
+      "53 жастағы әйел сол жақ ми сыңары зақымынан кейін ән айтуда тұрақты қиындық көрді. Авторлар сөйлеу мен музыкалық қызметті бөлек тексерген."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "После поражения",
+      "У праворукой пациентки обширный левополушарный инфаркт возник после вазоспазма, связанного с субарахноидальным кровоизлиянием."
+    ],
+    [
+      "Речь и пение",
+      "Стойкая трудность при пении наблюдалась без симптомов афазии."
+    ],
+    [
+      "Записи и тесты",
+      "Сравнили музыкальную батарею, воспроизведение ритма и акустические показатели высоты при пении; основная слабость связана с воспроизведением высоты."
+    ]
+  ],
+  "en": [
+    [
+      "After the injury",
+      "The right-handed patient had an extensive left-hemisphere infarct after vasospasm linked to subarachnoid bleeding."
+    ],
+    [
+      "Speech and singing",
+      "Persistent singing difficulty was present without symptoms of aphasia."
+    ],
+    [
+      "Recordings and tests",
+      "The musical battery, rhythm reproduction and acoustic pitch measures were compared; the predominant deficit concerned pitch production."
+    ]
+  ],
+  "kk": [
+    [
+      "Зақымнан кейін",
+      "Оңқай пациентте субарахноидтық қан құйылуға байланысты вазоспазмнан кейін сол сыңарда ауқымды инфаркт болған."
+    ],
+    [
+      "Сөйлеу мен ән айту",
+      "Ән айтудағы тұрақты қиындық афазия белгілерінсіз байқалған."
+    ],
+    [
+      "Жазбалар мен сынақтар",
+      "Музыкалық тест, ырғақ қайталау және әндегі акустикалық биіктік өлшеніп, негізгі қиындық биіктікті айтуда болған."
+    ]
+  ]
+}

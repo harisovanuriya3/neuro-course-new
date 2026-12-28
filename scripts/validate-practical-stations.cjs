@@ -25,9 +25,19 @@ for(const signal of ["setBaseline(true)","setPrediction", "function run()", "mod
 }
 for(const language of languages)assert(labSource.includes(`${language}:{title:`),`Module 22 controls are missing ${language} localization`);
 const visionSource=fs.readFileSync(path.resolve(__dirname,"../components/VisionLab.tsx"),"utf8");
-for(const signal of ["Parameter changed","Index prediction","name=\"target\"","name=\"direction\"","Conditional luminance","Conditional contrast","Conditional visual-response index"]){
- assert(visionSource.includes(signal),`Module 20 visual experiment is missing: ${signal}`);
-}
+for (const signal of [
+ 'data-testid="vision-baseline"', 'data-parameter-choice={key}', 'data-direction={key}',
+ 'data-testid="vision-lock"', 'disabled={prediction.target!==key}',
+ 'data-testid="vision-record" disabled={!canRecord}', '{recorded&&<p data-testid="vision-debrief"',
+ 'data-testid="vision-result-graphic"', 'Model luminance', 'Model contrast', 'Model visual-response index',
+]) assert(visionSource.includes(signal), `Module 20 verified visual experiment is missing: ${signal}`);
+const {evaluateVisionTrial}=load("lib/visionModel.ts");
+const baseline={luminance:60,contrast:50};
+const up={baseline,target:"luminance",expected:"up"};
+assert.equal(evaluateVisionTrial(up,baseline),null,"Recording an unchanged parameter must fail");
+assert.equal(evaluateVisionTrial(up,{luminance:80,contrast:60}),null,"Changing a second parameter must fail");
+assert.equal(evaluateVisionTrial(up,{luminance:80,contrast:50})?.matched,true,"Expected increase should be scored after the trial");
+assert.equal(evaluateVisionTrial(up,{luminance:30,contrast:50})?.matched,false,"A wrong prediction must still return a debrief");
 const specializedLabs={3:"NerveFiberLab.tsx",11:"MotorControlLab.tsx",19:"SomatosensoryLab.tsx",20:"VisionLab.tsx",21:"SensorySystemsLab.tsx"};
 for(const [moduleId,file] of Object.entries(specializedLabs)){
  const source=fs.readFileSync(path.resolve(__dirname,`../components/${file}`),"utf8");

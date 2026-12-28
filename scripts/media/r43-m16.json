@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "her-face-without-familiarity",
+  "stageId": "vp-16-her-face-without-familiarity-s4",
+  "media": "m16-her-face-without-familiarity-r43",
+  "draw": "clinic-m16",
+  "published": false,
+  "credit": "Ellis et al. Reduced autonomic responses to faces in Capgras delusion. · https://pubmed.ncbi.nlm.nih.gov/9263474/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Лицо знакомо, ощущение другое",
+    "en": "A familiar face, an unfamiliar feeling",
+    "kk": "Таныс бет, өзгеше сезім"
+  },
+  "intro": {
+    "ru": [
+      "Лицо знакомо, ощущение другое",
+      "56-летний пациент называет имя человека на семейной фотографии, но при встрече говорит, что ощущение узнавания изменилось."
+    ],
+    "en": [
+      "A familiar face, an unfamiliar feeling",
+      "A 56-year-old names the person in a family photograph but reports a changed feeling of recognition in person."
+    ],
+    "kk": [
+      "Таныс бет, өзгеше сезім",
+      "56 жастағы пациент отбасылық суреттегі адамның атын атайды, бірақ жүзбе-жүз кездесуде таныстық сезімі өзгергенін айтады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Семейное фото",
+      "Пациент правильно называет человека."
+    ],
+    [
+      "Знакомость",
+      "Субъективное ощущение при встрече изменилось."
+    ],
+    [
+      "Кожная запись",
+      "Реакция на звуки есть; на знакомость лиц различия нет."
+    ]
+  ],
+  "en": [
+    [
+      "Family photograph",
+      "The patient names the person correctly."
+    ],
+    [
+      "Familiar feeling",
+      "The subjective feeling in person has changed."
+    ],
+    [
+      "Skin recording",
+      "Tone responses remain; faces show no familiarity effect."
+    ]
+  ],
+  "kk": [
+    [
+      "Отбасы суреті",
+      "Пациент адамның атын дұрыс атайды."
+    ],
+    [
+      "Таныстық сезімі",
+      "Кездесудегі субъектив сезім өзгерген."
+    ],
+    [
+      "Тері жазбасы",
+      "Дыбысқа жауап бар, бет таныстығына айырма жоқ."
+    ]
+  ]
+}

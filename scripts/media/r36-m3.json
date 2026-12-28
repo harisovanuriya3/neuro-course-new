@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "the-toe-on-the-step",
+  "stageId": "vp-3-the-toe-on-the-step-segment",
+  "media": "m03-the-toe-on-the-step-r36",
+  "draw": "r29-m3",
+  "published": false,
+  "credit": "Katirji & Wilbourn (1988), Common peroneal mononeuropathy: a clinical and electrophysiologic study of 116 lesions · DOI 10.1212/wnl.38.11.1723 · https://pubmed.ncbi.nlm.nih.gov/2847078/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Носок на ступени",
+    "en": "A Toe on the Step",
+    "kk": "Баспалдақтағы аяқ ұшы"
+  },
+  "intro": {
+    "ru": [
+      "Носок на ступени",
+      "Вымышленная пациентка, 35 лет, заметила, что правый носок цепляется за ступени. Это началось после долгой поездки, во время которой она часто сидела, скрестив ноги."
+    ],
+    "en": [
+      "A Toe on the Step",
+      "A fictional 35-year-old patient notices her right toe catching on steps. It began after a long trip during which she often sat with her legs crossed."
+    ],
+    "kk": [
+      "Баспалдақтағы аяқ ұшы",
+      "Ойдан шығарылған 35 жастағы пациент оң аяғының ұшы баспалдаққа ілінетінін байқады. Бұл аяқтарын айқастырып ұзақ отырған сапардан кейін басталған."
+    ]
+  },
+  "ru": [
+    [
+      "Шаг",
+      "Правый носок цепляется за ступень."
+    ],
+    [
+      "Движения стопы",
+      "Подъём и поворот наружу слабее; поворот внутрь сохранён."
+    ],
+    [
+      "Два ответа мышцы",
+      "Ответ ниже участка 5,0 мВ; выше — 1,8 мВ; длительность изменилась на 7%."
+    ]
+  ],
+  "en": [
+    [
+      "A step",
+      "The right toe catches a step."
+    ],
+    [
+      "Foot movements",
+      "Lifting and eversion are weak; inversion is preserved."
+    ],
+    [
+      "Two muscle responses",
+      "Response below segment 5.0 mV; above 1.8 mV; duration changed 7%."
+    ]
+  ],
+  "kk": [
+    [
+      "Қадам",
+      "Оң аяқ ұшы баспалдаққа ілінеді."
+    ],
+    [
+      "Табан қимылдары",
+      "Көтеру мен сыртқа бұру әлсіз, ішке бұру сақталған."
+    ],
+    [
+      "Екі бұлшықет жауабы",
+      "Бөліктен төмен жауап 5,0 мВ; жоғары 1,8 мВ; ұзақтығы 7% өзгерген."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

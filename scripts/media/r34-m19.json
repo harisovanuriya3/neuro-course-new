@@ -1,0 +1,77 @@
+{
+  "moduleId": 19,
+  "caseId": "texture-speed-code-r34",
+  "stageId": "vp-19-texture-speed-code-r34-speed",
+  "media": "m19-texture-speed-code-r34",
+  "draw": "r29-m19",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Weber et al. 2013, doi:10.1073/pnas.1305509110; fictional",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Поверхности и сигнал",
+    "en": "Surfaces and signals",
+    "kk": "Беткей мен сигнал"
+  },
+  "intro": {
+    "ru": [
+      "Поверхности и сигнал",
+      "Сравните, как учебная модель записывает контакт с разными поверхностями."
+    ],
+    "en": [
+      "Surfaces and signals",
+      "Compare how a teaching model records contact with different surfaces."
+    ],
+    "kk": [
+      "Беткей мен сигнал",
+      "Оқу моделінің әртүрлі беткеймен жанасуды қалай жазатынын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Крупный рисунок",
+      "Пространственный профиль различим."
+    ],
+    [
+      "Мелкая текстура",
+      "Скольжение создаёт колебания кожи."
+    ],
+    [
+      "Более быстрое скольжение",
+      "Временной рисунок сжимается."
+    ]
+  ],
+  "en": [
+    [
+      "Coarse pattern",
+      "Its spatial pattern can be distinguished."
+    ],
+    [
+      "Fine texture",
+      "Scanning produces skin vibrations."
+    ],
+    [
+      "Faster scanning",
+      "The temporal pattern compresses."
+    ]
+  ],
+  "kk": [
+    [
+      "Ірі өрнек",
+      "Кеңістіктік үлгі ажыратылады."
+    ],
+    [
+      "Ұсақ текстура",
+      "Сырғу тері тербелісін тудырады."
+    ],
+    [
+      "Жылдам сырғу",
+      "Уақыттық үлгі сығылады."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

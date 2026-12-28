@@ -1,0 +1,76 @@
+{
+  "moduleId": 10,
+  "caseId": "mouth-and-jaw-change-r39",
+  "stageId": "vp-10-mouth-and-jaw-change-r39-exam",
+  "media": "m10-mouth-and-jaw-change-r39",
+  "draw": "r29-m10",
+  "published": true,
+  "credit": "Uesugi et al. (2010) · PMID 20844309",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Ощущение у рта и движение челюсти",
+    "en": "A change around the mouth and jaw",
+    "kk": "Ауыз маңы сезімі және жақ қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Взрослый внезапно заметил онемение слева вокруг рта и боль в верхней челюсти. До получения снимка известны жалоба и записи осмотра."
+    ],
+    "en": [
+      "Opening",
+      "An adult suddenly noticed left perioral numbness and pain in the upper jaw. Start with the reported symptoms and examination records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адам ауыздың сол маңы кенет ұйып, жоғарғы жағы ауырғанын байқаған. Шағым мен тексеру жазбаларын қараңыз."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "Чувствительность",
+      "Онемение слева вокруг рта"
+    ],
+    [
+      "Боль",
+      "Верхняя челюсть"
+    ],
+    [
+      "Движение",
+      "При открывании челюсть отклоняется влево"
+    ]
+  ],
+  "en": [
+    [
+      "Sensation",
+      "Left perioral numbness"
+    ],
+    [
+      "Pain",
+      "Upper jaw"
+    ],
+    [
+      "Movement",
+      "Jaw deviates left on opening"
+    ]
+  ],
+  "kk": [
+    [
+      "Сезімталдық",
+      "Ауыздың сол маңы ұйыған"
+    ],
+    [
+      "Ауырсыну",
+      "Жоғарғы жақ"
+    ],
+    [
+      "Қимыл",
+      "Ауыз ашқанда жақ солға ауытқиды"
+    ]
+  ]
+}

@@ -1,0 +1,11 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.016
+Same brightness and same key.
+
+00:00:04.236 --> 00:00:08.505
+No dot: 1 false press per 20 in each
+condition.
+
+00:00:09.736 --> 00:00:16.262
+Valid 250, neutral 280, invalid 320 ms.

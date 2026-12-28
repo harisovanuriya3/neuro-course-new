@@ -1,0 +1,76 @@
+{
+  "moduleId": 20,
+  "caseId": "chromatic-edge",
+  "stageId": "vp-20-chromatic-edge-contact",
+  "media": "m20-chromatic-edge-r32",
+  "draw": "r29-m20",
+  "published": true,
+  "credit": "Heywood, Cowey & Newcombe (1991) · doi:10.1111/j.1460-9568.1991.tb01676.x",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Цвет поверхности и её граница",
+    "en": "Surface color and its edge",
+    "kk": "Бет түсі және оның шекарасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В опубликованном наблюдении один человек решал несколько задач со зрительными образцами."
+    ],
+    "en": [
+      "The opening scene",
+      "In a published report, one person completed several tasks with visual samples."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жарияланған мақалада бір адам көру үлгілерімен бірнеше тапсырма орындаған."
+    ]
+  },
+  "ru": [
+    [
+      "Два зрительных задания",
+      "В исследовании отдельно проверяли идентификацию цвета и обнаружение границы."
+    ],
+    [
+      "Соприкасающиеся поля",
+      "Границу между соприкасающимися полями находили даже при одинаковой яркости, хотя отдельные цвета не идентифицировались."
+    ],
+    [
+      "Граница вывода",
+      "Граница несёт зрительную информацию без полноценного восприятия оттенка; по этому случаю нельзя установить единственный анатомический путь."
+    ]
+  ],
+  "en": [
+    [
+      "Two visual tasks",
+      "The study tested color identity and boundary detection separately."
+    ],
+    [
+      "Abutting fields",
+      "A border between abutting fields could be detected even at matched luminance, despite failure to identify individual colors."
+    ],
+    [
+      "Limit of inference",
+      "A border can carry visual information without full hue perception; one case cannot establish a unique anatomical pathway."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі көру тапсырмасы",
+      "Зерттеу түсті анықтау мен шекараны табуды бөлек тексерді."
+    ],
+    [
+      "Түйіскен өрістер",
+      "Түйіскен өрістердің шекарасы жарықтығы тең болса да байқалған, ал жеке түстер анықталмаған."
+    ],
+    [
+      "Қорытынды шегі",
+      "Шекара реңкті толық қабылдамай-ақ көру ақпаратын таси алады; бір жағдай жалғыз анатомиялық жолды анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

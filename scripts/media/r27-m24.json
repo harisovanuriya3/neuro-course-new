@@ -1,0 +1,39 @@
+{
+  "moduleId": 24,
+  "caseId": "sleepiness-and-vigilance",
+  "stageId": "vp-24-sleepiness-and-vigilance-trajectory",
+  "media": "m24-vigilance-r27",
+  "published": false,
+  "credit": "Van Dongen, Maislin, Mullington & Dinges (2003) · doi:10.1093/sleep/26.2.117",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Ощущение сонливости и сбои внимания",
+    "en": "Sleepiness and vigilance lapses",
+    "kk": "Ұйқышылдық және зейін үзілістері"
+  },
+  "intro": {
+    "ru": ["Начало случая", "На экране журнал виртуальной лаборатории сна с несколькими сессиями."],
+    "en": ["The opening scene", "A virtual sleep-laboratory log shows several sessions."],
+    "kk": ["Жағдайдың басталуы", "Экранда бірнеше сессиясы бар виртуалды ұйқы зертханасының журналы көрсетілген."]
+  },
+  "ru": [
+    ["Две меры", "Самооценка показывает ощущение, а реакции на сигналы отражают выполнение задачи."],
+    ["Два ряда чисел", "В учебной серии 2 → 5 → 9 из 60 реакций замедлены или пропущены. Оценка сонливости: 2 → 4 → 4."],
+    ["Расхождение показателей", "Между вторым и третьим наблюдением самооценка не выросла, а сбоев стало больше. Эти числа не являются медицинскими порогами."]
+  ],
+  "en": [
+    ["Two measures", "Self-report describes experience; responses to cues measure task performance."],
+    ["Two series of numbers", "In the teaching series, 2 → 5 → 9 of 60 responses were slow or missed. Sleepiness ratings: 2 → 4 → 4."],
+    ["Diverging measures", "Between the second and third observations, the rating stayed flat while lapses increased. These values are not clinical thresholds."]
+  ],
+  "kk": [
+    ["Екі өлшем", "Өзіндік баға сезімді сипаттайды, ал белгілерге жауаптар тапсырманың нәтижесін көрсетеді."],
+    ["Екі сан қатары", "Оқу сериясында 60 реакцияның 2 → 5 → 9-ы баяу не жауапсыз болды. Ұйқышылдық бағасы: 2 → 4 → 4."],
+    ["Көрсеткіштердің алшақтауы", "Екінші және үшінші бақылауда өзіндік баға өзгермеді, ал зейін үзілістері көбейді. Бұл сандар клиникалық шек емес."]
+  ],
+  "note": {
+    "ru": "Данные и шкала полностью вымышлены; статья подтверждает общий принцип. Это не инструкция по ограничению сна.",
+    "en": "All data and ratings are fictional; the article supports the general principle. This is not an instruction to restrict sleep.",
+    "kk": "Деректер мен шкала ойдан шығарылған; мақала жалпы қағиданы қолдайды. Бұл ұйқыны қысқарту нұсқауы емес."
+  }
+}

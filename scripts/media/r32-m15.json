@@ -1,0 +1,77 @@
+{
+  "moduleId": 15,
+  "caseId": "hypothalamic-energy-balance-r32",
+  "stageId": "vp-15-hypothalamic-energy-balance-r32-balance",
+  "media": "m15-hypothalamic-energy-balance-r32",
+  "draw": "r29-m15",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Reduced energy expenditure and impaired feeding-related signals in hypothalamic obesity, PMID 20826582; fictional model",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Две строки энергетического учёта",
+    "en": "Two entries in an energy ledger",
+    "kk": "Энергия есебінің екі жолы"
+  },
+  "intro": {
+    "ru": [
+      "Две строки энергетического учёта",
+      "Сопоставьте условные показатели при двух режимах учебной модели."
+    ],
+    "en": [
+      "Two entries in an energy ledger",
+      "Compare simulated measures in two settings of a teaching model."
+    ],
+    "kk": [
+      "Энергия есебінің екі жолы",
+      "Оқу моделінің екі режиміндегі шартты көрсеткіштерді салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Поступление",
+      "Условное поступление энергии одинаково."
+    ],
+    [
+      "Расход",
+      "Расход в покое снижается."
+    ],
+    [
+      "Баланс",
+      "При неизменных прочих условиях разность растёт."
+    ]
+  ],
+  "en": [
+    [
+      "Intake",
+      "Modeled energy intake is unchanged."
+    ],
+    [
+      "Expenditure",
+      "Resting expenditure falls."
+    ],
+    [
+      "Balance",
+      "The difference rises with other components fixed."
+    ]
+  ],
+  "kk": [
+    [
+      "Түсуі",
+      "Модельдегі энергия түсімі өзгермейді."
+    ],
+    [
+      "Шығын",
+      "Тыныштықтағы шығын азаяды."
+    ],
+    [
+      "Теңгерім",
+      "Басқа шарттар тұрақты болса, айырма өседі."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

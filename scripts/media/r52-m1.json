@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "unsteady-after-gastrectomy",
+  "stageId": "vp-1-unsteady-after-gastrectomy-exam",
+  "media": "m01-unsteady-after-gastrectomy-r52",
+  "draw": "clinic-m1",
+  "published": true,
+  "credit": "Tsang et al. Subacute combined degeneration of the spinal cord despite prophylactic vitamin B12 treatment. · https://pubmed.ncbi.nlm.nih.gov/22342235/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Неустойчивая походка",
+    "en": "An unsteady gait",
+    "kk": "Тұрақсыз жүріс"
+  },
+  "intro": {
+    "ru": [
+      "Неустойчивая походка",
+      "Мужчина жалуется на неболезненные покалывания и падения. Ранее ему сделали частичную резекцию желудка."
+    ],
+    "en": [
+      "An unsteady gait",
+      "A man reports painless tingling and falls. His history includes partial gastrectomy."
+    ],
+    "kk": [
+      "Тұрақсыз жүріс",
+      "Ер адам ауыртпайтын шаншу мен құлауды айтады. Бұрын асқазаны ішінара кесілген."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Ведущий дефицит",
+      "За четыре недели появились парестезии, шаткость и падения."
+    ],
+    [
+      "Предшествующие обстоятельства",
+      "Частичная гастрэктомия шесть лет назад и профилактическое введение B12 в анамнезе."
+    ],
+    [
+      "Неврологический осмотр",
+      "Отмечена атактическая походка с потерей чувствительности по заднестолбовому типу."
+    ]
+  ],
+  "en": [
+    [
+      "Main deficit",
+      "Paresthesias, unsteadiness and falls developed over four weeks."
+    ],
+    [
+      "Relevant history",
+      "History included partial gastrectomy six years earlier and prophylactic B12."
+    ],
+    [
+      "Neurological examination",
+      "Ataxic gait accompanied dorsal column sensory loss."
+    ]
+  ],
+  "kk": [
+    [
+      "Негізгі тапшылық",
+      "Төрт аптада парестезия, теңселу және құлау пайда болған."
+    ],
+    [
+      "Маңызды анамнез",
+      "Алты жыл бұрын ішінара гастрэктомия және алдын ала B12 қабылдауы болған."
+    ],
+    [
+      "Неврологиялық тексеру",
+      "Атаксиялық жүріс артқы бағана сезімінің жоғалуымен қатар."
+    ]
+  ]
+}

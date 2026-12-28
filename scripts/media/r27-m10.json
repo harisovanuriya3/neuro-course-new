@@ -1,0 +1,75 @@
+{
+  "moduleId": 10,
+  "caseId": "gaze-versus-convergence-r27",
+  "stageId": "vp-10-gaze-versus-convergence-r27-gaze",
+  "media": "m10-gaze-versus-convergence-r27",
+  "published": true,
+  "credit": "Vishwas MS, Whitlow CT, ul Haq I (2013). An unusual aetiology for internuclear ophthalmoplegia. BMJ Case Rep. doi:10.1136/bcr-2013-009290; PMC3702982.",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Куда направлен взгляд?",
+    "en": "Where are the eyes directed?",
+    "kk": "Көздер қай бағытқа қарайды?"
+  },
+  "intro": {
+    "ru": [
+      "Разбор наблюдения",
+      "Взрослый сообщил о внезапном двоении. Сопоставьте глазодвигательные пробы."
+    ],
+    "en": [
+      "Case review",
+      "An adult reported sudden double vision. Compare the eye-movement findings."
+    ],
+    "kk": [
+      "Жағдайды талдау",
+      "Ересек адам көрудің кенеттен қосарланғанын айтты. Көз қимылы сынақтарын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Взгляд влево",
+      "Двоение возникает при левом взоре."
+    ],
+    [
+      "Левый глаз",
+      "При левом взоре он отводится."
+    ],
+    [
+      "Правый глаз",
+      "Приведение ограничено; приводящая саккада медленнее отводящей саккады левого глаза."
+    ]
+  ],
+  "en": [
+    [
+      "Left gaze",
+      "Double vision occurs on left gaze."
+    ],
+    [
+      "Left eye",
+      "On left gaze it abducts."
+    ],
+    [
+      "Right eye",
+      "Adduction is limited; its inward saccade is slower than the left eye’s outward saccade."
+    ]
+  ],
+  "kk": [
+    [
+      "Солға қарау",
+      "Солға қарағанда көру қосарланады."
+    ],
+    [
+      "Сол көз",
+      "Солға қарағанда ол сыртқа бұрылады."
+    ],
+    [
+      "Оң көз",
+      "Ішке бұрылуы шектелген; ішке бағытталған саккадасы сол көздің сыртқа бағытталған саккадасынан баяу."
+    ]
+  ],
+  "note": {
+    "ru": "Схема описанного осмотра, без исходных изображений.",
+    "en": "Schematic of the reported exam, without source images.",
+    "kk": "Сипатталған тексерудің сызбасы; бастапқы суреттер қолданылмаған."
+  }
+}

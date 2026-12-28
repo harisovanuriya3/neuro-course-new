@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "cool-fingers-nerve-test",
+  "stageId": "vp-2-cool-fingers-nerve-test-change",
+  "media": "m02-cool-fingers-nerve-test-r42",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Bolton, Sawa & Carter (1981), The effects of temperature on human compound action potentials · https://pubmed.ncbi.nlm.nih.gov/7264687/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Холодные пальцы на обследовании",
+    "en": "Cold fingers at the test",
+    "kk": "Тексерудегі салқын саусақтар"
+  },
+  "intro": {
+    "ru": [
+      "Холодные пальцы на обследовании",
+      "Вымышленный пациент, 46 лет, отмечает покалывание в пальцах обеих рук."
+    ],
+    "en": [
+      "Cold fingers at the test",
+      "A fictional 46-year-old reports tingling in both hands."
+    ],
+    "kk": [
+      "Тексерудегі салқын саусақтар",
+      "Ойдан шығарылған 46 жастағы пациент екі қолы шаншитынын айтады."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Когда немеют пальцы?",
+      "Покалывание бывает утром и при работе; единой зоны одного нерва пациент не выделяет."
+    ],
+    [
+      "Условия первой записи",
+      "Кожа кисти 28 °C; задержка срединного и локтевого чувствительных ответов больше ожидаемой."
+    ],
+    [
+      "Парная запись",
+      "После согревания оба ответа пришли раньше; межнервная разница осталась небольшой."
+    ]
+  ],
+  "en": [
+    [
+      "When does tingling occur?",
+      "Tingling occurs in the morning and at work; the patient identifies no single nerve territory."
+    ],
+    [
+      "First recording conditions",
+      "Hand skin is 28 °C; median and ulnar sensory latencies are both longer than expected."
+    ],
+    [
+      "Paired recordings",
+      "After warming, both responses arrived earlier; the between-nerve difference remained small."
+    ]
+  ],
+  "kk": [
+    [
+      "Саусақтар қашан шаншиды?",
+      "Шаншу таңертең және жұмыста болады; бір жүйкеге тән аймақты пациент ажыратпайды."
+    ],
+    [
+      "Бірінші жазба жағдайы",
+      "Қол терісі 28 °C; ортаңғы және шынтақ жүйкелерінің сезімтал жауап кідірісі ұзағырақ."
+    ],
+    [
+      "Жұп жазба",
+      "Жылытқаннан кейін екі жауап та ертерек келді; жүйкеаралық айырма аз болып қалды."
+    ]
+  ]
+}

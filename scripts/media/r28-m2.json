@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "two-frequencies-one-window",
+  "stageId": "vp-2-two-frequencies-one-window-longer",
+  "media": "m02-window-resolution-r28",
+  "draw": "r28-m2",
+  "published": false,
+  "credit": "Welch (1967), doi:10.1109/TAU.1967.1161901 · https://research.ibm.com/publications/the-use-of-fast-fourier-transform-for-the-estimation-of-power-spectra-a-method-based-on-time-averaging-over-short-modified-periodograms",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две версии спектра",
+    "en": "Two views of a spectrum",
+    "kk": "Спектрдің екі көрінісі"
+  },
+  "intro": {
+    "ru": [
+      "Две версии спектра",
+      "Одна условная запись показана на двух спектральных панелях. Сравните их настройки."
+    ],
+    "en": [
+      "Two views of a spectrum",
+      "One simulated trace appears in two spectral views. Compare their settings."
+    ],
+    "kk": [
+      "Спектрдің екі көрінісі",
+      "Бір шартты жазба екі спектрлік панельде берілген. Баптауларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Один вход",
+      "Два условных тона: 10 и 10,5 Гц, частота выборки 128/с."
+    ],
+    [
+      "Окно 1 с",
+      "Шаг 1 Гц. Два пика не разделены уверенно."
+    ],
+    [
+      "Окно 4 с",
+      "Шаг 0,25 Гц. В модели различимы 10 и 10,5 Гц."
+    ]
+  ],
+  "en": [
+    [
+      "One input",
+      "Two simulated tones: 10 and 10.5 Hz, sampled at 128/s."
+    ],
+    [
+      "Window: 1 s",
+      "Bin spacing 1 Hz. Two peaks are not clearly separated."
+    ],
+    [
+      "Window: 4 s",
+      "Bin spacing 0.25 Hz. The model separates 10 and 10.5 Hz."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір кіріс",
+      "Екі шартты жиілік: 10 және 10,5 Гц, секундына 128 санақ."
+    ],
+    [
+      "1 с терезе",
+      "Қадам 1 Гц. Екі шың анық ажырамайды."
+    ],
+    [
+      "4 с терезе",
+      "Қадам 0,25 Гц. Модельде 10 және 10,5 Гц ажырайды."
+    ]
+  ],
+  "note": {
+    "ru": "Условные сигналы; цифры не взяты из исследования.",
+    "en": "Synthetic signals; values are not taken from the study.",
+    "kk": "Шартты сигналдар; сандар зерттеуден алынбаған."
+  }
+}

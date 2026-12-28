@@ -1,0 +1,238 @@
+{
+ "m5": {
+  "media": "m05-quantal-review",
+  "draw": "quanta",
+  "published": false,
+  "excerptPanel": 3,
+  "color": [
+   32,
+   111,
+   122
+  ],
+  "credit": "del Castillo & Katz | PMID 13175199",
+  "name": {
+   "ru": "Квантовый ответ",
+   "en": "Quantal response",
+   "kk": "Кванттық жауап"
+  },
+  "ru": [
+   [
+    "Один квант",
+    "Миниатюрный ответ в обеих учебных сериях равен ноль целых четыре десятых милливольта."
+   ],
+   [
+    "Вызванный ответ",
+    "Средний ответ с учётом нулевых проб снизился с одного и двух десятых до четырёх десятых милливольта."
+   ],
+   [
+    "Оценка числа квантов",
+    "В модели на один стимул выделялось в среднем три кванта, а затем один."
+   ]
+  ],
+  "en": [
+   [
+    "A single quantum",
+    "The simulated miniature response stays at zero point four millivolts in both series."
+   ],
+   [
+    "Mean evoked response",
+    "The simulated mean fell from one point two to zero point four millivolts, including failures."
+   ],
+   [
+    "How many quanta?",
+    "In the model the estimate falls from three to one quantum per stimulus, on average."
+   ]
+  ],
+  "kk": [
+   [
+    "Бір квант",
+    "Екі оқу сериясында да миниатюралық жауап нөл бүтін оннан төрт милливольт."
+   ],
+   [
+    "Орташа шақырылған жауап",
+    "Нөлдік жауаптарды қосқанда орташа мән бір бүтін оннан екіден нөл бүтін оннан төрт милливольтқа түсті."
+   ],
+   [
+    "Квант санын бағалау",
+    "Үлгіде бір стимулға шаққандағы орташа квант саны үштен бірге азайды."
+   ]
+  ]
+ },
+ "m16": {
+  "media": "m16-knowledge-action-review",
+  "draw": "choices",
+  "published": true,
+  "excerptPanel": 2,
+  "color": [
+   101,
+   80,
+   148
+  ],
+  "credit": "Eslinger & Damasio; Saver & Damasio | PMID 4069365 / 1791934",
+  "name": {
+   "ru": "Знать и действовать",
+   "en": "Knowing and acting",
+   "kk": "Білу және әрекет ету"
+  },
+  "ru": [
+   [
+    "Повседневные решения",
+    "После поражения лобных областей участнику было труднее справляться с повседневными обязанностями."
+   ],
+   [
+    "Структурированная задача",
+    "В задании участник мог назвать варианты социального решения и их возможные последствия."
+   ],
+   [
+    "Знание не равно действию",
+    "Результаты одного случая показывают различие задач, но не устанавливают единственный механизм."
+   ]
+  ],
+  "en": [
+   [
+    "Everyday decisions",
+    "After frontal injury, the participant found it harder to manage everyday responsibilities."
+   ],
+   [
+    "Structured task",
+    "In the task, the participant could identify social options and their possible consequences."
+   ],
+   [
+    "Knowing is not acting",
+    "The tasks show a dissociation in this case, not proof of a single causal mechanism."
+   ]
+  ],
+  "kk": [
+   [
+    "Күнделікті шешімдер",
+    "Маңдай аймақтары зақымданғаннан кейін қатысушыға күнделікті міндеттерді орындау қиындады."
+   ],
+   [
+    "Құрылымдалған тапсырма",
+    "Тапсырмада қатысушы әлеуметтік шешімнің нұсқалары мен ықтимал салдарын атай алды."
+   ],
+   [
+    "Білу әрекет етумен тең емес",
+    "Бұл жағдай тапсырмалардың айырмасын көрсетеді, бірақ жалғыз тетікті дәлелдемейді."
+   ]
+  ]
+ },
+ "m19": {
+  "media": "m19-touch-temperature-review",
+  "draw": "stimulus",
+  "published": true,
+  "excerptPanel": 2,
+  "color": [
+   154,
+   75,
+   53
+  ],
+  "credit": "Primary case report | PMC2789248",
+  "name": {
+   "ru": "Боль и чувствительность",
+   "en": "Pain and sensation",
+   "kk": "Ауырсыну және сезімталдық"
+  },
+  "ru": [
+   [
+    "Разные стимулы",
+    "В статье отдельно проверяли лёгкое прикосновение и чувствительность к температуре."
+   ],
+   [
+    "Лёгкое касание болит",
+    "В описанном случае лёгкое проведение кисточкой вызывало боль слева."
+   ],
+   [
+    "Температура ощущалась слабее",
+    "В той же области способность чувствовать тепло и прохладу была снижена."
+   ]
+  ],
+  "en": [
+   [
+    "Different stimuli",
+    "The report assessed brushing and temperature sensation separately."
+   ],
+   [
+    "Light brushing caused pain",
+    "In this case, light brushing elicited pain on the left side."
+   ],
+   [
+    "Reduced temperature detection",
+    "In the same affected area, warmth and cool were harder to detect."
+   ]
+  ],
+  "kk": [
+   [
+    "Түрлі тітіркендіргіштер",
+    "Мақалада жеңіл сипау мен температураны сезіну бөлек тексерілді."
+   ],
+   [
+    "Жеңіл сипау ауыртты",
+    "Осы жағдайда қылқаламмен жеңіл сипау сол жақта ауырсыну туғызды."
+   ],
+   [
+    "Температура әлсіз сезілді",
+    "Сол зақымданған аймақта жылылық пен салқындықты сезу төмендеді."
+   ]
+  ]
+ },
+ "m23": {
+  "media": "m23-memory-interference-review",
+  "draw": "cue",
+  "published": false,
+  "excerptPanel": 3,
+  "color": [
+   78,
+   102,
+   152
+  ],
+  "credit": "Primary interference experiment | PMC7114917",
+  "name": {
+   "ru": "Соперничество воспоминаний",
+   "en": "Competing memories",
+   "kk": "Естеліктердің бәсекесі"
+  },
+  "ru": [
+   [
+    "Список один",
+    "В обеих учебных сериях первую пару составляют слова кедр и маяк."
+   ],
+   [
+    "Список два",
+    "Слово барабан связывают с кедром в одной серии, а с клёном в контрольной."
+   ],
+   [
+    "Вспоминаем первый список",
+    "С общей подсказкой: пять верных из десяти и три подмены. Без общей подсказки: восемь верных."
+   ]
+  ],
+  "en": [
+   [
+    "List one",
+    "In both simulated sessions, the first pair is cedar and lighthouse."
+   ],
+   [
+    "List two",
+    "Drum is paired with cedar in one session, and with maple in the control session."
+   ],
+   [
+    "Recall list one",
+    "With a shared cue: five correct out of ten, and three intrusions. With a different cue: eight correct."
+   ]
+  ],
+  "kk": [
+   [
+    "Бірінші тізім",
+    "Екі оқу сериясында да бірінші жұп самырсын және шамшырақ сөздерінен тұрады."
+   ],
+   [
+    "Екінші тізім",
+    "Бір серияда дабыл сөзі самырсынмен, бақылауда үйеңкімен жұптасады."
+   ],
+   [
+    "Бірінші тізімді еске түсіру",
+    "Ортақ белгіде он жауаптың бесеуі дұрыс, үшеуі екінші тізімнен. Бөлек белгіде сегіз жауап дұрыс."
+   ]
+  ]
+ }
+}

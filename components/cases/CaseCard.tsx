@@ -10,10 +10,10 @@ import type { Language } from "../../content/course";
 type Props = { item: CaseExercise; number: number; ui: CasesLesson["ui"]; language: Language; completed: boolean; onComplete: (done: boolean) => void; onChecked?: (correct: boolean) => void };
 
 const meaningful = (value: string) => (value.match(/[\p{L}\p{N}]/gu) ?? []).length >= 12;
-const attemptSaved: Record<Language, string> = {
-  RU: "Попытка сохранена. Теперь можно открыть разбор.",
-  EN: "Your attempt is saved. You may now open the explanation.",
-  KZ: "Талпыныс сақталды. Енді талдауды ашуға болады.",
+const attemptAccepted: Record<Language, string> = {
+  RU: "Ответ принят. Теперь можно открыть разбор.",
+  EN: "Your response has been accepted. You may now open the explanation.",
+  KZ: "Жауабыңыз қабылданды. Енді талдауды ашуға болады.",
 };
 
 export default function CaseCard({ item, number, ui, language, completed, onComplete, onChecked }: Props) {
@@ -99,6 +99,8 @@ export default function CaseCard({ item, number, ui, language, completed, onComp
               const next = [...responses];
               next[index] = text;
               setResponses(next);
+              setChecked(false);
+              setFeedback("");
               invalidateReview();
             }} />}
         </section>
@@ -133,7 +135,7 @@ export default function CaseCard({ item, number, ui, language, completed, onComp
         <button type="button" className={shared.primary} disabled={!answered} onClick={check}>{ui.check}</button>
       </div>}
       {interaction && <p role="status" className={feedback ? (correct ? shared.success : shared.retry) : shared.status}>{feedback}</p>}
-      {!interaction && checked && <p role="status" className={shared.success}>{attemptSaved[language]}</p>}
+      {!interaction && checked && <p role="status" className={shared.success}>{attemptAccepted[language]}</p>}
       <p id={`${id}-hint`} className={shared.note}>{hint}</p>
       <div className={shared.disclosure}>
         <button type="button" className={shared.answerButton} disabled={!ready} aria-expanded={open} aria-controls={`${id}-explanation`} aria-describedby={`${id}-hint`} onClick={() => {

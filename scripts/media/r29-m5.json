@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "residual-calcium-r29",
+  "stageId": "vp-05-residual-calcium-r29-calcium",
+  "media": "m05-residual-calcium-r29",
+  "draw": "r28-m5",
+  "published": false,
+  "credit": "Felmy, Neher & Schneggenburger (2003) · doi:10.1016/S0896-6273(03)00085-0",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два сигнала в синапсе",
+    "en": "Two signals at a synapse",
+    "kk": "Синапстағы екі сигнал"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Сравните вход и выход одной записи."
+    ],
+    "en": [
+      "Opening scene",
+      "Compare input and output in one recording."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Бір жазбаның кірісі мен шығысын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два импульса",
+      "Одинаковая форма · 30 мс между ними"
+    ],
+    [
+      "Кальций перед импульсом",
+      "0,10 → 0,18 мкМ"
+    ],
+    [
+      "Выход медиатора",
+      "1,00 → 1,60 условной единицы"
+    ]
+  ],
+  "en": [
+    [
+      "Two spikes",
+      "Matched waveform · 30 ms apart"
+    ],
+    [
+      "Calcium before input",
+      "0.10 → 0.18 µM"
+    ],
+    [
+      "Transmitter release",
+      "1.00 → 1.60 arbitrary units"
+    ]
+  ],
+  "kk": [
+    [
+      "Екі импульс",
+      "Пішіні бірдей · аралығы 30 мс"
+    ],
+    [
+      "Кіріс алдындағы кальций",
+      "0,10 → 0,18 мкМ"
+    ],
+    [
+      "Медиатор бөлінуі",
+      "1,00 → 1,60 шартты бірлік"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения условны.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән шартты."
+  }
+}

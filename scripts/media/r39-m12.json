@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "tremor-with-position-r39",
+  "stageId": "vp-12-tremor-with-position-r39-position",
+  "media": "m12-tremor-with-position-r39",
+  "published": true,
+  "credit": "Dosi et al. (2025). Manifestation of “Wing-Beating” Tremors Along With Appearance of the “Giant Panda” Sign on Brain MRI in Neuro Wilson's Disease. https://doi.org/10.1002/ccr3.70456",
+  "excerptPanel": 1,
+  "draw": "r29-m12",
+  "name": {
+    "ru": "Дрожание в разных условиях",
+    "en": "Tremor in different conditions",
+    "kk": "Әртүрлі жағдайдағы діріл"
+  },
+  "intro": {
+    "ru": [
+      "Дрожание в разных условиях",
+      "Пациентка обратилась из-за дрожания конечностей, которое мешало повседневным делам. При повторном обращении симптомы усилились и изменилась речь."
+    ],
+    "en": [
+      "Tremor in different conditions",
+      "A patient sought assessment for limb tremor interfering with daily activities. At reassessment the symptoms were worse and speech had changed."
+    ],
+    "kk": [
+      "Әртүрлі жағдайдағы діріл",
+      "Аяқ-қол дірілі күнделікті істерге кедергі болғандықтан пациент тексеруге келді. Қайта келгенде белгілер күшейіп, сөйлеуі өзгерген."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Покой",
+      "Дрожание присутствовало."
+    ],
+    [
+      "Положение руки",
+      "В определённой позе дрожание усиливалось."
+    ],
+    [
+      "Сторона",
+      "В руках оно было выраженнее слева."
+    ]
+  ],
+  "en": [
+    [
+      "Rest",
+      "Tremor was present."
+    ],
+    [
+      "Arm position",
+      "Tremor increased in a particular posture."
+    ],
+    [
+      "Side",
+      "Left arm tremor was more prominent."
+    ]
+  ],
+  "kk": [
+    [
+      "Тыныш күй",
+      "Діріл байқалған."
+    ],
+    [
+      "Қол қалпы",
+      "Белгілі қалыпта діріл күшейген."
+    ],
+    [
+      "Жақ",
+      "Қол дірілі сол жақта айқынырақ болған."
+    ]
+  ]
+}

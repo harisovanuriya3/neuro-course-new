@@ -1,0 +1,12 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.207
+90% of left touches were detected alone.
+
+00:00:05.450 --> 00:00:11.058
+With concurrent right touch, 29% of left
+touches were detected.
+
+00:00:12.307 --> 00:00:16.540
+Left detection fell by 61 percentage
+points.

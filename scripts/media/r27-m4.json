@@ -1,0 +1,11 @@
+{
+ "moduleId":4,"caseId":"same-pulse-different-recovery","stageId":"vp-4-same-pulse-different-recovery-strength","media":"m04-channel-recovery-r27","published":false,
+ "credit":"Hodgkin & Huxley (1952), J Physiol, doi:10.1113/jphysiol.1952.sp004719 · https://pubmed.ncbi.nlm.nih.gov/14946715/",
+ "excerptPanel":3,
+ "name":{"ru":"Доступность каналов после импульса","en":"Channel availability after a spike","kk":"Импульстен кейінгі арна қолжетімділігі"},
+ "intro":{"ru":["Два импульса с паузой","Сравните входные и выходные метки."],"en":["Two pulses with a pause","Compare the input and output markers."],"kk":["Үзілісі бар екі импульс","Кіріс пен шығыс белгілерін салыстырыңыз."]},
+ "ru":[["Стандартный второй стимул","1 и 3 мс: второго импульса нет. 8 мс: есть."],["Доступность каналов","Через 1, 3 и 8 мс доступно 15%, 55% и 85% натриевых каналов модели."],["Более сильный второй стимул","Проверенная сила: 1 мс — второго импульса нет; 3 мс — есть."]],
+ "en":[["Standard second stimulus","1 and 3 ms: no second spike. 8 ms: second spike."],["Channel availability","At 1, 3 and 8 ms, 15%, 55% and 85% of modeled sodium channels are available."],["Stronger second stimulus","At the tested strength: 1 ms — no second spike; 3 ms — second spike."]],
+ "kk":[["Стандартты екінші стимул","1 және 3 мс: екінші импульс жоқ. 8 мс: екінші импульс бар."],["Арна қолжетімділігі","1, 3 және 8 мс-та модельдік натрий арналарының 15%, 55% және 85%-ы қолжетімді."],["Күштірек екінші стимул","Тексерілген күште: 1 мс — екінші импульс жоқ; 3 мс — екінші импульс бар."]],
+ "note":{"ru":"Времена, доли и реакции — условные числа из модели, не пороги реального аксона.","en":"Times, fractions and outcomes are simulated, not thresholds for a real axon.","kk":"Уақыт, үлес және жауап модельде берілген; шынайы аксон табалдырықтары емес."}
+}

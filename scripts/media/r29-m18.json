@@ -1,0 +1,77 @@
+{
+  "moduleId": 18,
+  "caseId": "object-width-two-actions-r29",
+  "stageId": "vp-18-object-width-two-actions-r29-no-vision",
+  "media": "m18-object-width-two-actions-r29",
+  "published": true,
+  "credit": "Whitwell et al. (2015), Vision Research 110:265–276, doi:10.1016/j.visres.2014.08.016",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два задания с предметом",
+    "en": "Two tasks with an object",
+    "kk": "Затпен екі тапсырма"
+  },
+  "intro": {
+    "ru": [
+      "Два задания с предметом",
+      "Сравните условия заданий в опубликованном наблюдении."
+    ],
+    "en": [
+      "Two tasks with an object",
+      "Compare task conditions in a published case."
+    ],
+    "kk": [
+      "Затпен екі тапсырма",
+      "Жарияланған жағдайдағы тапсырма шарттарын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Оценка",
+      "Ширина предмета оценивалась неточно."
+    ],
+    [
+      "Захват",
+      "Раскрытие пальцев зависело от ширины."
+    ],
+    [
+      "Без зрительного контроля",
+      "Связь ширины с захватом сохранялась."
+    ]
+  ],
+  "en": [
+    [
+      "Estimation",
+      "Object width was poorly estimated."
+    ],
+    [
+      "Grasp",
+      "Hand aperture depended on width."
+    ],
+    [
+      "No online vision",
+      "Width-dependent grasp scaling persisted."
+    ]
+  ],
+  "kk": [
+    [
+      "Бағалау",
+      "Зат ені дәл бағаланбаған."
+    ],
+    [
+      "Ұстау",
+      "Саусақ аралығы енге тәуелді болған."
+    ],
+    [
+      "Қимыл кезінде көрмей",
+      "Ұстаудың енге тәуелділігі сақталған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  },
+  "draw": "r28-m18",
+  "expectedKind": "published-case"
+}

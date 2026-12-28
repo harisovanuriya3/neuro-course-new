@@ -1,0 +1,299 @@
+{
+ "m4": {
+  "media": "m04-sodium-reversal-review",
+  "draw": "voltage",
+  "published": false,
+  "excerptPanel": 3,
+  "color": [
+   29,
+   110,
+   128
+  ],
+  "credit": "Hodgkin & Katz · PMID 18128147",
+  "name": {
+   "ru": "Натриевый ток",
+   "en": "Sodium current",
+   "kk": "Натрий тогы"
+  },
+  "ru": [
+   [
+    "Потенциал покоя",
+    "В обеих учебных сериях потенциал покоя составляет около минус семидесяти милливольт."
+   ],
+   [
+    "Реверсия тока",
+    "Когда натрия снаружи меньше, реверсия меняется с плюс шестидесяти двух на плюс сорок три милливольта."
+   ],
+   [
+    "Импульс ещё проходит",
+    "Пик снизился с плюс тридцати до плюс пятнадцати милливольт. На следующем датчике ответ сохранился."
+   ]
+  ],
+  "en": [
+   [
+    "Resting potential",
+    "In both simulated conditions, the resting potential is about minus seventy millivolts."
+   ],
+   [
+    "Current reversal",
+    "With lower extracellular sodium the reversal changes from plus sixty-two to plus forty-three millivolts."
+   ],
+   [
+    "The spike still propagates",
+    "The peak falls from plus thirty to plus fifteen millivolts. A response remains at the downstream sensor."
+   ]
+  ],
+  "kk": [
+   [
+    "Тыныштық потенциалы",
+    "Екі оқу сериясында да тыныштық потенциалы шамамен минус жетпіс милливольт."
+   ],
+   [
+    "Ток реверсиясы",
+    "Сыртқы натрий азайғанда реверсия плюс алпыс екіден плюс қырық үш милливольтқа ығысады."
+   ],
+   [
+    "Импульс әлі таралады",
+    "Шың плюс отыздан плюс он бес милливольтқа түсті. Келесі датчикте жауап сақталды."
+   ]
+  ],
+  "intro": {
+   "ru": [
+    "Начало случая",
+    "Сравните записи напряжения на мембране и тока в учебной модели."
+   ],
+   "en": [
+    "Case introduction",
+    "Compare membrane voltage and current records in a teaching model."
+   ],
+   "kk": [
+    "Жағдайдың басы",
+    "Оқу үлгісіндегі мембрана кернеуі мен ток жазбаларын салыстырыңыз."
+   ]
+  }
+ },
+ "m9": {
+  "media": "m09-position-sense-review",
+  "draw": "column",
+  "published": true,
+  "excerptPanel": 3,
+  "color": [
+   61,
+   121,
+   135
+  ],
+  "credit": "Kobayashi et al. · PMC8766554",
+  "name": {
+   "ru": "Опора на чувствительность",
+   "en": "Relying on sensation",
+   "kk": "Сезімталдыққа сүйену"
+  },
+  "ru": [
+   [
+    "Стоять и идти",
+    "В опубликованном наблюдении человек внезапно стал испытывать трудности при стоянии и ходьбе."
+   ],
+   [
+    "Сила сохранена",
+    "При осмотре сила конечностей оставалась нормальной. Болевая чувствительность сохранялась."
+   ],
+   [
+    "Положение и вибрация",
+    "Ощущение положения ног и вибрации было снижено сильнее слева."
+   ]
+  ],
+  "en": [
+   [
+    "Standing and walking",
+    "In the published case, the participant suddenly had difficulty standing and walking."
+   ],
+   [
+    "Strength preserved",
+    "Limb strength was normal on examination. Pain sensation was preserved."
+   ],
+   [
+    "Position and vibration",
+    "Position and vibration sensation in the legs were impaired, more on the left."
+   ]
+  ],
+  "kk": [
+   [
+    "Тұру және жүру",
+    "Жарияланған жағдайда қатысушыға тұру мен жүру кенет қиындады."
+   ],
+   [
+    "Бұлшықет күші сақталған",
+    "Тексергенде аяқ-қол күші қалыпты, ауырсыну сезімі сақталған."
+   ],
+   [
+    "Қалып және діріл",
+    "Аяқтың қалпы мен дірілді сезу төмендеді, әсіресе сол жақта."
+   ]
+  ],
+  "intro": {
+   "ru": [
+    "Начало случая",
+    "Пациенту внезапно стало трудно стоять и ходить. Какие данные помогут разобраться?"
+   ],
+   "en": [
+    "Case introduction",
+    "The participant suddenly has difficulty standing and walking. What evidence would help?"
+   ],
+   "kk": [
+    "Жағдайдың басы",
+    "Қатысушыға кенет тұру мен жүру қиындады. Қандай дерек көмектеседі?"
+   ]
+  },
+  "introName": {
+   "ru": "Трудно стоять и идти",
+   "en": "Difficulty standing and walking",
+   "kk": "Тұру және жүру қиындады"
+  }
+ },
+ "m13": {
+  "media": "m13-reach-braking-review",
+  "draw": "overshoot",
+  "published": false,
+  "excerptPanel": 3,
+  "color": [
+   106,
+   81,
+   149
+  ],
+  "credit": "Speed and braking studies | PMID 9588783 / 2051195",
+  "name": {
+   "ru": "Скорость и точность",
+   "en": "Speed and accuracy",
+   "kk": "Жылдамдық пен дәлдік"
+  },
+  "ru": [
+   [
+    "Одна мишень",
+    "Цель на двадцати градусах. В модели измеряют точку первой остановки."
+   ],
+   [
+    "Медленные движения",
+    "Три остановки: девятнадцать, двадцать один и двадцать три градуса. Среднее: двадцать один."
+   ],
+   [
+    "Быстрые движения",
+    "Двадцать три, двадцать шесть и двадцать девять градусов. Среднее: двадцать шесть."
+   ]
+  ],
+  "en": [
+   [
+    "Same target",
+    "The target is at twenty degrees. The model records the first stopping point."
+   ],
+   [
+    "Slow movements",
+    "The three stops are nineteen, twenty-one and twenty-three degrees. The mean is twenty-one."
+   ],
+   [
+    "Fast movements",
+    "The stops are twenty-three, twenty-six and twenty-nine degrees. The mean is twenty-six."
+   ]
+  ],
+  "kk": [
+   [
+    "Бір нысана",
+    "Нысана жиырма градуста. Үлгі алғашқы тоқтау нүктесін тіркейді."
+   ],
+   [
+    "Баяу қимылдар",
+    "Тоқтау нүктелері он тоғыз, жиырма бір және жиырма үш градус. Орташа мәні жиырма бір."
+   ],
+   [
+    "Жылдам қимылдар",
+    "Жиырма үш, жиырма алты және жиырма тоғыз градус. Орташа мәні жиырма алты."
+   ]
+  ],
+  "intro": {
+   "ru": [
+    "Начало случая",
+    "В модели участник поворачивает рукоятку к метке. Сравните скорость и точность."
+   ],
+   "en": [
+    "Case introduction",
+    "In the simulation, the participant turns a handle toward a mark. Compare speed and accuracy."
+   ],
+   "kk": [
+    "Жағдайдың басы",
+    "Оқу үлгісінде қатысушы тұтқаны белгіге қарай бұрады. Жылдамдық пен дәлдікті салыстырыңыз."
+   ]
+  }
+ },
+ "m22": {
+  "media": "m22-pressure-coupling-review",
+  "draw": "pressure-pulse",
+  "published": true,
+  "excerptPanel": 2,
+  "color": [
+   136,
+   77,
+   70
+  ],
+  "credit": "Sharabi et al. | DOI 10.1161/01.HYP.0000077441.45309.08",
+  "name": {
+   "ru": "Давление и пульс",
+   "en": "Pressure and heart rate",
+   "kk": "Қысым мен жүрек жиілігі"
+  },
+  "ru": [
+   [
+    "Связь давления и пульса",
+    "В опубликованном случае барорефлекторная связь была почти отсутствующей."
+   ],
+   [
+    "Другой стимул",
+    "В отдельной пробе давление и частота сердца могли увеличиваться одновременно."
+   ],
+   [
+    "Вероятный уровень",
+    "Признаки согласуются с поражением входа барорефлекса. Они не указывают на полное выключение всех выходов."
+   ]
+  ],
+  "en": [
+   [
+    "Pressure and heart rate",
+    "In the published case, pressure to heart-rate baroreflex coupling was almost absent."
+   ],
+   [
+    "A different stimulus",
+    "In a separate test, pressure and heart rate could rise together."
+   ],
+   [
+    "Likely level",
+    "The findings support impaired baroreflex input, not global loss of autonomic output."
+   ]
+  ],
+  "kk": [
+   [
+    "Қысым және жүрек жиілігі",
+    "Жарияланған жағдайда қысым мен жүрек жиілігінің барорефлекстік байланысы жоққа жуық болды."
+   ],
+   [
+    "Басқа тітіркендіргіш",
+    "Бөлек сынамада қысым мен жүрек жиілігі қатар арта алды."
+   ],
+   [
+    "Ықтимал деңгей",
+    "Белгілер барорефлекстің кіріс буыны бұзылғанына сәйкес келеді, барлық шығыс жоғалған жоқ."
+   ]
+  ],
+  "intro": {
+   "ru": [
+    "Начало случая",
+    "В кабинете есть записи давления и частоты сердца. Посмотрите, что можно узнать из их сравнения."
+   ],
+   "en": [
+    "Case introduction",
+    "The chart shows blood pressure and heart rate records. What can we learn by comparing them?"
+   ],
+   "kk": [
+    "Жағдайдың басы",
+    "Картада қан қысымы мен жүрек жиілігінің жазбалары бар. Оларды салыстырғанда не білеміз?"
+   ]
+  }
+ }
+}

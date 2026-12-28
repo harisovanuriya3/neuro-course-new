@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "fingertips-and-mouth",
+  "stageId": "vp-14-fingertips-and-mouth-imaging",
+  "media": "m14-fingertips-and-mouth-r42",
+  "draw": "clinic-m14",
+  "published": true,
+  "credit": "Satpute et al., Cheiro-Oral Syndrome Secondary to Thalamic Infarction (2013) · https://pmc.ncbi.nlm.nih.gov/articles/PMC3532880/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Пальцы и угол рта",
+    "en": "Fingers and the corner of the mouth",
+    "kk": "Саусақтар мен ауыз бұрышы"
+  },
+  "intro": {
+    "ru": [
+      "Пальцы и угол рта",
+      "55-летний мужчина внезапно ощутил онемение двух пальцев левой руки и участков вокруг рта и языка слева."
+    ],
+    "en": [
+      "Fingers and the corner of the mouth",
+      "A 55-year-old man suddenly noticed numbness in two left fingers and the left mouth and tongue region."
+    ],
+    "kk": [
+      "Саусақтар мен ауыз бұрышы",
+      "55 жастағы ер адам сол қолдың екі саусағы мен ауыздың сол бұрышы, тілдің сол жағы кенет ұйығанын байқады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного наблюдения; дополнительные факты о пациенте не добавлены.",
+    "en": "Teaching adaptation of a published case; no new patient facts were added.",
+    "kk": "Жарияланған жағдайдың оқу нұсқасы; пациент туралы жаңа дерек қосылған жоқ."
+  },
+  "ru": [
+    [
+      "Два участка",
+      "Онемение началось одновременно, слева на двух пальцах и вокруг угла рта."
+    ],
+    [
+      "Что сохранено",
+      "Снижена чувствительность к температуре, прикосновению и уколу в указанных местах; сила, рефлексы и походка обычны."
+    ],
+    [
+      "Два метода изображения",
+      "Неконтрастная КТ не выявила острого изменения; на МРТ в правом заднем таламусе DWI-сигнал повышен, ADC снижен."
+    ]
+  ],
+  "en": [
+    [
+      "Two regions",
+      "Numbness began together in two left fingers and near the left mouth corner."
+    ],
+    [
+      "What is intact",
+      "Temperature, touch and pinprick were reduced in those regions; strength, reflexes and gait were normal."
+    ],
+    [
+      "Two imaging modalities",
+      "Noncontrast CT showed no acute change; right posterior thalamic DWI was high and ADC low on MRI."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі аймақ",
+      "Ұю сол жақтағы екі саусақ пен ауыз бұрышы маңында бір мезгілде басталған."
+    ],
+    [
+      "Не сақталған",
+      "Сол жерлерде температура, жанасу мен шаншуды сезу төмен; күш, рефлекс және жүріс қалыпты."
+    ],
+    [
+      "Кескіндеудің екі әдісі",
+      "Контрастсыз КТ жедел өзгерісті көрсетпеді; МРТ оң артқы таламуста DWI жоғары, ADC төмен екенін көрсетті."
+    ]
+  ]
+}

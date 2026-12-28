@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "foot-flexors-overlap",
+  "stageId": "vp-6-foot-flexors-overlap-recorded",
+  "media": "m06-foot-flexors-overlap-r51",
+  "draw": "clinic-m6",
+  "published": false,
+  "credit": "Crone et al., Appearance of reciprocal facilitation after stroke or spinal cord injury (2003) · https://pubmed.ncbi.nlm.nih.gov/12538415/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Стопа мешает сделать шаг",
+    "en": "The foot interrupts the step",
+    "kk": "Аяқ басы қадамға кедергі"
+  },
+  "intro": {
+    "ru": [
+      "Стопа мешает сделать шаг",
+      "58-летний мужчина после инсульта затрудняется поднять носок перед шагом. Во время реабилитации сравнили осмотр и запись ответа мышц голени."
+    ],
+    "en": [
+      "The foot interrupts the step",
+      "A 58-year-old man struggles to raise his forefoot before stepping after a stroke. Rehabilitation assessment includes examination and a calf response recording."
+    ],
+    "kk": [
+      "Аяқ басы қадамға кедергі",
+      "58 жастағы ер адам инсульттен кейін қадам алдында аяқ ұшын көтере алмай қиналады. Оңалуда қарау мен балтыр жауабының жазбасы салыстырылды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Жалоба при шаге",
+      "Носок задевает пол на поражённой стороне, хотя сидя малое движение вверх ещё возможно."
+    ],
+    [
+      "Скорость осмотра",
+      "При быстром пассивном подъёме стопы сопротивление сильнее, чем при медленном. Ахиллов ответ живее на поражённой ноге."
+    ],
+    [
+      "Вход перед тестовым ответом",
+      "В учебной записи предварительный вход от малоберцового нерва уменьшает H-ответ камбаловидной мышцы в контроле, но увеличивает его на поражённой стороне."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint while stepping",
+      "The forefoot catches on the affected side, although a small lift is possible while seated."
+    ],
+    [
+      "Examination speed",
+      "Passive dorsiflexion meets more resistance when fast than slow. The affected ankle jerk is brisker."
+    ],
+    [
+      "Input before a test response",
+      "In a teaching record, prior peroneal input reduces the soleus H-response in the comparison condition but increases it on the affected side."
+    ]
+  ],
+  "kk": [
+    [
+      "Қадам кезіндегі шағым",
+      "Зақым жағында аяқ ұшы еденге тиеді, бірақ отырғанда сәл көтеріледі."
+    ],
+    [
+      "Қарау жылдамдығы",
+      "Аяқ басын пассив тез көтергенде қарсылық баяудан күшті. Зақым жақта Ахилл рефлексі айқынырақ."
+    ],
+    [
+      "Сынақ жауабының алдындағы кіріс",
+      "Оқу жазбасында алдын ала шыбық жүйкесінің кірісі бақылауда камбала бұлшықетінің H-жауабын азайтады, зақым жағында күшейтеді."
+    ]
+  ]
+}

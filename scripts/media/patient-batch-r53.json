@@ -1,0 +1,659 @@
+{
+  "m2": {
+    "media": "m02-one-tone-different-r53",
+    "published": false,
+    "credit": "Fischer et al. (2000), Mismatch negativity and N100 in comatose patients · https://pubmed.ncbi.nlm.nih.gov/10859413/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Один звук выбивается",
+      "en": "One sound differs",
+      "kk": "Бір дыбыс өзгеше"
+    },
+    "intro": {
+      "ru": [
+        "Один звук выбивается",
+        "После травмы вымышленный пациент не давал надёжных поведенческих ответов на звук."
+      ],
+      "en": [
+        "One sound differs",
+        "After injury, a fictional patient gave no reliable behavioral responses to sound."
+      ],
+      "kk": [
+        "Бір дыбыс өзгеше",
+        "Жарақаттан кейін ойдан шығарылған пациент дыбысқа сенімді мінездік жауап бермеді."
+      ]
+    },
+    "ru": [
+      [
+        "Ответ снаружи",
+        "В двух проверках не было воспроизводимого движения по просьбе; звук записывали отдельно."
+      ],
+      [
+        "Ответ на повторение",
+        "При частом стандартном тоне воспроизводится ранний слуховой компонент N100."
+      ],
+      [
+        "Проверка повторяемости",
+        "Отрицательное отклонение для редкого тона повторяется в двух независимо усреднённых сериях."
+      ]
+    ],
+    "en": [
+      [
+        "Observable response",
+        "Two examinations found no reproducible command-following movement; auditory activity was recorded separately."
+      ],
+      [
+        "Response to repetition",
+        "A repeatable N100 appears to the frequent standard tone."
+      ],
+      [
+        "Repeatability check",
+        "A rare-tone negative difference repeats in two independent averages."
+      ]
+    ],
+    "kk": [
+      [
+        "Сыртқы жауап",
+        "Екі тексеруде өтініш бойынша қайталанатын қимыл болмады; дыбыс жауабы бөлек жазылды."
+      ],
+      [
+        "Қайталауға жауап",
+        "Жиі стандарт үнге қайталанатын N100 компоненті тіркеледі."
+      ],
+      [
+        "Қайталануды тексеру",
+        "Сирек үннің теріс айырмасы тәуелсіз екі орташа жазбада қайталанады."
+      ]
+    ],
+    "draw": "clinic-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-field-loss-changes-sides-r53",
+    "published": true,
+    "credit": "Krysko & Sundaram. Recurrent Alternate-Sided Homonymous Hemianopia Due to Mitochondrial Encephalomyopathy with Lactic Acidosis and Stroke-Like Episodes (MELAS): A Case Report. · https://pmc.ncbi.nlm.nih.gov/articles/PMC5278788/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Граница поля зрения меняет сторону",
+      "en": "A visual field loss changes sides",
+      "kk": "Көру өрісі ақауы жағын өзгертеді"
+    },
+    "intro": {
+      "ru": [
+        "Граница поля зрения меняет сторону",
+        "У 16-летней пациентки обследовали приступы и головную боль. При осмотре выявили потерю части поля зрения, которой она сама не замечала."
+      ],
+      "en": [
+        "A visual field loss changes sides",
+        "A 16-year-old was assessed for seizures and headache. Examination identified a visual field loss she had not noticed."
+      ],
+      "kk": [
+        "Көру өрісі ақауы жағын өзгертеді",
+        "16 жастағы пациенттің ұстамалары мен бас ауруы зерттелді. Тексеруде өзі байқамаған көру өрісі кемістігі табылды."
+      ]
+    },
+    "ru": [
+      [
+        "Первые жалобы",
+        "Головная боль и миоклонические приступы."
+      ],
+      [
+        "Поле зрения",
+        "Сначала выпадение верхнего левого квадранта в обоих глазах."
+      ],
+      [
+        "Спектроскопия",
+        "В мозге лактат повышен, в сыворотке — нет."
+      ]
+    ],
+    "en": [
+      [
+        "Presenting symptoms",
+        "Headache and myoclonic seizures."
+      ],
+      [
+        "Visual field",
+        "Initial loss of the upper-left quadrant of both fields."
+      ],
+      [
+        "Spectroscopy",
+        "Cerebral lactate was elevated, serum lactate was not."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы шағымдар",
+        "Бас ауруы және миоклониялық ұстамалар."
+      ],
+      [
+        "Көру өрісі",
+        "Алғашында екі көздің сол жақ жоғарғы ширегі кеміген."
+      ],
+      [
+        "Спектроскопия",
+        "Мида лактат жоғары, сарысуда жоғары емес."
+      ]
+    ],
+    "draw": "clinic-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-vp42plus-m04-06-r53",
+    "published": false,
+    "credit": "Brennum et al. (1992), Quantitative sensory examination in human epidural anaesthesia and analgesia: effects of lidocaine. DOI 10.1016/0304-3959(92)90005-V · https://pubmed.ncbi.nlm.nih.gov/1454401/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Тепло и касание после анестезии",
+      "en": "Warmth and touch after anesthesia",
+      "kk": "Жансыздандырудан кейін жылу мен жанасу"
+    },
+    "intro": {
+      "ru": [
+        "Тепло и касание после анестезии",
+        "После процедуры под наблюдением врача пациент говорит, что одна область ноги кажется непривычной: ткань ощущается, а тепло различается хуже."
+      ],
+      "en": [
+        "Warmth and touch after anesthesia",
+        "A fictional patient notices an unfamiliar feeling in one part of the leg after a supervised procedure: fabric is still felt, but warmth is less clear."
+      ],
+      "kk": [
+        "Жансыздандырудан кейін жылу мен жанасу",
+        "Дәрігер бақылауындағы процедурадан соң ойдан шығарылған пациент аяғының бір аймағы өзгеше екенін айтады: мата сезіледі, жылуды ажырату нашар."
+      ]
+    },
+    "ru": [
+      [
+        "Карта жалобы",
+        "Новое ощущение ограничено той частью ноги, которую осматривает врач."
+      ],
+      [
+        "Условия сравнения",
+        "Противоположный участок различает слабое тепло; на исследуемой стороне ощущение слабее."
+      ],
+      [
+        "Проведение импульса",
+        "Модель рассматривает уменьшение доступного натриевого тока в участке аксона."
+      ]
+    ],
+    "en": [
+      [
+        "Symptom map",
+        "The new sensation is limited to the part of the leg being assessed."
+      ],
+      [
+        "Comparison conditions",
+        "The opposite site detects mild warmth; detection is poorer in the examined area."
+      ],
+      [
+        "Impulse propagation",
+        "The model considers reduced available sodium current in an axon segment."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым картасы",
+        "Жаңа сезім дәрігер тексерген аяқ бөлігімен шектелген."
+      ],
+      [
+        "Салыстыру жағдайы",
+        "Қарсы аймақ әлсіз жылуды сезеді; зерттелген жерде сезім төмен."
+      ],
+      [
+        "Импульсті өткізу",
+        "Модель аксон бөлігіндегі қолжетімді натрий тогының азаюын қарастырады."
+      ]
+    ],
+    "draw": "clinic-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-not-sleepy-after-late-coffee-r53",
+    "published": false,
+    "credit": "Drake et al. Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. · https://pubmed.ncbi.nlm.nih.gov/24235903/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Устал, но не засыпает",
+      "en": "Tired but not falling asleep",
+      "kk": "Шаршаған, бірақ ұйықтамайды"
+    },
+    "intro": {
+      "ru": [
+        "Устал, но не засыпает",
+        "Вымышленный взрослый вечером чувствует усталость, но в последние недели долго не может уснуть."
+      ],
+      "en": [
+        "Tired but not falling asleep",
+        "A fictional adult feels tired in the evening but takes much longer to fall asleep in recent weeks."
+      ],
+      "kk": [
+        "Шаршаған, бірақ ұйықтамайды",
+        "Ойдан шығарылған ересек адам кешке шаршайды, бірақ соңғы аптада ұзақ ұйықтай алмай жүр."
+      ]
+    },
+    "ru": [
+      [
+        "Разделение жалоб",
+        "Пациент устал, однако после выключения света остаётся бодрым."
+      ],
+      [
+        "Время воздействия",
+        "Дневник отмечает поздний кофе в некоторые рабочие дни."
+      ],
+      [
+        "Дневник",
+        "В учебной записи после позднего кофе задержки засыпания чаще, но график не одинаков каждый день."
+      ]
+    ],
+    "en": [
+      [
+        "Separating symptoms",
+        "The patient feels tired but stays awake after lights go out."
+      ],
+      [
+        "Exposure timing",
+        "The diary notes late coffee on some workdays."
+      ],
+      [
+        "Diary",
+        "The fictional diary shows more delayed sleep after late coffee, but daily schedules differ."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағымды ажырату",
+        "Пациент шаршаған, бірақ жарық өшкеннен кейін сергек."
+      ],
+      [
+        "Әсер уақыты",
+        "Күнделікте кей жұмыс күні кеш кофе ішкені жазылған."
+      ],
+      [
+        "Күнделік",
+        "Оқу күнделігінде кеш кофе соңынан кеш ұйықтау жиі, бірақ күндік кесте бөлек."
+      ]
+    ],
+    "draw": "clinic-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-dropped-cup-at-breakfast-r53",
+    "published": false,
+    "credit": "Pedersen & Petersen, Juvenile myoclonic epilepsy: clinical and EEG features (1998), PMID 9531431 · https://pubmed.ncbi.nlm.nih.gov/9531431/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Чашка падает утром",
+      "en": "The cup falls at breakfast",
+      "kk": "Таңғы ас кезінде кесе түседі"
+    },
+    "intro": {
+      "ru": [
+        "Чашка падает утром",
+        "17-летняя девушка несколько раз роняла чашку утром из-за коротких вздрагиваний рук. После этого она может сразу продолжить разговор."
+      ],
+      "en": [
+        "The cup falls at breakfast",
+        "A 17-year-old girl has repeatedly dropped her cup in the morning after brief arm jerks. She resumes conversation immediately."
+      ],
+      "kk": [
+        "Таңғы ас кезінде кесе түседі",
+        "17 жастағы қыз таңертең қолы қысқа селк еткенде кесені бірнеше рет түсіріп алған. Содан кейін әңгімені бірден жалғастырады."
+      ]
+    },
+    "ru": [
+      [
+        "Утренняя связь",
+        "Вздрагивания группируются первые часы после пробуждения, чаще после недосыпа; днём руки обычно не беспокоят."
+      ],
+      [
+        "Характер движения",
+        "На видеозаписи обе руки коротко и почти одновременно дёргаются; чашка выпадает, речь продолжается."
+      ],
+      [
+        "Сопоставление ЭЭГ и видео",
+        "На мониторинге короткий толчок совпал с генерализованным комплексом полиспайк–волна, который начинался раньше видимого движения."
+      ]
+    ],
+    "en": [
+      [
+        "Morning pattern",
+        "Jerks cluster in the first hours after waking, especially after too little sleep; arms are otherwise usually unremarkable."
+      ],
+      [
+        "Movement features",
+        "Video shows a brief nearly simultaneous jerk of both arms; the cup drops and speech continues."
+      ],
+      [
+        "Matching EEG with video",
+        "A brief jerk coincided with a generalized polyspike–wave discharge that began before visible movement."
+      ]
+    ],
+    "kk": [
+      [
+        "Таңмен байланысы",
+        "Селкілдеу оянғаннан кейінгі алғашқы сағаттарда, әсіресе ұйқы аз болса топталады; күндіз қол шағымы әдетте жоқ."
+      ],
+      [
+        "Қимыл сипаты",
+        "Бейнеде екі қол қысқа және бір мезгілге жуық селк етеді; кесе түсіп, сөйлеу жалғасады."
+      ],
+      [
+        "ЭЭГ мен бейнені сәйкестендіру",
+        "Бақылауда қысқа селк ету көрінетін қимылдан бұрын басталған жайылған полиспайк–толқын разрядымен сәйкес келді."
+      ]
+    ],
+    "draw": "clinic-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-water-kept-after-surgery-r53",
+    "published": false,
+    "credit": "The management and outcome of hyponatraemia following transsphenoidal surgery: a retrospective observational study. · https://pubmed.ncbi.nlm.nih.gov/35079890/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Тошнота на седьмой день",
+      "en": "Nausea on day seven",
+      "kk": "Жетінші күнгі жүрек айну"
+    },
+    "intro": {
+      "ru": [
+        "Тошнота на седьмой день",
+        "Через неделю после операции в области гипофиза вымышленная пациентка жалуется на тошноту и заторможенность."
+      ],
+      "en": [
+        "Nausea on day seven",
+        "A week after pituitary-region surgery, a fictional patient reports nausea and slowed thinking."
+      ],
+      "kk": [
+        "Жетінші күнгі жүрек айну",
+        "Гипофиз аймағы операциясынан бір апта кейін ойдан шығарылған пациенттің жүрегі айнып, ойлауы баяулаған."
+      ]
+    },
+    "ru": [
+      [
+        "Новое изменение",
+        "Ранние послеоперационные записи были спокойными; затем появились тошнота и замедленные ответы."
+      ],
+      [
+        "Срок и натрий",
+        "На седьмой день натрий снизился относительно предоперационного значения."
+      ],
+      [
+        "Парные пробы",
+        "Осмолярность плазмы снижена, моча неадекватно концентрирована."
+      ]
+    ],
+    "en": [
+      [
+        "New change",
+        "Early postoperative notes were uneventful; nausea and slowed responses then emerged."
+      ],
+      [
+        "Timing and sodium",
+        "On day seven sodium had fallen from its preoperative value."
+      ],
+      [
+        "Paired samples",
+        "Plasma osmolality is low, and urine remains inappropriately concentrated."
+      ]
+    ],
+    "kk": [
+      [
+        "Жаңа өзгеріс",
+        "Операциядан кейін алғашқы жазбалар қалыпты, кейін жүрек айну және баяу жауап пайда болды."
+      ],
+      [
+        "Уақыт және натрий",
+        "Жетінші күні натрий операцияға дейінгі деңгейден түскен."
+      ],
+      [
+        "Жұп сынамалар",
+        "Плазма осмолярлығы төмен, зәр орынсыз қою."
+      ]
+    ],
+    "draw": "clinic-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-new-details-old-gaps-r53",
+    "published": false,
+    "credit": "Kritchevsky, Chang & Squire. Functional amnesia: clinical description and neuropsychological profile of 10 cases. · https://pubmed.ncbi.nlm.nih.gov/15054137/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Новые сведения и старые пробелы",
+      "en": "New details and old gaps",
+      "kk": "Жаңа мәлімет және бұрынғы бос аралық"
+    },
+    "intro": {
+      "ru": [
+        "Новые сведения и старые пробелы",
+        "34-летний пациент помнит, что произошло на вчерашнем приёме, но затрудняется вспоминать отдельные события собственной жизни. Нейропсихолог составляет карту сохранных и уязвимых функций."
+      ],
+      "en": [
+        "New details and old gaps",
+        "A 34-year-old can recall yesterday's appointment but struggles to retrieve particular events from their past. The clinician maps preserved and vulnerable functions."
+      ],
+      "kk": [
+        "Жаңа мәлімет және бұрынғы бос аралық",
+        "34 жастағы пациент кешегі қабылдауды есте сақтайды, бірақ өз өміріндегі кей оқиғаларды еске түсіру қиын. Нейропсихолог сақталған және осал қызметтерді бөледі."
+      ]
+    },
+    "ru": [
+      [
+        "Вчерашний визит",
+        "Помнит кабинет и часть беседы."
+      ],
+      [
+        "Из прежней жизни",
+        "Может назвать место работы, но без отдельных эпизодов."
+      ],
+      [
+        "Новая проба",
+        "Узнаёт новые фотографии после задержки."
+      ]
+    ],
+    "en": [
+      [
+        "Yesterday's visit",
+        "Recalls the room and some discussion."
+      ],
+      [
+        "Past life",
+        "Names the workplace without recalling particular events."
+      ],
+      [
+        "New learning test",
+        "Recognizes new pictures after a delay."
+      ]
+    ],
+    "kk": [
+      [
+        "Кешегі қабылдау",
+        "Бөлме мен әңгіменің бір бөлігін есіне алады."
+      ],
+      [
+        "Бұрынғы өмірден",
+        "Жұмыс орнын атайды, жеке оқиғаларды еске түсірмейді."
+      ],
+      [
+        "Жаңа үйрену сынағы",
+        "Кідірістен кейін жаңа суреттерді таниды."
+      ]
+    ],
+    "draw": "clinic-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-fear-on-the-recording-r53",
+    "published": true,
+    "credit": "Wang et al. (2018), Occipital Lobe Epilepsy With Ictal Fear: Evidence From a Stereo-Electroencephalography Case · https://pmc.ncbi.nlm.nih.gov/articles/PMC6090027/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Страх на видеозаписи",
+      "en": "Fear on the recording",
+      "kk": "Бейнежазбадағы қорқыныш"
+    },
+    "intro": {
+      "ru": [
+        "Страх на видеозаписи",
+        "В опубликованном случае у 10-летнего мальчика повторялись короткие эпизоды с внезапным страхом."
+      ],
+      "en": [
+        "Fear on the recording",
+        "A published case describes a 10-year-old boy with recurrent brief episodes of sudden fear."
+      ],
+      "kk": [
+        "Бейнежазбадағы қорқыныш",
+        "Жарияланған жағдайда 10 жастағы балада кенет қорқынышпен қысқа эпизодтар қайталанған."
+      ]
+    },
+    "ru": [
+      [
+        "Повторные эпизоды",
+        "В начале эпизода наблюдались внезапный страх и испуганное выражение."
+      ],
+      [
+        "Синхронизация видео и ЭЭГ",
+        "На видео-ЭЭГ видимый страх появился после начала электрического паттерна."
+      ],
+      [
+        "Три отметки на шкале",
+        "В показанном приступе заднее начало опередило страх примерно на 1 с, а разряд в контактах миндалины примерно на 12 с."
+      ]
+    ],
+    "en": [
+      [
+        "Recurring episodes",
+        "Episodes initially featured sudden fear and a fearful expression."
+      ],
+      [
+        "Video and EEG alignment",
+        "On video-EEG the visible fear behavior followed electrical onset."
+      ],
+      [
+        "Three events on the timeline",
+        "In the illustrated seizure, posterior onset preceded fear by about 1 s and sampled amygdala discharge by about 12 s."
+      ]
+    ],
+    "kk": [
+      [
+        "Қайталанатын эпизодтар",
+        "Эпизод басында кенет қорқыныш пен үрейленген бет әлпеті байқалған."
+      ],
+      [
+        "Бейне мен ЭЭГ сәйкестігі",
+        "Бейне-ЭЭГ-де көрінетін қорқыныш электр белгісінен кейін пайда болды."
+      ],
+      [
+        "Уақыт шкаласындағы үш белгі",
+        "Көрсетілген ұстамада артқы басталу қорқыныштан шамамен 1 с, өлшенген бадамша разрядынан шамамен 12 с бұрын болды."
+      ]
+    ],
+    "draw": "clinic-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-vp42plus-m25-05-r53",
+    "published": true,
+    "credit": "Robinaugh et al. (2024), Computer-Based Naming Treatment for Semantic Variant Primary Progressive Aphasia With History of Traumatic Brain Injury · https://pmc.ncbi.nlm.nih.gov/articles/PMC11000793/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Слова на карточках",
+      "en": "Words on cards",
+      "kk": "Карточкадағы сөздер"
+    },
+    "intro": {
+      "ru": [
+        "Слова на карточках",
+        "У участника исследования прогрессировала трудность называния предметов. Специалисты сравнили слова, которые человек повторял, и слова вне практики."
+      ],
+      "en": [
+        "Words on cards",
+        "A research participant had progressive difficulty naming objects. Clinicians compared practiced words with words that were not trained."
+      ],
+      "kk": [
+        "Карточкадағы сөздер",
+        "Зерттеуге қатысушының зат атаудағы қиындығы біртіндеп күшейген. Мамандар жаттыққан және жаттықпаған сөздерді салыстырды."
+      ]
+    },
+    "ru": [
+      [
+        "Начальная жалоба",
+        "В статье указаны семантическая прогрессирующая афазия и ЧМТ в анамнезе."
+      ],
+      [
+        "Обучение конкретным словам",
+        "Авторы оценили результат примерно в 35 дополнительно названных тренированных слов из 60."
+      ],
+      [
+        "Проверка новых слов",
+        "После практики переноса на эти названия не продемонстрировано."
+      ]
+    ],
+    "en": [
+      [
+        "Initial problem",
+        "The paper documents semantic variant progressive aphasia and a history of brain trauma."
+      ],
+      [
+        "Learning specific words",
+        "The authors estimated a gain of about 35 out of 60 trained words."
+      ],
+      [
+        "Testing untrained words",
+        "No improvement attributable to transfer was demonstrated for untrained names."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы шағым",
+        "Мақалада семантикалық үдемелі афазия мен бұрынғы бас-ми жарақаты жазылған."
+      ],
+      [
+        "Нақты сөздерді үйрену",
+        "Авторлар үйретілген 60 сөздің шамамен 35-і қосымша дұрыс аталғанын бағалады."
+      ],
+      [
+        "Жаңа сөздерді тексеру",
+        "Жаттығудан кейін бұл атауларға берілу көрсетілмеді."
+      ]
+    ],
+    "draw": "clinic-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

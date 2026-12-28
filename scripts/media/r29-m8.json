@@ -1,0 +1,76 @@
+{
+  "moduleId": 8,
+  "caseId": "touch-without-vision-r29",
+  "stageId": "vp-08-touch-without-vision-r29-dissociation",
+  "media": "m08-touch-without-vision-r29",
+  "draw": "r28-m8",
+  "published": true,
+  "credit": "Veronelli et al. (2014) · doi:10.1016/j.cortex.2014.06.015",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Предмет без зрительной подсказки",
+    "en": "An object out of sight",
+    "kk": "Көзге көрінбейтін зат"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Разберите запись о предметах, которые исследовали на ощупь."
+    ],
+    "en": [
+      "Opening scene",
+      "Review a record about objects explored through touch."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Сипап зерттелген заттар туралы жазбаны қараңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Проба без зрения",
+      "Задания для каждой руки"
+    ],
+    [
+      "Различение",
+      "Тактильное различение сохранено"
+    ],
+    [
+      "Узнавание",
+      "Левая рука: затруднено · правая: сохранено в пробе"
+    ]
+  ],
+  "en": [
+    [
+      "Out-of-sight task",
+      "Each hand tested separately"
+    ],
+    [
+      "Discrimination",
+      "Tactile discrimination preserved"
+    ],
+    [
+      "Recognition",
+      "Left: impaired · right: successful in the task"
+    ]
+  ],
+  "kk": [
+    [
+      "Көрусіз сынама",
+      "Әр қол бөлек тексерілген"
+    ],
+    [
+      "Ажырату",
+      "Сипап ажырату сақталған"
+    ],
+    [
+      "Тану",
+      "Сол қол: қиындаған · оң қол: танылған"
+    ]
+  ],
+  "note": {
+    "ru": "Данные опубликованного случая. Графика условная.",
+    "en": "Published case findings. Graphics are schematic.",
+    "kk": "Жарияланған жағдай деректері. Сурет шартты."
+  }
+}

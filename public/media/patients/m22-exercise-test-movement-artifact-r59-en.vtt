@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.718
+X: time (s); separate Y axes in µS and g
+
+00:00:06.950 --> 00:00:14.727
+2.0→3.1 µS; motion 0.0→0.7 g
+
+00:00:15.950 --> 00:00:20.939
+2.0→2.2 µS without a motion spike

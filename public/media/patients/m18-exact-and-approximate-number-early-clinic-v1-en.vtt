@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:06.547
+In the report, the patient incorrectly accepted 2 + 2 = 5 as true.
+
+00:00:06.907 --> 00:00:11.880
+With the same operands, five was accepted and nine rejected.
+
+00:00:12.240 --> 00:00:19.713
+The authors proposed distinguishing exact symbolic calculation from approximate magnitude processing.

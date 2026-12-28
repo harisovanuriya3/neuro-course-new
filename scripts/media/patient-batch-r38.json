@@ -1,0 +1,75 @@
+{
+  "m17": {
+    "media": "m17-laugh-without-joy-r38",
+    "published": true,
+    "credit": "Kosaka et al., primary full report PMC2077424 / PMID 17110751",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Выражение и переживание",
+      "en": "Expression and experience",
+      "kk": "Көрініс пен сезім"
+    },
+    "intro": {
+      "ru": [
+        "Выражение и переживание",
+        "Пациентка обратилась из-за повторных приступов смеха, которые не могла остановить."
+      ],
+      "en": [
+        "Expression and experience",
+        "A patient sought help for repeated episodes of laughter she could not control."
+      ],
+      "kk": [
+        "Көрініс пен сезім",
+        "Пациент бақылауға келмейтін қайталама күлкі ұстамаларына шағымданып келген."
+      ]
+    },
+    "ru": [
+      [
+        "Выражение",
+        "Возникали непроизвольные эпизоды смеха."
+      ],
+      [
+        "Переживание",
+        "Пациентка не сообщала о радости в этих эпизодах."
+      ],
+      [
+        "Два вида снимков",
+        "На структурной МРТ явной находки не было; на фМРТ описана повышенная реакция в области моста."
+      ]
+    ],
+    "en": [
+      [
+        "Expression",
+        "Involuntary laughter episodes occurred."
+      ],
+      [
+        "Experience",
+        "The episodes were not accompanied by reported joy."
+      ],
+      [
+        "Two image types",
+        "Structural MRI showed no clear lesion; fMRI showed an increased pontine response."
+      ]
+    ],
+    "kk": [
+      [
+        "Көрініс",
+        "Еріксіз күлкі эпизодтары болған."
+      ],
+      [
+        "Сезім",
+        "Эпизодтарда қуаныш сезімі айтылмаған."
+      ],
+      [
+        "Кескіннің екі түрі",
+        "Құрылымдық МРТ анық ошақ көрсетпеген; фМРТ ми көпірінде жауап күшейгенін көрсеткен."
+      ]
+    ],
+    "draw": "r29-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:07.874
+Two simulated tones: 10 and 10.5 Hz,
+sampled at 128/s.
+
+00:00:09.093 --> 00:00:14.046
+Bin spacing 1 Hz. Two peaks are not
+clearly separated.
+
+00:00:15.307 --> 00:00:22.672
+Bin spacing 0.25 Hz. The model separates
+10 and 10.5 Hz.

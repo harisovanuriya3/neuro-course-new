@@ -1,0 +1,15 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:08.725
+During arm lifting, the support trace
+changes at −70 ms; arm acceleration begins
+at 0 ms.
+
+00:00:09.950 --> 00:00:17.766
+The support shift starts before arm
+acceleration, so the modeled disturbance
+from acceleration has not yet occurred.
+
+00:00:19.021 --> 00:00:24.380
+In opposite arm movements, the early
+support shift changes sign in the model.

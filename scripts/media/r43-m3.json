@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "many-sites-after-fever",
+  "stageId": "vp-3-many-sites-after-fever-s4",
+  "media": "m03-many-sites-after-fever-r43",
+  "draw": "clinic-m3",
+  "published": false,
+  "credit": "Clinical and Neuroimaging Characteristics of Pediatric Acute Disseminating Encephalomyelitis With and Without Antibodies to Myelin Oligodendrocyte Glycoprotein. · https://pubmed.ncbi.nlm.nih.gov/33329345/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Сонливость и шаткость после лихорадки",
+    "en": "Drowsiness and unsteadiness after fever",
+    "kk": "Қызбадан кейінгі ұйқышылдық пен теңселу"
+  },
+  "intro": {
+    "ru": [
+      "Сонливость и шаткость после лихорадки",
+      "Семилетний ребёнок после недавней лихорадки необычно сонлив, ходит шатко и жалуется на неловкую левую руку."
+    ],
+    "en": [
+      "Drowsiness and unsteadiness after fever",
+      "After a recent fever, a seven-year-old is unusually sleepy, unsteady and reports a clumsy left hand."
+    ],
+    "kk": [
+      "Қызбадан кейінгі ұйқышылдық пен теңселу",
+      "Жақында қызбадан кейін жеті жастағы бала әдеттен тыс ұйқышыл, теңселіп жүреді, сол қолының епсіздігіне шағымданады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Дома",
+      "Сонливость и шаткость нарастают одновременно."
+    ],
+    [
+      "Осмотр",
+      "Атаксия, левосторонняя неловкость и сонливость."
+    ],
+    [
+      "МРТ",
+      "Несколько двусторонних нечетких очагов."
+    ]
+  ],
+  "en": [
+    [
+      "Home",
+      "Drowsiness and unsteadiness emerge together."
+    ],
+    [
+      "Exam",
+      "Ataxia, left clumsiness and drowsiness."
+    ],
+    [
+      "MRI",
+      "Several bilateral poorly defined lesions."
+    ]
+  ],
+  "kk": [
+    [
+      "Үйде",
+      "Ұйқышылдық пен теңселу қатар пайда болды."
+    ],
+    [
+      "Тексеру",
+      "Атаксия, сол жақ епсіздік және ұйқышылдық."
+    ],
+    [
+      "МРТ",
+      "Екі жақта шекарасы көмескі бірнеше ошақ."
+    ]
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "moduleId": 9,
+  "caseId": "load-hip-rhythm-r28",
+  "stageId": "vp-09-load-hip-rhythm-r28-matrix",
+  "media": "m09-load-hip-rhythm-r28",
+  "published": false,
+  "credit": "Dietz, Müller & Colombo (2002). Locomotor activity in spinal man. PMID 12429590. Synthetic numbers.",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Два входа для одного ритма",
+    "en": "Two inputs for one rhythm",
+    "kk": "Бір ырғаққа екі кіріс"
+  },
+  "intro": {
+    "ru": [
+      "Два входа для одного ритма",
+      "Сопоставьте записи двигательной сети."
+    ],
+    "en": [
+      "Two inputs for one rhythm",
+      "Compare the motor-network records."
+    ],
+    "kk": [
+      "Бір ырғаққа екі кіріс",
+      "Қозғалтқыш желінің жазбаларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Исходное условие",
+      "Оба сигнала выключены: 10 усл. ед."
+    ],
+    [
+      "По одному входу",
+      "Только бедро: 35; только нагрузка: 40."
+    ],
+    [
+      "Оба входа",
+      "Совместный выход: 80 усл. ед. Во всех условиях колено неподвижно."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline",
+      "Neither input: 10 arbitrary units."
+    ],
+    [
+      "One input at a time",
+      "Hip only: 35; load only: 40."
+    ],
+    [
+      "Both inputs",
+      "Combined output: 80 arbitrary units. Knee is fixed throughout."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы шарт",
+      "Екі кіріс те жоқ: 10 шартты бірлік."
+    ],
+    [
+      "Бір кірістен",
+      "Тек жамбас: 35; тек жүктеме: 40."
+    ],
+    [
+      "Екі кіріс",
+      "Бірлескен шығыс: 80 шартты бірлік. Барлық шартта тізе қозғалмайды."
+    ]
+  ],
+  "note": {
+    "ru": "Числа из компьютерной симуляции, не пациента.",
+    "en": "Numbers come from a computer model, not a patient.",
+    "kk": "Сандар пациенттен емес, компьютерлік модельден алынған."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "thalamic-wake-episodes-r33",
+  "stageId": "vp-14-thalamic-wake-episodes-r33-timing",
+  "media": "m14-thalamic-wake-episodes-r33",
+  "published": true,
+  "credit": "Luigetti et al. (2011). Bilateral thalamic stroke transiently reduces arousals and NREM sleep instability. https://pubmed.ncbi.nlm.nih.gov/21059468/",
+  "excerptPanel": 1,
+  "draw": "r29-m14",
+  "name": {
+    "ru": "Состояния на записи",
+    "en": "States on a recording",
+    "kk": "Жазбадағы күйлер"
+  },
+  "intro": {
+    "ru": [
+      "Состояния на записи",
+      "Сопоставьте отметки сна и бодрствования со структурной находкой."
+    ],
+    "en": [
+      "States on a recording",
+      "Compare the sleep and wake labels with the structural finding."
+    ],
+    "kk": [
+      "Жазбадағы күйлер",
+      "Ұйқы мен сергектік белгілерін құрылымдық өзгеріспен салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Запись",
+      "Сон и бодрствование различались."
+    ],
+    [
+      "День",
+      "Состояния менялись нерегулярно."
+    ],
+    [
+      "Ночь",
+      "Нерегулярность отмечалась и ночью."
+    ]
+  ],
+  "en": [
+    [
+      "Recording",
+      "Sleep and wake episodes were distinguished."
+    ],
+    [
+      "Day",
+      "States recurred irregularly."
+    ],
+    [
+      "Night",
+      "Irregularity was also present at night."
+    ]
+  ],
+  "kk": [
+    [
+      "Жазба",
+      "Ұйқы мен сергектік эпизодтары ажыратылды."
+    ],
+    [
+      "Күндіз",
+      "Күйлер ретсіз қайталанды."
+    ],
+    [
+      "Түнде",
+      "Ретсіздік түнде де байқалды."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "eye-and-neck-responses",
+  "stageId": "vp-7-eye-and-neck-responses-recorded",
+  "media": "m07-eye-and-neck-responses-r52",
+  "draw": "clinic-m7",
+  "published": false,
+  "credit": "Shin et al., Cervical and ocular vestibular-evoked myogenic potentials in acute vestibular neuritis (2012) · https://pubmed.ncbi.nlm.nih.gov/21775203/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два ответа при головокружении",
+    "en": "Two responses during vertigo",
+    "kk": "Бас айналғандағы екі жауап"
+  },
+  "intro": {
+    "ru": [
+      "Два ответа при головокружении",
+      "46-летний мужчина после внезапного длительного головокружения проходит исследование равновесия. Врач сравнивает ответы мышц шеи и глаз на одинаковый стимул."
+    ],
+    "en": [
+      "Two responses during vertigo",
+      "A 46-year-old man is evaluated after sudden prolonged vertigo. The clinician compares neck and eye muscle responses to the same stimulus."
+    ],
+    "kk": [
+      "Бас айналғандағы екі жауап",
+      "46 жастағы ер адам кенет ұзақ бас айналғаннан кейін тепе-теңдік тексеруінен өтеді. Дәрігер бір әсерге мойын және көз бұлшықет жауаптарын салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "История приступа",
+      "Вращение продолжается часами, а не несколько секунд при единственном положении; неотложный осмотр уже проведён."
+    ],
+    [
+      "Откуда читают ответ",
+      "На одном канале регистрируется шейная мышца, на другом — область под глазом."
+    ],
+    [
+      "Разный рисунок каналов",
+      "В условной записи при правосторонней стимуляции шейный ответ не воспроизводится, глазной ответ сохраняется; при стимуляции слева оба доступны."
+    ]
+  ],
+  "en": [
+    [
+      "Episode history",
+      "Spinning lasts hours rather than a few seconds in one position; urgent assessment has already been performed."
+    ],
+    [
+      "Where the response is read",
+      "One channel records a neck muscle and the other an infraorbital response."
+    ],
+    [
+      "Different channel patterns",
+      "In the illustrative record, right stimulation fails to reproduce a cervical response while the ocular response persists. Both occur with left stimulation."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизод анамнезі",
+      "Айналу бір қалыпта бірнеше секунд емес, сағаттар бойы созылған; жедел қарау жүргізілген."
+    ],
+    [
+      "Жауап қайдан жазылады",
+      "Бір арна мойын бұлшықетін, екіншісі көз асты аймағының жауабын жазады."
+    ],
+    [
+      "Арналардың бөлек үлгісі",
+      "Үлгілік жазбада оң жақ стимулында мойын жауабы қайталанбайды, көз жауабы сақталады; сол стимулда екеуі бар."
+    ]
+  ]
+}

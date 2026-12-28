@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import {buildVersion} from "../lib/examVersion";
-import { gradeWritten } from "../lib/writtenAssessment";
+import { objectiveExamResult } from "../lib/examResult";
 import type { Language } from "../content/course";
 
 export type ExamQuestion = {
@@ -21,9 +21,9 @@ export type ExamQuestion = {
 };
 
 const ui: Record<Language, Record<string,string>> = {
- RU:{all:"Все 25 блоков",choose:"Выберите блок",start:"Начать",restart:"Новый вариант",submit:"Завершить попытку",jump:"К первому пропущенному",resume:"Незавершённая попытка восстановлена. Продолжайте с первого пропущенного задания.",locked:"Попытка завершена. Ответы больше нельзя менять; для новой попытки создайте новый вариант.",question:"Вопрос",of:"из",module:"Блок",answered:"Отвечено",finishWarn:"Есть пропущенные задания. Возвращаю к первому из них.",result:"Результат",correct:"Правильных ответов",review:"Разбор ответов",your:"Ваш ответ",right:"Правильный ответ",unanswered:"Нет ответа",pass:"Попытка завершена. Ниже можно спокойно разобрать ошибки.",bank:"В банке",items:"заданий",format:"Выберите быстрый вариант на 10 заданий или полный на 25. Вариант обязательно включает ситуационные задачи, а также тесты и письменное объяснение. Сборка последовательности включается, если она есть в выбранном блоке. Письменные баллы предварительные и требуют проверки преподавателем.",sequence:"Соберите последовательность",undo:"Отменить",reset:"Сначала",size:"Объём экзамена",quick:"Быстрый — до 10 заданий",full:"Полный — до 25 заданий",situation:"Ситуационная задача"},
- KZ:{all:"Барлық 25 блок",choose:"Блокты таңдаңыз",start:"Бастау",restart:"Жаңа нұсқа",submit:"Талпынысты аяқтау",jump:"Бірінші өткізіп алған сұраққа",resume:"Аяқталмаған талпыныс қалпына келтірілді. Бірінші жауап берілмеген тапсырмадан жалғастырыңыз.",locked:"Талпыныс бекітілді. Жауаптарды енді өзгертуге болмайды; жаңа талпыныс үшін жаңа нұсқа жасаңыз.",question:"Сұрақ",of:"ішінен",module:"Блок",answered:"Жауап берілді",finishWarn:"Жауап берілмеген сұрақтар бар. Бірінші өткізіп алған сұраққа қайтарамын.",result:"Нәтиже",correct:"Дұрыс жауап",review:"Жауаптарды талдау",your:"Сіздің жауабыңыз",right:"Дұрыс жауап",unanswered:"Жауап жоқ",pass:"Емтихан аяқталды. Төменде талдау берілген.",bank:"Банкте",items:"емтихан тапсырмасы",format:"10 тапсырмалық жылдам немесе 25 тапсырмалық толық нұсқаны таңдаңыз. Нұсқа міндетті түрде жағдаяттық есептерді, тесттерді және жазбаша түсіндіруді қамтиды. Тізбек құрастыру таңдалған блокта бар болса қосылады. Жазбаша балдар алдын ала есептеледі және оқытушы тексеруін қажет етеді.",sequence:"Тізбекті құрастырыңыз",undo:"Болдырмау",reset:"Басынан",size:"Емтихан көлемі",quick:"Жылдам — 10 тапсырмаға дейін",full:"Толық — 25 тапсырмаға дейін",situation:"Жағдаяттық есеп"},
- EN:{all:"All 25 blocks",choose:"Choose a block",start:"Start",restart:"New version",submit:"Finish attempt",jump:"Go to first unanswered",resume:"Your unfinished attempt was restored. Continue from the first unanswered item.",locked:"This attempt is finalized. Answers can no longer be changed; start a new version for another attempt.",question:"Question",of:"of",module:"Block",answered:"Answered",finishWarn:"Some questions are unanswered. Returning to the first unanswered question.",result:"Result",correct:"Correct answers",review:"Answer review",your:"Your answer",right:"Correct answer",unanswered:"No answer",pass:"Exam completed. Review is available below.",bank:"Question bank",items:"exam items",format:"Choose a quick 10-item version or a full 25-item version. Each version includes situational tasks plus answer selection and written explanation. Sequence building is included when available for the chosen block. Written scores are provisional and require teacher review.",sequence:"Build the sequence",undo:"Undo",reset:"Reset",size:"Exam length",quick:"Quick — up to 10 items",full:"Full — up to 25 items",situation:"Situational task"}
+ RU:{all:"Все 25 блоков",choose:"Выберите блок",start:"Начать",restart:"Новый вариант",submit:"Завершить попытку",jump:"К первому пропущенному",resume:"Незавершённая попытка восстановлена. Продолжайте с первого пропущенного задания.",locked:"Попытка завершена. Ответы больше нельзя менять; для новой попытки создайте новый вариант.",question:"Вопрос",of:"из",module:"Блок",answered:"Отвечено",finishWarn:"Есть пропущенные задания. Возвращаю к первому из них.",result:"Результат",correct:"Правильных ответов",review:"Разбор ответов",your:"Ваш ответ",right:"Правильный ответ",unanswered:"Нет ответа",pass:"Попытка завершена. Ниже можно спокойно разобрать ошибки.",bank:"В банке",items:"заданий",format:"Выберите быстрый вариант на 10 заданий или полный на 25. Вариант обязательно включает ситуационные задачи, а также тесты и письменное объяснение. Сборка последовательности включается, если она есть в выбранном блоке. Письменные ответы проверяет преподаватель; они не входят в автоматический результат.",sequence:"Соберите последовательность",undo:"Отменить",reset:"Сначала",size:"Объём экзамена",quick:"Быстрый — до 10 заданий",full:"Полный — до 25 заданий",situation:"Ситуационная задача"},
+ KZ:{all:"Барлық 25 блок",choose:"Блокты таңдаңыз",start:"Бастау",restart:"Жаңа нұсқа",submit:"Талпынысты аяқтау",jump:"Бірінші өткізіп алған сұраққа",resume:"Аяқталмаған талпыныс қалпына келтірілді. Бірінші жауап берілмеген тапсырмадан жалғастырыңыз.",locked:"Талпыныс бекітілді. Жауаптарды енді өзгертуге болмайды; жаңа талпыныс үшін жаңа нұсқа жасаңыз.",question:"Сұрақ",of:"ішінен",module:"Блок",answered:"Жауап берілді",finishWarn:"Жауап берілмеген сұрақтар бар. Бірінші өткізіп алған сұраққа қайтарамын.",result:"Нәтиже",correct:"Дұрыс жауап",review:"Жауаптарды талдау",your:"Сіздің жауабыңыз",right:"Дұрыс жауап",unanswered:"Жауап жоқ",pass:"Емтихан аяқталды. Төменде талдау берілген.",bank:"Банкте",items:"емтихан тапсырмасы",format:"10 тапсырмалық жылдам немесе 25 тапсырмалық толық нұсқаны таңдаңыз. Нұсқа міндетті түрде жағдаяттық есептерді, тесттерді және жазбаша түсіндіруді қамтиды. Тізбек құрастыру таңдалған блокта бар болса қосылады. Жазбаша жауаптарды оқытушы тексереді; олар автоматты нәтижеге кірмейді.",sequence:"Тізбекті құрастырыңыз",undo:"Болдырмау",reset:"Басынан",size:"Емтихан көлемі",quick:"Жылдам — 10 тапсырмаға дейін",full:"Толық — 25 тапсырмаға дейін",situation:"Жағдаяттық есеп"},
+ EN:{all:"All 25 blocks",choose:"Choose a block",start:"Start",restart:"New version",submit:"Finish attempt",jump:"Go to first unanswered",resume:"Your unfinished attempt was restored. Continue from the first unanswered item.",locked:"This attempt is finalized. Answers can no longer be changed; start a new version for another attempt.",question:"Question",of:"of",module:"Block",answered:"Answered",finishWarn:"Some questions are unanswered. Returning to the first unanswered question.",result:"Result",correct:"Correct answers",review:"Answer review",your:"Your answer",right:"Correct answer",unanswered:"No answer",pass:"Exam completed. Review is available below.",bank:"Question bank",items:"exam items",format:"Choose a quick 10-item version or a full 25-item version. Each version includes situational tasks plus answer selection and written explanation. Sequence building is included when available for the chosen block. Written answers require teacher review and are not included in the automatically checked result.",sequence:"Build the sequence",undo:"Undo",reset:"Reset",size:"Exam length",quick:"Quick — up to 10 items",full:"Full — up to 25 items",situation:"Situational task"}
 };
 
 export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[]}){
@@ -39,20 +39,12 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
  const [hydrated,setHydrated]=useState(false);
  const [restored,setRestored]=useState(false);
  const storageKey=`neuro-course:exam:${lang}:v4`;
- const score=useMemo(()=>version?.reduce((n,q)=>n+(q.responseType==="mcq"&&answers[q.id]===q.correctAnswer?1:0),0)??0,[version,answers]);
- const mcqCount=version?.filter(q=>q.responseType==="mcq").length??0;
- const writtenGrades=useMemo(()=>Object.fromEntries((version??[]).filter(q=>q.responseType==="written").map(q=>[q.id,gradeWritten(q,written[q.id]??"")])),[version,written]);
- const writtenPoints=Object.values(writtenGrades).reduce((n,g)=>n+g.points,0);
- const sequencePoints=(version??[]).filter(q=>q.responseType==="sequence").reduce((n,q)=>{
-   const a=sequences[q.id]??[]; const ok=q.correctOrder?.length===a.length&&q.correctOrder.every((id,i)=>a[i]===id);
-   return n+(ok?10:0);
- },0);
- const earnedPoints=score*10+writtenPoints+sequencePoints;
- const maxPoints=version?version.length*10:0;
- const percent=maxPoints?Math.min(100,Math.round(earnedPoints/maxPoints*100)):0;
- const performanceLabel=lang==="RU"?(percent>=85?"Высокий уровень":percent>=70?"Уверенный уровень":percent>=55?"Формируется":"Требует повторения"):lang==="EN"?(percent>=85?"High mastery":percent>=70?"Secure":percent>=55?"Developing":"Needs review"):(percent>=85?"Жоғары деңгей":percent>=70?"Сенімді деңгей":percent>=55?"Қалыптасуда":"Қайталау қажет");
- const comment=lang==="RU"?(percent>=90?"Отличное владение материалом. Ошибки единичны.":percent>=75?"Хороший результат. Повторите блоки с ошибками.":percent>=60?"Базовый уровень достигнут, но есть темы для повторения.":"Необходимо повторить основные механизмы и причинно-следственные связи."):lang==="EN"?(percent>=90?"Excellent command of the material. Errors are isolated.":percent>=75?"Good result. Review the blocks with errors.":percent>=60?"Basic level achieved, but some topics need review.":"Review the core mechanisms and causal relationships."):percent>=90?"Материалды өте жақсы меңгерген. Қателер аз.":percent>=75?"Жақсы нәтиже. Қате жіберілген блоктарды қайталаңыз.":percent>=60?"Негізгі деңгейге жетті, бірақ кейбір тақырыптарды қайталау керек.":"Негізгі механизмдер мен себеп-салдар байланыстарын қайталау қажет.";
- const analysis=useMemo(()=>{if(!version)return [];const m=new Map<number,{title:string,total:number,earned:number}>();version.forEach(q=>{const x=m.get(q.moduleId)??{title:q.moduleTitle,total:0,earned:0};x.total+=10;if(q.responseType==="written"){x.earned+=writtenGrades[q.id]?.points??0;}else if(q.responseType==="sequence"){const a=sequences[q.id]??[];if(q.correctOrder?.length===a.length&&q.correctOrder.every((id,i)=>a[i]===id))x.earned+=10;}else if(answers[q.id]===q.correctAnswer){x.earned+=10;}m.set(q.moduleId,x)});return [...m.entries()].map(([id,x])=>({id,...x,pct:Math.round(x.earned/x.total*100)})).sort((a,b)=>a.pct-b.pct);},[version,answers,writtenGrades,sequences]);
+ const {objective,correct,percent,pending,blocks:analysis}=useMemo(()=>objectiveExamResult(version??[],answers,written,sequences),[version,answers,written,sequences]);
+ const resultCopy={
+  RU:{objective:"Результат по тестовым заданиям и последовательностям",pending:"Предварительный итог: письменные ответы требуют проверки преподавателем.",excluded:"Эти ответы не входят в автоматический результат.",noObjective:"Нет заданий с автоматической проверкой.",analysis:"Разбор автоматически проверенных заданий по блокам",model:"Модельный ответ для сравнения",review:"Ожидает проверки преподавателем"},
+  EN:{objective:"Result for multiple-choice and sequence items",pending:"Provisional result: written answers require teacher review.",excluded:"Written answers are not included in the automatically checked result.",noObjective:"There are no automatically checked items.",analysis:"Automatically checked items by block",model:"Model answer for comparison",review:"Awaiting teacher review"},
+  KZ:{objective:"Нұсқа таңдау және реттілік тапсырмаларының нәтижесі",pending:"Алдын ала қорытынды: жазбаша жауаптарды оқытушы тексеруі қажет.",excluded:"Жазбаша жауаптар автоматты нәтижеге кірмейді.",noObjective:"Автоматты тексерілетін тапсырмалар жоқ.",analysis:"Автоматты тексерілген тапсырмаларды блоктар бойынша талдау",model:"Салыстыруға арналған үлгі жауап",review:"Оқытушының тексеруін күтуде"},
+ }[lang];
  useEffect(()=>{
    try{
      const raw=JSON.parse(localStorage.getItem(storageKey)||"null");
@@ -91,7 +83,7 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
    try{
      const key="neuro-course:exam-history:v1";
      const old=JSON.parse(localStorage.getItem(key)||"[]");
-     const item={id:Date.now(),date:new Date().toISOString(),language:lang,size:version.length,module:selectedModule,percent,level:performanceLabel,blocks:analysis.map(x=>({id:x.id,title:x.title,percent:x.pct}))};
+     const item={id:Date.now(),date:new Date().toISOString(),language:lang,size:version.length,module:selectedModule,percent,level:resultCopy.objective,scoreBasis:"objective-only-v1",objective,correct,writtenPending:pending,blocks:analysis.map(x=>({id:x.id,title:x.title,percent:x.pct}))};
      localStorage.setItem(key,JSON.stringify([item,...(Array.isArray(old)?old:[])].slice(0,30)));
    }catch{/* optional history */}
  };
@@ -117,19 +109,13 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
  </section>;
  if(finished) return <section style={{marginTop:24}}>
    <div style={{border:"2px solid #86aac4",borderRadius:16,padding:22}}>
-    <h2>{t.result}: {percent}/100</h2>
-    {(version.some(q=>q.responseType==="written"))&&<p role="status"><strong>{lang==="RU"?"Предварительный итог: письменные ответы требуют проверки преподавателем.":lang==="EN"?"Provisional result: written answers require teacher review.":"Алдын ала қорытынды: жазбаша жауаптарды оқытушы тексеруі қажет."}</strong></p>}
-    <p><strong>{lang==="RU"?"Итоговый результат":lang==="EN"?"Overall result":"Қорытынды нәтиже"}: {percent}/100 · {performanceLabel}</strong></p>
-    <p style={{fontSize:14,opacity:.82}}>{lang==="RU"?"Результат показывает текущий уровень выполнения этого варианта. Преподаватель может использовать его вместе с кейсами, практикой и другими доказательствами обучения; это не заменяет официальную ведомость.":lang==="EN"?"This score reflects performance on this version. A teacher may combine it with cases, practical work, and other learning evidence; it does not replace an official grade record.":"Бұл нәтиже осы нұсқадағы орындалу деңгейін көрсетеді. Оқытушы оны кейстер, практика және басқа оқу дәлелдерімен бірге қолдана алады; ол ресми бағалау ведомосын алмастырмайды."}</p>
-    <p>{comment}</p>
-    <h3>{lang==="RU"?"Анализ по блокам":lang==="EN"?"Analysis by block":"Блоктар бойынша талдау"}</h3>
-    <p>{lang==="RU"?"Для преподавателя: сначала смотрите слабейшие блоки ниже; для студента: повторите механизм, затем выполните новый вариант, а не заучивайте правильный ответ.":lang==="EN"?"Teacher view: start with the weakest blocks below. Student view: review the mechanism, then take a new version rather than memorising the answer.":"Оқытушы үшін: төмендегі ең әлсіз блоктардан бастаңыз. Студент үшін: механизмді қайталап, дұрыс жауапты жаттамай жаңа нұсқаны орындаңыз."}</p>
-    {analysis.map(x=><p key={x.id}><strong>{x.id}. {x.title}</strong>: {x.earned}/{x.total} ({x.pct}%)</p>)}
+    <h2>{t.result}</h2>
+    <p data-testid="exam-objective-result"><strong>{resultCopy.objective}:</strong> {percent===null?resultCopy.noObjective:`${correct}/${objective} (${percent}%)`}</p>
+    {pending>0&&<p data-testid="exam-written-pending" role="status"><strong>{resultCopy.pending}</strong> {resultCopy.review}: {pending}. {resultCopy.excluded}</p>}
+    {analysis.length>0&&<><h3>{resultCopy.analysis}</h3>
+      {analysis.map(x=><p key={x.id}><strong>{x.id}. {x.title}</strong>: {x.correct}/{x.total} ({x.pct}%)</p>)}
+    </>}
     <p>{t.pass}</p><p><strong>{t.locked}</strong></p>
-    <div style={{padding:"14px",borderRadius:12,background:"#f5f9fc",margin:"14px 0"}}>
-      <strong>{lang==="RU"?"Следующий учебный шаг":lang==="EN"?"Next learning step":"Келесі оқу қадамы"}</strong>
-      <p>{analysis[0]?(lang==="RU"?`Начните с блока ${analysis[0].id} «${analysis[0].title}» (${analysis[0].pct}%): повторите механизм, разберите клинический кейс и только затем создайте новый вариант.`:lang==="EN"?`Start with block ${analysis[0].id} “${analysis[0].title}” (${analysis[0].pct}%): review the mechanism, work through a clinical case, then create a new version.`:`${analysis[0].id}-блок «${analysis[0].title}» (${analysis[0].pct}%) бойынша механизмді қайталап, клиникалық жағдайды талдап, содан кейін жаңа нұсқаны орындаңыз.`):""}</p>
-    </div>
     <button onClick={begin} style={{padding:"10px 16px",borderRadius:10,cursor:"pointer"}}>{t.restart}</button>
    </div>
    <h2 style={{marginTop:30}}>{t.review}</h2>
@@ -139,16 +125,9 @@ export default function ExamCenter({lang,bank}:{lang:Language;bank:ExamQuestion[
       <h3>{q.prompt}</h3>
       {q.responseType==="written"?<>
         <p><strong>{t.your}:</strong> {written[q.id]||t.unanswered}</p>
-        <p><strong>{t.right}:</strong> {q.options.find(o=>o.id===q.correctAnswer)?.text}</p>
+        <p><strong>{resultCopy.model}:</strong> {q.options.find(o=>o.id===q.correctAnswer)?.text}</p>
         <p>{q.explanation}</p>
-        {(()=>{const g=writtenGrades[q.id];return <div style={{borderLeft:"4px solid #86aac4",paddingLeft:12}}>
-          <p><strong>{lang==="RU"?"Предварительная оценка":lang==="EN"?"Provisional rubric score":"Алдын ала бағалау"}:</strong> {g?.points??0}/10</p>
-          <p>{lang==="RU"?(g?.physiologicalElement?"✓ Назван главный физиологический процесс или элемент.":"✗ Назовите главный процесс или элемент."):(lang==="EN"?(g?.physiologicalElement?"✓ Relevant physiological element identified.":"✗ Identify the key physiological element."):(g?.physiologicalElement?"✓ Негізгі физиологиялық элемент көрсетілген.":"✗ Негізгі физиологиялық элементті көрсетіңіз."))}</p>
-          <p>{lang==="RU"?(g?.causalDirection?"✓ Объяснено, почему произошло изменение.":"✗ Добавьте, почему произошло изменение."):(lang==="EN"?(g?.causalDirection?"✓ Causal relationship is stated.":"✗ State the causal relationship more clearly."):(g?.causalDirection?"✓ Себеп-салдар байланысы көрсетілген.":"✗ Себеп-салдар байланысын анығырақ көрсетіңіз."))}</p>
-          <p>{lang==="RU"?(g?.mechanism?"✓ Показано, что происходит в системе.":"✗ Объясните, что происходит в системе."):(lang==="EN"?(g?.mechanism?"✓ Mechanism explained.":"✗ Explain the physiological mechanism."):(g?.mechanism?"✓ Механизм түсіндірілген.":"✗ Физиологиялық механизмді түсіндіріңіз."))}</p>
-          <p>{lang==="RU"?(g?.interpretation?"✓ Указано, к какому результату это приводит.":"✗ Добавьте, к какому результату это приводит."):(lang==="EN"?(g?.interpretation?"✓ Expected result/consequence stated.":"✗ Add the expected result or consequence."):(g?.interpretation?"✓ Күтілетін нәтиже/салдар көрсетілген.":"✗ Күтілетін нәтиже немесе салдарды қосыңыз."))}</p>
-          <p>{lang==="RU"?"Предварительная проверка ищет слова и речевые признаки. Она не проверяет научную правильность, отрицания и синонимы; письменный ответ и балл должен проверить преподаватель.":lang==="EN"?"This provisional check detects words and phrasing. It cannot verify scientific correctness, negation, or synonyms; a teacher must review the written answer and score.":"Алдын ала тексеру сөздер мен тілдік белгілерді іздейді. Ғылыми дұрыстықты, терістеуді және синонимдерді тексермейді; жазбаша жауап пен балды оқытушы тексеруі тиіс."}</p>
-        </div>})()}
+        <p><strong>{resultCopy.review}.</strong></p>
       </>:q.responseType==="sequence"?(()=>{
         const aseq=sequences[q.id]??[];
         const seqOk=q.correctOrder?.length===aseq.length&&q.correctOrder.every((id,idx)=>aseq[idx]===id);

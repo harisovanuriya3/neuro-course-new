@@ -1,0 +1,87 @@
+{
+  "moduleId": 6,
+  "caseId": "sustained-input-spike-adaptation-r30",
+  "stageId": "vp-6-sustained-input-spike-adaptation-r30-replay",
+  "media": "m06-sustained-input-r30",
+  "published": false,
+  "credit": "Madison & Nicoll (1984) · doi:10.1113/jphysiol.1984.sp015378",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Серия импульсов",
+    "en": "A train of spikes",
+    "kk": "Импульстер тізбегі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В учебной программе сравнивают записи одного нейрона."
+    ],
+    "en": [
+      "Opening",
+      "The teaching program compares records from one neuron."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Оқу бағдарламасы бір нейронның жазбаларын салыстырады."
+    ]
+  },
+  "draw": "r28-m6",
+  "ru": [
+    [
+      "Исходная запись",
+      "При постоянном входе модель даёт 8 ранних и 2 поздних импульса в одинаковых окнах."
+    ],
+    [
+      "Выключение тока в модели",
+      "Без кальций-зависимого калиевого тока — 8 ранних и 5 поздних импульсов. Падение напряжения после серии уменьшилось с 6 до 2 милливольт."
+    ],
+    [
+      "Возврат исходного условия",
+      "При восстановлении тока снова 8 ранних и 2 поздних импульса. Остаточное замедление при выключении не объясняется только этим током."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline trace",
+      "Under constant input the model gives eight early and two late spikes in equal windows."
+    ],
+    [
+      "Removing the current",
+      "Without calcium-activated potassium current: eight early and five late spikes. The voltage undershoot falls from six to two millivolts."
+    ],
+    [
+      "Restoring the original condition",
+      "Restoring the current returns eight early and two late spikes. Other mechanisms can contribute to the residual slowing when it is off."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы жазба",
+      "Тұрақты кірісте модельдің тең аралықтарында ерте 8 және кейінгі 2 импульс бар."
+    ],
+    [
+      "Модельдегі токты өшіру",
+      "Кальций белсендіретін калий тогынсыз ерте 8 және кейінгі 5 импульс бар. Тізбектен кейін кернеу 6 емес, 2 милливольтқа төмендеді."
+    ],
+    [
+      "Бастапқы жағдайды қайтару",
+      "Ток қалпына келгенде қайтадан ерте 8 және кейінгі 2 импульс бар. Өшіргендегі қалған баяулауға басқа механизмдер де үлес қоса алады."
+    ]
+  ],
+  "note": {
+    "ru": "Все значения вымышлены; первичная статья обосновывает общий принцип.",
+    "en": "All values are fictional; the primary study supports the general principle.",
+    "kk": "Барлық мән ойдан шығарылған; бастапқы зерттеу жалпы қағиданы негіздейді."
+  },
+  "gateRows": {
+    "ru": [
+      "Без кальций-зависимого калиевого тока — 8 ранних и 5 поздних импульсов. Падение напряжения после серии уменьшилось с 6 до 2 милливольт."
+    ],
+    "en": [
+      "Without calcium-activated potassium current: eight early and five late spikes. The voltage undershoot falls from six to two millivolts."
+    ],
+    "kk": [
+      "Кальций белсендіретін калий тогынсыз ерте 8 және кейінгі 5 импульс бар. Тізбектен кейін кернеу 6 емес, 2 милливольтқа төмендеді."
+    ]
+  }
+}

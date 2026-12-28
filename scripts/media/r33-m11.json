@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "grasp-without-transport-r33",
+  "stageId": "vp-11-grasp-without-transport-r33-near",
+  "media": "m11-grasp-without-transport-r33",
+  "published": true,
+  "credit": "Cavina-Pratesi et al. (2010). Impaired grasping in a patient with optic ataxia. https://pubmed.ncbi.nlm.nih.gov/19766131/",
+  "excerptPanel": 1,
+  "draw": "r29-m11",
+  "name": {
+    "ru": "Предмет в двух местах",
+    "en": "An object in two places",
+    "kk": "Екі орындағы зат"
+  },
+  "intro": {
+    "ru": [
+      "Предмет в двух местах",
+      "Сопоставьте, как расположение предмета меняло одно движение руки."
+    ],
+    "en": [
+      "An object in two places",
+      "Compare how an object’s location changed one hand action."
+    ],
+    "kk": [
+      "Екі орындағы зат",
+      "Заттың орны бір қол қимылын қалай өзгерткенін салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Далеко",
+      "Для захвата руку надо было перенести к предмету."
+    ],
+    [
+      "Рядом",
+      "Предмет располагался рядом с кистью."
+    ],
+    [
+      "Раскрытие",
+      "Отклонение при близком расположении не выявили."
+    ]
+  ],
+  "en": [
+    [
+      "Far",
+      "Grasping required moving the hand toward the target."
+    ],
+    [
+      "Near",
+      "The object was next to the hand."
+    ],
+    [
+      "Aperture",
+      "The deficit was not found with the nearby object."
+    ]
+  ],
+  "kk": [
+    [
+      "Алыста",
+      "Затты ұстау үшін қолды оған жеткізу қажет болды."
+    ],
+    [
+      "Жақында",
+      "Зат қол басының жанында тұрды."
+    ],
+    [
+      "Ашылу",
+      "Зат жақын тұрғанда ауытқу анықталмады."
+    ]
+  ]
+}

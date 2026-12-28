@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-06",
+  "stageId": "vp-4-vp42plus-m04-06-compare",
+  "media": "m04-vp42plus-m04-06-r53",
+  "draw": "clinic-m4",
+  "published": false,
+  "credit": "Brennum et al. (1992), Quantitative sensory examination in human epidural anaesthesia and analgesia: effects of lidocaine. DOI 10.1016/0304-3959(92)90005-V · https://pubmed.ncbi.nlm.nih.gov/1454401/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Тепло и касание после анестезии",
+    "en": "Warmth and touch after anesthesia",
+    "kk": "Жансыздандырудан кейін жылу мен жанасу"
+  },
+  "intro": {
+    "ru": [
+      "Тепло и касание после анестезии",
+      "После процедуры под наблюдением врача пациент говорит, что одна область ноги кажется непривычной: ткань ощущается, а тепло различается хуже."
+    ],
+    "en": [
+      "Warmth and touch after anesthesia",
+      "A fictional patient notices an unfamiliar feeling in one part of the leg after a supervised procedure: fabric is still felt, but warmth is less clear."
+    ],
+    "kk": [
+      "Жансыздандырудан кейін жылу мен жанасу",
+      "Дәрігер бақылауындағы процедурадан соң ойдан шығарылған пациент аяғының бір аймағы өзгеше екенін айтады: мата сезіледі, жылуды ажырату нашар."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Карта жалобы",
+      "Новое ощущение ограничено той частью ноги, которую осматривает врач."
+    ],
+    [
+      "Условия сравнения",
+      "Противоположный участок различает слабое тепло; на исследуемой стороне ощущение слабее."
+    ],
+    [
+      "Проведение импульса",
+      "Модель рассматривает уменьшение доступного натриевого тока в участке аксона."
+    ]
+  ],
+  "en": [
+    [
+      "Symptom map",
+      "The new sensation is limited to the part of the leg being assessed."
+    ],
+    [
+      "Comparison conditions",
+      "The opposite site detects mild warmth; detection is poorer in the examined area."
+    ],
+    [
+      "Impulse propagation",
+      "The model considers reduced available sodium current in an axon segment."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым картасы",
+      "Жаңа сезім дәрігер тексерген аяқ бөлігімен шектелген."
+    ],
+    [
+      "Салыстыру жағдайы",
+      "Қарсы аймақ әлсіз жылуды сезеді; зерттелген жерде сезім төмен."
+    ],
+    [
+      "Импульсті өткізу",
+      "Модель аксон бөлігіндегі қолжетімді натрий тогының азаюын қарастырады."
+    ]
+  ]
+}

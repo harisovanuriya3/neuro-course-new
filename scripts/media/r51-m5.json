@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "tremor-after-med-change",
+  "stageId": "vp-5-tremor-after-med-change-exam",
+  "media": "m05-tremor-after-med-change-r51",
+  "draw": "clinic-m5",
+  "published": false,
+  "credit": "Dunkley et al. The Hunter Serotonin Toxicity Criteria. · https://pubmed.ncbi.nlm.nih.gov/12925718/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Дрожь и потливость",
+    "en": "Tremor and sweating",
+    "kk": "Діріл мен тершеңдік"
+  },
+  "intro": {
+    "ru": [
+      "Дрожь и потливость",
+      "Вымышленный взрослый после недавней перемены в списке лекарств стал беспокойным и дрожит."
+    ],
+    "en": [
+      "Tremor and sweating",
+      "A fictional adult becomes restless and tremulous after a recent medication change."
+    ],
+    "kk": [
+      "Діріл мен тершеңдік",
+      "Ойдан шығарылған ересек адам дәрі тізімі өзгергеннен кейін мазасызданып, дірілдейді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Группы симптомов",
+      "Одновременно появились дрожь, возбуждение и потливость."
+    ],
+    [
+      "Лекарственный контекст",
+      "В учебной карте недавнее изменение серотонинергической терапии; подробности назначения не приводятся."
+    ],
+    [
+      "Рефлексы",
+      "В учебном осмотре клонус стопы и оживлённые рефлексы вместе с тремором."
+    ]
+  ],
+  "en": [
+    [
+      "Symptom domains",
+      "Tremor, agitation, and sweating appeared together."
+    ],
+    [
+      "Medication context",
+      "The teaching chart gives a recent serotonergic medication change without prescribing details."
+    ],
+    [
+      "Reflexes",
+      "Simulated exam shows ankle clonus and brisk reflexes with tremor."
+    ]
+  ],
+  "kk": [
+    [
+      "Белгі топтары",
+      "Діріл, қозу және тершеңдік бірге шықты."
+    ],
+    [
+      "Дәрілік мәнмәтін",
+      "Оқу картасында серотониндік дәрінің жақында өзгеруі бар, тағайындау мәліметі берілмейді."
+    ],
+    [
+      "Рефлекстер",
+      "Оқу тексеруінде тобық клонусы, күшейген рефлекс және діріл бар."
+    ]
+  ]
+}

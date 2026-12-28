@@ -1,0 +1,76 @@
+{
+  "moduleId": 20,
+  "caseId": "face-presentation-r36",
+  "stageId": "vp-20-face-presentation-r36-contrast",
+  "media": "m20-face-presentation-r36",
+  "published": true,
+  "credit": "Mello et al. (2024). Visualising facial distortions in prosopometamorphopsia. https://doi.org/10.1016/S0140-6736(24)00136-3",
+  "excerptPanel": 1,
+  "draw": "r29-m20",
+  "name": {
+    "ru": "Лицо в разных условиях",
+    "en": "A face in different settings",
+    "kk": "Әртүрлі жағдайдағы бет"
+  },
+  "intro": {
+    "ru": [
+      "Лицо в разных условиях",
+      "Пациент обратился из-за длительного необычного изменения вида лиц. В карте есть его описания, результаты зрительных задач и МРТ."
+    ],
+    "en": [
+      "A face in different settings",
+      "A patient sought assessment for a persistent change in how faces looked. The chart contains his reports, visual task results, and MRI findings."
+    ],
+    "kk": [
+      "Әртүрлі жағдайдағы бет",
+      "Пациент беттердің көрінісі ұзақ уақыт бойы өзгеше болғандықтан тексеруге келді. Картасында оның сипаттамасы, көру сынақтары және МРТ деректері бар."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Лицом к лицу",
+      "Черты лица казались искажёнными."
+    ],
+    [
+      "Изображение",
+      "На экране и на бумаге искажений не отмечал."
+    ],
+    [
+      "Предметы",
+      "Обычные предметы не казались искажёнными."
+    ]
+  ],
+  "en": [
+    [
+      "In person",
+      "Facial features looked distorted."
+    ],
+    [
+      "Image",
+      "No distortion reported on screen or paper."
+    ],
+    [
+      "Objects",
+      "Ordinary objects did not look distorted."
+    ]
+  ],
+  "kk": [
+    [
+      "Бетпе-бет",
+      "Бет әлпеті бұрмаланып көрінген."
+    ],
+    [
+      "Сурет",
+      "Экран мен қағаздан бұрмалану байқамаған."
+    ],
+    [
+      "Заттар",
+      "Кәдімгі заттар бұрмаланып көрінбеген."
+    ]
+  ]
+}

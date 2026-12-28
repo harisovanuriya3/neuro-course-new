@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "starts-well-cannot-hold",
+  "stageId": "vp-11-starts-well-cannot-hold-s4",
+  "media": "m11-starts-well-cannot-hold-r52",
+  "draw": "clinic-m11",
+  "published": true,
+  "credit": "Callosal Motor Impersistence: A Novel Disconnection Syndrome. · https://pubmed.ncbi.nlm.nih.gov/28632524/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Начинает, но не удерживает положение",
+    "en": "Starts but cannot hold the position",
+    "kk": "Бастайды, бірақ қалыпты ұстай алмайды"
+  },
+  "intro": {
+    "ru": [
+      "Начинает, но не удерживает положение",
+      "У 65-летнего правши после внезапного нарушения движения ноги появились трудности с заданиями для обеих рук. Осмотр отдельно проверил начало и удержание позы."
+    ],
+    "en": [
+      "Starts but cannot hold the position",
+      "After a sudden movement problem in one leg, a right-handed 65-year-old struggled with tasks involving both hands. The examination separated starting a posture from sustaining it."
+    ],
+    "kk": [
+      "Бастайды, бірақ қалыпты ұстай алмайды",
+      "65 жастағы оңқай адамның аяғы кенет нашар қозғалғаннан кейін екі қолға қатысты тапсырмалар қиындады. Тексеру қалыпты бастауды және ұстап тұруды бөлек бағалады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного случая. Клинические данные сведены; варианты ответа добавлены авторами.",
+    "en": "Teaching adaptation of a published case. Clinical findings are summarized; learner choices are editorial.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Клиникалық деректер ықшамдалған; жауап нұсқаларын авторлар қосқан."
+  },
+  "ru": [
+    [
+      "Дебют",
+      "Временно не мог сам двигать левой ногой."
+    ],
+    [
+      "Осмотр",
+      "Сила сохранена, но правые конечности теряют позу."
+    ],
+    [
+      "Связь",
+      "Находки согласуются с поражением мозолистого тела."
+    ]
+  ],
+  "en": [
+    [
+      "Onset",
+      "Transient loss of voluntary left leg movement."
+    ],
+    [
+      "Exam",
+      "Power is preserved but right limbs fail to hold posture."
+    ],
+    [
+      "Connection",
+      "Findings fit a callosal lesion."
+    ]
+  ],
+  "kk": [
+    [
+      "Дебют",
+      "Сол аяғын уақытша ерікті қозғалта алмады."
+    ],
+    [
+      "Тексеру",
+      "Күш сақталған, бірақ оң аяқ-қол қалпын ұстай алмайды."
+    ],
+    [
+      "Байланыс",
+      "Деректер сүйелді дене зақымына сай."
+    ]
+  ]
+}

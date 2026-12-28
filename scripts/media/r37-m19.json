@@ -1,0 +1,76 @@
+{
+  "moduleId": 19,
+  "caseId": "itch-with-sensory-loss",
+  "stageId": "vp-19-itch-with-sensory-loss-coexist",
+  "media": "m19-itch-with-sensory-loss-r37",
+  "draw": "r29-m19",
+  "published": true,
+  "credit": "Oaklander, Cohen & Raju (2002) · doi:10.1016/S0304-3959(01)00400-6",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Зуд и ослабленное ощущение",
+    "en": "Itch and reduced sensation",
+    "kk": "Қышу және сезімталдықтың төмендеуі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "После перенесённого опоясывающего лишая один пациент сообщил о сильном зуде в ранее поражённой области. Сопоставьте жалобу с опубликованными сенсорными находками."
+    ],
+    "en": [
+      "The opening scene",
+      "After shingles, one patient reported intense itching in the previously affected region. Compare the complaint with documented sensory findings."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Белдемелі теміреткіден кейін бір пациент бұрын зақымданған аймақтың қатты қышуын айтқан. Шағымды жарияланған сезім деректерімен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Две группы признаков",
+      "Жалоба на зуд и результаты других сенсорных оценок — отдельные наблюдения."
+    ],
+    [
+      "Зуд при снижении входа",
+      "Сильный зуд сочетался с выраженным снижением большинства других чувствительных функций и примерно 96% потерей эпидермальной иннервации в зудящей зоне."
+    ],
+    [
+      "Несколько возможных объяснений",
+      "В этом случае сильная положительная сенсация сопровождала утрату части периферического входа. Данные не выбирают единственный нейронный механизм."
+    ]
+  ],
+  "en": [
+    [
+      "Two groups of findings",
+      "Reported itch and other sensory findings are separate observations."
+    ],
+    [
+      "Itch with reduced sensory input",
+      "Severe itch coexisted with marked impairment of most other sensory modalities and approximately 96% loss of epidermal innervation in the itchy area."
+    ],
+    [
+      "Several possible explanations",
+      "In this case, a strong positive sensation coexisted with loss of peripheral input. The findings do not isolate a unique neural mechanism."
+    ]
+  ],
+  "kk": [
+    [
+      "Белгілердің екі тобы",
+      "Қышу шағымы мен басқа сезімталдық нәтижелері — бөлек бақылаулар."
+    ],
+    [
+      "Сезімдік кіріс азайғанда қышу",
+      "Қатты қышу басқа сезімталдық түрлерінің көбі төмендеуімен және қышыған аймақта эпидермис жүйкеленуінің шамамен 96%-ға азаюымен қатар байқалған."
+    ],
+    [
+      "Бірнеше ықтимал түсіндірме",
+      "Осы жағдайда айқын оң сезім шеткі кірістің азаюымен қатар жүрді. Деректер жалғыз нейрондық механизмді анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

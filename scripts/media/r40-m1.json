@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "objects-on-the-desk",
+  "stageId": "vp-1-objects-on-the-desk-switch",
+  "media": "m01-objects-on-the-desk-r40",
+  "draw": "r29-m1",
+  "published": false,
+  "credit": "Shallice, Burgess, Schon & Baxter (1989), The origins of utilization behaviour · DOI 10.1093/brain/112.6.1587 · https://pubmed.ncbi.nlm.nih.gov/2597999/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Предметы на столе",
+    "en": "Objects on the Desk",
+    "kk": "Үстел үстіндегі заттар"
+  },
+  "intro": {
+    "ru": [
+      "Предметы на столе",
+      "Вымышленный пациент, 59 лет, после травмы головы часто начинает пользоваться случайными предметами и прерывает начатое дело. Семья приводит пример с расчёской на столе."
+    ],
+    "en": [
+      "Objects on the Desk",
+      "A fictional 59-year-old patient recovering from a head injury repeatedly starts using nearby objects, interrupting what he was doing. His family mentions a comb on a desk."
+    ],
+    "kk": [
+      "Үстел үстіндегі заттар",
+      "Ойдан шығарылған 59 жастағы пациент бас жарақатынан кейін қасындағы заттарды қолданып кетіп, бастаған ісін үзе береді. Отбасы үстелдегі тарақты мысалға келтіреді."
+    ]
+  },
+  "ru": [
+    [
+      "Бытовая жалоба",
+      "После травмы пациент прерывает начатые дела."
+    ],
+    [
+      "Цель понятна",
+      "Пациент верно повторяет цель беседы."
+    ],
+    [
+      "Два отрезка беседы",
+      "Видимый предмет прерывает задачу; после его удаления пациент продолжает её."
+    ]
+  ],
+  "en": [
+    [
+      "Everyday complaint",
+      "After injury he interrupts ongoing tasks."
+    ],
+    [
+      "Goal understood",
+      "He accurately repeats the goal of the conversation."
+    ],
+    [
+      "Two parts of the visit",
+      "A visible object interrupts the task; once removed, he resumes it."
+    ]
+  ],
+  "kk": [
+    [
+      "Күнделікті шағым",
+      "Жарақаттан кейін пациент басталған істі үзе береді."
+    ],
+    [
+      "Мақсат түсінікті",
+      "Пациент әңгіменің мақсатын дұрыс қайталайды."
+    ],
+    [
+      "Қаралудың екі бөлігі",
+      "Көрінетін зат тапсырманы бөледі; зат алынғанда пациент оны жалғастырады."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

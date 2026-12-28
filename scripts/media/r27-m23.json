@@ -1,0 +1,75 @@
+{
+  "moduleId": 23,
+  "caseId": "medial-temporal-new-events-published",
+  "stageId": "vp-23-medial-temporal-new-events-published-contrast",
+  "media": "m23-new-events-r27",
+  "published": true,
+  "credit": "Scoville & Milner (1957), JNNP 20:11–21, doi:10.1136/jnnp.20.1.11",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Как различаются результаты проверок?",
+    "en": "How do the findings differ?",
+    "kk": "Тексеру нәтижелері қалай ерекшеленеді?"
+  },
+  "intro": {
+    "ru": [
+      "Как различаются результаты проверок?",
+      "Сопоставьте несколько наблюдений из одной опубликованной истории."
+    ],
+    "en": [
+      "How do the findings differ?",
+      "Compare several observations from one published history."
+    ],
+    "kk": [
+      "Тексеру нәтижелері қалай ерекшеленеді?",
+      "Бір жарияланған жағдайдағы бірнеше бақылауды салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Новые события",
+      "Повседневные события в больнице не удерживались."
+    ],
+    [
+      "Через полчаса",
+      "Участник не вспомнил недавно наблюдавшийся обед."
+    ],
+    [
+      "До поражения",
+      "Некоторые прежние события вспоминались, другие — нет."
+    ]
+  ],
+  "en": [
+    [
+      "New events",
+      "Daily hospital events did not remain accessible."
+    ],
+    [
+      "Half an hour later",
+      "The participant did not recall the observed lunch."
+    ],
+    [
+      "Before the injury",
+      "Some earlier events were recalled, others were not."
+    ]
+  ],
+  "kk": [
+    [
+      "Жаңа оқиғалар",
+      "Ауруханадағы күнделікті оқиғалар жадта сақталмаған."
+    ],
+    [
+      "Жарты сағаттан кейін",
+      "Қатысушы зерттеуші бақылаған түскі асты еске түсірмеген."
+    ],
+    [
+      "Зақымға дейін",
+      "Кейбір бұрынғы оқиғалар еске түскен, кейбіреуі түспеген."
+    ]
+  ],
+  "note": {
+    "ru": "Схема учебная; изображения пациента и исходные стимулы не воспроизводятся.",
+    "en": "Teaching illustration; no patient images or original stimuli are reproduced.",
+    "kk": "Бұл оқу сызбасы; пациент кескіндері мен түпнұсқа стимулдар көшірілмеген."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "sound-before-the-cortex",
+  "stageId": "vp-1-sound-before-the-cortex-exam",
+  "media": "m01-sound-before-the-cortex-r51",
+  "draw": "clinic-m1",
+  "published": true,
+  "credit": "Cortical Deafness Due to Ischaemic Strokes in Both Temporal Lobes. · https://pubmed.ncbi.nlm.nih.gov/33327707/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Сигнал есть, слуха нет",
+    "en": "Signal without hearing",
+    "kk": "Сигнал бар, есту жоқ"
+  },
+  "intro": {
+    "ru": [
+      "Сигнал есть, слуха нет",
+      "Человек внезапно перестал слышать; в карте есть несколько разных слуховых исследований."
+    ],
+    "en": [
+      "Signal without hearing",
+      "A person suddenly loses hearing; several auditory tests are in the record."
+    ],
+    "kk": [
+      "Сигнал бар, есту жоқ",
+      "Адам кенет естімей қалды; картада бірнеше есту сынамасы бар."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Начало",
+      "Потеря слуха появилась внезапно; другие неврологические нарушения не описаны."
+    ],
+    [
+      "Временной контекст",
+      "Двусторонняя потеря совпала по анамнезу с ишемическими очагами височных долей."
+    ],
+    [
+      "Объективные ответы",
+      "Отоакустические эмиссии и стволовые ответы были нормальными."
+    ]
+  ],
+  "en": [
+    [
+      "Onset",
+      "Hearing loss was sudden; no other neurological deficits were reported."
+    ],
+    [
+      "Time course",
+      "Bilateral loss occurred in the setting of ischemic lesions in both temporal lobes."
+    ],
+    [
+      "Objective responses",
+      "Otoacoustic emissions and brainstem responses were normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Басталуы",
+      "Есту кенет жоғалған; басқа неврологиялық тапшылық сипатталмаған."
+    ],
+    [
+      "Уақыт реті",
+      "Екіжақты есту жоғалуы екі самай бөлігіндегі ишемиялық ошақтармен қатар болған."
+    ],
+    [
+      "Объективті жауаптар",
+      "Отоакустикалық эмиссия мен ми бағаны жауаптары қалыпты болды."
+    ]
+  ]
+}

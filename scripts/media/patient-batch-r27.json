@@ -1,0 +1,732 @@
+{
+  "m2": {
+    "media": "m02-sampling-frequency-fold-r27",
+    "published": false,
+    "credit": "Shannon CE (1949). Communication in the Presence of Noise. Proc IRE 37:10–21. IEEE 1697831.",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Что стало с частотой?",
+      "en": "What happened to frequency?",
+      "kk": "Жиілікке не болды?"
+    },
+    "intro": {
+      "ru": [
+        "Условная запись",
+        "Сравните отсчёты и полосу."
+      ],
+      "en": [
+        "Simulated recording",
+        "Compare samples and bandwidth."
+      ],
+      "kk": [
+        "Шартты жазба",
+        "Санақ пен жиілік жолағын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Совпадение",
+        "При 100 отсчётах/с косинусы 70 и 30 Гц с нулевой начальной фазой дают одинаковые отсчёты."
+      ],
+      [
+        "Различение",
+        "При 200 отсчётах/с тот же исходный косинус виден как 70 Гц; предел Найквиста равен 100 Гц."
+      ],
+      [
+        "Предварительная фильтрация",
+        "Идеальный фильтр 0–45 Гц перед выборкой удаляет 70 Гц: ложной линии 30 Гц нет."
+      ]
+    ],
+    "en": [
+      [
+        "Matching samples",
+        "At 100 samples/s, zero-phase 70 Hz and 30 Hz cosines give identical samples."
+      ],
+      [
+        "Distinguishing the source",
+        "At 200 samples/s, the same source cosine appears at 70 Hz; the Nyquist limit is 100 Hz."
+      ],
+      [
+        "Filtering before sampling",
+        "An ideal 0–45 Hz filter before sampling removes 70 Hz: no false 30 Hz line appears."
+      ]
+    ],
+    "kk": [
+      [
+        "Сәйкестік",
+        "Секундына 100 санақта бастапқы фазасы нөл болатын 70 және 30 Гц косинустары бірдей санақ береді."
+      ],
+      [
+        "Ажырату",
+        "Секундына 200 санақта сол бастапқы косинус 70 Гц болып көрінеді; Найквист шегі 100 Гц."
+      ],
+      [
+        "Алдын ала сүзгілеу",
+        "Санаққа дейінгі идеал 0–45 Гц сүзгі 70 Гц-ті жояды: жалған 30 Гц сызығы жоқ."
+      ]
+    ],
+    "draw": "r27-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-axon-energy-r27",
+    "published": false,
+    "credit": "Lee et al. (2012), Nature, doi:10.1038/nature11314 · https://pubmed.ncbi.nlm.nih.gov/22801498/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Глиальная поддержка и ответ аксона",
+      "en": "Glial support and axon response",
+      "kk": "Глия қолдауы және аксон жауабы"
+    },
+    "intro": {
+      "ru": [
+        "Две записи аксона",
+        "Сравните ответы в одиночных и повторных пробах."
+      ],
+      "en": [
+        "Two axon recordings",
+        "Compare responses in sparse and repeated trials."
+      ],
+      "kk": [
+        "Аксонның екі жазбасы",
+        "Сирек және қайталама сынамалардағы жауаптарды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Исходный контроль",
+        "Одинаковый миелин: индекс АТФ 100%, 10/10 дальних ответов в обеих моделях."
+      ],
+      [
+        "Короткая серия",
+        "В A: АТФ 100%, ответы 10/10. В B: АТФ 70%, ответы 6/10."
+      ],
+      [
+        "Цифровой контроль АТФ",
+        "В B при удержании АТФ на 100% получено 10/10 дальних ответов; миелин не меняли."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline control",
+        "Matched myelin: ATP index 100% and 10/10 distal responses in both models."
+      ],
+      [
+        "Pulse train",
+        "A: ATP 100%, responses 10/10. B: ATP 70%, responses 6/10."
+      ],
+      [
+        "Digital ATP control",
+        "Holding ATP at 100% restores 10/10 distal responses in B with myelin unchanged."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы бақылау",
+        "Миелин бірдей: екі модельде АТФ индексі 100%, алыстағы жауап 10/10."
+      ],
+      [
+        "Қысқа серия",
+        "A: АТФ 100%, жауап 10/10. B: АТФ 70%, жауап 6/10."
+      ],
+      [
+        "АТФ-ты цифрлық бақылау",
+        "B-де АТФ 100%-да сақталса, алыстағы жауап 10/10; миелин өзгермеген."
+      ]
+    ],
+    "draw": "r27-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-channel-recovery-r27",
+    "published": false,
+    "credit": "Hodgkin & Huxley (1952), J Physiol, doi:10.1113/jphysiol.1952.sp004719 · https://pubmed.ncbi.nlm.nih.gov/14946715/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Доступность каналов после импульса",
+      "en": "Channel availability after a spike",
+      "kk": "Импульстен кейінгі арна қолжетімділігі"
+    },
+    "intro": {
+      "ru": [
+        "Два импульса с паузой",
+        "Сравните входные и выходные метки."
+      ],
+      "en": [
+        "Two pulses with a pause",
+        "Compare the input and output markers."
+      ],
+      "kk": [
+        "Үзілісі бар екі импульс",
+        "Кіріс пен шығыс белгілерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Стандартный второй стимул",
+        "1 и 3 мс: второго импульса нет. 8 мс: есть."
+      ],
+      [
+        "Доступность каналов",
+        "Через 1, 3 и 8 мс доступно 15%, 55% и 85% натриевых каналов модели."
+      ],
+      [
+        "Более сильный второй стимул",
+        "Проверенная сила: 1 мс — второго импульса нет; 3 мс — есть."
+      ]
+    ],
+    "en": [
+      [
+        "Standard second stimulus",
+        "1 and 3 ms: no second spike. 8 ms: second spike."
+      ],
+      [
+        "Channel availability",
+        "At 1, 3 and 8 ms, 15%, 55% and 85% of modeled sodium channels are available."
+      ],
+      [
+        "Stronger second stimulus",
+        "At the tested strength: 1 ms — no second spike; 3 ms — second spike."
+      ]
+    ],
+    "kk": [
+      [
+        "Стандартты екінші стимул",
+        "1 және 3 мс: екінші импульс жоқ. 8 мс: екінші импульс бар."
+      ],
+      [
+        "Арна қолжетімділігі",
+        "1, 3 және 8 мс-та модельдік натрий арналарының 15%, 55% және 85%-ы қолжетімді."
+      ],
+      [
+        "Күштірек екінші стимул",
+        "Тексерілген күште: 1 мс — екінші импульс жоқ; 3 мс — екінші импульс бар."
+      ]
+    ],
+    "draw": "r27-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-brake-on-brake-r27",
+    "published": false,
+    "credit": "Pfeffer et al. (2013) · doi:10.1038/nn.3446 · PMID 23817549",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Входы и выход клетки",
+      "en": "Inputs and output",
+      "kk": "Жасушаның кірісі мен шығысы"
+    },
+    "intro": {
+      "ru": [
+        "Две записи",
+        "Сравните, что поступало на клетку и что изменилось на выходе."
+      ],
+      "en": [
+        "Two recordings",
+        "Compare what reached the cell and what changed in its output."
+      ],
+      "kk": [
+        "Екі жазба",
+        "Жасушаға не түскенін және шығысында не өзгергенін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Выход P",
+        "5 → 13 импульсов за 200 мс"
+      ],
+      [
+        "Возбуждающий ток",
+        "Модуль пика: 100 → 100 пА"
+      ],
+      [
+        "Тормозный ток",
+        "Модуль пика: 80 → 32 пА"
+      ]
+    ],
+    "en": [
+      [
+        "P output",
+        "5 → 13 spikes per 200 ms"
+      ],
+      [
+        "Excitatory current",
+        "Peak magnitude: 100 → 100 pA"
+      ],
+      [
+        "Inhibitory current",
+        "Peak magnitude: 80 → 32 pA"
+      ]
+    ],
+    "kk": [
+      [
+        "P шығысы",
+        "200 мс-та 5 → 13 импульс"
+      ],
+      [
+        "Қоздырғыш ток",
+        "Шың модулі: 100 → 100 пА"
+      ],
+      [
+        "Тежегіш ток",
+        "Шың модулі: 80 → 32 пА"
+      ]
+    ],
+    "draw": "r27-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-afferent-gate-r27",
+    "published": false,
+    "credit": "Sensory-derived glutamate regulates presynaptic inhibitory terminals in mouse spinal cord (2016) · PMC4912012",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Сигнал через спинальный контур",
+      "en": "Through a spinal circuit",
+      "kk": "Жұлын тізбегіндегі сигнал"
+    },
+    "intro": {
+      "ru": [
+        "Два состояния",
+        "Сравните записи входа и выхода одной модели спинального контура."
+      ],
+      "en": [
+        "Two states",
+        "Compare input and output records from one simulated spinal circuit."
+      ],
+      "kk": [
+        "Екі күй",
+        "Бір жұлын тізбегі моделінің кіріс және шығыс жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Импульсы Ia",
+        "Одинаковый пакет достиг окончания"
+      ],
+      [
+        "Ток от входа Ia",
+        "Модуль пика: 120 → 72 пА"
+      ],
+      [
+        "Прямой вход в обход Ia",
+        "Выход: 8 из 10 → 8 из 10 мотонейронов"
+      ]
+    ],
+    "en": [
+      [
+        "Ia spikes",
+        "The same volley reached the terminal"
+      ],
+      [
+        "Ia input current",
+        "Peak magnitude: 120 → 72 pA"
+      ],
+      [
+        "Direct input bypassing Ia",
+        "Output: 8 of 10 → 8 of 10 motoneurons"
+      ]
+    ],
+    "kk": [
+      [
+        "Ia импульстері",
+        "Бірдей импульс шоғы ұшқа жетті"
+      ],
+      [
+        "Ia кіріс тогы",
+        "Шың модулі: 120 → 72 пА"
+      ],
+      [
+        "Ia жолын айналып өтетін кіріс",
+        "Шығыс: 10-ның 8-і → 10-ның 8-і іске қосылды"
+      ]
+    ],
+    "draw": "r27-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m10": {
+    "media": "m10-gaze-versus-convergence-r27",
+    "published": true,
+    "credit": "Vishwas MS, Whitlow CT, ul Haq I (2013). An unusual aetiology for internuclear ophthalmoplegia. BMJ Case Rep. doi:10.1136/bcr-2013-009290; PMC3702982.",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Куда направлен взгляд?",
+      "en": "Where are the eyes directed?",
+      "kk": "Көздер қай бағытқа қарайды?"
+    },
+    "intro": {
+      "ru": [
+        "Разбор наблюдения",
+        "Взрослый сообщил о внезапном двоении. Сопоставьте глазодвигательные пробы."
+      ],
+      "en": [
+        "Case review",
+        "An adult reported sudden double vision. Compare the eye-movement findings."
+      ],
+      "kk": [
+        "Жағдайды талдау",
+        "Ересек адам көрудің кенеттен қосарланғанын айтты. Көз қимылы сынақтарын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Взгляд влево",
+        "Двоение возникает при левом взоре."
+      ],
+      [
+        "Левый глаз",
+        "При левом взоре он отводится."
+      ],
+      [
+        "Правый глаз",
+        "Приведение ограничено; приводящая саккада медленнее отводящей саккады левого глаза."
+      ]
+    ],
+    "en": [
+      [
+        "Left gaze",
+        "Double vision occurs on left gaze."
+      ],
+      [
+        "Left eye",
+        "On left gaze it abducts."
+      ],
+      [
+        "Right eye",
+        "Adduction is limited; its inward saccade is slower than the left eye’s outward saccade."
+      ]
+    ],
+    "kk": [
+      [
+        "Солға қарау",
+        "Солға қарағанда көру қосарланады."
+      ],
+      [
+        "Сол көз",
+        "Солға қарағанда ол сыртқа бұрылады."
+      ],
+      [
+        "Оң көз",
+        "Ішке бұрылуы шектелген; ішке бағытталған саккадасы сол көздің сыртқа бағытталған саккадасынан баяу."
+      ]
+    ],
+    "draw": "r27-m10",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-semantic-selection-r27",
+    "published": true,
+    "credit": "Takahashi et al. (2026), Cureus e102437, doi:10.7759/cureus.102437",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Когда правильное слово не приходит",
+      "en": "When the word does not come",
+      "kk": "Дұрыс сөз табылмаған кезде"
+    },
+    "intro": {
+      "ru": [
+        "Когда правильное слово не приходит",
+        "Сопоставьте данные беседы и отдельных заданий из опубликованного наблюдения."
+      ],
+      "en": [
+        "When the word does not come",
+        "Compare conversational observations and individual test findings from a published case."
+      ],
+      "kk": [
+        "Дұрыс сөз табылмаған кезде",
+        "Жарияланған жағдайдағы әңгіме мен жеке тапсырма нәтижелерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Повторение",
+        "Однословное повторение сохранено."
+      ],
+      [
+        "Называние и понимание",
+        "Результаты зависели от категории и знакомости."
+      ],
+      [
+        "Невербальный выбор",
+        "Близкие по смыслу варианты создавали трудность."
+      ]
+    ],
+    "en": [
+      [
+        "Repetition",
+        "Single-word repetition was preserved."
+      ],
+      [
+        "Naming and comprehension",
+        "Performance varied with category and familiarity."
+      ],
+      [
+        "Nonverbal selection",
+        "Closely related alternatives were difficult."
+      ]
+    ],
+    "kk": [
+      [
+        "Қайталау",
+        "Жеке сөздерді қайталау сақталған."
+      ],
+      [
+        "Атау және түсіну",
+        "Нәтиже санат пен таныстыққа тәуелді болған."
+      ],
+      [
+        "Сөзсіз таңдау",
+        "Мағынасы жақын нұсқалар қиындық туғызған."
+      ]
+    ],
+    "draw": "r27-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-upright-pulse-wave-r27",
+    "published": true,
+    "credit": "Zundel MT, Pattyn M, Chelimsky TC, Riess ML (2015). Arterial flow waveforms, vascular tone, and chronic fatigue: a case report. Auton Neurosci 190:58–60. doi:10.1016/j.autneu.2015.03.003; PMC4987085.",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Записи в разных положениях",
+      "en": "Recordings across positions",
+      "kk": "Әртүрлі қалыптағы жазбалар"
+    },
+    "intro": {
+      "ru": [
+        "Разбор наблюдения",
+        "У взрослого сравнили записи кровообращения в разных положениях тела."
+      ],
+      "en": [
+        "Case review",
+        "An adult’s cardiovascular recordings were compared across body positions."
+      ],
+      "kk": [
+        "Жағдайды талдау",
+        "Ересек адамның дене қалпы әртүрлі кездегі қанайналым жазбалары салыстырылған."
+      ]
+    },
+    "ru": [
+      [
+        "Лёжа",
+        "ЧСС 74 уд/мин; АД 130/72 мм рт. ст."
+      ],
+      [
+        "В вертикальном положении",
+        "ЧСС достигла 100 уд/мин; монитор не выявил изменения АД."
+      ],
+      [
+        "Два показателя",
+        "ЧСС выросла на 26 уд/мин без обнаруженного изменения АД."
+      ]
+    ],
+    "en": [
+      [
+        "Supine",
+        "Heart rate 74 bpm; BP 130/72 mmHg."
+      ],
+      [
+        "Upright",
+        "Heart rate reached 100 bpm; BP monitoring detected no change."
+      ],
+      [
+        "Two measurements",
+        "Heart rate rose by 26 bpm without a detected BP change."
+      ]
+    ],
+    "kk": [
+      [
+        "Жатқанда",
+        "Жүрек соғу жиілігі 74 рет/мин; артериялық қысым 130/72 мм сын. бағ."
+      ],
+      [
+        "Тік қалыпта",
+        "Жүрек соғу жиілігі 100 рет/мин-қа жеткен; монитор қысым өзгерісін анықтамаған."
+      ],
+      [
+        "Екі өлшем",
+        "Қысым өзгерісі анықталмай, жүрек соғу жиілігі 26 рет/мин-қа артқан."
+      ]
+    ],
+    "draw": "r27-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-new-events-r27",
+    "published": true,
+    "credit": "Scoville & Milner (1957), JNNP 20:11–21, doi:10.1136/jnnp.20.1.11",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Как различаются результаты проверок?",
+      "en": "How do the findings differ?",
+      "kk": "Тексеру нәтижелері қалай ерекшеленеді?"
+    },
+    "intro": {
+      "ru": [
+        "Как различаются результаты проверок?",
+        "Сопоставьте несколько наблюдений из одной опубликованной истории."
+      ],
+      "en": [
+        "How do the findings differ?",
+        "Compare several observations from one published history."
+      ],
+      "kk": [
+        "Тексеру нәтижелері қалай ерекшеленеді?",
+        "Бір жарияланған жағдайдағы бірнеше бақылауды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Новые события",
+        "Повседневные события в больнице не удерживались."
+      ],
+      [
+        "Через полчаса",
+        "Участник не вспомнил недавно наблюдавшийся обед."
+      ],
+      [
+        "До поражения",
+        "Некоторые прежние события вспоминались, другие — нет."
+      ]
+    ],
+    "en": [
+      [
+        "New events",
+        "Daily hospital events did not remain accessible."
+      ],
+      [
+        "Half an hour later",
+        "The participant did not recall the observed lunch."
+      ],
+      [
+        "Before the injury",
+        "Some earlier events were recalled, others were not."
+      ]
+    ],
+    "kk": [
+      [
+        "Жаңа оқиғалар",
+        "Ауруханадағы күнделікті оқиғалар жадта сақталмаған."
+      ],
+      [
+        "Жарты сағаттан кейін",
+        "Қатысушы зерттеуші бақылаған түскі асты еске түсірмеген."
+      ],
+      [
+        "Зақымға дейін",
+        "Кейбір бұрынғы оқиғалар еске түскен, кейбіреуі түспеген."
+      ]
+    ],
+    "draw": "r27-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-vigilance-r27",
+    "published": false,
+    "credit": "Van Dongen, Maislin, Mullington & Dinges (2003) · doi:10.1093/sleep/26.2.117",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Ощущение сонливости и сбои внимания",
+      "en": "Sleepiness and vigilance lapses",
+      "kk": "Ұйқышылдық және зейін үзілістері"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране журнал виртуальной лаборатории сна с несколькими сессиями."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual sleep-laboratory log shows several sessions."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Экранда бірнеше сессиясы бар виртуалды ұйқы зертханасының журналы көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "Две меры",
+        "Самооценка показывает ощущение, а реакции на сигналы отражают выполнение задачи."
+      ],
+      [
+        "Два ряда чисел",
+        "В учебной серии 2 → 5 → 9 из 60 реакций замедлены или пропущены. Оценка сонливости: 2 → 4 → 4."
+      ],
+      [
+        "Расхождение показателей",
+        "Между вторым и третьим наблюдением самооценка не выросла, а сбоев стало больше. Эти числа не являются медицинскими порогами."
+      ]
+    ],
+    "en": [
+      [
+        "Two measures",
+        "Self-report describes experience; responses to cues measure task performance."
+      ],
+      [
+        "Two series of numbers",
+        "In the teaching series, 2 → 5 → 9 of 60 responses were slow or missed. Sleepiness ratings: 2 → 4 → 4."
+      ],
+      [
+        "Diverging measures",
+        "Between the second and third observations, the rating stayed flat while lapses increased. These values are not clinical thresholds."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі өлшем",
+        "Өзіндік баға сезімді сипаттайды, ал белгілерге жауаптар тапсырманың нәтижесін көрсетеді."
+      ],
+      [
+        "Екі сан қатары",
+        "Оқу сериясында 60 реакцияның 2 → 5 → 9-ы баяу не жауапсыз болды. Ұйқышылдық бағасы: 2 → 4 → 4."
+      ],
+      [
+        "Көрсеткіштердің алшақтауы",
+        "Екінші және үшінші бақылауда өзіндік баға өзгермеді, ал зейін үзілістері көбейді. Бұл сандар клиникалық шек емес."
+      ]
+    ],
+    "draw": "r27-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

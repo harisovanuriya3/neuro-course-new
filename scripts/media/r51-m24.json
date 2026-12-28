@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "vp42plus-m24-03",
+  "stageId": "vp-24-vp42plus-m24-03-compare",
+  "media": "m24-vp42plus-m24-03-r51",
+  "draw": "clinic-m24",
+  "published": false,
+  "credit": "Vernet and Arnulf (2009), Idiopathic hypersomnia with and without long sleep time. DOI 10.1093/sleep/32.6.753 · https://pubmed.ncbi.nlm.nih.gov/19544751/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Долгий сон, трудное пробуждение",
+    "en": "Long sleep, hard awakening",
+    "kk": "Ұзақ ұйқы, қиын ояну"
+  },
+  "intro": {
+    "ru": [
+      "Долгий сон, трудное пробуждение",
+      "Двадцатипятилетней женщине нужно несколько будильников. Она остаётся сонной днём даже после длительного ночного сна."
+    ],
+    "en": [
+      "Long sleep, hard awakening",
+      "A fictional 25-year-old woman needs several alarms and remains sleepy by day after long nights of sleep."
+    ],
+    "kk": [
+      "Ұзақ ұйқы, қиын ояну",
+      "Ойдан шығарылған 25 жастағы әйел бірнеше оятқыш қояды. Ұзақ түнгі ұйқыдан кейін де күндіз ұйқышыл."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Утренняя жалоба",
+      "После звука будильника долго остаётся спутанной и малоактивной."
+    ],
+    [
+      "Лабораторная ночь",
+      "В этой ночи не выявлено частых дыхательных событий, способных объяснить степень жалоб."
+    ],
+    [
+      "Разные методы",
+      "Средняя дневная латентность составила 10 минут; в отдельной 24-часовой записи сон превысил 11 часов."
+    ]
+  ],
+  "en": [
+    [
+      "Morning complaint",
+      "After the alarm she remains confused and sluggish for a long time."
+    ],
+    [
+      "The overnight recording",
+      "This night showed no frequent respiratory events to explain the degree of sleepiness."
+    ],
+    [
+      "Different measures",
+      "Mean daytime latency was 10 minutes; another 24-hour recording showed more than 11 hours of sleep."
+    ]
+  ],
+  "kk": [
+    [
+      "Таңғы шағым",
+      "Оятқыштан кейін ұзақ уақыт мең-зең және енжар болады."
+    ],
+    [
+      "Түнгі зертханалық жазба",
+      "Осы түні ұйқышылдық деңгейін түсіндіретін жиі тыныс оқиғасы табылмады."
+    ],
+    [
+      "Бөлек өлшемдер",
+      "Күндіз орташа латенттілік 10 минут; бөлек 24 сағаттық жазбада ұйқы 11 сағаттан асты."
+    ]
+  ]
+}

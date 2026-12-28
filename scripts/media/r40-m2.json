@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "two-spells-one-chart",
+  "stageId": "vp-2-two-spells-one-chart-compare",
+  "media": "m02-two-spells-one-chart-r40",
+  "draw": "r29-m2",
+  "published": false,
+  "credit": "El-Naggar et al. (2018), Simultaneous occurrence of nonepileptic and epileptic seizures during a single period of in-patient video-EEG monitoring · DOI 10.1002/epi4.12071 · https://pubmed.ncbi.nlm.nih.gov/29588977/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два рассказа об эпизодах",
+    "en": "Two Accounts of Spells",
+    "kk": "Эпизодтар туралы екі әңгіме"
+  },
+  "intro": {
+    "ru": [
+      "Два рассказа об эпизодах",
+      "Вымышленная пациентка, 38 лет, описывает два повторяющихся эпизода: то внезапно обрывается речь, то возникают более длительные неритмичные движения рук. В её карте есть видео-ЭЭГ обоих событий."
+    ],
+    "en": [
+      "Two Accounts of Spells",
+      "A fictional 38-year-old patient describes two recurring spells: abrupt speech arrest and longer irregular arm movements. Her chart contains video-EEG of both events."
+    ],
+    "kk": [
+      "Эпизодтар туралы екі әңгіме",
+      "Ойдан шығарылған 38 жастағы пациент екі қайталанатын эпизодты айтады: сөйлеу кенет үзіледі немесе қолдары ұзағырақ ретсіз қимылдайды. Картада екі оқиғаның бейне-ЭЭГ жазбасы бар."
+    ]
+  },
+  "ru": [
+    [
+      "Два рассказа",
+      "Короткая остановка речи и более длительные движения рук."
+    ],
+    [
+      "Подтверждение привычных эпизодов",
+      "Пациентка и близкий узнают оба типа событий."
+    ],
+    [
+      "Разные записи",
+      "Остановке речи сопутствует эволюционирующий височный ритм; при движениях такого паттерна не видно."
+    ]
+  ],
+  "en": [
+    [
+      "Two accounts",
+      "Brief speech arrest and longer arm movements."
+    ],
+    [
+      "Recognition of habitual spells",
+      "Patient and relative recognize both event types."
+    ],
+    [
+      "Different recordings",
+      "Speech arrest shows an evolving temporal rhythm; no such pattern is seen with the movements."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі әңгіме",
+      "Сөздің қысқа үзілуі және ұзағырақ қол қимылы."
+    ],
+    [
+      "Әдеттегі эпизодтарды тану",
+      "Пациент пен жақыны оқиғаның екі түрін де таниды."
+    ],
+    [
+      "Бөлек жазбалар",
+      "Сөйлеу үзілгенде самайлық ырғақ өзгеріп дамиды, қол қимылында ондай үлгі көрінбейді."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

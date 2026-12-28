@@ -1,0 +1,77 @@
+{
+  "moduleId": 19,
+  "caseId": "brush-surround-response",
+  "expectedKind": "simulation",
+  "stageId": "vp-19-brush-surround-response-input",
+  "media": "m19-brush-surround-response-r33",
+  "draw": "r29-m19",
+  "published": false,
+  "credit": "Torebjörk et al. (1992). Central changes in processing of mechanoreceptive input. PMID 1593489",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две области и два сигнала",
+    "en": "Two zones and two signals",
+    "kk": "Екі аймақ және екі сигнал"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Тренажёр сопоставляет сенсорные ответы в двух соседних областях."
+    ],
+    "en": [
+      "Opening",
+      "A simulator compares sensory responses in two neighboring zones."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Симулятор көршілес екі аймақтың сезімдік жауабын салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Исходная проба",
+      "Лёгкое касание до изменения параметров не вызывает боли ни в одной зоне."
+    ],
+    [
+      "Ответ после изменения",
+      "То же лёгкое касание в соседней зоне теперь вызывает модельный сигнал боли."
+    ],
+    [
+      "Механический вход",
+      "Механорецепторный вход в симуляции одинаков до и после изменения параметра обработки."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline probe",
+      "Before the parameter change, light touch is not painful in either zone."
+    ],
+    [
+      "Response after the change",
+      "The same light touch in the neighboring zone now evokes simulated pain."
+    ],
+    [
+      "Mechanical input",
+      "Simulated mechanoreceptive input is unchanged across the processing parameter change."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы сынама",
+      "Параметр өзгермей тұрып жеңіл жанасу еш аймақта ауыртпайды."
+    ],
+    [
+      "Өзгерістен кейінгі жауап",
+      "Көрші аймақтағы сол жеңіл жанасу енді модельдік ауырсыну тудырады."
+    ],
+    [
+      "Механикалық кіріс",
+      "Өңдеу параметрі өзгерсе де, модельдегі механорецепторлық кіріс бірдей."
+    ]
+  ]
+}

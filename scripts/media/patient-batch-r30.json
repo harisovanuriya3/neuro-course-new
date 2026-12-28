@@ -1,0 +1,732 @@
+{
+  "m1": {
+    "media": "m01-matched-background-reflex-r30",
+    "published": false,
+    "credit": "Capaday & Stein 1986, PMID 3711981; fictional",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Две записи, два условия",
+      "en": "Two traces, two conditions",
+      "kk": "Екі жазба, екі шарт"
+    },
+    "intro": {
+      "ru": [
+        "Две записи, два условия",
+        "Сопоставьте условные записи в двух моделируемых двигательных задачах."
+      ],
+      "en": [
+        "Two traces, two conditions",
+        "Compare simulated recordings in two motor tasks."
+      ],
+      "kk": [
+        "Екі жазба, екі шарт",
+        "Екі модельдік қимыл тапсырмасындағы шартты жазбаларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Фон",
+        "Сопоставлен уровень активности мышцы."
+      ],
+      [
+        "Вход",
+        "Команда вызванного ответа одинакова."
+      ],
+      [
+        "Рефлекс",
+        "Условный вызванный ответ всё же отличается."
+      ]
+    ],
+    "en": [
+      [
+        "Background",
+        "Muscle activity level is matched."
+      ],
+      [
+        "Input",
+        "The evoked-response input is held fixed."
+      ],
+      [
+        "Reflex",
+        "The simulated evoked response still differs."
+      ]
+    ],
+    "kk": [
+      [
+        "Фон",
+        "Бұлшықет белсенділігі теңестірілген."
+      ],
+      [
+        "Кіріс",
+        "Шақырылған жауап кірісі бірдей."
+      ],
+      [
+        "Рефлекс",
+        "Шартты шақырылған жауап бәрібір әртүрлі."
+      ]
+    ],
+    "draw": "r28-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-sustained-input-r30",
+    "published": false,
+    "credit": "Madison & Nicoll (1984) · doi:10.1113/jphysiol.1984.sp015378",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Серия импульсов",
+      "en": "A train of spikes",
+      "kk": "Импульстер тізбегі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В учебной программе сравнивают записи одного нейрона."
+      ],
+      "en": [
+        "Opening",
+        "The teaching program compares records from one neuron."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Оқу бағдарламасы бір нейронның жазбаларын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Исходная запись",
+        "При постоянном входе модель даёт 8 ранних и 2 поздних импульса в одинаковых окнах."
+      ],
+      [
+        "Выключение тока в модели",
+        "Без кальций-зависимого калиевого тока — 8 ранних и 5 поздних импульсов. Падение напряжения после серии уменьшилось с 6 до 2 милливольт."
+      ],
+      [
+        "Возврат исходного условия",
+        "При восстановлении тока снова 8 ранних и 2 поздних импульса. Остаточное замедление при выключении не объясняется только этим током."
+      ]
+    ],
+    "en": [
+      [
+        "Baseline trace",
+        "Under constant input the model gives eight early and two late spikes in equal windows."
+      ],
+      [
+        "Removing the current",
+        "Without calcium-activated potassium current: eight early and five late spikes. The voltage undershoot falls from six to two millivolts."
+      ],
+      [
+        "Restoring the original condition",
+        "Restoring the current returns eight early and two late spikes. Other mechanisms can contribute to the residual slowing when it is off."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы жазба",
+        "Тұрақты кірісте модельдің тең аралықтарында ерте 8 және кейінгі 2 импульс бар."
+      ],
+      [
+        "Модельдегі токты өшіру",
+        "Кальций белсендіретін калий тогынсыз ерте 8 және кейінгі 5 импульс бар. Тізбектен кейін кернеу 6 емес, 2 милливольтқа төмендеді."
+      ],
+      [
+        "Бастапқы жағдайды қайтару",
+        "Ток қалпына келгенде қайтадан ерте 8 және кейінгі 2 импульс бар. Өшіргендегі қалған баяулауға басқа механизмдер де үлес қоса алады."
+      ]
+    ],
+    "draw": "r28-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-elbow-signal-r30",
+    "published": false,
+    "credit": "Goodwin, McCloskey & Matthews (1972) · doi:10.1126/science.175.4028.1382",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Угол и ощущение",
+      "en": "An angle and a sensation",
+      "kk": "Бұрыш пен сезім"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сравните показание датчика с оценкой положения."
+      ],
+      "en": [
+        "Opening scene",
+        "Compare an angle reading with a position estimate."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Датчик бұрышын қалып бағасымен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Система отсчёта",
+        "0° — разогнутый локоть"
+      ],
+      [
+        "Положение датчика",
+        "Механический угол 90°"
+      ],
+      [
+        "Оценка положения",
+        "70° · модельная ЭМГ без изменений"
+      ]
+    ],
+    "en": [
+      [
+        "Angle convention",
+        "0° means extension"
+      ],
+      [
+        "Sensor position",
+        "Mechanical angle 90°"
+      ],
+      [
+        "Estimated position",
+        "70° · unchanged simulated EMG"
+      ]
+    ],
+    "kk": [
+      [
+        "Бұрыш ережесі",
+        "0° — жазылған шынтақ"
+      ],
+      [
+        "Датчик қалпы",
+        "Нақты модель бұрышы 90°"
+      ],
+      [
+        "Қалып бағасы",
+        "70° · модельдік ЭМГ өзгермеген"
+      ]
+    ],
+    "draw": "r28-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m8": {
+    "media": "m08-opposed-axon-fronts-r30",
+    "published": false,
+    "credit": "Superposition of antidromic responses in pyramidal tract cell clusters (1985), PMID 4029342",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две метки на схеме",
+      "en": "Two markers on a trace",
+      "kk": "Сызбадағы екі белгі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "На экране условные дорожки проведения между точками A и B."
+      ],
+      "en": [
+        "Opening",
+        "The display shows simulated conduction traces between points A and B."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Экранда A және B нүктелері арасындағы өткізу жазбалары көрсетілген."
+      ]
+    },
+    "ru": [
+      [
+        "Одна дорожка",
+        "В отдельном повторе фронт от A доходит до B за 8 мс."
+      ],
+      [
+        "Другой повтор",
+        "В другом повторе фронт от B достигает A за 8 мс."
+      ],
+      [
+        "Одновременная запись",
+        "В модели при одновременном старте фронтов из A и B ни один не достигает противоположного конца."
+      ]
+    ],
+    "en": [
+      [
+        "One trace",
+        "On a separate replay, a front from A reaches B after 8 ms."
+      ],
+      [
+        "Another replay",
+        "In another replay, a front from B reaches A after 8 ms."
+      ],
+      [
+        "Simultaneous replay",
+        "In the model, when fronts start simultaneously from A and B neither reaches the opposite endpoint."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір жолақ",
+        "Бөлек қайталауда A-дан шыққан фронт B-ға 8 мс-та жетеді."
+      ],
+      [
+        "Басқа қайталау",
+        "Басқа қайталауда B-дан шыққан фронт A-ға 8 мс-та жетеді."
+      ],
+      [
+        "Бір мезгілдегі жазба",
+        "Модельде фронттар A мен B-дан бір мезгілде шыққанда ешқайсысы қарсы шетке жетпейді."
+      ]
+    ],
+    "draw": "r28-m8",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-recurrent-motor-brake-r30",
+    "published": false,
+    "credit": "Eccles, Fatt & Koketsu (1954) · doi:10.1113/jphysiol.1954.sp005226",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два окна моторного выхода",
+      "en": "Two motor output windows",
+      "kk": "Моторлық шығыстың екі терезесі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сравните раннюю и позднюю записи одной сети."
+      ],
+      "en": [
+        "Opening scene",
+        "Compare early and late records from one circuit."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Бір желінің ерте және кеш жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Ранний выход",
+        "0–10 мс: 6 из 10 · не меняется"
+      ],
+      [
+        "Поздний тормозный ток",
+        "44 → 0 пА при отключении коллатерали"
+      ],
+      [
+        "Поздний выход",
+        "20–40 мс: 3 → 6 из 10"
+      ]
+    ],
+    "en": [
+      [
+        "Early recruitment",
+        "0–10 ms: 6 of 10 · unchanged"
+      ],
+      [
+        "Late inhibitory current",
+        "44 → 0 pA with collateral off"
+      ],
+      [
+        "Late recruitment",
+        "20–40 ms: 3 → 6 of 10"
+      ]
+    ],
+    "kk": [
+      [
+        "Ерте іске қосылу",
+        "0–10 мс: 10-ның 6-сы · өзгермейді"
+      ],
+      [
+        "Кеш тежегіш ток",
+        "Тармақ өшкенде 44 → 0 пА"
+      ],
+      [
+        "Кеш іске қосылу",
+        "20–40 мс: 10-ның 3-інен 6-сына"
+      ]
+    ],
+    "draw": "r28-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m10": {
+    "media": "m10-tongue-medulla-contrast-r30",
+    "published": true,
+    "credit": "Kesserwani (2020). Isolated Palsy of the Cisternal Segment of the Hypoglossal Nerve Due to Arterial Dissection of the V4 Segment of the Vertebral Artery. https://pmc.ncbi.nlm.nih.gov/articles/PMC7505623/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Речь и движение языка",
+      "en": "Speech and tongue movement",
+      "kk": "Сөйлеу және тіл қимылы"
+    },
+    "intro": {
+      "ru": [
+        "Речь и движение языка",
+        "У взрослого возникли новые трудности с артикуляцией и началом глотания. Разберите отдельные данные осмотра."
+      ],
+      "en": [
+        "Speech and tongue movement",
+        "An adult developed new difficulty articulating and initiating a swallow. Review the individual findings."
+      ],
+      "kk": [
+        "Сөйлеу және тіл қимылы",
+        "Ересек адамда артикуляция және жұтынуды бастау қиындаған. Тексерудің жеке деректерін қарастырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Речь",
+        "Артикуляция стала менее чёткой."
+      ],
+      [
+        "Ротовая фаза",
+        "Трудно перемещать пищу и начать глоток."
+      ],
+      [
+        "Движение языка",
+        "При выдвижении язык отклонялся влево."
+      ]
+    ],
+    "en": [
+      [
+        "Speech",
+        "Articulation became less clear."
+      ],
+      [
+        "Oral phase",
+        "Difficulty moving food and initiating a swallow."
+      ],
+      [
+        "Tongue movement",
+        "The tongue deviated left on protrusion."
+      ]
+    ],
+    "kk": [
+      [
+        "Сөйлеу",
+        "Артикуляция анық болмай қалған."
+      ],
+      [
+        "Ауыздық кезең",
+        "Тағамды жылжыту және жұтынуды бастау қиындаған."
+      ],
+      [
+        "Тіл қимылы",
+        "Тілді шығарғанда ол солға ауытқыған."
+      ]
+    ],
+    "draw": "r27-m10",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m14": {
+    "media": "m14-thalamic-upright-balance-r30",
+    "published": true,
+    "credit": "Misumi, Nishida & Araki (2006). Astasia in a patient with unilateral thalamic infarction: clinical and MRI study. https://pubmed.ncbi.nlm.nih.gov/17260808/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Трудно удерживать положение",
+      "en": "Difficulty maintaining posture",
+      "kk": "Дене қалпын ұстау қиындады"
+    },
+    "intro": {
+      "ru": [
+        "Трудно удерживать положение",
+        "Взрослый сообщил о новой трудности при удержании положения тела. Сопоставьте результаты осмотра."
+      ],
+      "en": [
+        "Difficulty maintaining posture",
+        "An adult reported new difficulty maintaining posture. Compare the examination findings."
+      ],
+      "kk": [
+        "Дене қалпын ұстау қиындады",
+        "Ересек адам дене қалпын ұстау жаңадан қиындағанын хабарлады. Тексеру нәтижелерін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Сидение",
+        "Возникла трудность удерживать положение сидя."
+      ],
+      [
+        "Стояние",
+        "Стоять также стало трудно."
+      ],
+      [
+        "Отдельная оценка",
+        "На описанном осмотре других моторных или сенсорных нарушений не нашли."
+      ]
+    ],
+    "en": [
+      [
+        "Sitting",
+        "Maintaining a seated posture became difficult."
+      ],
+      [
+        "Standing",
+        "Standing also became difficult."
+      ],
+      [
+        "Separate assessment",
+        "No other motor or sensory abnormalities were reported on examination."
+      ]
+    ],
+    "kk": [
+      [
+        "Отыру",
+        "Отырған қалыпты ұстау қиындаған."
+      ],
+      [
+        "Тұру",
+        "Тұру да қиындаған."
+      ],
+      [
+        "Бөлек бағалау",
+        "Сипатталған тексеруде басқа қозғалтқыш не сезім бұзылысы табылмаған."
+      ]
+    ],
+    "draw": "r27-m14",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-retinal-border-contrast-r30",
+    "published": false,
+    "credit": "Kuffler (1953). Discharge patterns and functional organization of mammalian retina. PMID 13035466",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Световые пятна",
+      "en": "Light patches",
+      "kk": "Жарық дақтары"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "Тренажёр сравнивает ответ клетки при разных световых рисунках."
+      ],
+      "en": [
+        "Opening",
+        "A simulator compares cell responses to different light patterns."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Симулятор жасушаның әртүрлі жарық үлгісіне жауабын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Малое пятно",
+        "Фон 10 имп/с; свет в центре даёт 25 имп/с."
+      ],
+      [
+        "Кольцо",
+        "Световое кольцо вокруг центра даёт 4 имп/с при фоне 10 имп/с."
+      ],
+      [
+        "Всё поле",
+        "Всё поле даёт 13 имп/с, центр отдельно — 25 имп/с."
+      ]
+    ],
+    "en": [
+      [
+        "Small spot",
+        "Baseline 10 spikes/s; center light gives 25 spikes/s."
+      ],
+      [
+        "Annulus",
+        "A bright ring around the center gives 4 spikes/s from a 10 spikes/s baseline."
+      ],
+      [
+        "Full field",
+        "Full-field light gives 13 spikes/s versus 25 for center alone."
+      ]
+    ],
+    "kk": [
+      [
+        "Кіші дақ",
+        "Фон 10 имп/с; орталық жарығы 25 имп/с береді."
+      ],
+      [
+        "Сақина",
+        "Орталық айналасындағы жарық сақина 10 имп/с фоннан 4 имп/с береді."
+      ],
+      [
+        "Бүкіл өріс",
+        "Бүкіл өрісте 13 имп/с, тек орталықта 25 имп/с."
+      ]
+    ],
+    "draw": "r28-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-sound-pressure-window-r30",
+    "published": true,
+    "credit": "Mong et al. (1999) · PMID 10588128",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Звук, давление и равновесие",
+      "en": "Sound, pressure and balance",
+      "kk": "Дыбыс, қысым және тепе-теңдік"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В опубликованном наблюдении сопоставили несколько типов записей внутреннего уха у одного человека."
+      ],
+      "en": [
+        "The opening scene",
+        "A published report compared different inner-ear observations in one adult."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жарияланған мақалада бір ересек адамның ішкі құлағына қатысты бірнеше дерек салыстырылған."
+      ]
+    },
+    "ru": [
+      [
+        "Два вида воздействия",
+        "В статье описаны короткие приступы головокружения, связанные со звуком или изменением давления."
+      ],
+      [
+        "Проекция и структура",
+        "В публикации движения глаз соответствовали плоскости верхнего канала; КТ выявила дефект его костной крыши справа."
+      ],
+      [
+        "Третье подвижное окно",
+        "Совместные данные одного случая согласуются с дополнительным путём передачи давления к вестибулярному аппарату; один симптом сам по себе не устанавливает источник."
+      ]
+    ],
+    "en": [
+      [
+        "Two kinds of inputs",
+        "The paper describes brief vertigo associated with sound or pressure changes."
+      ],
+      [
+        "Eye-movement plane and structure",
+        "Published eye movements followed the superior canal plane, and CT showed a right-sided defect in its bony roof."
+      ],
+      [
+        "A third mobile window",
+        "Findings from one case fit an extra pathway for pressure transmission into the vestibular apparatus; a single symptom does not identify the source by itself."
+      ]
+    ],
+    "kk": [
+      [
+        "Әсердің екі түрі",
+        "Мақалада дыбысқа не қысым өзгерісіне байланысты қысқа бас айналу сипатталған."
+      ],
+      [
+        "Көз қозғалысы жазықтығы мен құрылым",
+        "Жарияланған көз қимылы жоғарғы өзек жазықтығына сәйкес, КТ оң жақтағы сүйек төбесінің ақауын көрсетті."
+      ],
+      [
+        "Үшінші қозғалмалы терезе",
+        "Бір жағдайдағы деректер қысымның вестибулярлық аппаратқа қосымша жолмен берілуіне сай; бір симптом өздігінен себепті орынды анықтамайды."
+      ]
+    ],
+    "draw": "r28-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-respiratory-spectrum-r30",
+    "published": false,
+    "credit": "Brown et al. (1993) · doi:10.1152/jappl.1993.75.5.2310",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Дыхание и спектр интервалов R–R",
+      "en": "Respiration and the R–R spectrum",
+      "kk": "Тыныс алу және R–R аралықтарының спектрі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Открыты две условные записи сердечного ритма и дыхания. Сравните, какие особенности совпадают во времени."
+      ],
+      "en": [
+        "The opening scene",
+        "Two simulated recordings show heart rhythm and respiration. Compare how their features line up."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Жүрек ырғағы мен тыныстың екі шартты жазбасы ашылды. Қандай белгілер уақыт бойынша сәйкес екенін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Два канала",
+        "ЭКГ даёт последовательность интервалов R–R; канал дыхания независимо отмечает дыхательные циклы."
+      ],
+      [
+        "Сдвиг пика",
+        "В модели при 15 и 6 циклах в минуту связанные пики расположены около 0,25 и 0,10 Гц."
+      ],
+      [
+        "Граница вывода",
+        "Связь с дыханием мешает приписать спектральную полосу только одной вегетативной ветви. Фиксация условий важна, а диагноз или прямое измерение нервной активности не следуют."
+      ]
+    ],
+    "en": [
+      [
+        "Two channels",
+        "ECG provides R–R intervals; the breathing channel independently marks respiratory cycles."
+      ],
+      [
+        "A shifted peak",
+        "In the simulation, at 15 and 6 cycles per minute, linked peaks lie near 0.25 and 0.10 Hz."
+      ],
+      [
+        "Limit of inference",
+        "Respiration complicates assigning a spectral band to one autonomic branch. Monitoring conditions matters, but the spectrum is neither a diagnosis nor a direct neural recording."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі арна",
+        "ЭКГ R–R аралықтарын, тыныс арнасы тыныс циклдерін тәуелсіз белгілейді."
+      ],
+      [
+        "Шыңның ығысуы",
+        "Модельде минутына 15 және 6 цикл кезінде байланысты шыңдар 0,25 және 0,10 Гц маңында."
+      ],
+      [
+        "Қорытынды шегі",
+        "Тыныс әсері спектр жолағын бір вегетативтік тармаққа ғана жатқызуды қиындатады. Жағдайды бақылау маңызды, бірақ бұл диагноз да, жүйкенің тікелей жазбасы да емес."
+      ]
+    ],
+    "draw": "r28-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "weakness-in-episodes-r40",
+  "stageId": "vp-04-weakness-in-episodes-r40-exam",
+  "media": "m04-weakness-in-episodes-r40",
+  "draw": "r29-m4",
+  "published": true,
+  "credit": "Atypical electrophysiological pattern in hypokalemic periodic paralysis (2025) · PMC11937951",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Повторные эпизоды слабости",
+    "en": "Recurring weakness",
+    "kk": "Қайталанатын әлсіздік"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "У взрослого с подросткового возраста повторяются приступы слабости всех четырёх конечностей. Между приступами слабость проходит; на этот раз она мешала вставать и ходить."
+    ],
+    "en": [
+      "Opening",
+      "An adult has had attacks of weakness in all four limbs since adolescence. Weakness clears between attacks; this time it prevented standing and walking."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адамның жасөспірім кезінен төрт аяқ-қолы қайталап әлсірейді. Ұстамалар арасында әлсіздік басылады; бұл жолы тұрып жүруге кедергі болған."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "Анамнез",
+      "Слабость повторяется приступами"
+    ],
+    [
+      "Осмотр",
+      "Сила 2/5 симметрично"
+    ],
+    [
+      "Граница",
+      "Лицо и бульбарные мышцы не вовлечены"
+    ]
+  ],
+  "en": [
+    [
+      "History",
+      "Weakness recurs in attacks"
+    ],
+    [
+      "Examination",
+      "Symmetric 2/5 strength"
+    ],
+    [
+      "Scope",
+      "Face and bulbar muscles not involved"
+    ]
+  ],
+  "kk": [
+    [
+      "Анамнез",
+      "Әлсіздік ұстама түрінде қайталанады"
+    ],
+    [
+      "Тексеру",
+      "Симметриялы күш 2/5"
+    ],
+    [
+      "Шегі",
+      "Бет пен бульбарлық бұлшықеттер қатыспаған"
+    ]
+  ]
+}

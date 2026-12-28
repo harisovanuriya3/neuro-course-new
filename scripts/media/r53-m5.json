@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "not-sleepy-after-late-coffee",
+  "stageId": "vp-5-not-sleepy-after-late-coffee-exam",
+  "media": "m05-not-sleepy-after-late-coffee-r53",
+  "draw": "clinic-m5",
+  "published": false,
+  "credit": "Drake et al. Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. · https://pubmed.ncbi.nlm.nih.gov/24235903/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Устал, но не засыпает",
+    "en": "Tired but not falling asleep",
+    "kk": "Шаршаған, бірақ ұйықтамайды"
+  },
+  "intro": {
+    "ru": [
+      "Устал, но не засыпает",
+      "Вымышленный взрослый вечером чувствует усталость, но в последние недели долго не может уснуть."
+    ],
+    "en": [
+      "Tired but not falling asleep",
+      "A fictional adult feels tired in the evening but takes much longer to fall asleep in recent weeks."
+    ],
+    "kk": [
+      "Шаршаған, бірақ ұйықтамайды",
+      "Ойдан шығарылған ересек адам кешке шаршайды, бірақ соңғы аптада ұзақ ұйықтай алмай жүр."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Разделение жалоб",
+      "Пациент устал, однако после выключения света остаётся бодрым."
+    ],
+    [
+      "Время воздействия",
+      "Дневник отмечает поздний кофе в некоторые рабочие дни."
+    ],
+    [
+      "Дневник",
+      "В учебной записи после позднего кофе задержки засыпания чаще, но график не одинаков каждый день."
+    ]
+  ],
+  "en": [
+    [
+      "Separating symptoms",
+      "The patient feels tired but stays awake after lights go out."
+    ],
+    [
+      "Exposure timing",
+      "The diary notes late coffee on some workdays."
+    ],
+    [
+      "Diary",
+      "The fictional diary shows more delayed sleep after late coffee, but daily schedules differ."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағымды ажырату",
+      "Пациент шаршаған, бірақ жарық өшкеннен кейін сергек."
+    ],
+    [
+      "Әсер уақыты",
+      "Күнделікте кей жұмыс күні кеш кофе ішкені жазылған."
+    ],
+    [
+      "Күнделік",
+      "Оқу күнделігінде кеш кофе соңынан кеш ұйықтау жиі, бірақ күндік кесте бөлек."
+    ]
+  ]
+}

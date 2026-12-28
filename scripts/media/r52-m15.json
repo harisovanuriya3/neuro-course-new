@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "sleep-breathing-and-weight",
+  "stageId": "vp-15-sleep-breathing-and-weight-exam",
+  "media": "m15-sleep-breathing-and-weight-r52",
+  "draw": "clinic-m15",
+  "published": false,
+  "credit": "Ize-Ludlow et al. Rapid-onset obesity with hypothalamic dysfunction, hypoventilation, and autonomic dysregulation presenting in childhood. · https://pubmed.ncbi.nlm.nih.gov/17606542/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Вес, температура и сон",
+    "en": "Weight, temperature and sleep",
+    "kk": "Салмақ, температура және ұйқы"
+  },
+  "intro": {
+    "ru": [
+      "Вес, температура и сон",
+      "У вымышленного ребёнка за несколько месяцев резко изменилась кривая массы. Позже семья заметила необычное дыхание во сне."
+    ],
+    "en": [
+      "Weight, temperature and sleep",
+      "A fictional child’s weight curve changed abruptly over several months; unusual sleep breathing was noticed later."
+    ],
+    "kk": [
+      "Салмақ, температура және ұйқы",
+      "Ойдан шығарылған баланың салмақ қисығы бірнеше айда күрт өзгерді; кейін ұйқыдағы тынысы ерекше болды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Сдвиг кривой",
+      "Быстрая прибавка возникла после нескольких лет обычной динамики."
+    ],
+    [
+      "Дополнительные признаки",
+      "После прибавки появились эпизоды необъяснимых колебаний температуры."
+    ],
+    [
+      "Ночная запись",
+      "Во сне на длительном отрезке повышен CO₂, без необходимости выводить это из одного храпа."
+    ]
+  ],
+  "en": [
+    [
+      "Curve change",
+      "Rapid gain followed several years of ordinary growth."
+    ],
+    [
+      "Additional signs",
+      "Unexplained temperature variability appeared after weight gain."
+    ],
+    [
+      "Sleep recording",
+      "CO₂ remains elevated over a sustained sleep interval; this is not inferred from snoring alone."
+    ]
+  ],
+  "kk": [
+    [
+      "Қисық өзгеруі",
+      "Жылдам салмақ қосу бірнеше жыл қалыпты өсуден кейін басталды."
+    ],
+    [
+      "Қосымша белгілер",
+      "Салмақ қосылғаннан кейін температура түсініксіз ауытқыды."
+    ],
+    [
+      "Ұйқы жазбасы",
+      "Ұйқының ұзақ бөлігінде CO₂ жоғары, оны тек қорылдан болжамаған."
+    ]
+  ]
+}

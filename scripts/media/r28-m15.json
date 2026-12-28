@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "circadian-phase-marker",
+  "stageId": "vp-15-circadian-phase-marker-limit",
+  "media": "m15-circadian-phase-marker-r28",
+  "draw": "r28-m15",
+  "published": false,
+  "credit": "Khalsa et al. (2003), PMID 12717008",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две записи мелатонина",
+    "en": "Two melatonin records",
+    "kk": "Мелатониннің екі жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Модель показывает записи биологического ритма в нескольких условиях."
+    ],
+    "en": [
+      "Opening",
+      "The model displays biological-rhythm recordings under several conditions."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Модель әртүрлі жағдайдағы биологиялық ырғақ жазбаларын көрсетеді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция; показаны только модельные данные.",
+    "en": "Teaching simulation; only modeled data are shown.",
+    "kk": "Оқу симуляциясы; тек модельдік деректер көрсетілген."
+  },
+  "ru": [
+    [
+      "Выбрать метку",
+      "В слабом свете начало подъёма мелатонина отмечено в 21:00; сон по расписанию в 23:00."
+    ],
+    [
+      "Разная фаза воздействия",
+      "Два модельных импульса одинаковы: около биологического вечера метка позже на час, около биологического утра раньше на час."
+    ],
+    [
+      "Контроль дрейфа",
+      "Без светового импульса контрольная ветка сохраняет отметку 21:00 при той же процедуре измерения."
+    ]
+  ],
+  "en": [
+    [
+      "Choose a marker",
+      "In dim light, melatonin onset is 21:00; scheduled sleep is 23:00."
+    ],
+    [
+      "Different exposure phase",
+      "Matched simulated pulses yield a marker one hour later near biological evening and one hour earlier near biological morning."
+    ],
+    [
+      "Control for drift",
+      "Without a light pulse, the control retains 21:00 with the same assessment procedure."
+    ]
+  ],
+  "kk": [
+    [
+      "Белгіні таңдау",
+      "Күңгірт жарықта мелатониннің көтерілуі 21:00-де, жоспарлы ұйқы 23:00-де."
+    ],
+    [
+      "Әсердің әртүрлі фазасы",
+      "Бірдей модельдік импульс биологиялық кеште белгіні бір сағат кешіктірді, ал биологиялық таңға жуық бір сағат ілгерілетті."
+    ],
+    [
+      "Өздігінен ығысуды бақылау",
+      "Жарық импульсінсіз бақылау тармағында сол өлшеу әдісімен белгі 21:00-де сақталады."
+    ]
+  ]
+}

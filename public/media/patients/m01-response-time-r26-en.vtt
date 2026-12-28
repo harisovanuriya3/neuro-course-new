@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:07.535
+Cue 0 ms, EMG onset 180 ms, button press
+220 ms.
+
+00:00:08.736 --> 00:00:15.708
+Cue 0 ms, EMG onset 240 ms, button press
+280 ms.
+
+00:00:16.950 --> 00:00:22.942
+60 ms was added before EMG; both post-EMG
+intervals are 40 ms.

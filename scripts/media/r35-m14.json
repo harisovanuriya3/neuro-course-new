@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "auditory-stages-r35",
+  "stageId": "vp-14-auditory-stages-r35-brainstem",
+  "media": "m14-auditory-stages-r35",
+  "published": true,
+  "credit": "Lee, Park, Ahn & Heo (2017). Bilateral Sudden Hearing Difficulty Caused by Bilateral Thalamic Infarction. https://doi.org/10.3988/jcn.2017.13.1.107",
+  "excerptPanel": 1,
+  "draw": "r29-m14",
+  "name": {
+    "ru": "Две записи слуха",
+    "en": "Two hearing records",
+    "kk": "Естудің екі жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Две записи слуха",
+      "Сопоставьте ответы человека и вызванную электрическую запись."
+    ],
+    "en": [
+      "Two hearing records",
+      "Compare a person’s hearing responses with an evoked electrical record."
+    ],
+    "kk": [
+      "Естудің екі жазбасы",
+      "Адамның есту жауаптарын шақырылған электрлік жазбамен салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Тоны",
+      "Выраженное снижение слуха с обеих сторон."
+    ],
+    [
+      "Речь",
+      "В речевой аудиометрии ответа не наблюдали."
+    ],
+    [
+      "Вызванная запись",
+      "Стволовые слуховые ответы были нормальными."
+    ]
+  ],
+  "en": [
+    [
+      "Tones",
+      "Marked bilateral hearing impairment."
+    ],
+    [
+      "Speech",
+      "No response in speech audiometry."
+    ],
+    [
+      "Evoked recording",
+      "Auditory brainstem responses were normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Тондар",
+      "Екі жақтағы есту айқын төмендеген."
+    ],
+    [
+      "Сөйлеу",
+      "Сөйлеу аудиометриясында жауап байқалмаған."
+    ],
+    [
+      "Шақырылған жауап",
+      "Ми бағанының есту жауаптары қалыпты болған."
+    ]
+  ]
+}

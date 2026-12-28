@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "knowing-without-conditioning",
+  "stageId": "vp-17-knowing-without-conditioning-contrast",
+  "media": "m17-knowing-without-conditioning-r37",
+  "draw": "r29-m17",
+  "published": true,
+  "credit": "Bechara et al. (1995) · doi:10.1126/science.7652558",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Правило и реакция на сигнал",
+    "en": "A cue rule and its response",
+    "kk": "Белгі ережесі мен жауап"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "У пациента с известным поражением лимбических структур сопоставили ответы о значении сигналов и динамику автономных показателей."
+    ],
+    "en": [
+      "The opening scene",
+      "Clinicians compared answers about cues and recorded autonomic responses in a patient with known limbic damage."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Лимбиялық аймақ зақымы белгілі пациентте белгілер туралы жауаптар мен автономдық көрсеткіштер салыстырылды."
+    ]
+  },
+  "ru": [
+    [
+      "Сигнал и отчёт",
+      "Знание пары сигналов и условную автономную реакцию оценивают по-разному."
+    ],
+    [
+      "Неодинаковый результат",
+      "Пациент усвоил сведения о сочетании зрительных и звуковых сигналов, но измеренная условная автономная реакция не выработалась."
+    ],
+    [
+      "Вывод одного случая",
+      "Знание связи может сохраняться при отсутствии измеренного условного ответа. Это не означает отсутствия всех эмоциональных и автономных реакций."
+    ]
+  ],
+  "en": [
+    [
+      "Cue and report",
+      "Knowledge about cue pairings and autonomic conditioning are measured separately."
+    ],
+    [
+      "Diverging outcomes",
+      "The patient acquired factual knowledge of visual and auditory cue pairings, but the measured conditioned autonomic response did not develop."
+    ],
+    [
+      "Single-case inference",
+      "Cue knowledge can survive in the absence of the measured conditioned response. This does not imply absence of all emotional or autonomic responses."
+    ]
+  ],
+  "kk": [
+    [
+      "Белгі және есеп",
+      "Белгі жұптары туралы білім мен шартты автономдық жауап бөлек бағаланады."
+    ],
+    [
+      "Әртүрлі нәтиже",
+      "Пациент көру және есту белгілерінің жұптары туралы деректі меңгерді, бірақ өлшенген шартты автономдық жауап қалыптасқан жоқ."
+    ],
+    [
+      "Бір жағдайдың қорытындысы",
+      "Белгі байланысын білу өлшенген шартты жауапсыз сақтала алады. Бұл барлық эмоциялық және автономдық жауаптың жоғалуын білдірмейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

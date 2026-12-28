@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "grip-force-timing-r31",
+  "stageId": "vp-11-grip-force-timing-r31-timing",
+  "media": "m11-grip-force-timing-r31",
+  "published": false,
+  "credit": "Flanagan & Wing (1997). The Role of Internal Models in Motion Planning and Control. https://pubmed.ncbi.nlm.nih.gov/9006993/",
+  "excerptPanel": 1,
+  "draw": "r29-m11",
+  "name": {
+    "ru": "Две силовые кривые",
+    "en": "Two force traces",
+    "kk": "Күштің екі қисығы"
+  },
+  "intro": {
+    "ru": [
+      "Две силовые кривые",
+      "На учебной записи различите удержание предмета и нагрузку на руку."
+    ],
+    "en": [
+      "Two force traces",
+      "Use a teaching recording to distinguish gripping an object from the load on the hand."
+    ],
+    "kk": [
+      "Күштің екі қисығы",
+      "Оқу жазбасында затты қысу күшін қолға түсетін жүктемеден ажыратыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Учебные числа и персонаж вымышлены. Пробы не воспроизводятся.",
+    "en": "Teaching numbers and person are fictional. No procedures are reenacted.",
+    "kk": "Оқу сандары мен кейіпкер ойдан шығарылған. Сынақтар қайталанбайды."
+  },
+  "ru": [
+    [
+      "Ось времени",
+      "Рост нагрузки отмечен как 0 мс."
+    ],
+    [
+      "Сила захвата",
+      "Сила захвата выросла в −60 мс."
+    ],
+    [
+      "Порядок",
+      "Захват усилился раньше нагрузки."
+    ]
+  ],
+  "en": [
+    [
+      "Time axis",
+      "Load increase is marked at 0 ms."
+    ],
+    [
+      "Grip force",
+      "Grip force rose at −60 ms."
+    ],
+    [
+      "Order",
+      "Grip force rose before the load."
+    ]
+  ],
+  "kk": [
+    [
+      "Уақыт осі",
+      "Жүктеме өсуі 0 мс деп белгіленді."
+    ],
+    [
+      "Қысу күші",
+      "Қысу күші −60 мс-та өсті."
+    ],
+    [
+      "Реті",
+      "Қысу күші жүктемеден бұрын артты."
+    ]
+  ]
+}

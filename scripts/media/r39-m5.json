@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "weakness-and-dry-mouth-r39",
+  "stageId": "vp-05-weakness-and-dry-mouth-r39-exam",
+  "media": "m05-weakness-and-dry-mouth-r39",
+  "draw": "r29-m5",
+  "published": true,
+  "credit": "Lee et al. (2012) · PMC3540291",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слабость и сухость",
+    "en": "Weakness and dryness",
+    "kk": "Әлсіздік пен құрғақтық"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Взрослый за два месяца заметил нарастающую слабость в плечах и бёдрах, сухость во рту и глазах. Рассмотрите, какие наблюдения относятся к одному или разным звеньям функции."
+    ],
+    "en": [
+      "Opening",
+      "Over two months an adult developed progressive proximal limb weakness, a dry mouth, and dry eyes. Review which observations reflect related or separate functions."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адам екі ай ішінде иық пен сан аймағындағы әлсіздіктің күшейгенін, ауыз бен көздің құрғағанын байқаған. Деректердің қандай қызметке қатысты екенін салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "Жалобы",
+      "Сухость во рту и глазах"
+    ],
+    [
+      "Сила",
+      "Больше страдают проксимальные мышцы"
+    ],
+    [
+      "Осмотр",
+      "Глубокие рефлексы отсутствовали"
+    ]
+  ],
+  "en": [
+    [
+      "Symptoms",
+      "Dry mouth and eyes"
+    ],
+    [
+      "Strength",
+      "Proximal muscles are most affected"
+    ],
+    [
+      "Examination",
+      "Deep tendon reflexes absent"
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Ауыз бен көздің құрғауы"
+    ],
+    [
+      "Күш",
+      "Проксималды бұлшықеттер көбірек әлсіреген"
+    ],
+    [
+      "Тексеру",
+      "Терең сіңір рефлекстері болмаған"
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "dry-feet-in-a-warm-room",
+  "stageId": "vp-22-dry-feet-in-a-warm-room-s4",
+  "media": "m22-dry-feet-in-a-warm-room-r44",
+  "draw": "clinic-m22",
+  "published": false,
+  "credit": "Quantitative sudomotor axon reflex test (QSART): a new approach for testing distal sites. · https://pubmed.ncbi.nlm.nih.gov/10454723/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "В жару стопы сухие",
+    "en": "Dry feet during heat",
+    "kk": "Ыстықта табан құрғақ"
+  },
+  "intro": {
+    "ru": [
+      "В жару стопы сухие",
+      "У 48-летней пациентки с давно известным диабетом в жарком помещении потеет лицо, но носки остаются сухими. К ней пришли две разные записи потоотделения."
+    ],
+    "en": [
+      "Dry feet during heat",
+      "A 48-year-old with long-standing diabetes sweats at the face in heat but her socks stay dry. Two types of sweat recording are available."
+    ],
+    "kk": [
+      "Ыстықта табан құрғақ",
+      "Көптен диабеті бар 48 жастағы пациент ыстықта беті терлеп, шұлығы құрғақ қалатынын байқайды. Терлеудің екі түрлі жазбасы бар."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Распределение",
+      "В тепле лицо влажное, стопы сухие."
+    ],
+    [
+      "Карта тепла",
+      "Реакция сохранена выше колена, ослаблена на стопах."
+    ],
+    [
+      "Аксон-рефлекс",
+      "Местный ответ слаб на стопе, сохранён на предплечье."
+    ]
+  ],
+  "en": [
+    [
+      "Distribution",
+      "In warmth the face sweats, but the feet are dry."
+    ],
+    [
+      "Thermal map",
+      "Responses remain above the knee but are low at the feet."
+    ],
+    [
+      "Axon reflex",
+      "Local response is low at the foot and preserved at the forearm."
+    ]
+  ],
+  "kk": [
+    [
+      "Таралу",
+      "Жылыда беті ылғал, табандары құрғақ."
+    ],
+    [
+      "Жылу картасы",
+      "Тізеден жоғары жауап бар, табанда әлсіз."
+    ],
+    [
+      "Аксон рефлексі",
+      "Жергілікті жауап табанда әлсіз, білекте сақталған."
+    ]
+  ]
+}

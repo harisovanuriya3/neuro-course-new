@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "when-a-familiar-sign-triggers-urge",
+  "stageId": "vp-16-when-a-familiar-sign-triggers-urge-s4",
+  "media": "m16-when-a-familiar-sign-triggers-urge-r51",
+  "draw": "clinic-m16",
+  "published": false,
+  "credit": "Subcortical correlates of craving in recently abstinent alcoholic patients. · https://pubmed.ncbi.nlm.nih.gov/11431229/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Позыв при знакомой вывеске",
+    "en": "An urge at a familiar sign",
+    "kk": "Таныс маңдайша көргендегі құмарлық"
+  },
+  "intro": {
+    "ru": [
+      "Позыв при знакомой вывеске",
+      "42-летний пациент после прекращения употребления алкоголя замечает, что внезапное желание возвращается только в некоторых привычных местах. В кабинете обсудили два разных контекста."
+    ],
+    "en": [
+      "An urge at a familiar sign",
+      "A 42-year-old who has stopped drinking describes brief urges in specific familiar places. The visit compares two settings."
+    ],
+    "kk": [
+      "Таныс маңдайша көргендегі құмарлық",
+      "Алкоголь тұтынуды тоқтатқан 42 жастағы пациент таныс жерлерде қысқа құмарлықты айтады. Қабылдауда екі орта салыстырылды."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Маршрут",
+      "В знакомом месте позыв внезапно усиливается."
+    ],
+    [
+      "Для сравнения",
+      "На нейтральном маршруте позыв слабее."
+    ],
+    [
+      "До и после",
+      "Уровень меняется после появления контекстного сигнала."
+    ]
+  ],
+  "en": [
+    [
+      "Route",
+      "Urge briefly intensifies in a familiar setting."
+    ],
+    [
+      "Comparison",
+      "Urge is lower on a neutral route."
+    ],
+    [
+      "Before and after",
+      "Rating changes after a contextual cue."
+    ]
+  ],
+  "kk": [
+    [
+      "Бағыт",
+      "Таныс жерде құмарлық кенет күшейген."
+    ],
+    [
+      "Салыстыру",
+      "Бейтарап бағытта құмарлық әлсіз."
+    ],
+    [
+      "Дейін және кейін",
+      "Мәнмәтін белгісінен кейін баға өзгереді."
+    ]
+  ]
+}

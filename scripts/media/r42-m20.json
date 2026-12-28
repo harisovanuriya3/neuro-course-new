@@ -1,0 +1,76 @@
+{
+  "moduleId": 20,
+  "caseId": "seeing-after-lights-dim",
+  "stageId": "vp-20-seeing-after-lights-dim-s4",
+  "media": "m20-seeing-after-lights-dim-r42",
+  "draw": "clinic-m20",
+  "published": true,
+  "credit": "McAnany et al. Electroretinographic findings in a patient with congenital stationary night blindness due to a novel NYX mutation. · https://pubmed.ncbi.nlm.nih.gov/23289809/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "После выключения света",
+    "en": "After the lights dim",
+    "kk": "Жарық сөнгеннен кейін"
+  },
+  "intro": {
+    "ru": [
+      "После выключения света",
+      "В статье описан 17-летний юноша с врождённой трудностью зрения в темноте. Для него сравнили несколько записей сетчатки."
+    ],
+    "en": [
+      "After the lights dim",
+      "The report describes a 17-year-old with congenital difficulty seeing in dim light. Several retinal recordings were compared."
+    ],
+    "kk": [
+      "Жарық сөнгеннен кейін",
+      "Мақалада қараңғыда көруі туа қиын 17 жастағы бозбала сипатталған. Тор қабықтың бірнеше жазбасы салыстырылды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного случая. Клинические данные сведены; варианты ответа добавлены авторами.",
+    "en": "Teaching adaptation of a published case. Clinical findings are summarized; learner choices are editorial.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Клиникалық деректер ықшамдалған; жауап нұсқаларын авторлар қосқан."
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Трудность зрения в темноте с раннего возраста."
+    ],
+    [
+      "Вспышка",
+      "b-волна уменьшена сильнее a-волны."
+    ],
+    [
+      "Начало и конец света",
+      "Ответ на включение снижен; d-волна при выключении сохранена."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Difficulty seeing in darkness since early life."
+    ],
+    [
+      "Flash",
+      "The b-wave was more attenuated than the a-wave."
+    ],
+    [
+      "Light onset and offset",
+      "Onset was impaired; the offset d-wave was retained."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Ерте кезден қараңғыда көру қиын."
+    ],
+    [
+      "Жарқыл",
+      "b-толқын a-толқыннан көбірек әлсіреген."
+    ],
+    [
+      "Жарықтың қосылуы мен сөнуі",
+      "Қосылу жауабы әлсіз, сөнудегі d-толқын сақталған."
+    ]
+  ]
+}

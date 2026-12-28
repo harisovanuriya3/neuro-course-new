@@ -1,0 +1,77 @@
+{
+  "moduleId": 21,
+  "caseId": "odor-quality-change",
+  "expectedKind": "simulation",
+  "stageId": "vp-21-odor-quality-change-taste",
+  "media": "m21-odor-quality-change-r36",
+  "draw": "r29-m21",
+  "published": false,
+  "credit": "Parker et al. (2022). Insights into the molecular triggers of parosmia. PMID 35647609",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изменение привычных запахов",
+    "en": "A change in familiar smells",
+    "kk": "Таныс иістердің өзгеруі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациента беспокоит, что после недавней респираторной инфекции привычные запахи вернулись, но кофе теперь пахнет иначе."
+    ],
+    "en": [
+      "Opening",
+      "The patient is concerned that familiar smells returned after a recent respiratory illness, but coffee now smells different."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациентті жақындағы тыныс жолы ауруынан кейін иістер қайта сезілгенімен, кофенің иісі өзгергені мазалайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Рассказ пациента",
+      "Кофе пахнет неприятно при наличии источника; в пустой комнате такой запах пациент не отмечает."
+    ],
+    [
+      "Сравнение запахов",
+      "Аромат кофе изменён, а запах апельсиновой кожуры воспринимается привычно."
+    ],
+    [
+      "Вкус отдельно",
+      "В учебной карте сладкое и солёное распознаются, но аромат кофе остаётся искажённым."
+    ]
+  ],
+  "en": [
+    [
+      "Patient history",
+      "Coffee smells unpleasant when present; the patient does not report this odor in an empty room."
+    ],
+    [
+      "Comparing odors",
+      "Coffee smells altered while orange peel smells familiar."
+    ],
+    [
+      "Taste separately",
+      "In the teaching chart, sweet and salty tastes are recognized, but coffee aroma remains distorted."
+    ]
+  ],
+  "kk": [
+    [
+      "Пациент анамнезі",
+      "Кофе барда иісі жағымсыз; бос бөлмеде пациент мұндай иісті байқамайды."
+    ],
+    [
+      "Иістерді салыстыру",
+      "Кофе иісі өзгерген, ал апельсин қабығының иісі таныс күйінде."
+    ],
+    [
+      "Дәмді бөлек бағалау",
+      "Оқу картасында тәтті мен тұзды ажырату сақталған, бірақ кофе хош иісі бұрмаланған."
+    ]
+  ]
+}

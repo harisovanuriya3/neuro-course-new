@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "eyes-open-stance",
+  "stageId": "vp-13-eyes-open-stance-rhythm",
+  "media": "m13-eyes-open-stance-r42",
+  "draw": "clinic-m13",
+  "published": false,
+  "credit": "Baloh et al. (1998), Static and dynamic posturography in patients with vestibular and cerebellar lesions · https://pubmed.ncbi.nlm.nih.gov/9605721/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Неровный шаг при свете",
+    "en": "Unsteady steps in daylight",
+    "kk": "Жарықта теңселген қадам"
+  },
+  "intro": {
+    "ru": [
+      "Неровный шаг при свете",
+      "Вымышленная пациентка, 57 лет, привезла записи домашней ходьбы из-за нарастающей неустойчивости."
+    ],
+    "en": [
+      "Unsteady steps in daylight",
+      "A fictional 57-year-old brings home walking clips for progressive unsteadiness."
+    ],
+    "kk": [
+      "Жарықта теңселген қадам",
+      "Ойдан шығарылған 57 жастағы пациент жүрісі біртіндеп тұрақсызданып, үйде түсірілген бейнежазбалар әкелді."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Освещение и ходьба",
+      "Близкий отмечает широкие и неровные шаги даже днём, в привычном коридоре."
+    ],
+    [
+      "Два условия стояния",
+      "При поддержке рядом пациентка заметно качается с открытыми глазами; с закрытыми качание несколько усиливается."
+    ],
+    [
+      "Быстрая смена движений",
+      "Вращения предплечья справа неритмичны; сила удержания с двух сторон одинакова."
+    ]
+  ],
+  "en": [
+    [
+      "Lighting and walking",
+      "Her companion sees broad, uneven steps even by day in a familiar hall."
+    ],
+    [
+      "Two stance conditions",
+      "With support nearby, she sways visibly with eyes open and slightly more with eyes closed."
+    ],
+    [
+      "Rapid alternating movements",
+      "Right forearm alternating turns are irregular; sustained strength is symmetric."
+    ]
+  ],
+  "kk": [
+    [
+      "Жарық және жүріс",
+      "Жақыны таныс дәлізде күндіз де кең әрі әркелкі адымды байқаған."
+    ],
+    [
+      "Тұрудың екі жағдайы",
+      "Жанында сүйемел бар кезде көзі ашық та теңселеді; жұмғанда теңселіс сәл күшейеді."
+    ],
+    [
+      "Жылдам ауыспалы қимыл",
+      "Оң білек айналымы ырғақсыз; ұстап тұру күші екі жақта бірдей."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "the-expression-and-the-noise",
+  "stageId": "vp-17-the-expression-and-the-noise-contrast",
+  "media": "m17-the-expression-and-the-noise-r44",
+  "draw": "clinic-m17",
+  "published": false,
+  "credit": "Calder et al. (2000), Impaired recognition and experience of disgust following brain injury · https://www.nature.com/articles/nn1100_1077",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Выражение и звук",
+    "en": "Expression and sound",
+    "kk": "Әлпет пен дыбыс"
+  },
+  "intro": {
+    "ru": [
+      "Выражение и звук",
+      "Вымышленный пациент, 51 год, после инсульта часто не понимает реакцию отвращения собеседника."
+    ],
+    "en": [
+      "Expression and sound",
+      "A fictional 51-year-old often misses other people's disgust reactions after stroke."
+    ],
+    "kk": [
+      "Әлпет пен дыбыс",
+      "Ойдан шығарылған 51 жастағы пациент инсульттен кейін өзгенің жиіркенуін жиі түсінбейді."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Наблюдение семьи",
+      "Дома пациент замечает гримасу близких, но нередко принимает её за недовольство."
+    ],
+    [
+      "Зрительный контроль",
+      "На фотографиях он узнаёт знакомых людей и различает радость и злость."
+    ],
+    [
+      "Сопоставление категорий",
+      "В обоих форматах ошибка чаще для отвращения, чем для других проверенных выражений."
+    ]
+  ],
+  "en": [
+    [
+      "Family observation",
+      "At home he notices relatives' grimaces but often labels them as annoyance."
+    ],
+    [
+      "Visual control",
+      "In photographs he recognizes familiar people and separates joy from anger."
+    ],
+    [
+      "Comparison across categories",
+      "In both formats, errors are more common for disgust than for the other tested expressions."
+    ]
+  ],
+  "kk": [
+    [
+      "Отбасы бақылауы",
+      "Үйде жақындарының жүз құбылысын байқайды, бірақ оны жиі наразылық деп түсінеді."
+    ],
+    [
+      "Көру бақылауы",
+      "Суреттен таныс адамдарды және қуаныш пен ашуды ажыратады."
+    ],
+    [
+      "Санаттарды салыстыру",
+      "Екі пішінде де қате басқа тексерілген әлпетке қарағанда жиіркенуде жиі."
+    ]
+  ]
+}

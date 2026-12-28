@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "vestibular-gain-memory",
+  "stageId": "vp-13-vestibular-gain-memory-limit",
+  "media": "m13-vestibular-gain-memory-r28",
+  "draw": "r28-m13",
+  "published": false,
+  "credit": "Lisberger, Miles & Zee (1984), PMID 6335171",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Движения головы и глаз",
+    "en": "Head and eye movements",
+    "kk": "Бас пен көз қозғалысы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Тренажёр показывает угол и скорость движений головы и глаз."
+    ],
+    "en": [
+      "Opening",
+      "A simulator shows head and eye angles and speeds."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Симулятор бас пен көз қозғалысының бұрыштары мен жылдамдықтарын көрсетеді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция; показаны только модельные данные.",
+    "en": "Teaching simulation; only modeled data are shown.",
+    "kk": "Оқу симуляциясы; тек модельдік деректер көрсетілген."
+  },
+  "ru": [
+    [
+      "Исходный ответ",
+      "Голова +30°/с, глаза −24°/с."
+    ],
+    [
+      "Два условия",
+      "При оптическом несовпадении усиление изменилось с 0,8 до 1,0; при тех же поворотах без него осталось 0,8."
+    ],
+    [
+      "Проверка переноса",
+      "Обучение было горизонтальным; вертикальный ответ не измерялся."
+    ]
+  ],
+  "en": [
+    [
+      "Baseline response",
+      "Head +30°/s, eyes −24°/s."
+    ],
+    [
+      "Two conditions",
+      "With optical mismatch gain changed from 0.8 to 1.0; matched head turns without mismatch left it at 0.8."
+    ],
+    [
+      "Testing transfer",
+      "Training was horizontal; vertical response was not measured."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы жауап",
+      "Бас +30°/с, көз −24°/с."
+    ],
+    [
+      "Екі жағдай",
+      "Оптикалық сәйкессіздікпен күшейту 0,8-ден 1,0-ге өзгерді; сәйкессіздіксіз сондай бұрылыстарда 0,8 болып қалды."
+    ],
+    [
+      "Тасымалды тексеру",
+      "Үйрену көлденең бағытта өтті; тік жауап өлшенген жоқ."
+    ]
+  ]
+}

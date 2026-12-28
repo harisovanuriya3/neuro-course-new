@@ -1,0 +1,77 @@
+{
+  "moduleId": 17,
+  "caseId": "second-word-window",
+  "expectedKind": "simulation",
+  "stageId": "vp-17-second-word-window-valence",
+  "media": "m17-second-word-window-r33",
+  "draw": "r29-m17",
+  "published": false,
+  "credit": "Anderson & Phelps (2001). Lesions of the human amygdala impair enhanced perception of emotionally salient events. PMID 11357132",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два слова в потоке",
+    "en": "Two words in a stream",
+    "kk": "Ағындағы екі сөз"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Тренажёр показывает результаты для двух отмеченных слов в быстром потоке."
+    ],
+    "en": [
+      "Opening",
+      "A simulator shows results for two marked words in a rapid stream."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Симулятор жылдам ағындағы екі белгіленген сөздің нәтижесін көрсетеді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Первое слово",
+      "Обе группы моделей одинаково распознают первое слово."
+    ],
+    [
+      "Короткий интервал",
+      "При коротком интервале в базовой модели второе нейтральное слово замечают реже, чем при длинном."
+    ],
+    [
+      "Два типа слова",
+      "На коротком интервале базовая модель чаще замечает эмоционально значимое второе слово, чем нейтральное; в сравнительной модели преимущества нет."
+    ]
+  ],
+  "en": [
+    [
+      "First word",
+      "Both model groups identify the first word equally well."
+    ],
+    [
+      "Short interval",
+      "In the baseline model, a neutral second word is reported less often at a short interval than at a long one."
+    ],
+    [
+      "Two word types",
+      "At short spacing, the baseline model reports a salient second word more often than a neutral one; the comparison model has no advantage."
+    ]
+  ],
+  "kk": [
+    [
+      "Бірінші сөз",
+      "Модельдердің екі тобы да бірінші сөзді бірдей таниды."
+    ],
+    [
+      "Қысқа аралық",
+      "Бастапқы модельде бейтарап екінші сөз қысқа аралықта ұзақ аралыққа қарағанда сирек байқалады."
+    ],
+    [
+      "Сөздің екі түрі",
+      "Қысқа аралықта бастапқы модель эмоциялық маңызы бар екінші сөзді бейтарап сөзден жиірек байқайды; салыстыру моделінде артықшылық жоқ."
+    ]
+  ]
+}

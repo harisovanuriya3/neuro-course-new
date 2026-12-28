@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "speech-timing-isolated-r33",
+  "stageId": "vp-13-speech-timing-isolated-r33-limbs",
+  "media": "m13-speech-timing-isolated-r33",
+  "published": true,
+  "credit": "Ogawa et al. (2013). Cerebellar dysarthria, Patient 1. https://doi.org/10.2478/s11536-013-0213-2",
+  "excerptPanel": 1,
+  "draw": "r29-m13",
+  "name": {
+    "ru": "Две двигательные записи",
+    "en": "Two motor records",
+    "kk": "Қимылдың екі жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Две двигательные записи",
+      "Сопоставьте описания речи и других движений одного человека."
+    ],
+    "en": [
+      "Two motor records",
+      "Compare speech and other movement findings from one person."
+    ],
+    "kk": [
+      "Қимылдың екі жазбасы",
+      "Бір адамның сөйлеуі мен басқа қимылдарының сипаттамасын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Речь",
+      "Ритм речи был нарушен."
+    ],
+    [
+      "Руки и ноги",
+      "Двусторонние пробы координации были нормальными."
+    ],
+    [
+      "Ходьба",
+      "Атаксию походки не описали."
+    ]
+  ],
+  "en": [
+    [
+      "Speech",
+      "Speech rhythm was impaired."
+    ],
+    [
+      "Arms and legs",
+      "Bilateral limb coordination tests were normal."
+    ],
+    [
+      "Walking",
+      "No gait ataxia was reported."
+    ]
+  ],
+  "kk": [
+    [
+      "Сөйлеу",
+      "Сөйлеу ырғағы бұзылған."
+    ],
+    [
+      "Қол мен аяқ",
+      "Екі жақтағы аяқ-қол үйлесімі сынақтары қалыпты болды."
+    ],
+    [
+      "Жүру",
+      "Жүріс атаксиясы сипатталмаған."
+    ]
+  ]
+}

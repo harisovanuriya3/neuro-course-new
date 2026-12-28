@@ -1,0 +1,77 @@
+{
+  "moduleId": 25,
+  "caseId": "braille-cortical-recruitment-r39",
+  "stageId": "vp-25-braille-cortical-recruitment-r39-signal",
+  "media": "m25-braille-cortical-recruitment-r39",
+  "draw": "r29-m25",
+  "expectedKind": "simulation",
+  "published": false,
+  "credit": "Cohen et al. (1999), PMID 10211469; clinical fiction",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Чтение на ощупь",
+    "en": "Reading by touch",
+    "kk": "Сипап оқу"
+  },
+  "intro": {
+    "ru": [
+      "Чтение на ощупь",
+      "У взрослого с ранней потерей зрения чтение рельефных знаков значительно легче в привычном формате, чем в недавно освоенном."
+    ],
+    "en": [
+      "Reading by touch",
+      "An adult with early vision loss finds tactile reading much easier in a familiar format than in a newly learned one."
+    ],
+    "kk": [
+      "Сипап оқу",
+      "Көру қабілетін ерте жоғалтқан ересек адам бедерлі таңбаларды таныс пішімде жаңа үйренген пішімнен оңайырақ оқиды."
+    ]
+  },
+  "ru": [
+    [
+      "Осязание",
+      "Простые выпуклые точки ощущаются."
+    ],
+    [
+      "Навык",
+      "Знакомые сочетания читаются лучше новых."
+    ],
+    [
+      "Запись",
+      "Задание сопровождается сигналом в затылочной коре."
+    ]
+  ],
+  "en": [
+    [
+      "Touch",
+      "Simple raised dots are detected."
+    ],
+    [
+      "Skill",
+      "Familiar combinations are read more fluently."
+    ],
+    [
+      "Imaging",
+      "The task is accompanied by an occipital signal."
+    ]
+  ],
+  "kk": [
+    [
+      "Сипап сезу",
+      "Қарапайым бедерлі нүктелер сезіледі."
+    ],
+    [
+      "Дағды",
+      "Таныс тіркестер жаңадан еркінірек оқылады."
+    ],
+    [
+      "Жазба",
+      "Тапсырма шүйде қыртысының сигналымен қатар жүреді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

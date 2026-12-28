@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "eye-sampling",
+  "stageId": "vp-17-eye-sampling-contrast",
+  "media": "m17-eye-sampling-r28",
+  "draw": "r28-m17",
+  "published": false,
+  "credit": "Adolphs et al. (2005) · doi:10.1038/nature03086",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Где ищут эмоциональный сигнал",
+    "en": "Where emotion cues are sampled",
+    "kk": "Эмоция белгісін қайдан іздейміз"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В виртуальной лаборатории участник рассматривает рисунки лиц. Сравните условия предъявления."
+    ],
+    "en": [
+      "The opening scene",
+      "A virtual participant views drawings of faces. Compare the presentation conditions."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Виртуалды қатысушы бет суреттерін қарайды. Көрсету жағдайларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два результата",
+      "Движение глаз и выбор выражения измеряются по отдельности."
+    ],
+    [
+      "Проверка области глаз",
+      "В модели при свободном просмотре верны 4 из 10 ответов, с указанием смотреть на глаза — 8 из 10, на нижнюю часть лица — 5 из 10."
+    ],
+    [
+      "Граница вывода",
+      "Выбор зрительной информации может влиять на распознавание выражения. Эти данные не измеряют чувство страха и не локализуют поражение."
+    ]
+  ],
+  "en": [
+    [
+      "Two records",
+      "Eye movements and expression judgments are measured separately."
+    ],
+    [
+      "Eye-region comparison",
+      "In the simulation: free-view 4/10, eye-region direction 8/10, lower-face direction 5/10."
+    ],
+    [
+      "Limit of inference",
+      "Visual sampling can influence expression recognition. These data neither measure felt fear nor localize a lesion."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі жазба",
+      "Көз қозғалысы мен бет әлпетін таңдау бөлек өлшенеді."
+    ],
+    [
+      "Көз маңын салыстыру",
+      "Симуляцияда еркін қарауда 4/10, көз маңына қарау нұсқауында 8/10, беттің төменгі бөлігіне қарауда 5/10 жауап дұрыс."
+    ],
+    [
+      "Қорытынды шегі",
+      "Көру ақпаратын іріктеу бет әлпетін тануға ықпал етуі мүмкін. Бұл деректер қорқыныш сезімін өлшемейді және зақым орнын анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

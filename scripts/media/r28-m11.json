@@ -1,0 +1,75 @@
+{
+  "moduleId": 11,
+  "caseId": "gaze-throw-recalibration-r28",
+  "stageId": "vp-11-gaze-throw-recalibration-r28-aftereffect",
+  "media": "r28-m11",
+  "published": false,
+  "credit": "Martin et al., Brain 119:1199–1211 (1996), doi:10.1093/brain/119.4.1199; Bracco et al., doi:10.1016/j.neuropsychologia.2017.05.006 (cortical context). Fictional display.",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Когда меняется условие",
+    "en": "When the condition changes",
+    "kk": "Шарт өзгерген кезде"
+  },
+  "intro": {
+    "ru": [
+      "Когда меняется условие",
+      "Проследите, как меняются результаты в учебной виртуальной задаче."
+    ],
+    "en": [
+      "When the condition changes",
+      "Track how performance changes in a virtual teaching task."
+    ],
+    "kk": [
+      "Шарт өзгерген кезде",
+      "Виртуалды оқу тапсырмасындағы нәтижелердің өзгерісін бақылаңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Сдвиг",
+      "Первый бросок отклонился вправо."
+    ],
+    [
+      "Повторение",
+      "Промахи к правой стороне уменьшились."
+    ],
+    [
+      "После снятия",
+      "Промах временно оказался слева."
+    ]
+  ],
+  "en": [
+    [
+      "Shift",
+      "The first throw missed to the right."
+    ],
+    [
+      "Practice",
+      "Rightward errors became smaller."
+    ],
+    [
+      "After removal",
+      "The error briefly shifted to the left."
+    ]
+  ],
+  "kk": [
+    [
+      "Ығысу",
+      "Алғашқы лақтыру оңға ауытқыған."
+    ],
+    [
+      "Қайталау",
+      "Оң жаққа ауытқу азайған."
+    ],
+    [
+      "Алып тастағаннан кейін",
+      "Ауытқу уақытша солға ауысқан."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  }
+}

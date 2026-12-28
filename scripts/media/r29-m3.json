@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "cargo-on-two-tracks",
+  "stageId": "vp-3-cargo-on-two-tracks-delivery",
+  "media": "m03-cargo-on-two-tracks-r29",
+  "draw": "r28-m3",
+  "published": false,
+  "credit": "Vale et al. (1985). Identification of a novel force-generating protein, kinesin, involved in microtubule-based motility · DOI 10.1016/S0092-8674(85)80099-4 · https://pubmed.ncbi.nlm.nih.gov/3926325/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две карты груза",
+    "en": "Two cargo maps",
+    "kk": "Жүктің екі картасы"
+  },
+  "intro": {
+    "ru": [
+      "Две карты груза",
+      "На экране отмечены условные частицы в отростке. Сопоставьте последовательные карты."
+    ],
+    "en": [
+      "Two cargo maps",
+      "The display marks simulated particles in a neurite. Compare successive maps."
+    ],
+    "kk": [
+      "Жүктің екі картасы",
+      "Экранда өсіндідегі шартты бөлшектер белгіленген. Карталарды ретімен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Одна система координат",
+      "Одна отметка у сомы, другая у окончания; сравниваются последовательные карты."
+    ],
+    [
+      "Две направленные доставки",
+      "Фон модели: 12 частиц к окончанию и 6 к соме за условный интервал."
+    ],
+    [
+      "Виртуальный контроль транспорта",
+      "К окончанию: 12 → 3; к соме остаётся 6. Синтез и распад заданы прежними."
+    ]
+  ],
+  "en": [
+    [
+      "One coordinate system",
+      "One mark at the soma and one at the terminal; successive maps are compared."
+    ],
+    [
+      "Two directions of transport",
+      "Model baseline: 12 toward the terminal and 6 toward the soma per interval."
+    ],
+    [
+      "Virtual transport control",
+      "Terminal-bound 12 → 3; soma-bound remains 6. Synthesis and degradation are unchanged."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір координат жүйесі",
+      "Бір белгі сомада, екіншісі ұшта; реттелген карталар салыстырылады."
+    ],
+    [
+      "Тасымалдың екі бағыты",
+      "Модель фоны: шартты аралықта ұшқа қарай 12, сомаға қарай 6 бөлшек."
+    ],
+    [
+      "Виртуалды тасымал бақылауы",
+      "Ұшқа қарай 12 → 3; сомаға қарай 6 сақталды. Түзілу мен ыдырау өзгермеген."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

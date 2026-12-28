@@ -1,0 +1,76 @@
+{
+  "moduleId": 5,
+  "caseId": "two-transmitter-windows-r31",
+  "stageId": "vp-05-two-transmitter-windows-r31-outputs",
+  "media": "m05-two-transmitter-windows-r31",
+  "draw": "r29-m5",
+  "published": false,
+  "credit": "Vilim et al. (1996) · doi:10.1523/JNEUROSCI.16-24-08105.1996",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два окна ответа",
+    "en": "Two response windows",
+    "kk": "Жауаптың екі терезесі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сравните две записи одного окончания."
+    ],
+    "en": [
+      "Opening",
+      "Compare two records from one terminal."
+    ],
+    "kk": [
+      "Басталуы",
+      "Бір жүйке ұшының екі жазбасын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Число импульсов",
+      "8 за 350 мс → 8 за 70 мс"
+    ],
+    [
+      "Первый быстрый ток",
+      "60 → 60 пА"
+    ],
+    [
+      "Пептидный выход",
+      "0,10 → 0,70 условной единицы"
+    ]
+  ],
+  "en": [
+    [
+      "Spike count",
+      "8 over 350 ms → 8 over 70 ms"
+    ],
+    [
+      "First fast current",
+      "60 → 60 pA"
+    ],
+    [
+      "Peptide output",
+      "0.10 → 0.70 arbitrary units"
+    ]
+  ],
+  "kk": [
+    [
+      "Импульс саны",
+      "350 мс-та 8 → 70 мс-та 8"
+    ],
+    [
+      "Бірінші жылдам ток",
+      "60 → 60 пА"
+    ],
+    [
+      "Пептид шығысы",
+      "0,10 → 0,70 шартты бірлік"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения вымышлены.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән ойдан шығарылған."
+  }
+}

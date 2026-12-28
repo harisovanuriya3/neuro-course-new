@@ -1,0 +1,1462 @@
+{
+  "m1": {
+    "media": "m01-same-distance-different-targets-r29",
+    "published": false,
+    "credit": "Fitts (1954). The information capacity of the human motor system in controlling the amplitude of movement · DOI 10.1037/h0055392 · https://pubmed.ncbi.nlm.nih.gov/13174710/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две мишени",
+      "en": "Two targets",
+      "kk": "Екі нысана"
+    },
+    "intro": {
+      "ru": [
+        "Две мишени",
+        "На экране две условные серии попаданий. Сопоставьте условия."
+      ],
+      "en": [
+        "Two targets",
+        "Compare the conditions of two simulated target series."
+      ],
+      "kk": [
+        "Екі нысана",
+        "Екі шартты нысана сериясының жағдайларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Широкая мишень",
+        "4 см, 300 мс, 19/20 попаданий."
+      ],
+      [
+        "Узкая мишень",
+        "1 см, 480 мс, 19/20 попаданий."
+      ],
+      [
+        "Узкая мишень с лимитом",
+        "При 300 мс: 14/20 попаданий."
+      ]
+    ],
+    "en": [
+      [
+        "Wide target",
+        "4 cm, 300 ms, 19/20 hits."
+      ],
+      [
+        "Narrow target",
+        "1 cm, 480 ms, 19/20 hits."
+      ],
+      [
+        "Time-limited narrow target",
+        "At 300 ms: 14/20 hits."
+      ]
+    ],
+    "kk": [
+      [
+        "Кең нысана",
+        "4 см, 300 мс, 19/20 дәл тию."
+      ],
+      [
+        "Тар нысана",
+        "1 см, 480 мс, 19/20 дәл тию."
+      ],
+      [
+        "Уақыты шектеулі тар нысана",
+        "300 мс-та: 14/20 дәл тию."
+      ]
+    ],
+    "draw": "r28-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-two-channels-shared-source-r29",
+    "published": false,
+    "credit": "Nolte et al. (2004). Identifying true brain interaction from EEG data using the imaginary part of coherency · DOI 10.1016/j.clinph.2004.04.029 · https://pubmed.ncbi.nlm.nih.gov/15351371/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две дорожки",
+      "en": "Two channels",
+      "kk": "Екі арна"
+    },
+    "intro": {
+      "ru": [
+        "Две дорожки",
+        "На панели две условные записи. Сравните, что можно узнать из их совпадения."
+      ],
+      "en": [
+        "Two channels",
+        "Compare what the resemblance of two simulated traces tells you."
+      ],
+      "kk": [
+        "Екі арна",
+        "Екі шартты жазбаның ұқсастығы нені білдіретінін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Общий след",
+        "Обе дорожки получают один 10 Гц сигнал без задержки."
+      ],
+      [
+        "Совпадение фаз",
+        "У идеальной общей примеси когерентность 1, мнимая часть когерентности 0."
+      ],
+      [
+        "Сдвиг на четверть периода",
+        "25 мс при 10 Гц дают 90° и ненулевую мнимую часть."
+      ]
+    ],
+    "en": [
+      [
+        "A shared waveform",
+        "Both channels receive one 10 Hz signal without delay."
+      ],
+      [
+        "Phase match",
+        "For ideal shared mixing, coherence is 1 and imaginary coherency is 0."
+      ],
+      [
+        "Quarter-cycle lag",
+        "25 ms at 10 Hz gives 90° and nonzero imaginary coherency."
+      ]
+    ],
+    "kk": [
+      [
+        "Ортақ сигнал",
+        "Екі арна бір 10 Гц сигналды кідіріссіз алады."
+      ],
+      [
+        "Фазаның сәйкесуі",
+        "Мінсіз ортақ араласуда когеренттілік 1, жорамал бөлік 0."
+      ],
+      [
+        "Периодтың ширегіне ығысу",
+        "10 Гц-та 25 мс 90° береді және жорамал бөлік нөл емес."
+      ]
+    ],
+    "draw": "r28-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-cargo-on-two-tracks-r29",
+    "published": false,
+    "credit": "Vale et al. (1985). Identification of a novel force-generating protein, kinesin, involved in microtubule-based motility · DOI 10.1016/S0092-8674(85)80099-4 · https://pubmed.ncbi.nlm.nih.gov/3926325/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две карты груза",
+      "en": "Two cargo maps",
+      "kk": "Жүктің екі картасы"
+    },
+    "intro": {
+      "ru": [
+        "Две карты груза",
+        "На экране отмечены условные частицы в отростке. Сопоставьте последовательные карты."
+      ],
+      "en": [
+        "Two cargo maps",
+        "The display marks simulated particles in a neurite. Compare successive maps."
+      ],
+      "kk": [
+        "Жүктің екі картасы",
+        "Экранда өсіндідегі шартты бөлшектер белгіленген. Карталарды ретімен салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Одна система координат",
+        "Одна отметка у сомы, другая у окончания; сравниваются последовательные карты."
+      ],
+      [
+        "Две направленные доставки",
+        "Фон модели: 12 частиц к окончанию и 6 к соме за условный интервал."
+      ],
+      [
+        "Виртуальный контроль транспорта",
+        "К окончанию: 12 → 3; к соме остаётся 6. Синтез и распад заданы прежними."
+      ]
+    ],
+    "en": [
+      [
+        "One coordinate system",
+        "One mark at the soma and one at the terminal; successive maps are compared."
+      ],
+      [
+        "Two directions of transport",
+        "Model baseline: 12 toward the terminal and 6 toward the soma per interval."
+      ],
+      [
+        "Virtual transport control",
+        "Terminal-bound 12 → 3; soma-bound remains 6. Synthesis and degradation are unchanged."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір координат жүйесі",
+        "Бір белгі сомада, екіншісі ұшта; реттелген карталар салыстырылады."
+      ],
+      [
+        "Тасымалдың екі бағыты",
+        "Модель фоны: шартты аралықта ұшқа қарай 12, сомаға қарай 6 бөлшек."
+      ],
+      [
+        "Виртуалды тасымал бақылауы",
+        "Ұшқа қарай 12 → 3; сомаға қарай 6 сақталды. Түзілу мен ыдырау өзгермеген."
+      ]
+    ],
+    "draw": "r28-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-same-height-different-width-r29",
+    "published": false,
+    "credit": "Hodgkin & Rushton (1946). The electrical constants of a crustacean nerve fibre · DOI 10.1098/rspb.1946.0024 · https://pubmed.ncbi.nlm.nih.gov/20281590/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два прямоугольных сигнала",
+      "en": "Two rectangular signals",
+      "kk": "Екі тікбұрышты сигнал"
+    },
+    "intro": {
+      "ru": [
+        "Два прямоугольных сигнала",
+        "Два условных входа одинаковой высоты показаны рядом. Сопоставьте записи."
+      ],
+      "en": [
+        "Two rectangular signals",
+        "Two simulated inputs of the same height are shown. Compare the recordings."
+      ],
+      "kk": [
+        "Екі тікбұрышты сигнал",
+        "Биіктігі бірдей екі шартты кіріс қатар берілген. Жазбаларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Одинаковая высота",
+        "Два условных входа: 1 и 2 мс; предельный подъём +20 мВ."
+      ],
+      [
+        "Пассивное накопление",
+        "При τ = 1 мс подъём: +12,6 мВ за 1 мс, +17,3 мВ за 2 мс."
+      ],
+      [
+        "Пороговая проверка",
+        "Для условного порога +15 мВ короткий вход не запускает импульс; длинный запускает."
+      ]
+    ],
+    "en": [
+      [
+        "Equal input height",
+        "Two simulated inputs: 1 and 2 ms; steady-state rise +20 mV."
+      ],
+      [
+        "Passive charging",
+        "At τ = 1 ms: +12.6 mV by 1 ms, +17.3 mV by 2 ms."
+      ],
+      [
+        "Threshold comparison",
+        "With illustrative threshold +15 mV, the short input fails; the long input triggers a spike."
+      ]
+    ],
+    "kk": [
+      [
+        "Кіріс биіктігі бірдей",
+        "Екі шартты кіріс: 1 және 2 мс; шекті жоғарылау +20 мВ."
+      ],
+      [
+        "Пассивті зарядталу",
+        "τ = 1 мс-та жоғарылау: 1 мс-та +12,6 мВ, 2 мс-та +17,3 мВ."
+      ],
+      [
+        "Табалдырықтық салыстыру",
+        "Шартты +15 мВ табалдырықта қысқа кіріс импульс бермейді, ұзағырақ кіріс береді."
+      ]
+    ],
+    "draw": "r28-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-residual-calcium-r29",
+    "published": false,
+    "credit": "Felmy, Neher & Schneggenburger (2003) · doi:10.1016/S0896-6273(03)00085-0",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два сигнала в синапсе",
+      "en": "Two signals at a synapse",
+      "kk": "Синапстағы екі сигнал"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сравните вход и выход одной записи."
+      ],
+      "en": [
+        "Opening scene",
+        "Compare input and output in one recording."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Бір жазбаның кірісі мен шығысын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Два импульса",
+        "Одинаковая форма · 30 мс между ними"
+      ],
+      [
+        "Кальций перед импульсом",
+        "0,10 → 0,18 мкМ"
+      ],
+      [
+        "Выход медиатора",
+        "1,00 → 1,60 условной единицы"
+      ]
+    ],
+    "en": [
+      [
+        "Two spikes",
+        "Matched waveform · 30 ms apart"
+      ],
+      [
+        "Calcium before input",
+        "0.10 → 0.18 µM"
+      ],
+      [
+        "Transmitter release",
+        "1.00 → 1.60 arbitrary units"
+      ]
+    ],
+    "kk": [
+      [
+        "Екі импульс",
+        "Пішіні бірдей · аралығы 30 мс"
+      ],
+      [
+        "Кіріс алдындағы кальций",
+        "0,10 → 0,18 мкМ"
+      ],
+      [
+        "Медиатор бөлінуі",
+        "1,00 → 1,60 шартты бірлік"
+      ]
+    ],
+    "draw": "r28-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m8": {
+    "media": "m08-touch-without-vision-r29",
+    "published": true,
+    "credit": "Veronelli et al. (2014) · doi:10.1016/j.cortex.2014.06.015",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Предмет без зрительной подсказки",
+      "en": "An object out of sight",
+      "kk": "Көзге көрінбейтін зат"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Разберите запись о предметах, которые исследовали на ощупь."
+      ],
+      "en": [
+        "Opening scene",
+        "Review a record about objects explored through touch."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Сипап зерттелген заттар туралы жазбаны қараңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Проба без зрения",
+        "Задания для каждой руки"
+      ],
+      [
+        "Различение",
+        "Тактильное различение сохранено"
+      ],
+      [
+        "Узнавание",
+        "Левая рука: затруднено · правая: сохранено в пробе"
+      ]
+    ],
+    "en": [
+      [
+        "Out-of-sight task",
+        "Each hand tested separately"
+      ],
+      [
+        "Discrimination",
+        "Tactile discrimination preserved"
+      ],
+      [
+        "Recognition",
+        "Left: impaired · right: successful in the task"
+      ]
+    ],
+    "kk": [
+      [
+        "Көрусіз сынама",
+        "Әр қол бөлек тексерілген"
+      ],
+      [
+        "Ажырату",
+        "Сипап ажырату сақталған"
+      ],
+      [
+        "Тану",
+        "Сол қол: қиындаған · оң қол: танылған"
+      ]
+    ],
+    "draw": "r28-m8",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-two-hands-one-task-r29",
+    "published": true,
+    "credit": "Gao et al. (2016) · doi:10.3892/etm.2016.3608",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две руки в одном действии",
+      "en": "Two hands in one action",
+      "kk": "Бір әрекеттегі екі қол"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сравните наблюдение за действием и результат осмотра."
+      ],
+      "en": [
+        "Opening scene",
+        "Compare an observed action with an examination finding."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Бақыланған әрекет пен тексеру нәтижесін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Одевание",
+        "Левая рука выполняет действие"
+      ],
+      [
+        "Ответ правой руки",
+        "Непроизвольное противодействие"
+      ],
+      [
+        "Измеренная сила",
+        "Правая рука 5/5 · правая нога 4/5"
+      ]
+    ],
+    "en": [
+      [
+        "Dressing",
+        "Left hand performs the action"
+      ],
+      [
+        "Right hand response",
+        "Involuntary opposition"
+      ],
+      [
+        "Measured strength",
+        "Right arm 5/5 · right leg 4/5"
+      ]
+    ],
+    "kk": [
+      [
+        "Киіну",
+        "Сол қол әрекетті орындайды"
+      ],
+      [
+        "Оң қол жауабы",
+        "Еріксіз қарсы әрекет"
+      ],
+      [
+        "Өлшенген күш",
+        "Оң қол 5/5 · оң аяқ 4/5"
+      ]
+    ],
+    "draw": "r28-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m12": {
+    "media": "m12-hand-task-contrast-r29",
+    "published": true,
+    "credit": "Two Task-Specific Dystonias in One Hand (2013), case and video caption. https://pmc.ncbi.nlm.nih.gov/articles/PMC3737436/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Кисть в разных задачах",
+      "en": "The hand across tasks",
+      "kk": "Қол әртүрлі тапсырмада"
+    },
+    "intro": {
+      "ru": [
+        "Кисть в разных задачах",
+        "У взрослого менялись движения кисти в повседневных действиях. Сопоставьте наблюдения."
+      ],
+      "en": [
+        "The hand across tasks",
+        "An adult’s hand movements changed across everyday actions. Compare the observations."
+      ],
+      "kk": [
+        "Қол әртүрлі тапсырмада",
+        "Ересек адамның күнделікті әрекеттерінде қол қимылдары өзгерген. Бақылауларды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Письмо",
+        "Необычный захват пера и поза правого запястья, без тремора."
+      ],
+      [
+        "Работа мышью",
+        "При работе правой рукой зарегистрирован тремор правой кисти."
+      ],
+      [
+        "Одна кисть",
+        "Проявления различались по задаче."
+      ]
+    ],
+    "en": [
+      [
+        "Writing",
+        "Abnormal pen grip and right wrist posture, without tremor."
+      ],
+      [
+        "Mouse use",
+        "Right-hand tremor appeared during right-handed mouse use."
+      ],
+      [
+        "Same hand",
+        "The findings differed by task."
+      ]
+    ],
+    "kk": [
+      [
+        "Жазу",
+        "Қалам ұстауы мен оң білезік қалпы өзгерген, тремор болмаған."
+      ],
+      [
+        "Тінтуірмен жұмыс",
+        "Тінтуірді оң қолмен қолданғанда оң қол треморы байқалған."
+      ],
+      [
+        "Бір қол",
+        "Белгілер тапсырмаға қарай өзгерген."
+      ]
+    ],
+    "draw": "r27-m12",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-pause-interval-timing-r29",
+    "published": false,
+    "credit": "Spencer et al. (2003). Disrupted timing of discontinuous but not continuous movements by cerebellar lesions. https://pubmed.ncbi.nlm.nih.gov/12775842/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Один темп, два движения",
+      "en": "One tempo, two movements",
+      "kk": "Бір қарқын, екі қозғалыс"
+    },
+    "intro": {
+      "ru": [
+        "Один темп, два движения",
+        "Сравните готовые записи ритмического движения. Все значения условны."
+      ],
+      "en": [
+        "One tempo, two movements",
+        "Compare saved recordings of rhythmic movement. All values are synthetic."
+      ],
+      "kk": [
+        "Бір қарқын, екі қозғалыс",
+        "Ырғақты қимылдың дайын жазбаларын салыстырыңыз. Барлық мән шартты."
+      ]
+    },
+    "ru": [
+      [
+        "Один ориентир",
+        "Целевой интервал 500 мс."
+      ],
+      [
+        "Без пауз",
+        "490, 500 и 510 мс; среднее 500 мс."
+      ],
+      [
+        "С паузами",
+        "420, 500 и 580 мс; среднее тоже 500 мс."
+      ]
+    ],
+    "en": [
+      [
+        "One target",
+        "Target interval: 500 ms."
+      ],
+      [
+        "Continuous",
+        "490, 500, and 510 ms; mean 500 ms."
+      ],
+      [
+        "With pauses",
+        "420, 500, and 580 ms; mean also 500 ms."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір бағдар",
+        "Мақсатты аралық: 500 мс."
+      ],
+      [
+        "Үзіліссіз",
+        "490, 500 және 510 мс; орташа 500 мс."
+      ],
+      [
+        "Үзіліспен",
+        "420, 500 және 580 мс; орташа мәні де 500 мс."
+      ]
+    ],
+    "draw": "r27-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-stalk-axis-pairs-r29",
+    "published": true,
+    "credit": "Choure & Shahla (2025). Pituitary Stalk Interruption Syndrome: A Case and Literature Review, case, Tables 1–2 and Figures 1–2. https://pmc.ncbi.nlm.nih.gov/articles/PMC11784625/",
+    "excerptPanel": 1,
+    "name": {
+      "ru": "Две строки анализа",
+      "en": "Two lines on a lab report",
+      "kk": "Талдаудағы екі жол"
+    },
+    "intro": {
+      "ru": [
+        "Две строки анализа",
+        "Рассмотрите опубликованные лабораторные данные и сопоставьте пары показателей."
+      ],
+      "en": [
+        "Two lines on a lab report",
+        "Review published laboratory findings and compare paired measurements."
+      ],
+      "kk": [
+        "Талдаудағы екі жол",
+        "Жарияланған зертханалық деректерді қарап, көрсеткіштер жұбын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Свободный T4",
+        "0,41 нг/дл, ниже приведённого диапазона 0,58–1,64."
+      ],
+      [
+        "ТТГ",
+        "10,33 мкМЕ/мл, выше приведённого диапазона 0,28–3,8."
+      ],
+      [
+        "Пара результатов",
+        "ТТГ отдельно не устанавливает уровень нарушения."
+      ]
+    ],
+    "en": [
+      [
+        "Free T4",
+        "0.41 ng/dL, below the reported 0.58–1.64 range."
+      ],
+      [
+        "TSH",
+        "10.33 µIU/mL, above the reported 0.28–3.8 range."
+      ],
+      [
+        "Read the pair",
+        "TSH alone does not establish the level of dysfunction."
+      ]
+    ],
+    "kk": [
+      [
+        "Бос T4",
+        "0,41 нг/дл, берілген 0,58–1,64 ауқымынан төмен."
+      ],
+      [
+        "ТТГ",
+        "10,33 мкХБ/мл, берілген 0,28–3,8 ауқымынан жоғары."
+      ],
+      [
+        "Нәтижелер жұбы",
+        "ТТГ-ның өзі бұзылыс деңгейін анықтамайды."
+      ]
+    ],
+    "draw": "r27-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-specific-reward-revaluation-r29",
+    "published": false,
+    "credit": "Gottfried et al. 2003, doi:10.1126/science.1087919; fictional",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два сигнала",
+      "en": "Two cues",
+      "kk": "Екі белгі"
+    },
+    "intro": {
+      "ru": [
+        "Два сигнала",
+        "Сравните ответы в нескольких условиях учебной модели."
+      ],
+      "en": [
+        "Two cues",
+        "Compare responses across conditions in a teaching model."
+      ],
+      "kk": [
+        "Екі белгі",
+        "Оқу моделіндегі әртүрлі шарттардың жауаптарын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Прогноз",
+        "Символы предсказывают разные исходы."
+      ],
+      [
+        "Ценность",
+        "Один исход стал менее желанным."
+      ],
+      [
+        "Выбор",
+        "Изменился ответ на связанный с ним символ."
+      ]
+    ],
+    "en": [
+      [
+        "Prediction",
+        "Cues predict different outcomes."
+      ],
+      [
+        "Value",
+        "One outcome became less desirable."
+      ],
+      [
+        "Choice",
+        "Response to its associated cue changed."
+      ]
+    ],
+    "kk": [
+      [
+        "Болжам",
+        "Таңбалар әртүрлі нәтижені болжайды."
+      ],
+      [
+        "Құндылық",
+        "Бір нәтиженің ұнамдылығы азайды."
+      ],
+      [
+        "Таңдау",
+        "Сәйкес таңбаға жауап өзгерді."
+      ]
+    ],
+    "draw": "r28-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-context-renewal-model-r29",
+    "published": false,
+    "credit": "Alvarez, Johnson & Grillon 2007, doi:10.1101/lm.493707; fictional",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Сигнал в разных местах",
+      "en": "A cue in different places",
+      "kk": "Әртүрлі ортадағы белгі"
+    },
+    "intro": {
+      "ru": [
+        "Сигнал в разных местах",
+        "Сравните ответы на условный сигнал в нескольких разделах модели."
+      ],
+      "en": [
+        "A cue in different places",
+        "Compare responses to a cue across several model conditions."
+      ],
+      "kk": [
+        "Әртүрлі ортадағы белгі",
+        "Модельдің бірнеше шартында белгіге берілген жауаптарды салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Среда A",
+        "У знака появляется предупреждающий смысл."
+      ],
+      [
+        "Среда B",
+        "Без прежнего исхода реакция ослабевает."
+      ],
+      [
+        "Снова A",
+        "Реакция частично возвращается."
+      ]
+    ],
+    "en": [
+      [
+        "Context A",
+        "The cue acquires a warning meaning."
+      ],
+      [
+        "Context B",
+        "Without its former outcome the response weakens."
+      ],
+      [
+        "Back to A",
+        "Part of the response returns."
+      ]
+    ],
+    "kk": [
+      [
+        "A ортасы",
+        "Белгі ескерту мәнін алады."
+      ],
+      [
+        "B ортасы",
+        "Бұрынғы нәтиже болмаса, жауап әлсірейді."
+      ],
+      [
+        "Қайта A",
+        "Жауап ішінара қайтады."
+      ]
+    ],
+    "draw": "r28-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m18": {
+    "media": "m18-object-width-two-actions-r29",
+    "published": true,
+    "credit": "Whitwell et al. (2015), Vision Research 110:265–276, doi:10.1016/j.visres.2014.08.016",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Два задания с предметом",
+      "en": "Two tasks with an object",
+      "kk": "Затпен екі тапсырма"
+    },
+    "intro": {
+      "ru": [
+        "Два задания с предметом",
+        "Сравните условия заданий в опубликованном наблюдении."
+      ],
+      "en": [
+        "Two tasks with an object",
+        "Compare task conditions in a published case."
+      ],
+      "kk": [
+        "Затпен екі тапсырма",
+        "Жарияланған жағдайдағы тапсырма шарттарын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Оценка",
+        "Ширина предмета оценивалась неточно."
+      ],
+      [
+        "Захват",
+        "Раскрытие пальцев зависело от ширины."
+      ],
+      [
+        "Без зрительного контроля",
+        "Связь ширины с захватом сохранялась."
+      ]
+    ],
+    "en": [
+      [
+        "Estimation",
+        "Object width was poorly estimated."
+      ],
+      [
+        "Grasp",
+        "Hand aperture depended on width."
+      ],
+      [
+        "No online vision",
+        "Width-dependent grasp scaling persisted."
+      ]
+    ],
+    "kk": [
+      [
+        "Бағалау",
+        "Зат ені дәл бағаланбаған."
+      ],
+      [
+        "Ұстау",
+        "Саусақ аралығы енге тәуелді болған."
+      ],
+      [
+        "Қимыл кезінде көрмей",
+        "Ұстаудың енге тәуелділігі сақталған."
+      ]
+    ],
+    "draw": "r28-m18",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-tactile-extinction-pair-r29",
+    "published": true,
+    "credit": "Làdavas & Farnè (2004), individual observation, doi:10.1016/j.jphysparis.2004.03.007",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Один сигнал или два?",
+      "en": "One signal or two?",
+      "kk": "Бір сигнал ма, екеу ме?"
+    },
+    "intro": {
+      "ru": [
+        "Один сигнал или два?",
+        "Сопоставьте условия предъявления сигналов в опубликованном наблюдении."
+      ],
+      "en": [
+        "One signal or two?",
+        "Compare signal conditions in a published case."
+      ],
+      "kk": [
+        "Бір сигнал ма, екеу ме?",
+        "Жарияланған жағдайдағы сигнал беру шарттарын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Один сигнал",
+        "Слева обнаружено 90% одиночных касаний."
+      ],
+      [
+        "Два сигнала",
+        "При одновременном касании справа слева замечено 29%."
+      ],
+      [
+        "Разность",
+        "Обнаружение слева снизилось на 61 процентный пункт."
+      ]
+    ],
+    "en": [
+      [
+        "Single touch",
+        "90% of left touches were detected alone."
+      ],
+      [
+        "Two touches",
+        "With concurrent right touch, 29% of left touches were detected."
+      ],
+      [
+        "Difference",
+        "Left detection fell by 61 percentage points."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір белгі",
+        "Сол жақтағы жеке жанасудың 90%-ы анықталған."
+      ],
+      [
+        "Екі белгі",
+        "Оң жақта қатар жанасқанда сол жақ жанасуының 29%-ы анықталған."
+      ],
+      [
+        "Айырма",
+        "Сол жақты анықтау 61 пайыздық тармаққа төмендеген."
+      ]
+    ],
+    "draw": "r29-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m20": {
+    "media": "m20-two-temporal-fields-r29",
+    "published": true,
+    "credit": "Non-functioning Pituitary Macroadenoma Resection in Twin Pregnancy: A Case Report (2023)",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Карта полей зрения",
+      "en": "A visual field map",
+      "kk": "Көру өрісінің картасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В опубликованном наблюдении сопоставлены функциональная карта и МРТ."
+      ],
+      "en": [
+        "Opening",
+        "The published case compares a functional map with MRI."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған жағдайда қызмет картасы МРТ-мен салыстырылады."
+      ]
+    },
+    "ru": [
+      [
+        "Оба глаза",
+        "На периметрии отмечено выпадение височных половин поля обоих глаз."
+      ],
+      [
+        "Проекция",
+        "Описан височный дефект с обеих сторон."
+      ],
+      [
+        "Выраженность",
+        "Индекс поля зрения: справа 44%, слева 34%."
+      ]
+    ],
+    "en": [
+      [
+        "Both eyes",
+        "Perimetry showed temporal field loss in both eyes."
+      ],
+      [
+        "Projection",
+        "The report describes temporal loss on both sides."
+      ],
+      [
+        "Severity comparison",
+        "Visual field index: right 44%, left 34%."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі көз",
+        "Периметрия екі көздің де самай жақ көру өрісі жоғалғанын көрсетті."
+      ],
+      [
+        "Проекция",
+        "Есепте екі жақты самай өрісі ақауы сипатталған."
+      ],
+      [
+        "Айқындықты салыстыру",
+        "Көру өрісінің индексі: оң жақта 44%, сол жақта 34%."
+      ]
+    ],
+    "draw": "r28-m20",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m21": {
+    "media": "m21-spoken-written-dissociation-r29",
+    "published": true,
+    "credit": "I Can Hear the Noise, But Not the Voice: A Case of Bilateral Sylvian Fissure Infarct (2011)",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два способа предъявления",
+      "en": "Two ways of presenting language",
+      "kk": "Тілді ұсынудың екі тәсілі"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "В опубликованном случае описаны результаты нескольких языковых и слуховых заданий."
+      ],
+      "en": [
+        "Opening",
+        "A published case reports several language and hearing tasks."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Жарияланған жағдайда бірнеше тілдік және есту тапсырмасының нәтижелері берілген."
+      ]
+    },
+    "ru": [
+      [
+        "Устная речь",
+        "Понимание и повторение услышанной речи были нарушены."
+      ],
+      [
+        "Письменная речь",
+        "Чтение и письмо были сохранены."
+      ],
+      [
+        "Самостоятельная речь",
+        "Некоторые компоненты спонтанной речи сохранялись."
+      ]
+    ],
+    "en": [
+      [
+        "Spoken language",
+        "Understanding and repeating heard speech were impaired."
+      ],
+      [
+        "Written language",
+        "Reading and writing were preserved."
+      ],
+      [
+        "Spontaneous speech",
+        "Some aspects of spontaneous speech were preserved."
+      ]
+    ],
+    "kk": [
+      [
+        "Ауызша сөйлеу",
+        "Естіген сөзді түсіну мен қайталау бұзылған."
+      ],
+      [
+        "Жазбаша тіл",
+        "Оқу және жазу сақталған."
+      ],
+      [
+        "Өздігінен сөйлеу",
+        "Өздігінен сөйлеудің кейбір құрамдастары сақталған."
+      ]
+    ],
+    "draw": "r28-m21",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-pupil-two-timescales-r29",
+    "published": false,
+    "credit": "Pupillary dilation lag is intermittently present in patients with a stable oculosympathetic defect (2007), PMID 17386292",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Две записи зрачков",
+      "en": "Two pupil recordings",
+      "kk": "Қарашықтың екі жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало",
+        "На экране два ряда показаний модели зрачков."
+      ],
+      "en": [
+        "Opening",
+        "The display shows two rows of simulated pupil measurements."
+      ],
+      "kk": [
+        "Бастапқы көрініс",
+        "Экранда қарашық өлшемдерінің екі модельдік қатары бар."
+      ]
+    },
+    "ru": [
+      [
+        "Светлая фаза",
+        "При освещении оба зрачка сужаются с 4 до 3 мм."
+      ],
+      [
+        "Ранний ответ",
+        "Через 5 с темноты левый зрачок 3,5 мм, правый 4,5 мм."
+      ],
+      [
+        "Поздний ответ",
+        "Через 15 с темноты левый диаметр 4,7 мм, правый 5,0 мм."
+      ]
+    ],
+    "en": [
+      [
+        "Light phase",
+        "In light both pupils constrict from 4 to 3 mm."
+      ],
+      [
+        "Early response",
+        "At 5 s in darkness the left pupil is 3.5 mm and the right is 4.5 mm."
+      ],
+      [
+        "Later response",
+        "After 15 s in darkness the left pupil is 4.7 mm and the right 5.0 mm."
+      ]
+    ],
+    "kk": [
+      [
+        "Жарық кезеңі",
+        "Жарықта екі қарашық та 4-тен 3 мм-ге тарылады."
+      ],
+      [
+        "Ерте жауап",
+        "Қараңғыда 5 с өткенде сол қарашық 3,5 мм, оң жақ 4,5 мм."
+      ],
+      [
+        "Кеш жауап",
+        "Қараңғыда 15 с өткенде сол диаметр 4,7 мм, оң жақ 5,0 мм."
+      ]
+    ],
+    "draw": "r28-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-verbal-span-dissociation-r29",
+    "published": true,
+    "credit": "Shallice & Warrington (1970) · doi:10.1080/00335557043000203",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Короткий список и долгая память",
+      "en": "A short list and lasting memory",
+      "kk": "Қысқа тізім және ұзақ мерзімді жад"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В статье одного участника проверяли несколько способов работы со словами. Сопоставьте, что измеряло каждое задание."
+      ],
+      "en": [
+        "The opening scene",
+        "A paper examined several verbal tasks in one participant. Compare what each task measured."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Мақалада бір қатысушыға бірнеше сөз тапсырмасы берілген. Әр тапсырманың нені өлшегенін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Мгновенное удержание",
+        "Словесный объём кратковременной памяти был резко снижен."
+      ],
+      [
+        "Два результата",
+        "Резко сниженный словесный объём сочетался с нормальными результатами проверенных задач долгой памяти."
+      ],
+      [
+        "Граница вывода",
+        "Один случай расходится с простой схемой общей обязательной системы; он не картирует зоны мозга и не доказывает единственную модель."
+      ]
+    ],
+    "en": [
+      [
+        "Immediate retention",
+        "Immediate verbal span was markedly reduced."
+      ],
+      [
+        "Two findings",
+        "Markedly reduced verbal span coexisted with normal performance on the long-term tasks administered."
+      ],
+      [
+        "Limit of inference",
+        "One case challenges a simple obligatory common system; it does not map brain areas or prove a unique model."
+      ]
+    ],
+    "kk": [
+      [
+        "Дереу есте ұстау",
+        "Қысқа мерзімді сөздік жад көлемі айқын төмен болды."
+      ],
+      [
+        "Екі нәтиже",
+        "Сөздік жад көлемінің айқын төмендеуі тексерілген ұзақ мерзімді жад тапсырмаларының қалыпты нәтижесімен қатар байқалды."
+      ],
+      [
+        "Қорытынды шегі",
+        "Бір жағдай қарапайым ортақ міндетті жүйе үлгісіне сай келмейді; ол ми аймақтарын картаға түсірмейді және жалғыз үлгіні дәлелдемейді."
+      ]
+    ],
+    "draw": "r28-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-rem-tone-timing-r29",
+    "published": false,
+    "credit": "Schenck et al. (1986) · doi:10.1093/sleep/9.2.293",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Движение и стадия сна",
+      "en": "Movement and sleep stage",
+      "kk": "Қимыл және ұйқы кезеңі"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране условные дорожки ночной записи. Сопоставьте время физиологических и поведенческих событий."
+      ],
+      "en": [
+        "The opening scene",
+        "The display shows simulated overnight traces. Compare the timing of physiological and behavioral events."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Экранда түнгі жазбаның шартты жолақтары бар. Физиологиялық және мінез-құлық оқиғаларының уақытын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Три типа сигналов",
+        "Метки стадии, мышечный тонус и наблюдаемое движение — разные дорожки."
+      ],
+      [
+        "Совпадение во времени",
+        "В окне, отнесённом к REM, мышечная активность держится дольше краткого всплеска и совпадает с движением."
+      ],
+      [
+        "Предел вывода",
+        "Совпадение стадии, тонуса и движения иллюстрирует связанный с REM механизм; модель не даёт диагноза, причины или прогноза."
+      ]
+    ],
+    "en": [
+      [
+        "Three signal types",
+        "Sleep stage, muscle tone and observed movement are separate traces."
+      ],
+      [
+        "Timed coincidence",
+        "In a simulated REM window, muscle activity outlasts a brief twitch and overlaps movement."
+      ],
+      [
+        "Limit of inference",
+        "Co-occurring stage, tone and movement illustrate a REM-related mechanism; the simulation supplies no diagnosis, cause or forecast."
+      ]
+    ],
+    "kk": [
+      [
+        "Сигналдың үш түрі",
+        "Ұйқы кезеңі, бұлшықет тонусы және байқалған қозғалыс — бөлек жолақтар."
+      ],
+      [
+        "Уақыт бойынша сәйкестік",
+        "Шартты REM терезесінде бұлшықет белсенділігі қысқа жиырылудан ұзағырақ және қозғалыспен сәйкеседі."
+      ],
+      [
+        "Қорытынды шегі",
+        "Кезең, тонус және қозғалыс сәйкестігі REM-мен байланысты механизмді мысалдайды; модель диагноз, себеп немесе болжам бермейді."
+      ]
+    ],
+    "draw": "r28-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-practice-order-r29",
+    "published": false,
+    "credit": "Shea & Morgan (1979) · doi:10.1037/0278-7393.5.2.179",
+    "excerptPanel": 2,
+    "name": {
+      "ru": "Порядок практики и перенос",
+      "en": "Practice order and transfer",
+      "kk": "Жаттығу реті және дағдыны тасымалдау"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Виртуальная лаборатория сравнивает две последовательности упражнений. Позже доступны отдельные проверки."
+      ],
+      "en": [
+        "The opening scene",
+        "A virtual laboratory compares two practice schedules. Separate tests are available later."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Виртуалды зертхана жаттығудың екі ретін салыстырады. Кейін бөлек тексерулер қолжетімді."
+      ]
+    },
+    "ru": [
+      [
+        "Порядок упражнений",
+        "Задания и число повторений одинаковы; меняется последовательность."
+      ],
+      [
+        "После паузы",
+        "В конце упражнения верны 16/20 и 12/20, после паузы без подсказок — 11/20 и 15/20. Числа вымышлены."
+      ],
+      [
+        "После практики и на новой задаче",
+        "Хорошее текущее выполнение не всегда предсказывает удержание или перенос; результаты одной модели не предписывают универсальный режим."
+      ]
+    ],
+    "en": [
+      [
+        "Practice order",
+        "Activities and repetitions match; their order changes."
+      ],
+      [
+        "After the delay",
+        "End-of-practice accuracy is 16/20 and 12/20; after a delay with no cues it is 11/20 and 15/20. Values are fictional."
+      ],
+      [
+        "After practice and on a new task",
+        "Strong immediate performance need not predict retention or transfer; the simulation does not prescribe a universal schedule."
+      ]
+    ],
+    "kk": [
+      [
+        "Жаттығу реті",
+        "Тапсырмалар мен қайталау саны бірдей; реті өзгереді."
+      ],
+      [
+        "Үзілістен кейін",
+        "Жаттығу соңында 16/20 және 12/20, үзілістен кейін ишарасыз 11/20 және 15/20 дұрыс. Сандар ойдан шығарылған."
+      ],
+      [
+        "Жаттығудан кейін және жаңа тапсырмада",
+        "Ағымдағы жақсы нәтиже сақталу не жаңа тапсырмаға тасымалды міндетті түрде болжамайды; симуляция әмбебап режим ұсынбайды."
+      ]
+    ],
+    "draw": "r29-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

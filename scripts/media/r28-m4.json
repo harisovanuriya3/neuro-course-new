@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "ramp-threshold-r28",
+  "stageId": "vp-04-ramp-threshold-r28-criterion",
+  "media": "m04-ramp-threshold-r28",
+  "draw": "r28-m4",
+  "published": false,
+  "credit": "Azouz & Gray (2000) · doi:10.1073/pnas.130200797",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две траектории напряжения",
+    "en": "Two voltage trajectories",
+    "kk": "Кернеудің екі траекториясы"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Сравните, что происходит до первого импульса."
+    ],
+    "en": [
+      "Opening scene",
+      "Compare what happens before the first spike."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Алғашқы импульске дейін не болатынын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Общий старт",
+      "−70 мВ"
+    ],
+    [
+      "Быстрый подъём",
+      "8 мВ/мс · начало при −54 мВ"
+    ],
+    [
+      "Медленный подъём",
+      "0,8 мВ/мс · начало при −48 мВ"
+    ]
+  ],
+  "en": [
+    [
+      "Matched start",
+      "−70 mV"
+    ],
+    [
+      "Fast ramp",
+      "8 mV/ms · onset at −54 mV"
+    ],
+    [
+      "Slow ramp",
+      "0.8 mV/ms · onset at −48 mV"
+    ]
+  ],
+  "kk": [
+    [
+      "Бірдей басталу",
+      "−70 мВ"
+    ],
+    [
+      "Тез көтерілу",
+      "8 мВ/мс · −54 мВ-та басталады"
+    ],
+    [
+      "Баяу көтерілу",
+      "0,8 мВ/мс · −48 мВ-та басталады"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения условны.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән шартты."
+  }
+}

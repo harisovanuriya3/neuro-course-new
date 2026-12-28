@@ -1,0 +1,75 @@
+{
+  "moduleId": 22,
+  "caseId": "upright-pulse-wave-r27",
+  "stageId": "vp-22-upright-pulse-wave-r27-posture",
+  "media": "m22-upright-pulse-wave-r27",
+  "published": true,
+  "credit": "Zundel MT, Pattyn M, Chelimsky TC, Riess ML (2015). Arterial flow waveforms, vascular tone, and chronic fatigue: a case report. Auton Neurosci 190:58–60. doi:10.1016/j.autneu.2015.03.003; PMC4987085.",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Записи в разных положениях",
+    "en": "Recordings across positions",
+    "kk": "Әртүрлі қалыптағы жазбалар"
+  },
+  "intro": {
+    "ru": [
+      "Разбор наблюдения",
+      "У взрослого сравнили записи кровообращения в разных положениях тела."
+    ],
+    "en": [
+      "Case review",
+      "An adult’s cardiovascular recordings were compared across body positions."
+    ],
+    "kk": [
+      "Жағдайды талдау",
+      "Ересек адамның дене қалпы әртүрлі кездегі қанайналым жазбалары салыстырылған."
+    ]
+  },
+  "ru": [
+    [
+      "Лёжа",
+      "ЧСС 74 уд/мин; АД 130/72 мм рт. ст."
+    ],
+    [
+      "В вертикальном положении",
+      "ЧСС достигла 100 уд/мин; монитор не выявил изменения АД."
+    ],
+    [
+      "Два показателя",
+      "ЧСС выросла на 26 уд/мин без обнаруженного изменения АД."
+    ]
+  ],
+  "en": [
+    [
+      "Supine",
+      "Heart rate 74 bpm; BP 130/72 mmHg."
+    ],
+    [
+      "Upright",
+      "Heart rate reached 100 bpm; BP monitoring detected no change."
+    ],
+    [
+      "Two measurements",
+      "Heart rate rose by 26 bpm without a detected BP change."
+    ]
+  ],
+  "kk": [
+    [
+      "Жатқанда",
+      "Жүрек соғу жиілігі 74 рет/мин; артериялық қысым 130/72 мм сын. бағ."
+    ],
+    [
+      "Тік қалыпта",
+      "Жүрек соғу жиілігі 100 рет/мин-қа жеткен; монитор қысым өзгерісін анықтамаған."
+    ],
+    [
+      "Екі өлшем",
+      "Қысым өзгерісі анықталмай, жүрек соғу жиілігі 26 рет/мин-қа артқан."
+    ]
+  ],
+  "note": {
+    "ru": "Запись из одного опубликованного наблюдения, не инструкция к действию.",
+    "en": "Recording from a single published case, not instructions to perform a test.",
+    "kk": "Бір жарияланған жағдайдың жазбасы, сынақты орындауға нұсқау емес."
+  }
+}

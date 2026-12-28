@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "cough-on-cue",
+  "stageId": "vp-7-cough-on-cue-swallow",
+  "media": "m07-cough-on-cue-r51",
+  "draw": "clinic-m7",
+  "published": false,
+  "credit": "Smith Hammond et al., Predicting aspiration in patients with ischemic stroke (2009) · https://pubmed.ncbi.nlm.nih.gov/19017886/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Кашель по команде",
+    "en": "Cough on cue",
+    "kk": "Нұсқаумен жөтелу"
+  },
+  "intro": {
+    "ru": [
+      "Кашель по команде",
+      "72-летний мужчина после инсульта иногда говорит о «влажном» голосе после еды. Он способен сильно кашлянуть по просьбе, но это не отвечает на все вопросы о глотании."
+    ],
+    "en": [
+      "Cough on cue",
+      "A 72-year-old man after stroke sometimes notices a wet voice after eating. He can produce a strong cough on cue, but that does not settle the swallowing evaluation."
+    ],
+    "kk": [
+      "Нұсқаумен жөтелу",
+      "72 жастағы ер адам инсульттен кейін ас ішкен соң кейде дауысы «ылғалды» шығатынын айтады. Нұсқаумен күшті жөтеле алады, бірақ бұл жұтуды толық бағаламайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "После еды",
+      "Пациент не ощущает удушья, но близкий замечает изменение голоса. Кашель во время этих эпизодов не отмечен."
+    ],
+    [
+      "Произвольная проба",
+      "Кашель по команде даёт отчётливый быстрый воздушный выброс."
+    ],
+    [
+      "Инструментальный эпизод",
+      "При проведённой специалистом видеопробе глотания материал наблюдали ниже голосовых складок. Немедленного кашля не было."
+    ]
+  ],
+  "en": [
+    [
+      "After eating",
+      "He reports no choking, but a relative notices a voice change. No cough was noted during these events."
+    ],
+    [
+      "Voluntary task",
+      "A commanded cough produces a clear rapid expiratory burst."
+    ],
+    [
+      "Instrumental event",
+      "During clinician-performed swallow imaging, material moved below the vocal folds. No immediate cough occurred."
+    ]
+  ],
+  "kk": [
+    [
+      "Тамақтан кейін",
+      "Пациент тұншығуды сезбейді, жақыны дауыс өзгерісін байқайды. Сол сәттерде жөтел тіркелмеген."
+    ],
+    [
+      "Ерікті сынақ",
+      "Нұсқаумен жөтелгенде ауа тез әрі айқын шығады."
+    ],
+    [
+      "Аспаптық эпизод",
+      "Маман жүргізген бейнежұту сынағында зат дауыс қатпарынан төмен өткен. Дереу жөтел болмаған."
+    ]
+  ]
+}

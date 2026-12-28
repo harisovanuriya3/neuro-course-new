@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "fear-in-a-posture",
+  "stageId": "vp-17-fear-in-a-posture-replicate",
+  "media": "m17-fear-in-a-posture-r52",
+  "draw": "clinic-m17",
+  "published": true,
+  "credit": "Atkinson, Heberlein & Adolphs (2007), Spared ability to recognise fear from static and moving whole-body cues following bilateral amygdala damage · https://pubmed.ncbi.nlm.nih.gov/17561172/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "О чём говорит поза?",
+    "en": "What does a posture say?",
+    "kk": "Дене қалпы не айтады?"
+  },
+  "intro": {
+    "ru": [
+      "О чём говорит поза?",
+      "В опубликованной истории пациентке с двусторонним поражением миндалины предложили определить эмоции по позам и движениям тела."
+    ],
+    "en": [
+      "What does a posture say?",
+      "A published case tested emotion recognition from body postures and movements in a patient with bilateral amygdala damage."
+    ],
+    "kk": [
+      "Дене қалпы не айтады?",
+      "Жарияланған жағдайда екіжақты бадамша зақымы бар пациент дене қалпы мен қозғалысынан эмоцияны тануға тексерілді."
+    ]
+  },
+  "note": {
+    "ru": "Краткий учебный разбор опубликованного наблюдения.",
+    "en": "A brief teaching adaptation of a published case.",
+    "kk": "Жарияланған жағдайдың қысқа оқу талдауы."
+  },
+  "ru": [
+    [
+      "Известная трудность",
+      "У первой пациентки ранее показали трудность распознавания страха по лицу."
+    ],
+    [
+      "Два вида телесных сигналов",
+      "Авторы сравнили статичные позы и два набора движений."
+    ],
+    [
+      "Второй участник",
+      "У другого обследованного поражение также было двусторонним и ограничено миндалиной; распознавание страха по телу сохранялось."
+    ]
+  ],
+  "en": [
+    [
+      "A known impairment",
+      "The first patient had documented difficulty identifying fear from faces."
+    ],
+    [
+      "Two body cue formats",
+      "Investigators used still postures and two sets of body movements."
+    ],
+    [
+      "Second participant",
+      "A second participant's bilateral damage was confined to the amygdala, and recognition of fear from the body was also preserved."
+    ]
+  ],
+  "kk": [
+    [
+      "Белгілі қиындық",
+      "Бірінші пациентте беттен қорқынышты тану қиындығы бұрын көрсетілген."
+    ],
+    [
+      "Дене белгісінің екі пішіні",
+      "Авторлар тұрақты қалып пен қозғалыстың екі жиынын қолданды."
+    ],
+    [
+      "Екінші қатысушы",
+      "Екінші қатысушыда екіжақты зақым бадамшамен шектелді, денеден қорқынышты тану да сақталды."
+    ]
+  ]
+}

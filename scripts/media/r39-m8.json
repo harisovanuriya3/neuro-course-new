@@ -1,0 +1,76 @@
+{
+  "moduleId": 8,
+  "caseId": "the-faded-red-sign",
+  "stageId": "vp-8-the-faded-red-sign-timing",
+  "media": "m08-the-faded-red-sign-r39",
+  "draw": "r29-m8",
+  "published": false,
+  "credit": "Halliday, McDonald & Mushin (1972), Delayed visual evoked response in optic neuritis · DOI 10.1016/S0140-6736(72)91155-5 · https://pubmed.ncbi.nlm.nih.gov/4112367/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Выцветшая вывеска",
+    "en": "The Faded Sign",
+    "kk": "Өңі кеткен маңдайша"
+  },
+  "intro": {
+    "ru": [
+      "Выцветшая вывеска",
+      "Вымышленная пациентка, 33 года, после эпизода боли за левым глазом и затуманенного зрения снова читает мелкие буквы. Красная вывеска левым глазом всё ещё кажется бледнее."
+    ],
+    "en": [
+      "The Faded Sign",
+      "A fictional 33-year-old patient can read small print again after an episode of pain behind her left eye and blurred vision. A red sign still looks paler to the left eye."
+    ],
+    "kk": [
+      "Өңі кеткен маңдайша",
+      "Ойдан шығарылған 33 жастағы пациент сол көзінің артындағы ауырсыну мен бұлыңғыр көруден кейін ұсақ әріпті қайта оқиды. Сол көзіне қызыл маңдайша әлі солғындау көрінеді."
+    ]
+  },
+  "ru": [
+    [
+      "После эпизода",
+      "Мелкие буквы снова читаются обоими глазами по очереди."
+    ],
+    [
+      "Цвет",
+      "Красный цвет субъективно бледнее слева."
+    ],
+    [
+      "Время коркового ответа",
+      "Пик слева 132 мс, справа 104 мс: разница 28 мс в вымышленной карте."
+    ]
+  ],
+  "en": [
+    [
+      "After the episode",
+      "Small print can again be read with either eye separately."
+    ],
+    [
+      "Colour",
+      "Red appears paler to the left eye."
+    ],
+    [
+      "Cortical response timing",
+      "Left peak 132 ms, right 104 ms: a 28 ms difference in the fictional chart."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизодтан кейін",
+      "Ұсақ әріпті екі көзбен де кезек оқи алады."
+    ],
+    [
+      "Түс",
+      "Сол көзге қызыл түс солғындау көрінеді."
+    ],
+    [
+      "Қыртыстық жауап уақыты",
+      "Ойдан шығарылған картада сол шың 132 мс, оң шың 104 мс: айырма 28 мс."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

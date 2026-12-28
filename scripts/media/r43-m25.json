@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "vp42plus-m25-01",
+  "stageId": "vp-25-vp42plus-m25-01-compare",
+  "media": "m25-vp42plus-m25-01-r43",
+  "draw": "clinic-m25",
+  "published": false,
+  "credit": "Altenmüller et al. (2009), Neural reorganization underlies improvement in stroke-induced motor dysfunction by music-supported therapy. DOI 10.1111/j.1749-6632.2009.04580.x · https://pubmed.ncbi.nlm.nih.gov/19673814/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Клавиша и пуговица",
+    "en": "A key and a button",
+    "kk": "Перне мен түйме"
+  },
+  "intro": {
+    "ru": [
+      "Клавиша и пуговица",
+      "После инсульта 59-летней женщине трудно управлять пальцами правой руки. В центре реабилитации проверяют, что именно изменилось после тренировки."
+    ],
+    "en": [
+      "A key and a button",
+      "After a stroke, a fictional 59-year-old woman struggles to control her right fingers. The rehabilitation team checks what changed after practice."
+    ],
+    "kk": [
+      "Перне мен түйме",
+      "Инсульттен кейін ойдан шығарылған 59 жастағы әйелдің оң саусақтарын басқаруы қиындады. Оңалту тобы жаттығудан кейін не өзгергенін тексереді."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Цель пациентки",
+      "Одежду трудно застёгивать правой рукой, хотя крупный предмет ладонь удерживает."
+    ],
+    [
+      "Контроль одинакового темпа",
+      "После практики меньше ошибочных попаданий в соседнюю клавишу."
+    ],
+    [
+      "Задача без клавиш",
+      "Число застёгнутых пуговиц за одинаковое время не изменилось."
+    ]
+  ],
+  "en": [
+    [
+      "The patient's goal",
+      "She struggles with buttons on the right, although she can hold a large object."
+    ],
+    [
+      "Keeping the comparison at the same pace",
+      "After practice, fewer presses hit a neighboring key."
+    ],
+    [
+      "A task without keys",
+      "The number of buttons fastened in a fixed time did not change."
+    ]
+  ],
+  "kk": [
+    [
+      "Пациенттің мақсаты",
+      "Оң қолымен түйме салу қиын, бірақ алақанымен ірі зат ұстай алады."
+    ],
+    [
+      "Бірдей қарқындағы бақылау",
+      "Жаттығудан кейін көрші пернені қате басу азайды."
+    ],
+    [
+      "Пернесіз тапсырма",
+      "Бірдей уақытта салынған түйме саны өзгермеді."
+    ]
+  ]
+}

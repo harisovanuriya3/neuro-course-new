@@ -1,0 +1,1024 @@
+{
+  "m1": {
+    "media": "m01-breathless-after-shoulder-pain-r44",
+    "published": true,
+    "credit": "Nardone et al. Respiratory weakness in neuralgic amyotrophy; second case. · https://pubmed.ncbi.nlm.nih.gov/11076007/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Труднее дышать лёжа",
+      "en": "Breathless when lying down",
+      "kk": "Жатқанда тыныс алу қиындайды"
+    },
+    "intro": {
+      "ru": [
+        "Труднее дышать лёжа",
+        "После сильной боли в области шеи и плеча человек замечает, что в некоторых положениях дышать труднее."
+      ],
+      "en": [
+        "Breathless when lying down",
+        "After severe neck and shoulder pain, breathing becomes harder in some positions."
+      ],
+      "kk": [
+        "Жатқанда тыныс алу қиындайды",
+        "Мойын мен иық қатты ауырғаннан соң кей қалыпта тыныс алу қиындайды."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба",
+        "Возникли одышка при небольшой нагрузке и ортопноэ."
+      ],
+      [
+        "Связь во времени",
+        "Сильная боль в шее и правом плече предшествовала одышке."
+      ],
+      [
+        "Снимок",
+        "Рентгенография показала поднятие диафрагмы."
+      ]
+    ],
+    "en": [
+      [
+        "Complaint",
+        "Breathlessness on mild exertion and orthopnea developed."
+      ],
+      [
+        "Temporal relationship",
+        "Severe neck and right shoulder pain preceded dyspnea."
+      ],
+      [
+        "Imaging",
+        "Chest radiography showed an elevated diaphragm."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым",
+        "Жеңіл күште ентігу және жатқанда тыныс қиындауы басталды."
+      ],
+      [
+        "Уақыт байланысы",
+        "Мойын мен оң иықтағы қатты ауырсыну ентігуден бұрын болған."
+      ],
+      [
+        "Бейне",
+        "Рентген көкеттің жоғары тұрғанын көрсетті."
+      ]
+    ],
+    "draw": "clinic-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-two-bright-mri-spots-r44",
+    "published": false,
+    "credit": "Eastwood et al. (2003), Quantitative Assessment of the Time Course of Infarct Signal Intensity on Diffusion-Weighted Images · https://pmc.ncbi.nlm.nih.gov/articles/PMC8148666/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два ярких участка на МРТ",
+      "en": "Two bright areas on MRI",
+      "kk": "МРТ-дағы екі ашық аймақ"
+    },
+    "intro": {
+      "ru": [
+        "Два ярких участка на МРТ",
+        "Вымышленному пациенту, 71 год, разбирают МРТ после внезапной слабости правой кисти."
+      ],
+      "en": [
+        "Two bright areas on MRI",
+        "A fictional 71-year-old has MRI reviewed after sudden right-hand weakness."
+      ],
+      "kk": [
+        "МРТ-дағы екі ашық аймақ",
+        "Ойдан шығарылған 71 жастағы пациенттің оң қолы кенет әлсізденгеннен кейін МРТ-сы талданады."
+      ]
+    },
+    "ru": [
+      [
+        "Время и сторона",
+        "Правая кисть ослабла внезапно; более ранняя запись осмотра такой слабости не описывает."
+      ],
+      [
+        "Одна яркая серия",
+        "Участок около левой моторной зоны и старый задний участок яркие на DWI."
+      ],
+      [
+        "Карта диффузии",
+        "ADC снижен только в переднем участке. Задний участок яркий и на T2."
+      ]
+    ],
+    "en": [
+      [
+        "Time and side",
+        "The right hand became weak abruptly; an earlier examination did not record that weakness."
+      ],
+      [
+        "One bright sequence",
+        "An area near left motor cortex and an older posterior area are bright on DWI."
+      ],
+      [
+        "Diffusion map",
+        "ADC is reduced only anteriorly. The posterior area is also bright on T2."
+      ]
+    ],
+    "kk": [
+      [
+        "Уақыт пен жақ",
+        "Оң қол кенет әлсіреді; ертерек тексеруде мұндай әлсіздік жазылмаған."
+      ],
+      [
+        "Бір ашық серия",
+        "Сол қозғалыс аймағы маңы және артқы бұрынғы аймақ DWI-да ашық."
+      ],
+      [
+        "Диффузия картасы",
+        "ADC тек алдыңғы аймақта төмен. Артқы аймақ T2-де де ашық."
+      ]
+    ],
+    "draw": "clinic-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-hiccups-with-a-medullary-lesion-r44",
+    "published": false,
+    "credit": "Shosha et al. Area postrema syndrome: Frequency, criteria, and severity in AQP4-IgG-positive NMOSD. · https://pubmed.ncbi.nlm.nih.gov/30258024/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Упорная икота и тошнота",
+      "en": "Persistent hiccups and nausea",
+      "kk": "Тоқтамайтын ықылық пен жүрек айнуы"
+    },
+    "intro": {
+      "ru": [
+        "Упорная икота и тошнота",
+        "У 31-летней женщины несколько дней сохраняются икота и рвота. Первичное обследование живота не выявило объяснения."
+      ],
+      "en": [
+        "Persistent hiccups and nausea",
+        "A 31-year-old has several days of hiccups and vomiting. The initial abdominal assessment has not explained them."
+      ],
+      "kk": [
+        "Тоқтамайтын ықылық пен жүрек айнуы",
+        "31 жастағы әйел бірнеше күн ықылықтап, құсады. Іш қуысының алғашқы тексеруі себеп таппады."
+      ]
+    },
+    "ru": [
+      [
+        "Начальные жалобы",
+        "Икота и рвота сохраняются несколько дней."
+      ],
+      [
+        "Сопоставление",
+        "Первичного объяснения в брюшной полости не найдено."
+      ],
+      [
+        "МРТ",
+        "Очаг в дорсальной части продолговатого мозга."
+      ]
+    ],
+    "en": [
+      [
+        "Initial complaints",
+        "Hiccups and vomiting persist for days."
+      ],
+      [
+        "Comparison",
+        "No abdominal explanation is found at initial assessment."
+      ],
+      [
+        "MRI",
+        "A dorsal medullary lesion is seen."
+      ]
+    ],
+    "kk": [
+      [
+        "Бастапқы шағымдар",
+        "Ықылық пен құсу бірнеше күн сақталды."
+      ],
+      [
+        "Салыстыру",
+        "Алғашқы тексеруде іш қуысы себебі табылмаған."
+      ],
+      [
+        "МРТ",
+        "Сопақша мидың дорсалдық бөлігінде ошақ."
+      ]
+    ],
+    "draw": "clinic-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-vp42plus-m04-03-r44",
+    "published": true,
+    "credit": "Lucchiari et al. (2013), Clinical evaluation and cellular electrophysiology of a recessive CLCN1 patient. J Physiol Pharmacol 64(5):669–678 · https://pubmed.ncbi.nlm.nih.gov/24304580/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Первые шаги самые трудные",
+      "en": "The first steps are hardest",
+      "kk": "Алғашқы қадамдар ең қиын"
+    },
+    "intro": {
+      "ru": [
+        "Первые шаги самые трудные",
+        "У 32-летней пациентки с детства нарастала мышечная скованность. Особенно трудно начать движение после покоя."
+      ],
+      "en": [
+        "The first steps are hardest",
+        "A published case describes a 32-year-old woman with gradually increasing muscle stiffness since childhood. Starting movement after rest is especially difficult."
+      ],
+      "kk": [
+        "Алғашқы қадамдар ең қиын",
+        "Жарияланған жағдайдағы 32 жастағы әйелдің бала кезінен бұлшықеті біртіндеп сірескен. Тыныштықтан кейін қимылды бастау әсіресе қиын."
+      ]
+    },
+    "ru": [
+      [
+        "Начало движения",
+        "Генерализованная скованность и спазмы особенно затрагивали ноги."
+      ],
+      [
+        "Генетическое наблюдение",
+        "Обнаружены p.Phe167Leu и p.Val536Leu в гене CLCN1."
+      ],
+      [
+        "Потенциалы активации",
+        "Для обоих вариантов авторы описали изменения воротной кинетики, более выраженные у p.Val536Leu."
+      ]
+    ],
+    "en": [
+      [
+        "Starting to move",
+        "Generalized stiffness and cramps particularly affected the legs."
+      ],
+      [
+        "Genetic observation",
+        "p.Phe167Leu and p.Val536Leu were found in CLCN1."
+      ],
+      [
+        "Activation voltage dependence",
+        "The authors described altered gating in both variants, with more marked changes for p.Val536Leu."
+      ]
+    ],
+    "kk": [
+      [
+        "Қимылдың басталуы",
+        "Жалпы сіресу мен түйілу әсіресе аяққа әсер еткен."
+      ],
+      [
+        "Генетикалық дерек",
+        "CLCN1 генінде p.Phe167Leu және p.Val536Leu табылды."
+      ],
+      [
+        "Активация потенциалы",
+        "Авторлар екі нұсқаның қақпа қызметі өзгергенін, p.Val536Leu нұсқасында өзгеріс айқынырақ болғанын көрсетті."
+      ]
+    ],
+    "draw": "clinic-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-startled-by-a-small-noise-r44",
+    "published": false,
+    "credit": "Glycine receptor antibody mediated progressive encephalomyelitis with rigidity and myoclonus. · https://pubmed.ncbi.nlm.nih.gov/23564494/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Резкий ответ на тихий звук",
+      "en": "A strong response to a quiet sound",
+      "kk": "Ақырын дыбысқа қатты жауап"
+    },
+    "intro": {
+      "ru": [
+        "Резкий ответ на тихий звук",
+        "Вымышленный пациент стал скованным; близкие заметили короткие резкие вздрагивания от обычных звуков."
+      ],
+      "en": [
+        "A strong response to a quiet sound",
+        "A fictional patient becomes stiff and briefly jerks at ordinary sounds."
+      ],
+      "kk": [
+        "Ақырын дыбысқа қатты жауап",
+        "Ойдан шығарылған пациенттің денесі сіресіп, үйреншікті дыбыстан қысқа селк етеді."
+      ]
+    },
+    "ru": [
+      [
+        "Два двигательных признака",
+        "Скованность держится между короткими вздрагиваниями."
+      ],
+      [
+        "Старт реакции",
+        "Обычный неожиданный звук вызывает короткий рывок."
+      ],
+      [
+        "Неврологический осмотр",
+        "В учебной карте наряду с ригидностью замедлены движения глаз."
+      ]
+    ],
+    "en": [
+      [
+        "Two motor signs",
+        "Stiffness persists between brief jerks."
+      ],
+      [
+        "Triggering context",
+        "An ordinary unexpected sound elicits a brief jerk."
+      ],
+      [
+        "Neurological examination",
+        "The teaching chart shows slowed eye movements alongside rigidity."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі қимыл белгісі",
+        "Қысқа селк етулер арасында сіресу сақталады."
+      ],
+      [
+        "Жауап түрткісі",
+        "Кәдімгі күтпеген дыбыс қысқа селк етуді туғызады."
+      ],
+      [
+        "Неврологиялық тексеру",
+        "Оқу картасында сіресумен бірге көз қимылы баяулаған."
+      ]
+    ],
+    "draw": "clinic-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-drifting-bright-edge-r44",
+    "published": false,
+    "credit": "Hadjikhani et al., Mechanisms of migraine aura revealed by functional MRI in human visual cortex (2001) · https://pubmed.ncbi.nlm.nih.gov/11287655/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Движущаяся светлая кромка",
+      "en": "The drifting bright edge",
+      "kk": "Жылжыған жарық жиек"
+    },
+    "intro": {
+      "ru": [
+        "Движущаяся светлая кромка",
+        "У 29-летней женщины иногда возникает светлая кромка, которая постепенно смещается, затем исчезает. Она приносит несколько рисунков поля зрения и дневник."
+      ],
+      "en": [
+        "The drifting bright edge",
+        "A 29-year-old woman sometimes sees a bright edge that gradually shifts and disappears. She brings visual-field sketches and a diary."
+      ],
+      "kk": [
+        "Жылжыған жарық жиек",
+        "29 жастағы әйел кейде біртіндеп жылжып, кейін жоғалатын жарық жиекті көреді. Ол көру алаңының сызбаларын және күнделік әкелді."
+      ]
+    },
+    "ru": [
+      [
+        "Начало и развитие",
+        "Яркая кромка постепенно расширяется в течение минут, затем часть поля ненадолго темнеет."
+      ],
+      [
+        "Наброски поля зрения",
+        "В эпизоде кромка оставалась в правой половине поля при закрывании по очереди каждого глаза."
+      ],
+      [
+        "Сопоставление карты",
+        "В учебной исследовательской записи изменение BOLD перемещается от одного соседнего участка затылочной коры к другому в порядке субъективной карты."
+      ]
+    ],
+    "en": [
+      [
+        "Onset and evolution",
+        "A bright edge widens over minutes and part of the field then dims briefly."
+      ],
+      [
+        "Visual-field sketches",
+        "During an episode the edge remained in the right hemifield while either eye was covered in turn."
+      ],
+      [
+        "Mapping the sequence",
+        "In a teaching research record, BOLD change moves between adjacent occipital regions in the order of the perceptual map."
+      ]
+    ],
+    "kk": [
+      [
+        "Басталуы мен дамуы",
+        "Жарық жиек бірнеше минутта кеңейіп, кейін көру алаңының бір бөлігі қысқа уақыт көмескіленеді."
+      ],
+      [
+        "Көру алаңы сызбалары",
+        "Эпизодта әр көзді кезек жапқанда жиек көру алаңының оң жартысында қалған."
+      ],
+      [
+        "Картаны сәйкестендіру",
+        "Оқу зерттеу жазбасында BOLD өзгерісі субъектив карта ретімен шүйде қыртысының көрші бөліктеріне жылжиды."
+      ]
+    ],
+    "draw": "clinic-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-which-eye-receives-light-r44",
+    "published": false,
+    "credit": "Ellis, The afferent pupillary defect in acute optic neuritis (1979) · https://pubmed.ncbi.nlm.nih.gov/501365/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Какой глаз получает свет",
+      "en": "Which eye receives the light",
+      "kk": "Жарық қай көзге түседі"
+    },
+    "intro": {
+      "ru": [
+        "Какой глаз получает свет",
+        "32-летней женщине кажется, что красная папка бледнее при взгляде одним глазом. Врач наблюдает оба зрачка при разном направлении света."
+      ],
+      "en": [
+        "Which eye receives the light",
+        "A 32-year-old woman notices that a red folder appears paler through one eye. The clinician watches both pupils while changing the light input."
+      ],
+      "kk": [
+        "Жарық қай көзге түседі",
+        "32 жастағы әйел бір көзбен қарағанда қызыл папка солғынырақ көрінетінін байқайды. Дәрігер жарық бағытын өзгертіп, екі қарашықты бақылайды."
+      ]
+    },
+    "ru": [
+      [
+        "Сравнение одним глазом",
+        "Красный цвет кажется тусклее справа; пациентка также сообщает о боли при движении правого глаза."
+      ],
+      [
+        "Покой",
+        "Зрачки одинаковы в покое; при свете слева оба сужаются."
+      ],
+      [
+        "Смена входа",
+        "При переносе одинакового света слева направо оба зрачка расширяются относительно предыдущего состояния; при возврате налево оба сужаются."
+      ]
+    ],
+    "en": [
+      [
+        "Monocular comparison",
+        "Red looks paler on the right; she also reports pain with right-eye movement."
+      ],
+      [
+        "At rest",
+        "Pupils are equal at rest; light entering the left eye constricts both."
+      ],
+      [
+        "Switching the input",
+        "Moving equal light from left to right makes both pupils dilate relative to before; switching back narrows both."
+      ]
+    ],
+    "kk": [
+      [
+        "Бір көзбен салыстыру",
+        "Оң көзге қызыл түс солғын; оң көз қимылында ауырсыну да бар."
+      ],
+      [
+        "Тыныштықта",
+        "Тыныштықта қарашықтар бірдей; жарық сол көзге түскенде екеуі тарылады."
+      ],
+      [
+        "Кірісті ауыстыру",
+        "Бірдей жарықты солдан оңға көшіргенде екі қарашық алдыңғыдан кеңейеді; солға қайтарса екеуі тарылады."
+      ]
+    ],
+    "draw": "clinic-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m9": {
+    "media": "m09-one-shoulder-sensory-map-r44",
+    "published": true,
+    "credit": "Lodhi et al., An Atypical Clinical Presentation of Post-traumatic Syringomyelia (2017) · https://pmc.ncbi.nlm.nih.gov/articles/PMC5769987/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Одна сторона карты",
+      "en": "One side of the map",
+      "kk": "Картаның бір жағы"
+    },
+    "intro": {
+      "ru": [
+        "Одна сторона карты",
+        "64-летний мужчина сообщает о многолетней жгучей боли в шее и плечах, после которой заметил изменение ощущений в левой руке."
+      ],
+      "en": [
+        "One side of the map",
+        "A 64-year-old man reports longstanding burning neck and shoulder pain, followed by altered sensation in his left arm."
+      ],
+      "kk": [
+        "Картаның бір жағы",
+        "64 жастағы ер адам бірнеше жыл мойын мен иығы күйдіріп ауырғанын, кейін сол қолының сезімі өзгергенін айтты."
+      ]
+    },
+    "ru": [
+      [
+        "Давняя травма",
+        "Боль и парестезии постепенно усиливались спустя годы после травмы."
+      ],
+      [
+        "Модальности слева",
+        "Тонкое осязание, боль и температура уменьшены на левой верхней конечности; грубое прикосновение и давление сохранены."
+      ],
+      [
+        "КТ и МРТ",
+        "КТ не выявила изменения. МРТ показала продольную полость от C2 до T1, больше всего расширенную в сегменте C2–C7."
+      ]
+    ],
+    "en": [
+      [
+        "Remote injury",
+        "Pain and paresthesias gradually worsened years after the injury."
+      ],
+      [
+        "Left-sided modalities",
+        "Fine touch, pain and temperature are reduced in the left upper limb; crude touch and pressure are preserved."
+      ],
+      [
+        "CT and MRI",
+        "CT was unrevealing. MRI showed a longitudinal C2–T1 cavity with greatest dilation at C2–C7."
+      ]
+    ],
+    "kk": [
+      [
+        "Бұрынғы жарақат",
+        "Ауырсыну мен парестезия жарақаттан бірнеше жыл өткен соң біртіндеп күшейген."
+      ],
+      [
+        "Сол жақ сезім түрлері",
+        "Сол қолда нәзік жанасу, ауырсыну және температура төмен; дөрекі жанасу мен қысым сақталған."
+      ],
+      [
+        "КТ және МРТ",
+        "КТ өзгеріс таппады. МРТ C2–T1 бойымен созылған, C2–C7 тұсында ең кең қуысты көрсетті."
+      ]
+    ],
+    "draw": "clinic-m9",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-the-expression-and-the-noise-r44",
+    "published": false,
+    "credit": "Calder et al. (2000), Impaired recognition and experience of disgust following brain injury · https://www.nature.com/articles/nn1100_1077",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Выражение и звук",
+      "en": "Expression and sound",
+      "kk": "Әлпет пен дыбыс"
+    },
+    "intro": {
+      "ru": [
+        "Выражение и звук",
+        "Вымышленный пациент, 51 год, после инсульта часто не понимает реакцию отвращения собеседника."
+      ],
+      "en": [
+        "Expression and sound",
+        "A fictional 51-year-old often misses other people's disgust reactions after stroke."
+      ],
+      "kk": [
+        "Әлпет пен дыбыс",
+        "Ойдан шығарылған 51 жастағы пациент инсульттен кейін өзгенің жиіркенуін жиі түсінбейді."
+      ]
+    },
+    "ru": [
+      [
+        "Наблюдение семьи",
+        "Дома пациент замечает гримасу близких, но нередко принимает её за недовольство."
+      ],
+      [
+        "Зрительный контроль",
+        "На фотографиях он узнаёт знакомых людей и различает радость и злость."
+      ],
+      [
+        "Сопоставление категорий",
+        "В обоих форматах ошибка чаще для отвращения, чем для других проверенных выражений."
+      ]
+    ],
+    "en": [
+      [
+        "Family observation",
+        "At home he notices relatives' grimaces but often labels them as annoyance."
+      ],
+      [
+        "Visual control",
+        "In photographs he recognizes familiar people and separates joy from anger."
+      ],
+      [
+        "Comparison across categories",
+        "In both formats, errors are more common for disgust than for the other tested expressions."
+      ]
+    ],
+    "kk": [
+      [
+        "Отбасы бақылауы",
+        "Үйде жақындарының жүз құбылысын байқайды, бірақ оны жиі наразылық деп түсінеді."
+      ],
+      [
+        "Көру бақылауы",
+        "Суреттен таныс адамдарды және қуаныш пен ашуды ажыратады."
+      ],
+      [
+        "Санаттарды салыстыру",
+        "Екі пішінде де қате басқа тексерілген әлпетке қарағанда жиіркенуде жиі."
+      ]
+    ],
+    "draw": "clinic-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m19": {
+    "media": "m19-vp42plus-m19-02-r44",
+    "published": false,
+    "credit": "Tampin et al. (2021), Disentangling sciatica to understand and characterise somatosensory profiles and potential pain mechanisms · https://pubmed.ncbi.nlm.nih.gov/34333881/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Боль спускается к стопе",
+      "en": "Pain travels toward the foot",
+      "kk": "Ауырсыну табанға қарай таралады"
+    },
+    "intro": {
+      "ru": [
+        "Боль спускается к стопе",
+        "После подъёма коробки 46-летний мужчина почувствовал боль, идущую от поясницы по задней стороне правой ноги. Позже он заметил слабость при подъёме на носок."
+      ],
+      "en": [
+        "Pain travels toward the foot",
+        "After lifting a box, a fictional 46-year-old man felt pain from his lower back down the right leg. Later he noticed weakness rising onto his toes."
+      ],
+      "kk": [
+        "Ауырсыну табанға қарай таралады",
+        "Ойдан шығарылған 46 жастағы ер адам қорап көтергеннен кейін белінен оң аяғының артқы жағына тараған ауырсынуды сезді. Кейін аяқ ұшына көтерілгенде әлсіздік байқады."
+      ]
+    },
+    "ru": [
+      [
+        "Путь боли",
+        "Боль идёт из поясницы через голень к наружному краю правой стопы."
+      ],
+      [
+        "Моторная проверка",
+        "Справа одиночные подъёмы слабее; ахиллов рефлекс справа снижен."
+      ],
+      [
+        "Тот же уровень на снимке",
+        "Правая парамедианная грыжа L5–S1 касается проходящего корешка S1."
+      ]
+    ],
+    "en": [
+      [
+        "Pain distribution",
+        "Pain runs from the lower back down the calf to the outer right foot."
+      ],
+      [
+        "Motor check",
+        "Single-leg heel raises are weaker on the right, with a reduced right Achilles reflex."
+      ],
+      [
+        "Matching level on imaging",
+        "A right paracentral L5–S1 herniation contacts the traversing S1 root."
+      ]
+    ],
+    "kk": [
+      [
+        "Ауырсыну жолы",
+        "Ауырсыну белден балтыр арқылы оң табанның сыртқы қырына жетеді."
+      ],
+      [
+        "Қимылды тексеру",
+        "Оң аяқпен көтерілудің күші аз, оң Ахилл рефлексі төмендеген."
+      ],
+      [
+        "Суреттегі сәйкес деңгей",
+        "L5–S1 деңгейіндегі оң парамедиандық жарық өтетін S1 түбіріне жанасады."
+      ]
+    ],
+    "draw": "clinic-m19",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m22": {
+    "media": "m22-dry-feet-in-a-warm-room-r44",
+    "published": false,
+    "credit": "Quantitative sudomotor axon reflex test (QSART): a new approach for testing distal sites. · https://pubmed.ncbi.nlm.nih.gov/10454723/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "В жару стопы сухие",
+      "en": "Dry feet during heat",
+      "kk": "Ыстықта табан құрғақ"
+    },
+    "intro": {
+      "ru": [
+        "В жару стопы сухие",
+        "У 48-летней пациентки с давно известным диабетом в жарком помещении потеет лицо, но носки остаются сухими. К ней пришли две разные записи потоотделения."
+      ],
+      "en": [
+        "Dry feet during heat",
+        "A 48-year-old with long-standing diabetes sweats at the face in heat but her socks stay dry. Two types of sweat recording are available."
+      ],
+      "kk": [
+        "Ыстықта табан құрғақ",
+        "Көптен диабеті бар 48 жастағы пациент ыстықта беті терлеп, шұлығы құрғақ қалатынын байқайды. Терлеудің екі түрлі жазбасы бар."
+      ]
+    },
+    "ru": [
+      [
+        "Распределение",
+        "В тепле лицо влажное, стопы сухие."
+      ],
+      [
+        "Карта тепла",
+        "Реакция сохранена выше колена, ослаблена на стопах."
+      ],
+      [
+        "Аксон-рефлекс",
+        "Местный ответ слаб на стопе, сохранён на предплечье."
+      ]
+    ],
+    "en": [
+      [
+        "Distribution",
+        "In warmth the face sweats, but the feet are dry."
+      ],
+      [
+        "Thermal map",
+        "Responses remain above the knee but are low at the feet."
+      ],
+      [
+        "Axon reflex",
+        "Local response is low at the foot and preserved at the forearm."
+      ]
+    ],
+    "kk": [
+      [
+        "Таралу",
+        "Жылыда беті ылғал, табандары құрғақ."
+      ],
+      [
+        "Жылу картасы",
+        "Тізеден жоғары жауап бар, табанда әлсіз."
+      ],
+      [
+        "Аксон рефлексі",
+        "Жергілікті жауап табанда әлсіз, білекте сақталған."
+      ]
+    ],
+    "draw": "clinic-m22",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m23": {
+    "media": "m23-paper-and-keyboard-r44",
+    "published": true,
+    "credit": "Vandenborre et al. (2015), Apraxic agraphia following bithalamic damage · https://pubmed.ncbi.nlm.nih.gov/25682350/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Бумага и клавиатура",
+      "en": "Paper and keyboard",
+      "kk": "Қағаз және пернетақта"
+    },
+    "intro": {
+      "ru": [
+        "Бумага и клавиатура",
+        "В опубликованном наблюдении 32-летнего пациента оценивали до и после второго заболевания мозга."
+      ],
+      "en": [
+        "Paper and keyboard",
+        "In a published report a 32-year-old patient was assessed on either side of a second brain event."
+      ],
+      "kk": [
+        "Қағаз және пернетақта",
+        "Жарияланған жағдайдағы 32 жастағы пациент екінші ми оқиғасына дейін және кейін бағаланды."
+      ]
+    },
+    "ru": [
+      [
+        "Хронология наблюдений",
+        "После удаления обширной левой лобной опухоли проводилось стандартизованное обследование."
+      ],
+      [
+        "Два результата первой оценки",
+        "После операции языковые оценки были нормальными, но нейрокогнитивные тесты выявили исполнительные трудности."
+      ],
+      [
+        "Два способа письма",
+        "Письмо от руки было нарушено; письменные навыки без почерка, включая набор, оставались нормальными."
+      ]
+    ],
+    "en": [
+      [
+        "Order of observations",
+        "Standardized assessment followed resection of an extensive left frontal tumor."
+      ],
+      [
+        "Two results of the first assessment",
+        "After surgery language scores were unremarkable, but neurocognitive testing showed executive difficulty."
+      ],
+      [
+        "Two ways of writing",
+        "Handwriting was impaired; non-handwriting skills, including typing, remained normal."
+      ]
+    ],
+    "kk": [
+      [
+        "Бақылау реті",
+        "Сол жақтағы көлемді маңдай ісігі алынғаннан кейін стандартталған бағалау өткізілді."
+      ],
+      [
+        "Бірінші бағалаудың екі нәтижесі",
+        "Операциядан кейін тіл бағасы қалыпты, бірақ нейрокогнитивтік сынақтар атқарушы қызмет қиындығын көрсетті."
+      ],
+      [
+        "Жазудың екі тәсілі",
+        "Қолжазба бұзылды; қолмен жазуға қатыссыз дағдылар, соның ішінде теру, қалыпты қалды."
+      ]
+    ],
+    "draw": "clinic-m23",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-vp42plus-m24-02-r44",
+    "published": false,
+    "credit": "Hening et al. (1999), Circadian rhythm of motor restlessness and sensory symptoms in the idiopathic restless legs syndrome. DOI 10.1093/sleep/22.7.901 · https://pubmed.ncbi.nlm.nih.gov/10566908/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Трудно сидеть вечером",
+      "en": "Hard to sit still in the evening",
+      "kk": "Кешке тыныш отыру қиын"
+    },
+    "intro": {
+      "ru": [
+        "Трудно сидеть вечером",
+        "Пятидесятидвухлетняя женщина вечером не может досмотреть фильм: неприятное ощущение в ногах заставляет её встать. У неё есть дневник нескольких дней."
+      ],
+      "en": [
+        "Hard to sit still in the evening",
+        "A fictional 52-year-old woman cannot sit through an evening film because uncomfortable leg sensations make her get up. She brings a diary from several days."
+      ],
+      "kk": [
+        "Кешке тыныш отыру қиын",
+        "Ойдан шығарылған 52 жастағы әйел кешкі фильмді аяқтай алмайды: аяғындағы жайсыздық орнынан тұруға мәжбүр етеді. Ол бірнеше күннің күнделігін алып келді."
+      ]
+    },
+    "ru": [
+      [
+        "Что заставляет встать",
+        "Неприятное тянущее ощущение сопровождается сильным желанием двигать обеими ногами."
+      ],
+      [
+        "Утро и вечер",
+        "После одинаковых 20 минут сидения в 09:00 симптомы слабы, в 21:00 выражены."
+      ],
+      [
+        "Проверка другой причины",
+        "Пальпируемого сокращения икры во время дискомфорта нет; сила сохранена."
+      ]
+    ],
+    "en": [
+      [
+        "Why she gets up",
+        "An unpleasant pulling sensation is accompanied by a strong urge to move both legs."
+      ],
+      [
+        "Morning versus evening",
+        "After matched 20-minute sitting periods, symptoms are milder at 09:00 than at 21:00."
+      ],
+      [
+        "Checking an alternative explanation",
+        "There is no palpable calf contraction during discomfort; strength is intact."
+      ]
+    ],
+    "kk": [
+      [
+        "Неге орнынан тұрады?",
+        "Жағымсыз тартылу сезімі екі аяғын қимылдатуға күшті құштарлықпен бірге жүреді."
+      ],
+      [
+        "Таң мен кеш",
+        "Бірдей 20 минут отырған соң белгі 09:00-де әлсіз, 21:00-де айқын."
+      ],
+      [
+        "Басқа себепті тексеру",
+        "Жайсыздық кезінде балтырдың анық жиырылуы жоқ; күш сақталған."
+      ]
+    ],
+    "draw": "clinic-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-vp42plus-m25-02-r44",
+    "published": false,
+    "credit": "Barros, Bittar and Danilov (2010), Effects of electrotactile vestibular substitution on rehabilitation of patients with bilateral vestibular loss. DOI 10.1016/j.neulet.2010.04.012 · https://pubmed.ncbi.nlm.nih.gov/20398733/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Неустойчивость при плохом освещении",
+      "en": "Unsteady when the lights are low",
+      "kk": "Жарық аз кезде тепе-теңдік бұзылады"
+    },
+    "intro": {
+      "ru": [
+        "Неустойчивость при плохом освещении",
+        "Шестидесятидвухлетняя женщина с двусторонней вестибулярной гипофункцией теряет уверенность на неровных дорожках в сумерках. Лаборатория сравнивает условия опоры и обратной связи."
+      ],
+      "en": [
+        "Unsteady when the lights are low",
+        "A fictional 62-year-old woman with bilateral vestibular hypofunction becomes unsteady on uneven ground at dusk. The laboratory compares support and feedback conditions."
+      ],
+      "kk": [
+        "Жарық аз кезде тепе-теңдік бұзылады",
+        "Екі жақты вестибулярлық гипофункциясы бар ойдан шығарылған 62 жастағы әйел ымыртта тегіс емес жолда теңселеді. Зертхана тірек пен кері байланыс жағдайларын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Жалоба зависит от обстановки",
+        "На ровном тротуаре днём она устойчивее, чем на рыхлой поверхности в сумерках."
+      ],
+      [
+        "Роль опоры",
+        "На податливой опоре колебания заметно больше, чем на твёрдой."
+      ],
+      [
+        "Информативная и случайная подсказки",
+        "Колебания меньше, если тактильная подсказка кодирует наклон; такой же несвязанный сигнал не помогает."
+      ]
+    ],
+    "en": [
+      [
+        "Symptoms depend on the setting",
+        "She is steadier on firm pavement in daylight than on uneven ground at dusk."
+      ],
+      [
+        "Role of the support surface",
+        "Sway is visibly greater on a compliant surface than on a firm one."
+      ],
+      [
+        "Informative and uninformative cues",
+        "Sway decreases when the tactile cue tracks tilt; a comparable unrelated cue does not help."
+      ]
+    ],
+    "kk": [
+      [
+        "Шағым жағдайға тәуелді",
+        "Күндіз қатты тротуарда ымырттағы тегіс емес жерге қарағанда тұрақтырақ."
+      ],
+      [
+        "Тірек бетінің рөлі",
+        "Жұмсақ тіректе теңселу қатты тіректен үлкен."
+      ],
+      [
+        "Ақпаратты және кездейсоқ белгілер",
+        "Тактильдік белгі еңкеюді көрсетсе теңселу азаяды; сондай байланыссыз белгі көмектеспейді."
+      ]
+    ],
+    "draw": "clinic-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

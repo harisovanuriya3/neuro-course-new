@@ -1,0 +1,77 @@
+{
+  "moduleId": 15,
+  "caseId": "cycle-and-central-signals",
+  "expectedKind": "simulation",
+  "stageId": "vp-15-cycle-and-central-signals-context",
+  "media": "m15-cycle-and-central-signals-r40",
+  "draw": "r29-m15",
+  "published": false,
+  "credit": "Loucks & Thuma (2003). Luteinizing hormone pulsatility is disrupted at a threshold of energy availability. PMID 12519869",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Изменение цикла",
+    "en": "A changing cycle",
+    "kk": "Етеккір циклінің өзгеруі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациентку беспокоит исчезновение ранее регулярных менструаций. За несколько месяцев до этого нагрузка выросла, а приёмы пищи стали менее регулярными."
+    ],
+    "en": [
+      "Opening",
+      "The patient is concerned that previously regular periods have stopped. In the preceding months training increased and meals became irregular."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациентті бұрын тұрақты етеккірдің тоқтауы мазалайды. Алдыңғы айларда жаттығу көбейіп, тамақтану ретсіз болған."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Изменение в анамнезе",
+      "В вымышленной карте цикл отсутствует три месяца после периода регулярных менструаций."
+    ],
+    [
+      "Сигналы оси",
+      "В учебной записи беременность не выявлена; эстрадиол снижён, а ФСГ не повышен."
+    ],
+    [
+      "Нагрузка и питание",
+      "В её дневнике рост тренировок совпал с нерегулярными приёмами пищи; масса тела почти не менялась."
+    ]
+  ],
+  "en": [
+    [
+      "History change",
+      "The fictional chart records three months without periods after previously regular cycles."
+    ],
+    [
+      "Axis signals",
+      "In the teaching chart, pregnancy is not detected; estradiol is low and FSH is not raised."
+    ],
+    [
+      "Activity and intake",
+      "Her diary shows increased training alongside irregular meals, with little change in body weight."
+    ]
+  ],
+  "kk": [
+    [
+      "Анамнездегі өзгеріс",
+      "Ойдан шығарылған картада бұрын тұрақты циклдің үш айға тоқтағаны жазылған."
+    ],
+    [
+      "Ось сигналдары",
+      "Оқу картасында жүктілік анықталмаған; эстрадиол төмен, ал ФСГ жоғары емес."
+    ],
+    [
+      "Жүктеме мен тамақтану",
+      "Күнделікте жаттығу көбейіп, тамақтану ретсіз болған; дене массасы аз өзгерген."
+    ]
+  ]
+}

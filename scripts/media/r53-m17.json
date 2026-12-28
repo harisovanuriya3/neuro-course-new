@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "fear-on-the-recording",
+  "stageId": "vp-17-fear-on-the-recording-timeline",
+  "media": "m17-fear-on-the-recording-r53",
+  "draw": "clinic-m17",
+  "published": true,
+  "credit": "Wang et al. (2018), Occipital Lobe Epilepsy With Ictal Fear: Evidence From a Stereo-Electroencephalography Case · https://pmc.ncbi.nlm.nih.gov/articles/PMC6090027/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Страх на видеозаписи",
+    "en": "Fear on the recording",
+    "kk": "Бейнежазбадағы қорқыныш"
+  },
+  "intro": {
+    "ru": [
+      "Страх на видеозаписи",
+      "В опубликованном случае у 10-летнего мальчика повторялись короткие эпизоды с внезапным страхом."
+    ],
+    "en": [
+      "Fear on the recording",
+      "A published case describes a 10-year-old boy with recurrent brief episodes of sudden fear."
+    ],
+    "kk": [
+      "Бейнежазбадағы қорқыныш",
+      "Жарияланған жағдайда 10 жастағы балада кенет қорқынышпен қысқа эпизодтар қайталанған."
+    ]
+  },
+  "note": {
+    "ru": "Краткий учебный разбор опубликованного наблюдения.",
+    "en": "A brief teaching adaptation of a published case.",
+    "kk": "Жарияланған жағдайдың қысқа оқу талдауы."
+  },
+  "ru": [
+    [
+      "Повторные эпизоды",
+      "В начале эпизода наблюдались внезапный страх и испуганное выражение."
+    ],
+    [
+      "Синхронизация видео и ЭЭГ",
+      "На видео-ЭЭГ видимый страх появился после начала электрического паттерна."
+    ],
+    [
+      "Три отметки на шкале",
+      "В показанном приступе заднее начало опередило страх примерно на 1 с, а разряд в контактах миндалины примерно на 12 с."
+    ]
+  ],
+  "en": [
+    [
+      "Recurring episodes",
+      "Episodes initially featured sudden fear and a fearful expression."
+    ],
+    [
+      "Video and EEG alignment",
+      "On video-EEG the visible fear behavior followed electrical onset."
+    ],
+    [
+      "Three events on the timeline",
+      "In the illustrated seizure, posterior onset preceded fear by about 1 s and sampled amygdala discharge by about 12 s."
+    ]
+  ],
+  "kk": [
+    [
+      "Қайталанатын эпизодтар",
+      "Эпизод басында кенет қорқыныш пен үрейленген бет әлпеті байқалған."
+    ],
+    [
+      "Бейне мен ЭЭГ сәйкестігі",
+      "Бейне-ЭЭГ-де көрінетін қорқыныш электр белгісінен кейін пайда болды."
+    ],
+    [
+      "Уақыт шкаласындағы үш белгі",
+      "Көрсетілген ұстамада артқы басталу қорқыныштан шамамен 1 с, өлшенген бадамша разрядынан шамамен 12 с бұрын болды."
+    ]
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "moduleId": 19,
+  "caseId": "forearm-sensory-profile",
+  "expectedKind": "published-case",
+  "stageId": "vp-19-forearm-sensory-profile-symbols",
+  "media": "m19-forearm-sensory-profile-r31",
+  "draw": "r29-m19",
+  "published": true,
+  "credit": "Tsukui et al. Postcentral gyrus infarction with spared proprioceptive sensation (2020)",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Ощущения в руке",
+    "en": "Sensation in one arm",
+    "kk": "Қолдағы сезімдер"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Учебный разбор опубликованного сенсорного осмотра."
+    ],
+    "en": [
+      "Opening",
+      "Teaching review of a published sensory examination."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған сезім тексеруінің оқу талдауы."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Прикосновение и боль",
+      "Справа на предплечье и кисти снижены прикосновение и боль."
+    ],
+    [
+      "Положение и вибрация",
+      "Чувство положения сустава и вибрация сохранены."
+    ],
+    [
+      "Различение",
+      "Двухточечное различение и графестезия были сохранены."
+    ]
+  ],
+  "en": [
+    [
+      "Touch and pain",
+      "Touch and pain were reduced in the right forearm and hand."
+    ],
+    [
+      "Position and vibration",
+      "Joint position and vibration sense were preserved."
+    ],
+    [
+      "Discrimination",
+      "Two-point discrimination and graphesthesia were preserved."
+    ]
+  ],
+  "kk": [
+    [
+      "Жанасу және ауырсыну",
+      "Оң білек пен қол басында жанасу мен ауырсыну сезімі төмендеген."
+    ],
+    [
+      "Қалып пен діріл",
+      "Буын қалпын және дірілді сезу сақталған."
+    ],
+    [
+      "Ажырату",
+      "Екі нүктені ажырату мен графестезия сақталған."
+    ]
+  ]
+}

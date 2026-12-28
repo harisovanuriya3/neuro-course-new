@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "probabilistic-reversal",
+  "stageId": "vp-16-probabilistic-reversal-series",
+  "media": "m16-probabilistic-reversal-r28",
+  "draw": "r28-m16",
+  "published": false,
+  "credit": "Cools, Clark, Owen & Robbins (2002) · doi:10.1523/JNEUROSCI.22-11-04563.2002",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Когда удачный выбор перестаёт работать",
+    "en": "When the better choice stops working",
+    "kk": "Тиімді таңдау нәтиже бермей қалғанда"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "На экране две кнопки и журнал условных выигрышей. Сравните, как выбор меняется от пробы к пробе."
+    ],
+    "en": [
+      "The opening scene",
+      "Two buttons and a simulated outcome log are on screen. Compare how choices change from trial to trial."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Экранда екі батырма мен шартты ұтыс журналы бар. Таңдаудың сынамадан сынамаға өзгеруін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Отдельный промах",
+      "Один проигрыш возможен даже при более выгодном выборе."
+    ],
+    [
+      "Серия после возможной смены",
+      "В модели для A отмечены 6 потерь из 8, для B — 6 выигрышей из 8. Это наблюдения, а не точные вероятности."
+    ],
+    [
+      "Обновление выбора",
+      "Устойчивое изменение обратной связи поддерживает пересмотр выбора. Оно не доказывает повреждение стриатума, уровень дофамина или единственное правило обучения."
+    ]
+  ],
+  "en": [
+    [
+      "An isolated omission",
+      "One loss can occur even on the better option."
+    ],
+    [
+      "Series after a possible change",
+      "In the simulation A lost on 6 of 8 choices and B won on 6 of 8. These are observations, not exact probabilities."
+    ],
+    [
+      "Updating action choice",
+      "A persistent feedback shift supports updating choice. It does not prove striatal damage, dopamine levels, or a unique learning rule."
+    ]
+  ],
+  "kk": [
+    [
+      "Жеке сәтсіздік",
+      "Тиімді нұсқа да бір рет ұтылуы мүмкін."
+    ],
+    [
+      "Ықтимал өзгерістен кейінгі серия",
+      "Модельде A-ның 8 таңдауының 6-уы ұтылыс, B-нің 8 таңдауының 6-уы ұтыс болды. Бұл нақты ықтималдықтар емес, бақылаулар."
+    ],
+    [
+      "Әрекет таңдауын жаңарту",
+      "Кері байланыстың тұрақты өзгеруі таңдауды қайта қарауға негіз болады. Бұл стриатум зақымын, дофамин деңгейін немесе үйренудің бір ғана ережесін дәлелдемейді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

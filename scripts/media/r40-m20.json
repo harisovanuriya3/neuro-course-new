@@ -1,0 +1,77 @@
+{
+  "moduleId": 20,
+  "caseId": "monocular-static-retinal-r40",
+  "stageId": "vp-20-monocular-static-retinal-r40-field",
+  "media": "m20-monocular-static-retinal-r40",
+  "draw": "r29-m20",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Hang & Yan 2022, case 2, doi:10.3389/fneur.2022.972943",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Серая зона зрения",
+    "en": "A gray visual patch",
+    "kk": "Көрудегі сұр аймақ"
+  },
+  "intro": {
+    "ru": [
+      "Серая зона зрения",
+      "Пациентка обратилась из-за серого участка с непрерывной зрительной рябью в поле левого глаза."
+    ],
+    "en": [
+      "A gray visual patch",
+      "A patient reported a gray area of continuous visual static in the field of her left eye."
+    ],
+    "kk": [
+      "Көрудегі сұр аймақ",
+      "Пациент сол көзінің көру өрісіндегі үздіксіз жыбырлаған сұр аймаққа шағымданған."
+    ]
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Рябь была ограничена височной частью поля левого глаза."
+    ],
+    [
+      "Центр",
+      "Центральная острота с коррекцией была 20/20."
+    ],
+    [
+      "Локальная находка",
+      "На томографии изменена зона сетчатки вокруг диска; слепое пятно увеличено."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Static was confined to the temporal field of the left eye."
+    ],
+    [
+      "Center",
+      "Corrected central acuity was 20/20."
+    ],
+    [
+      "Local finding",
+      "Imaging showed peripapillary retinal change and the blind spot was enlarged."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Жыбырлау сол көздің самай жақ өрісімен шектелген."
+    ],
+    [
+      "Орталық",
+      "Түзетілген жітілік 20/20 болған."
+    ],
+    [
+      "Жергілікті дерек",
+      "Кескінде диск маңындағы тор қабық өзгерген және соқыр дақ ұлғайған."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

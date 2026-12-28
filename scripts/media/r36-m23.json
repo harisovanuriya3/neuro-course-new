@@ -1,0 +1,77 @@
+{
+  "moduleId": 23,
+  "caseId": "words-and-meaning-course",
+  "expectedKind": "published-case",
+  "stageId": "vp-23-words-and-meaning-course-meaning",
+  "media": "m23-words-and-meaning-course-r36",
+  "draw": "r29-m23",
+  "published": true,
+  "credit": "Very Early Semantic Dementia With Progressive Left≫Right Temporal Lobe Atrophy (2008), PMC2902001",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Слова в разговоре",
+    "en": "Words in conversation",
+    "kk": "Әңгімедегі сөздер"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациентку беспокоили изменения памяти. В опубликованном случае наблюдение продолжалось несколько лет."
+    ],
+    "en": [
+      "Opening",
+      "The patient was concerned about changes in memory. The published case was followed over several years."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациентті жадтағы өзгерістер алаңдатқан. Жарияланған бақылау бірнеше жыл жалғасқан."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Первая оценка",
+      "При первой оценке стандартные нейропсихологические показатели были нормальными."
+    ],
+    [
+      "Поиск названия",
+      "Позднее развилась выраженная аномия."
+    ],
+    [
+      "Значение слова",
+      "Авторы отмечали утрату значения слов наряду с аномией."
+    ]
+  ],
+  "en": [
+    [
+      "Initial assessment",
+      "Standard neuropsychological measures were initially normal."
+    ],
+    [
+      "Finding a name",
+      "Marked anomia developed later."
+    ],
+    [
+      "Word meaning",
+      "The authors noted loss of word meaning in addition to anomia."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы бағалау",
+      "Алғашқы стандартты нейропсихологиялық көрсеткіштер қалыпты болған."
+    ],
+    [
+      "Атауды табу",
+      "Кейін айқын аномия дамыған."
+    ],
+    [
+      "Сөз мағынасы",
+      "Авторлар аномиямен қатар сөз мағынасының жоғалғанын байқаған."
+    ]
+  ]
+}

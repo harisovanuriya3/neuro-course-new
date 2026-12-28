@@ -1,0 +1,1024 @@
+{
+  "m1": {
+    "media": "m01-unsteady-after-gastrectomy-r52",
+    "published": true,
+    "credit": "Tsang et al. Subacute combined degeneration of the spinal cord despite prophylactic vitamin B12 treatment. · https://pubmed.ncbi.nlm.nih.gov/22342235/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Неустойчивая походка",
+      "en": "An unsteady gait",
+      "kk": "Тұрақсыз жүріс"
+    },
+    "intro": {
+      "ru": [
+        "Неустойчивая походка",
+        "Мужчина жалуется на неболезненные покалывания и падения. Ранее ему сделали частичную резекцию желудка."
+      ],
+      "en": [
+        "An unsteady gait",
+        "A man reports painless tingling and falls. His history includes partial gastrectomy."
+      ],
+      "kk": [
+        "Тұрақсыз жүріс",
+        "Ер адам ауыртпайтын шаншу мен құлауды айтады. Бұрын асқазаны ішінара кесілген."
+      ]
+    },
+    "ru": [
+      [
+        "Ведущий дефицит",
+        "За четыре недели появились парестезии, шаткость и падения."
+      ],
+      [
+        "Предшествующие обстоятельства",
+        "Частичная гастрэктомия шесть лет назад и профилактическое введение B12 в анамнезе."
+      ],
+      [
+        "Неврологический осмотр",
+        "Отмечена атактическая походка с потерей чувствительности по заднестолбовому типу."
+      ]
+    ],
+    "en": [
+      [
+        "Main deficit",
+        "Paresthesias, unsteadiness and falls developed over four weeks."
+      ],
+      [
+        "Relevant history",
+        "History included partial gastrectomy six years earlier and prophylactic B12."
+      ],
+      [
+        "Neurological examination",
+        "Ataxic gait accompanied dorsal column sensory loss."
+      ]
+    ],
+    "kk": [
+      [
+        "Негізгі тапшылық",
+        "Төрт аптада парестезия, теңселу және құлау пайда болған."
+      ],
+      [
+        "Маңызды анамнез",
+        "Алты жыл бұрын ішінара гастрэктомия және алдын ала B12 қабылдауы болған."
+      ],
+      [
+        "Неврологиялық тексеру",
+        "Атаксиялық жүріс артқы бағана сезімінің жоғалуымен қатар."
+      ]
+    ],
+    "draw": "clinic-m1",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m2": {
+    "media": "m02-sharp-print-late-response-r52",
+    "published": false,
+    "credit": "Celesia et al. (1990), Optic neuritis: a prospective study · https://pubmed.ncbi.nlm.nih.gov/2345615/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Чёткие буквы, поздний ответ",
+      "en": "Clear print, late response",
+      "kk": "Анық әріп, кеш жауап"
+    },
+    "intro": {
+      "ru": [
+        "Чёткие буквы, поздний ответ",
+        "Вымышленная пациентка, 32 года, вновь читает мелкий текст после перенесённого неврита зрительного нерва."
+      ],
+      "en": [
+        "Clear print, late response",
+        "A fictional 32-year-old reads small print again after optic neuritis."
+      ],
+      "kk": [
+        "Анық әріп, кеш жауап",
+        "Ойдан шығарылған 32 жастағы пациент көру жүйкесі невритінен кейін ұсақ мәтінді қайта оқиды."
+      ]
+    },
+    "ru": [
+      [
+        "Что изменилось после эпизода?",
+        "При первом осмотре левым глазом видела хуже; теперь мелкий шрифт снова читается."
+      ],
+      [
+        "Одинаковая проверка глаз",
+        "Для каждого глаза использовали одну сменяющуюся шахматную решётку, одинаковый размер и контраст."
+      ],
+      [
+        "Повтор после улучшения",
+        "Острота слева почти восстановилась; задержка пика меньше исходной, но всё ещё больше справа."
+      ]
+    ],
+    "en": [
+      [
+        "What changed after the episode?",
+        "In the first exam left-eye vision was poorer; she can now read fine print again."
+      ],
+      [
+        "Matched eye testing",
+        "Each eye saw the same reversing checkerboard of matched size and contrast."
+      ],
+      [
+        "Repeat after improvement",
+        "Left acuity nearly recovers; peak delay shrinks but remains longer than the right side."
+      ]
+    ],
+    "kk": [
+      [
+        "Эпизодтан кейін не өзгерді?",
+        "Алғашқы тексеруде сол көз нашар көрді; қазір ұсақ мәтінді қайта оқиды."
+      ],
+      [
+        "Көздердің тең жағдайдағы сынағы",
+        "Әр көзге өлшемі мен контрасты бірдей ауысатын шахмат өрнегі берілді."
+      ],
+      [
+        "Жақсарғаннан кейін қайталау",
+        "Сол көз өткірлігі қалпына жуық; шың кідірісі азайды, бірақ оң жақтан ұзағырақ."
+      ]
+    ],
+    "draw": "clinic-m2",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m3": {
+    "media": "m03-falls-and-swallowing-in-one-family-r52",
+    "published": true,
+    "credit": "Ogura et al. Familial Adult-Onset Alexander Disease with a Novel GFAP Mutation. · https://pmc.ncbi.nlm.nih.gov/articles/PMC6178730/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Падения и трудность глотания в семье",
+      "en": "Falls and swallowing difficulty in a family",
+      "kk": "Отбасындағы құлау және жұтыну қиындығы"
+    },
+    "intro": {
+      "ru": [
+        "Падения и трудность глотания в семье",
+        "38-летний мужчина стал чаще падать и испытывать трудности при глотании. У его матери также выявили прогрессирующее нарушение походки."
+      ],
+      "en": [
+        "Falls and swallowing difficulty in a family",
+        "A 38-year-old man was evaluated for increasing falls and swallowing difficulty. His mother had also developed progressive walking problems."
+      ],
+      "kk": [
+        "Отбасындағы құлау және жұтыну қиындығы",
+        "38 жастағы ер адам жиі құлап, жұтынуы қиындай бастады. Анасында да жүрістің үдемелі бұзылысы анықталған."
+      ]
+    },
+    "ru": [
+      [
+        "Нарастающие трудности",
+        "Жалобы на падения и дисфагию."
+      ],
+      [
+        "Другой член семьи",
+        "У матери также ухудшалась ходьба."
+      ],
+      [
+        "МРТ переходной зоны",
+        "Атрофия продолговатого мозга и верхних шейных сегментов."
+      ]
+    ],
+    "en": [
+      [
+        "Progressive difficulties",
+        "Falls and dysphagia are documented."
+      ],
+      [
+        "A relative",
+        "The mother also developed impaired walking."
+      ],
+      [
+        "MRI of the junction",
+        "Medullary and upper cervical atrophy."
+      ]
+    ],
+    "kk": [
+      [
+        "Үдемелі қиындықтар",
+        "Құлау мен дисфагия тіркелген."
+      ],
+      [
+        "Туыс адам",
+        "Анасының да жүрісі нашарлаған."
+      ],
+      [
+        "Өтпе аймақ МРТ",
+        "Сопақша ми мен жоғарғы мойын сегменттерінің атрофиясы."
+      ]
+    ],
+    "draw": "clinic-m3",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m4": {
+    "media": "m04-vp42plus-m04-05-r52",
+    "published": false,
+    "credit": "Weckhuysen et al. (2012), KCNQ2 encephalopathy: emerging phenotype of a neonatal epileptic encephalopathy. DOI 10.1002/ana.22644 · https://pubmed.ncbi.nlm.nih.gov/22275249/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Эпизоды скованности у новорождённого",
+      "en": "Stiffening episodes in a newborn",
+      "kk": "Жаңа туған сәбидің сіресу эпизодтары"
+    },
+    "intro": {
+      "ru": [
+        "Эпизоды скованности у новорождённого",
+        "Новорождённый несколько раз напрягает руку и туловище без видимой внешней причины. Врач сопоставляет наблюдения с видео-ЭЭГ."
+      ],
+      "en": [
+        "Stiffening episodes in a newborn",
+        "A fictional newborn has recurrent stiffening of an arm and the trunk without an obvious stimulus. The team reviews the events alongside video-EEG."
+      ],
+      "kk": [
+        "Жаңа туған сәбидің сіресу эпизодтары",
+        "Ойдан шығарылған жаңа туған сәби сыртқы себепсіз бірнеше рет қолы мен тұлғасын сірестірді. Дәрігер оқиғаларды бейне-ЭЭГ-мен салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "Наблюдение у кровати",
+        "Скованность повторяется и не всегда следует за прикосновением или шумом."
+      ],
+      [
+        "Проверка обратимого фона",
+        "Глюкоза и измеренные электролиты не объясняют события в этой записи."
+      ],
+      [
+        "Мембранный канал",
+        "Канал Kv7.2 участвует в медленном калиевом токе, который противодействует возбуждению."
+      ]
+    ],
+    "en": [
+      [
+        "Bedside observation",
+        "Stiffening recurs and does not consistently follow touch or noise."
+      ],
+      [
+        "Reversible contributors",
+        "Recorded glucose and electrolytes do not explain the events."
+      ],
+      [
+        "Membrane channel",
+        "Kv7.2 contributes to a slow potassium current that limits excitability."
+      ]
+    ],
+    "kk": [
+      [
+        "Төсек жанындағы бақылау",
+        "Сіресу қайталанады және үнемі жанасу не шудан кейін емес."
+      ],
+      [
+        "Қайтымды ықпалдарды тексеру",
+        "Тіркелген глюкоза мен электролиттер осы оқиғаларды түсіндірмейді."
+      ],
+      [
+        "Мембраналық арна",
+        "Kv7.2 қозғыштықты шектейтін баяу калий тогына қатысады."
+      ]
+    ],
+    "draw": "clinic-m4",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m5": {
+    "media": "m05-repeated-questions-and-temporal-signal-r52",
+    "published": false,
+    "credit": "Lai et al. AMPA receptor antibodies in limbic encephalitis alter synaptic receptor location. · https://pubmed.ncbi.nlm.nih.gov/19338055/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Один и тот же вопрос",
+      "en": "The same question",
+      "kk": "Бір сұрақ қайта қойылады"
+    },
+    "intro": {
+      "ru": [
+        "Один и тот же вопрос",
+        "Вымышленная пациентка за короткое время стала повторять одни и те же вопросы, хотя охотно поддерживает беседу."
+      ],
+      "en": [
+        "The same question",
+        "A fictional patient begins repeating questions despite remaining able to converse."
+      ],
+      "kk": [
+        "Бір сұрақ қайта қойылады",
+        "Ойдан шығарылған пациент әңгімеге қатысады, бірақ бір сұрақты қайталай береді."
+      ]
+    },
+    "ru": [
+      [
+        "Как теряется информация",
+        "Пациентка узнаёт близких, но спустя несколько минут не помнит только что полученный ответ."
+      ],
+      [
+        "Сроки",
+        "Изменение появилось за несколько недель, резко отличается от прежнего уровня."
+      ],
+      [
+        "Задание на память",
+        "Простую инструкцию повторяет сразу; спустя паузу не воспроизводит новую историю."
+      ]
+    ],
+    "en": [
+      [
+        "What is lost",
+        "She recognizes relatives but forgets an answer just heard a few minutes earlier."
+      ],
+      [
+        "Timing",
+        "The change developed over weeks and differs sharply from baseline."
+      ],
+      [
+        "Memory task",
+        "She repeats an instruction immediately but cannot recall a new story after a delay."
+      ]
+    ],
+    "kk": [
+      [
+        "Не жоғалады",
+        "Жақындарын таниды, бірақ жаңа жауапты бірнеше минуттан кейін ұмытады."
+      ],
+      [
+        "Уақыт",
+        "Өзгеріс бірнеше аптада пайда болып, бұрынғы деңгейден айқын бөлек."
+      ],
+      [
+        "Жад сынамасы",
+        "Қарапайым нұсқауды бірден қайталайды, бірақ кідірістен кейін жаңа оқиғаны айта алмайды."
+      ]
+    ],
+    "draw": "clinic-m5",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m6": {
+    "media": "m06-urge-before-the-movement-r52",
+    "published": false,
+    "credit": "Ganos et al., Motor cortical excitability during voluntary inhibition of tic movements (2018) · https://pubmed.ncbi.nlm.nih.gov/30379360/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Импульс перед движением",
+      "en": "The urge before movement",
+      "kk": "Қимыл алдындағы түрткі"
+    },
+    "intro": {
+      "ru": [
+        "Импульс перед движением",
+        "24-летний мужчина многие годы непроизвольно поднимает плечо. Иногда он замечает предшествующее ощущение и может ненадолго задержать движение."
+      ],
+      "en": [
+        "The urge before movement",
+        "A 24-year-old man has involuntarily raised his shoulder for years. He sometimes notices a preceding urge and can briefly postpone the movement."
+      ],
+      "kk": [
+        "Қимыл алдындағы түрткі",
+        "24 жастағы ер адамның бірнеше жылдан бері иығы еріксіз көтеріледі. Кейде алдын ала түрткі сезіп, қимылды қысқа уақыт кідірте алады."
+      ]
+    },
+    "ru": [
+      [
+        "Что предшествует",
+        "Перед повторяющимся подъёмом плеча нарастает неприятное внутреннее ощущение, которое часто уменьшается после движения."
+      ],
+      [
+        "Условие наблюдения",
+        "В свободном наблюдении подъёмы плеча повторяются; по инструкции часть движений он временно задерживает."
+      ],
+      [
+        "Два состояния выхода",
+        "В условной ТМС-записи моторные ответы меньше при попытке подавить тик, чем при свободном состоянии."
+      ]
+    ],
+    "en": [
+      [
+        "What precedes the movement",
+        "An uncomfortable inner sensation builds before repeated shoulder elevation and often subsides afterwards."
+      ],
+      [
+        "Observation conditions",
+        "Shoulder lifts recur during free observation; on request, he postpones some briefly."
+      ],
+      [
+        "Output in two states",
+        "In the illustrative TMS record, motor responses are smaller during attempted suppression than during free ticcing."
+      ]
+    ],
+    "kk": [
+      [
+        "Не бұрын болады",
+        "Иық қайта көтерілер алдында жағымсыз ішкі сезім күшейеді, қимылдан кейін жиі басылады."
+      ],
+      [
+        "Бақылау жағдайы",
+        "Еркін бақылауда иық қайта көтеріледі; нұсқаумен ол кей қимылды уақытша кідіртеді."
+      ],
+      [
+        "Екі күйдегі шығыс",
+        "Үлгілік ТМС жазбасында мотор жауаптар тикті тежеуге тырысқанда еркін күйден кіші."
+      ]
+    ],
+    "draw": "clinic-m6",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m7": {
+    "media": "m07-eye-and-neck-responses-r52",
+    "published": false,
+    "credit": "Shin et al., Cervical and ocular vestibular-evoked myogenic potentials in acute vestibular neuritis (2012) · https://pubmed.ncbi.nlm.nih.gov/21775203/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Два ответа при головокружении",
+      "en": "Two responses during vertigo",
+      "kk": "Бас айналғандағы екі жауап"
+    },
+    "intro": {
+      "ru": [
+        "Два ответа при головокружении",
+        "46-летний мужчина после внезапного длительного головокружения проходит исследование равновесия. Врач сравнивает ответы мышц шеи и глаз на одинаковый стимул."
+      ],
+      "en": [
+        "Two responses during vertigo",
+        "A 46-year-old man is evaluated after sudden prolonged vertigo. The clinician compares neck and eye muscle responses to the same stimulus."
+      ],
+      "kk": [
+        "Бас айналғандағы екі жауап",
+        "46 жастағы ер адам кенет ұзақ бас айналғаннан кейін тепе-теңдік тексеруінен өтеді. Дәрігер бір әсерге мойын және көз бұлшықет жауаптарын салыстырады."
+      ]
+    },
+    "ru": [
+      [
+        "История приступа",
+        "Вращение продолжается часами, а не несколько секунд при единственном положении; неотложный осмотр уже проведён."
+      ],
+      [
+        "Откуда читают ответ",
+        "На одном канале регистрируется шейная мышца, на другом — область под глазом."
+      ],
+      [
+        "Разный рисунок каналов",
+        "В условной записи при правосторонней стимуляции шейный ответ не воспроизводится, глазной ответ сохраняется; при стимуляции слева оба доступны."
+      ]
+    ],
+    "en": [
+      [
+        "Episode history",
+        "Spinning lasts hours rather than a few seconds in one position; urgent assessment has already been performed."
+      ],
+      [
+        "Where the response is read",
+        "One channel records a neck muscle and the other an infraorbital response."
+      ],
+      [
+        "Different channel patterns",
+        "In the illustrative record, right stimulation fails to reproduce a cervical response while the ocular response persists. Both occur with left stimulation."
+      ]
+    ],
+    "kk": [
+      [
+        "Эпизод анамнезі",
+        "Айналу бір қалыпта бірнеше секунд емес, сағаттар бойы созылған; жедел қарау жүргізілген."
+      ],
+      [
+        "Жауап қайдан жазылады",
+        "Бір арна мойын бұлшықетін, екіншісі көз асты аймағының жауабын жазады."
+      ],
+      [
+        "Арналардың бөлек үлгісі",
+        "Үлгілік жазбада оң жақ стимулында мойын жауабы қайталанбайды, көз жауабы сақталады; сол стимулда екеуі бар."
+      ]
+    ],
+    "draw": "clinic-m7",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m11": {
+    "media": "m11-starts-well-cannot-hold-r52",
+    "published": true,
+    "credit": "Callosal Motor Impersistence: A Novel Disconnection Syndrome. · https://pubmed.ncbi.nlm.nih.gov/28632524/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Начинает, но не удерживает положение",
+      "en": "Starts but cannot hold the position",
+      "kk": "Бастайды, бірақ қалыпты ұстай алмайды"
+    },
+    "intro": {
+      "ru": [
+        "Начинает, но не удерживает положение",
+        "У 65-летнего правши после внезапного нарушения движения ноги появились трудности с заданиями для обеих рук. Осмотр отдельно проверил начало и удержание позы."
+      ],
+      "en": [
+        "Starts but cannot hold the position",
+        "After a sudden movement problem in one leg, a right-handed 65-year-old struggled with tasks involving both hands. The examination separated starting a posture from sustaining it."
+      ],
+      "kk": [
+        "Бастайды, бірақ қалыпты ұстай алмайды",
+        "65 жастағы оңқай адамның аяғы кенет нашар қозғалғаннан кейін екі қолға қатысты тапсырмалар қиындады. Тексеру қалыпты бастауды және ұстап тұруды бөлек бағалады."
+      ]
+    },
+    "ru": [
+      [
+        "Дебют",
+        "Временно не мог сам двигать левой ногой."
+      ],
+      [
+        "Осмотр",
+        "Сила сохранена, но правые конечности теряют позу."
+      ],
+      [
+        "Связь",
+        "Находки согласуются с поражением мозолистого тела."
+      ]
+    ],
+    "en": [
+      [
+        "Onset",
+        "Transient loss of voluntary left leg movement."
+      ],
+      [
+        "Exam",
+        "Power is preserved but right limbs fail to hold posture."
+      ],
+      [
+        "Connection",
+        "Findings fit a callosal lesion."
+      ]
+    ],
+    "kk": [
+      [
+        "Дебют",
+        "Сол аяғын уақытша ерікті қозғалта алмады."
+      ],
+      [
+        "Тексеру",
+        "Күш сақталған, бірақ оң аяқ-қол қалпын ұстай алмайды."
+      ],
+      [
+        "Байланыс",
+        "Деректер сүйелді дене зақымына сай."
+      ]
+    ],
+    "draw": "clinic-m11",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m13": {
+    "media": "m13-aim-before-and-after-r52",
+    "published": false,
+    "credit": "Prism adaptation in spinocerebellar ataxia type 2 (2007), primary matched study · https://pubmed.ncbi.nlm.nih.gov/17507059/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Промах до и после",
+      "en": "Missing before and after",
+      "kk": "Бұрынғы және кейінгі мүлт кету"
+    },
+    "intro": {
+      "ru": [
+        "Промах до и после",
+        "Вымышленному пациенту с атаксией трудно привыкать к изменённому зрительному ориентиру."
+      ],
+      "en": [
+        "Missing before and after",
+        "A fictional patient with spinocerebellar ataxia type 2 reports adapting slowly to a shifted visual reference."
+      ],
+      "kk": [
+        "Бұрынғы және кейінгі мүлт кету",
+        "Жұлын-мишық атаксиясының 2 түрі бар ойдан шығарылған пациент өзгерген көру бағдарына баяу бейімделетінін айтады."
+      ]
+    },
+    "ru": [
+      [
+        "Проба до изменения",
+        "Без сдвига пациент достаёт цель; направление промахов переменное."
+      ],
+      [
+        "Первая ошибка",
+        "С оптическим сдвигом вправо первые достигательные движения уходят вправо."
+      ],
+      [
+        "Сдвиг убирают",
+        "После снятия призм первые движения уходят влево; этот эффект заметен и сравним с контролем."
+      ]
+    ],
+    "en": [
+      [
+        "Before the shift",
+        "Without the shift he reaches the target; any errors vary in direction."
+      ],
+      [
+        "Initial error",
+        "With a rightward visual shift, initial reaches land to the right."
+      ],
+      [
+        "Displacement removed",
+        "After removal initial reaches miss left; the effect is evident and comparable to controls."
+      ]
+    ],
+    "kk": [
+      [
+        "Өзгеріске дейінгі сынақ",
+        "Ығысусыз пациент нысанаға жетеді; мүлт кету бағыттары әртүрлі."
+      ],
+      [
+        "Алғашқы қате",
+        "Көру оңға ығысқанда алғашқы қол қимылы да оңға кетеді."
+      ],
+      [
+        "Ығысуды алып тастау",
+        "Призма алынғанда алғашқы қимылдар солға кетеді; әсер айқын және бақылаумен салыстырмалы."
+      ]
+    ],
+    "draw": "clinic-m13",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m15": {
+    "media": "m15-sleep-breathing-and-weight-r52",
+    "published": false,
+    "credit": "Ize-Ludlow et al. Rapid-onset obesity with hypothalamic dysfunction, hypoventilation, and autonomic dysregulation presenting in childhood. · https://pubmed.ncbi.nlm.nih.gov/17606542/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Вес, температура и сон",
+      "en": "Weight, temperature and sleep",
+      "kk": "Салмақ, температура және ұйқы"
+    },
+    "intro": {
+      "ru": [
+        "Вес, температура и сон",
+        "У вымышленного ребёнка за несколько месяцев резко изменилась кривая массы. Позже семья заметила необычное дыхание во сне."
+      ],
+      "en": [
+        "Weight, temperature and sleep",
+        "A fictional child’s weight curve changed abruptly over several months; unusual sleep breathing was noticed later."
+      ],
+      "kk": [
+        "Салмақ, температура және ұйқы",
+        "Ойдан шығарылған баланың салмақ қисығы бірнеше айда күрт өзгерді; кейін ұйқыдағы тынысы ерекше болды."
+      ]
+    },
+    "ru": [
+      [
+        "Сдвиг кривой",
+        "Быстрая прибавка возникла после нескольких лет обычной динамики."
+      ],
+      [
+        "Дополнительные признаки",
+        "После прибавки появились эпизоды необъяснимых колебаний температуры."
+      ],
+      [
+        "Ночная запись",
+        "Во сне на длительном отрезке повышен CO₂, без необходимости выводить это из одного храпа."
+      ]
+    ],
+    "en": [
+      [
+        "Curve change",
+        "Rapid gain followed several years of ordinary growth."
+      ],
+      [
+        "Additional signs",
+        "Unexplained temperature variability appeared after weight gain."
+      ],
+      [
+        "Sleep recording",
+        "CO₂ remains elevated over a sustained sleep interval; this is not inferred from snoring alone."
+      ]
+    ],
+    "kk": [
+      [
+        "Қисық өзгеруі",
+        "Жылдам салмақ қосу бірнеше жыл қалыпты өсуден кейін басталды."
+      ],
+      [
+        "Қосымша белгілер",
+        "Салмақ қосылғаннан кейін температура түсініксіз ауытқыды."
+      ],
+      [
+        "Ұйқы жазбасы",
+        "Ұйқының ұзақ бөлігінде CO₂ жоғары, оны тек қорылдан болжамаған."
+      ]
+    ],
+    "draw": "clinic-m15",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m16": {
+    "media": "m16-many-projects-after-one-invitation-r52",
+    "published": false,
+    "credit": "Alloy et al. Behavioral Approach System and Behavioral Inhibition System sensitivities and bipolar spectrum disorders: prospective prediction of bipolar mood episodes. · https://pubmed.ncbi.nlm.nih.gov/18271911/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Много проектов после одного приглашения",
+      "en": "Many projects after one invitation",
+      "kk": "Бір шақырудан кейінгі бірнеше жоба"
+    },
+    "intro": {
+      "ru": [
+        "Много проектов после одного приглашения",
+        "27-летнего пациента привели на консультацию после недели необычной активности: он записался в несколько проектов и почти не спал, но говорил, что усталости нет."
+      ],
+      "en": [
+        "Many projects after one invitation",
+        "A 27-year-old is brought for assessment after a week of unusual activity: he joined several projects and slept little without feeling tired."
+      ],
+      "kk": [
+        "Бір шақырудан кейінгі бірнеше жоба",
+        "27 жастағы пациент бір апта әдеттен тыс белсенді болған соң қаралды: бірнеше жобаға қосылып, аз ұйықтағанымен, шаршамағанын айтады."
+      ]
+    },
+    "ru": [
+      [
+        "Новый проект",
+        "За неделю резко выросло число начатых дел."
+      ],
+      [
+        "Дневник",
+        "Пациент спал мало и не ощущал усталости."
+      ],
+      [
+        "Два периода",
+        "В обычный период выдерживал более узкий круг дел."
+      ]
+    ],
+    "en": [
+      [
+        "New project",
+        "The number of projects rose abruptly in one week."
+      ],
+      [
+        "Diary",
+        "He slept little without feeling tired."
+      ],
+      [
+        "Two periods",
+        "During his usual state he maintained fewer commitments."
+      ]
+    ],
+    "kk": [
+      [
+        "Жаңа жоба",
+        "Бір аптада басталған істер саны күрт көбейді."
+      ],
+      [
+        "Күнделік",
+        "Аз ұйықтап, шаршау сезбеген."
+      ],
+      [
+        "Екі кезең",
+        "Әдеттегі күйінде міндеттемесі азырақ болған."
+      ]
+    ],
+    "draw": "clinic-m16",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m17": {
+    "media": "m17-fear-in-a-posture-r52",
+    "published": true,
+    "credit": "Atkinson, Heberlein & Adolphs (2007), Spared ability to recognise fear from static and moving whole-body cues following bilateral amygdala damage · https://pubmed.ncbi.nlm.nih.gov/17561172/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "О чём говорит поза?",
+      "en": "What does a posture say?",
+      "kk": "Дене қалпы не айтады?"
+    },
+    "intro": {
+      "ru": [
+        "О чём говорит поза?",
+        "В опубликованной истории пациентке с двусторонним поражением миндалины предложили определить эмоции по позам и движениям тела."
+      ],
+      "en": [
+        "What does a posture say?",
+        "A published case tested emotion recognition from body postures and movements in a patient with bilateral amygdala damage."
+      ],
+      "kk": [
+        "Дене қалпы не айтады?",
+        "Жарияланған жағдайда екіжақты бадамша зақымы бар пациент дене қалпы мен қозғалысынан эмоцияны тануға тексерілді."
+      ]
+    },
+    "ru": [
+      [
+        "Известная трудность",
+        "У первой пациентки ранее показали трудность распознавания страха по лицу."
+      ],
+      [
+        "Два вида телесных сигналов",
+        "Авторы сравнили статичные позы и два набора движений."
+      ],
+      [
+        "Второй участник",
+        "У другого обследованного поражение также было двусторонним и ограничено миндалиной; распознавание страха по телу сохранялось."
+      ]
+    ],
+    "en": [
+      [
+        "A known impairment",
+        "The first patient had documented difficulty identifying fear from faces."
+      ],
+      [
+        "Two body cue formats",
+        "Investigators used still postures and two sets of body movements."
+      ],
+      [
+        "Second participant",
+        "A second participant's bilateral damage was confined to the amygdala, and recognition of fear from the body was also preserved."
+      ]
+    ],
+    "kk": [
+      [
+        "Белгілі қиындық",
+        "Бірінші пациентте беттен қорқынышты тану қиындығы бұрын көрсетілген."
+      ],
+      [
+        "Дене белгісінің екі пішіні",
+        "Авторлар тұрақты қалып пен қозғалыстың екі жиынын қолданды."
+      ],
+      [
+        "Екінші қатысушы",
+        "Екінші қатысушыда екіжақты зақым бадамшамен шектелді, денеден қорқынышты тану да сақталды."
+      ]
+    ],
+    "draw": "clinic-m17",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m24": {
+    "media": "m24-vp42plus-m24-04-r52",
+    "published": true,
+    "credit": "Aguglia, Gambardella and Quattrone (1991), Sleep-induced masticatory myoclonus. DOI 10.1093/sleep/14.1.80 · https://pubmed.ncbi.nlm.nih.gov/1811324/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Укус языка при засыпании",
+      "en": "Tongue biting around sleep onset",
+      "kk": "Ұйықтарда тілін тістеп алу"
+    },
+    "intro": {
+      "ru": [
+        "Укус языка при засыпании",
+        "Шестидесятитрёхлетний мужчина жаловался на бессонницу после повторных эпизодов прикусывания языка во сне."
+      ],
+      "en": [
+        "Tongue biting around sleep onset",
+        "A 63-year-old man reported disrupted sleep after repeated episodes of tongue biting in sleep."
+      ],
+      "kk": [
+        "Ұйықтарда тілін тістеп алу",
+        "63 жастағы ер адам ұйқыда тілін қайта-қайта тістеп, ұйқысының бұзылғанын айтты."
+      ]
+    },
+    "ru": [
+      [
+        "Причина обращения",
+        "Повторное прикусывание языка сопровождалось нарушением сна."
+      ],
+      [
+        "Первый этап сна",
+        "События зарегистрированы на ранней стадии NREM, а не привязаны к REM."
+      ],
+      [
+        "Эпизод и пробуждение",
+        "Краткий челюстной толчок сопровождался прикусыванием и пробуждением."
+      ]
+    ],
+    "en": [
+      [
+        "Reason for referral",
+        "Repeated tongue biting accompanied disrupted sleep."
+      ],
+      [
+        "The first sleep stage",
+        "Events were recorded in early NREM rather than linked to REM."
+      ],
+      [
+        "Event and arousal",
+        "A brief jaw jerk was associated with biting and arousal."
+      ]
+    ],
+    "kk": [
+      [
+        "Келу себебі",
+        "Тілді қайталап тістеу ұйқының бұзылуымен қатар жүрген."
+      ],
+      [
+        "Ұйқының алғашқы кезеңі",
+        "Оқиғалар REM-де емес, ерте NREM кезеңінде жазылған."
+      ],
+      [
+        "Оқиға және ояну",
+        "Қысқа жақ жұлқынуы тістеу және оянумен қатар жүрген."
+      ]
+    ],
+    "draw": "clinic-m24",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  },
+  "m25": {
+    "media": "m25-vp42plus-m25-04-r52",
+    "published": false,
+    "credit": "Legris et al. (2020), Development of cortical auditory responses to speech in noise in unilaterally deaf adults following cochlear implantation. DOI 10.1371/journal.pone.0239487 · https://pubmed.ncbi.nlm.nih.gov/32976532/",
+    "excerptPanel": 3,
+    "name": {
+      "ru": "Разговор на фоне шума",
+      "en": "Conversation against background noise",
+      "kk": "Шу ішіндегі әңгіме"
+    },
+    "intro": {
+      "ru": [
+        "Разговор на фоне шума",
+        "У 47-летнего мужчины выраженная односторонняя потеря слуха. После подключения импланта он лучше слышит голоса, но не всегда разбирает слова в шуме."
+      ],
+      "en": [
+        "Conversation against background noise",
+        "A fictional 47-year-old man has severe unilateral hearing loss. After implant activation he hears voices more readily but still struggles with words in noise."
+      ],
+      "kk": [
+        "Шу ішіндегі әңгіме",
+        "Ойдан шығарылған 47 жастағы ер адамның бір жақ естуі қатты төмендеген. Имплант қосылғаннан кейін дауысты жақсырақ естиді, бірақ шу ішінде сөзді әрдайым ажыратпайды."
+      ]
+    },
+    "ru": [
+      [
+        "Слышать или понимать",
+        "В тишине голос слышен хорошо; на фоне нескольких говорящих слова теряются."
+      ],
+      [
+        "Сравнение в динамике",
+        "На стороне импланта разбирается больше фраз, но итог хуже ориентира нормально слышащих слушателей."
+      ],
+      [
+        "Корковый ответ",
+        "В шуме выраженность акустического N1 выше при повторной записи, но не достигает контрольного паттерна."
+      ]
+    ],
+    "en": [
+      [
+        "Hearing versus understanding",
+        "Speech is audible in quiet, but words are lost with competing talkers."
+      ],
+      [
+        "Changes over time",
+        "More phrases are recognized from the implant side, but performance remains below the normal-hearing benchmark."
+      ],
+      [
+        "Cortical response",
+        "The acoustic N1 response in noise is larger at retest but remains below the reference pattern."
+      ]
+    ],
+    "kk": [
+      [
+        "Есту және түсіну",
+        "Тынышта дауыс естіледі, бәсекелес дауыстарда сөздер жоғалады."
+      ],
+      [
+        "Уақыт бойынша өзгеріс",
+        "Имплант жағынан көбірек сөз танылады, бірақ нәтиже қалыпты еститіндердің межесінен төмен."
+      ],
+      [
+        "Қыртыстық жауап",
+        "Шуда қайта жазылған акустикалық N1 үлкенірек, бірақ бақылау үлгісіне жетпейді."
+      ]
+    ],
+    "draw": "clinic-m25",
+    "color": [
+      24,
+      106,
+      122
+    ]
+  }
+}

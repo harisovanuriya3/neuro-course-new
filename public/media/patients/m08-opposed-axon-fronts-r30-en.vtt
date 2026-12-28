@@ -1,0 +1,14 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.005
+On a separate replay, a front from A
+reaches B after 8 ms.
+
+00:00:06.236 --> 00:00:10.608
+In another replay, a front from B reaches
+A after 8 ms.
+
+00:00:11.879 --> 00:00:18.557
+In the model, when fronts start
+simultaneously from A and B neither
+reaches the opposite endpoint.

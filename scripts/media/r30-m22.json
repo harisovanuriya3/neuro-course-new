@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "respiratory-spectrum",
+  "stageId": "vp-22-respiratory-spectrum-frequency",
+  "media": "m22-respiratory-spectrum-r30",
+  "draw": "r28-m22",
+  "published": false,
+  "credit": "Brown et al. (1993) · doi:10.1152/jappl.1993.75.5.2310",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Дыхание и спектр интервалов R–R",
+    "en": "Respiration and the R–R spectrum",
+    "kk": "Тыныс алу және R–R аралықтарының спектрі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Открыты две условные записи сердечного ритма и дыхания. Сравните, какие особенности совпадают во времени."
+    ],
+    "en": [
+      "The opening scene",
+      "Two simulated recordings show heart rhythm and respiration. Compare how their features line up."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жүрек ырғағы мен тыныстың екі шартты жазбасы ашылды. Қандай белгілер уақыт бойынша сәйкес екенін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два канала",
+      "ЭКГ даёт последовательность интервалов R–R; канал дыхания независимо отмечает дыхательные циклы."
+    ],
+    [
+      "Сдвиг пика",
+      "В модели при 15 и 6 циклах в минуту связанные пики расположены около 0,25 и 0,10 Гц."
+    ],
+    [
+      "Граница вывода",
+      "Связь с дыханием мешает приписать спектральную полосу только одной вегетативной ветви. Фиксация условий важна, а диагноз или прямое измерение нервной активности не следуют."
+    ]
+  ],
+  "en": [
+    [
+      "Two channels",
+      "ECG provides R–R intervals; the breathing channel independently marks respiratory cycles."
+    ],
+    [
+      "A shifted peak",
+      "In the simulation, at 15 and 6 cycles per minute, linked peaks lie near 0.25 and 0.10 Hz."
+    ],
+    [
+      "Limit of inference",
+      "Respiration complicates assigning a spectral band to one autonomic branch. Monitoring conditions matters, but the spectrum is neither a diagnosis nor a direct neural recording."
+    ]
+  ],
+  "kk": [
+    [
+      "Екі арна",
+      "ЭКГ R–R аралықтарын, тыныс арнасы тыныс циклдерін тәуелсіз белгілейді."
+    ],
+    [
+      "Шыңның ығысуы",
+      "Модельде минутына 15 және 6 цикл кезінде байланысты шыңдар 0,25 және 0,10 Гц маңында."
+    ],
+    [
+      "Қорытынды шегі",
+      "Тыныс әсері спектр жолағын бір вегетативтік тармаққа ғана жатқызуды қиындатады. Жағдайды бақылау маңызды, бірақ бұл диагноз да, жүйкенің тікелей жазбасы да емес."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: участник, результаты и протокол вымышлены. Статья обосновывает принцип, но не описывает эти данные.",
+    "en": "Teaching simulation: the participant, protocol and findings are fictional. The cited article informs the principle but does not report these data.",
+    "kk": "Оқу симуляциясы: қатысушы, хаттама және нәтижелер ойдан шығарылған. Мақала жалпы қағиданы негіздейді, бірақ бұл деректерді сипаттамайды."
+  }
+}

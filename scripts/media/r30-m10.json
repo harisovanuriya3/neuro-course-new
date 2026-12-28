@@ -1,0 +1,75 @@
+{
+  "moduleId": 10,
+  "caseId": "tongue-medulla-contrast-r30",
+  "stageId": "vp-10-tongue-medulla-contrast-r30-tongue",
+  "media": "m10-tongue-medulla-contrast-r30",
+  "published": true,
+  "credit": "Kesserwani (2020). Isolated Palsy of the Cisternal Segment of the Hypoglossal Nerve Due to Arterial Dissection of the V4 Segment of the Vertebral Artery. https://pmc.ncbi.nlm.nih.gov/articles/PMC7505623/",
+  "excerptPanel": 1,
+  "name": {
+    "ru": "Речь и движение языка",
+    "en": "Speech and tongue movement",
+    "kk": "Сөйлеу және тіл қимылы"
+  },
+  "intro": {
+    "ru": [
+      "Речь и движение языка",
+      "У взрослого возникли новые трудности с артикуляцией и началом глотания. Разберите отдельные данные осмотра."
+    ],
+    "en": [
+      "Speech and tongue movement",
+      "An adult developed new difficulty articulating and initiating a swallow. Review the individual findings."
+    ],
+    "kk": [
+      "Сөйлеу және тіл қимылы",
+      "Ересек адамда артикуляция және жұтынуды бастау қиындаған. Тексерудің жеке деректерін қарастырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Речь",
+      "Артикуляция стала менее чёткой."
+    ],
+    [
+      "Ротовая фаза",
+      "Трудно перемещать пищу и начать глоток."
+    ],
+    [
+      "Движение языка",
+      "При выдвижении язык отклонялся влево."
+    ]
+  ],
+  "en": [
+    [
+      "Speech",
+      "Articulation became less clear."
+    ],
+    [
+      "Oral phase",
+      "Difficulty moving food and initiating a swallow."
+    ],
+    [
+      "Tongue movement",
+      "The tongue deviated left on protrusion."
+    ]
+  ],
+  "kk": [
+    [
+      "Сөйлеу",
+      "Артикуляция анық болмай қалған."
+    ],
+    [
+      "Ауыздық кезең",
+      "Тағамды жылжыту және жұтынуды бастау қиындаған."
+    ],
+    [
+      "Тіл қимылы",
+      "Тілді шығарғанда ол солға ауытқыған."
+    ]
+  ]
+}

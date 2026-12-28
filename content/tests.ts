@@ -37,6 +37,7 @@ export type TestUI = {
   noWeakTopics: string; repeatTheory: string; restart: string; resultNote: string;
 };
 export type BranchingTest = {
+  revisions?: TestRevisionRegistry;
   kind: "tests";
   title: string;
   moduleTitle: string;
@@ -45,4 +46,10 @@ export type BranchingTest = {
   mainIds: string[];
   competencies: Record<string, { title: string; theoryTarget: TheoryTarget }>;
   nodes: Record<string, TestNode>;
+};
+
+// Revision identifiers are immutable. Register the exact previous graph before changing a bank.
+export type TestRevisionRegistry = {
+  current: string;
+  archived: Record<string, BranchingTest>;
 };

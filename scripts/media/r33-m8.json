@@ -1,0 +1,76 @@
+{
+  "moduleId": 8,
+  "caseId": "two-small-sensory-areas-r33",
+  "stageId": "vp-08-two-small-sensory-areas-r33-sensory",
+  "media": "m08-two-small-sensory-areas-r33",
+  "draw": "r29-m8",
+  "published": true,
+  "credit": "Satpute et al. (2013) · doi:10.1097/NRL.0b013e31827c6c0e",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два участка чувствительности",
+    "en": "Two sensory areas",
+    "kk": "Сезімталдықтың екі аймағы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сопоставьте записи осмотра."
+    ],
+    "en": [
+      "Opening",
+      "Compare the examination records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Тексеру жазбаларын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Схема по опубликованному наблюдению; нет снимков и личных данных.",
+    "en": "Diagram based on a published observation; no scans or identifying information.",
+    "kk": "Жарияланған бақылау бойынша сызба; түпнұсқа сурет пен жеке дерек жоқ."
+  },
+  "ru": [
+    [
+      "Кисть слева",
+      "Дистальные участки I–II пальцев"
+    ],
+    [
+      "Ротовая область слева",
+      "Угол рта и язык"
+    ],
+    [
+      "Другие функции",
+      "Сила и походка сохранены"
+    ]
+  ],
+  "en": [
+    [
+      "Left hand",
+      "Distal digits I–II"
+    ],
+    [
+      "Left oral area",
+      "Corner of mouth and tongue"
+    ],
+    [
+      "Other functions",
+      "Normal strength and gait"
+    ]
+  ],
+  "kk": [
+    [
+      "Сол қол",
+      "I–II саусақтардың ұш жағы"
+    ],
+    [
+      "Сол ауыз аймағы",
+      "Ауыз бұрышы мен тіл"
+    ],
+    [
+      "Өзге қызметтер",
+      "Күш пен жүріс қалыпты"
+    ]
+  ]
+}

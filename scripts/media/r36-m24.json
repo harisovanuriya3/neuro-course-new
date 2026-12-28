@@ -1,0 +1,77 @@
+{
+  "moduleId": 24,
+  "caseId": "night-arousal-record",
+  "expectedKind": "published-case",
+  "stageId": "vp-24-night-arousal-record-eeg",
+  "media": "m24-night-arousal-record-r36",
+  "draw": "r29-m24",
+  "published": true,
+  "credit": "A Case of Complex and Abnormal Behaviors at Night (2020), PMC7011724",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Эпизоды ночью",
+    "en": "Episodes at night",
+    "kk": "Түнгі эпизодтар"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Пациентку беспокоили повторные необычные ночные эпизоды. Ранее отмечались разговоры и хождение во сне."
+    ],
+    "en": [
+      "Opening",
+      "The patient was concerned about recurring unusual episodes at night. Her history included sleep talking and sleepwalking."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Пациентті қайталанатын әдеттен тыс түнгі эпизодтар мазалаған. Анамнезде ұйқыда сөйлеу мен жүру болған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Анамнез",
+      "Описаны повторные сложные ночные действия."
+    ],
+    [
+      "Стадия",
+      "Оба показанных в статье эпизода начались из стадии N3."
+    ],
+    [
+      "ЭЭГ",
+      "При начале показанных событий эпилептиформных разрядов не выявлялось."
+    ]
+  ],
+  "en": [
+    [
+      "History",
+      "Repeated complex nighttime behaviors were described."
+    ],
+    [
+      "Sleep stage",
+      "Both illustrated events began from N3."
+    ],
+    [
+      "EEG",
+      "No epileptiform discharges were seen at onset of the illustrated events."
+    ]
+  ],
+  "kk": [
+    [
+      "Анамнез",
+      "Қайталанатын күрделі түнгі әрекеттер сипатталған."
+    ],
+    [
+      "Ұйқы сатысы",
+      "Мақаладағы екі эпизод та N3 сатысынан басталған."
+    ],
+    [
+      "ЭЭГ",
+      "Көрсетілген оқиғалар басталғанда эпилептиформалық разряд анықталмады."
+    ]
+  ]
+}

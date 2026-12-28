@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-04",
+  "stageId": "vp-4-vp42plus-m04-04-compare",
+  "media": "m04-vp42plus-m04-04-r51",
+  "draw": "clinic-m4",
+  "published": false,
+  "credit": "Cox et al. (2006), An SCN9A channelopathy causes congenital inability to experience pain. DOI 10.1038/nature05413 · https://pubmed.ncbi.nlm.nih.gov/17167479/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Травмы почти без боли",
+    "en": "Injuries with almost no pain",
+    "kk": "Жарақат бар, ауырсыну жоқ"
+  },
+  "intro": {
+    "ru": [
+      "Травмы почти без боли",
+      "Пятнадцатилетняя пациентка с детства редко сообщает о боли, в том числе после подтверждённой травмы. Прикосновения она чувствует."
+    ],
+    "en": [
+      "Injuries with almost no pain",
+      "A fictional 15-year-old girl rarely reports pain, even after a documented injury. She can feel touch."
+    ],
+    "kk": [
+      "Жарақат бар, ауырсыну жоқ",
+      "Ойдан шығарылған 15 жастағы қыз бала кезінен, анықталған жарақаттан кейін де сирек ауырсынған. Жанасуды сезеді."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Жалоба семьи",
+      "Рентген подтвердил прежний перелом, хотя пациентка тогда почти не чувствовала боли."
+    ],
+    [
+      "Временной профиль",
+      "Признаки заметны с раннего детства и не начались после одного недавнего события."
+    ],
+    [
+      "Что кодирует результат",
+      "Два патогенных варианта SCN9A согласуются с потерей функции NaV1.7."
+    ]
+  ],
+  "en": [
+    [
+      "Family history",
+      "Imaging confirmed an earlier fracture that caused her little pain."
+    ],
+    [
+      "Time course",
+      "The signs date back to early childhood rather than a recent isolated event."
+    ],
+    [
+      "What the result encodes",
+      "Two pathogenic SCN9A variants are consistent with loss of NaV1.7 function."
+    ]
+  ],
+  "kk": [
+    [
+      "Отбасы байқағаны",
+      "Рентген бұрынғы сынықты растаған, бірақ пациент ауырсынуды дерлік сезбеген."
+    ],
+    [
+      "Уақыттық көрініс",
+      "Белгі ерте балалық шақтан байқалған, бір жуырдағы оқиғадан басталмаған."
+    ],
+    [
+      "Нәтиже нені кодтайды?",
+      "SCN9A генінің екі патогенді нұсқасы NaV1.7 қызметінің жоғалуына сай."
+    ]
+  ]
+}

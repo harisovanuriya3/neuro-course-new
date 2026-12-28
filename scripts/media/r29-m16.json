@@ -1,0 +1,77 @@
+{
+  "moduleId": 16,
+  "caseId": "specific-reward-revaluation-r29",
+  "stageId": "vp-16-specific-reward-revaluation-r29-contrast",
+  "media": "m16-specific-reward-revaluation-r29",
+  "published": false,
+  "credit": "Gottfried et al. 2003, doi:10.1126/science.1087919; fictional",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два сигнала",
+    "en": "Two cues",
+    "kk": "Екі белгі"
+  },
+  "intro": {
+    "ru": [
+      "Два сигнала",
+      "Сравните ответы в нескольких условиях учебной модели."
+    ],
+    "en": [
+      "Two cues",
+      "Compare responses across conditions in a teaching model."
+    ],
+    "kk": [
+      "Екі белгі",
+      "Оқу моделіндегі әртүрлі шарттардың жауаптарын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Прогноз",
+      "Символы предсказывают разные исходы."
+    ],
+    [
+      "Ценность",
+      "Один исход стал менее желанным."
+    ],
+    [
+      "Выбор",
+      "Изменился ответ на связанный с ним символ."
+    ]
+  ],
+  "en": [
+    [
+      "Prediction",
+      "Cues predict different outcomes."
+    ],
+    [
+      "Value",
+      "One outcome became less desirable."
+    ],
+    [
+      "Choice",
+      "Response to its associated cue changed."
+    ]
+  ],
+  "kk": [
+    [
+      "Болжам",
+      "Таңбалар әртүрлі нәтижені болжайды."
+    ],
+    [
+      "Құндылық",
+      "Бір нәтиженің ұнамдылығы азайды."
+    ],
+    [
+      "Таңдау",
+      "Сәйкес таңбаға жауап өзгерді."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема вымышленных данных.",
+    "en": "Teaching illustration of fictional data.",
+    "kk": "Ойдан шығарылған деректердің оқу сызбасы."
+  },
+  "draw": "r28-m16",
+  "expectedKind": "simulation"
+}

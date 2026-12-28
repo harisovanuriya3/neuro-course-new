@@ -1,0 +1,76 @@
+{
+  "moduleId": 16,
+  "caseId": "many-projects-after-one-invitation",
+  "stageId": "vp-16-many-projects-after-one-invitation-s4",
+  "media": "m16-many-projects-after-one-invitation-r52",
+  "draw": "clinic-m16",
+  "published": false,
+  "credit": "Alloy et al. Behavioral Approach System and Behavioral Inhibition System sensitivities and bipolar spectrum disorders: prospective prediction of bipolar mood episodes. · https://pubmed.ncbi.nlm.nih.gov/18271911/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Много проектов после одного приглашения",
+    "en": "Many projects after one invitation",
+    "kk": "Бір шақырудан кейінгі бірнеше жоба"
+  },
+  "intro": {
+    "ru": [
+      "Много проектов после одного приглашения",
+      "27-летнего пациента привели на консультацию после недели необычной активности: он записался в несколько проектов и почти не спал, но говорил, что усталости нет."
+    ],
+    "en": [
+      "Many projects after one invitation",
+      "A 27-year-old is brought for assessment after a week of unusual activity: he joined several projects and slept little without feeling tired."
+    ],
+    "kk": [
+      "Бір шақырудан кейінгі бірнеше жоба",
+      "27 жастағы пациент бір апта әдеттен тыс белсенді болған соң қаралды: бірнеше жобаға қосылып, аз ұйықтағанымен, шаршамағанын айтады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Новый проект",
+      "За неделю резко выросло число начатых дел."
+    ],
+    [
+      "Дневник",
+      "Пациент спал мало и не ощущал усталости."
+    ],
+    [
+      "Два периода",
+      "В обычный период выдерживал более узкий круг дел."
+    ]
+  ],
+  "en": [
+    [
+      "New project",
+      "The number of projects rose abruptly in one week."
+    ],
+    [
+      "Diary",
+      "He slept little without feeling tired."
+    ],
+    [
+      "Two periods",
+      "During his usual state he maintained fewer commitments."
+    ]
+  ],
+  "kk": [
+    [
+      "Жаңа жоба",
+      "Бір аптада басталған істер саны күрт көбейді."
+    ],
+    [
+      "Күнделік",
+      "Аз ұйықтап, шаршау сезбеген."
+    ],
+    [
+      "Екі кезең",
+      "Әдеттегі күйінде міндеттемесі азырақ болған."
+    ]
+  ]
+}

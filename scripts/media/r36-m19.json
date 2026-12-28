@@ -1,0 +1,76 @@
+{
+  "moduleId": 19,
+  "caseId": "shape-and-object-r36",
+  "stageId": "vp-19-shape-and-object-r36-objects",
+  "media": "m19-shape-and-object-r36",
+  "published": true,
+  "credit": "Kubota et al. (2017). Pure Amorphagnosia without Tactile Object Agnosia. https://doi.org/10.1159/000466684",
+  "excerptPanel": 1,
+  "draw": "r29-m19",
+  "name": {
+    "ru": "Ощущения одной руки",
+    "en": "Sensation in one hand",
+    "kk": "Бір қолдағы сезім"
+  },
+  "intro": {
+    "ru": [
+      "Ощущения одной руки",
+      "После эпизодов преходящих симптомов слева пациентка пришла на восстановительное обследование. В карте есть результаты разных сенсорных задач."
+    ],
+    "en": [
+      "Sensation in one hand",
+      "Following episodes of transient left-sided symptoms, a patient attended rehabilitation assessment. Her chart contains results of several sensory tasks."
+    ],
+    "kk": [
+      "Бір қолдағы сезім",
+      "Сол жақтағы өткінші белгілерден кейін пациент оңалту тексеруіне келді. Картасында бірнеше сезім сынағының нәтижесі бар."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Плоские формы",
+      "Слева 3/10, справа 10/10."
+    ],
+    [
+      "Бытовые предметы",
+      "Обеими руками: 15/15."
+    ],
+    [
+      "Время",
+      "Левой рукой предметы узнавались медленнее."
+    ]
+  ],
+  "en": [
+    [
+      "Flat shapes",
+      "Left 3/10; right 10/10."
+    ],
+    [
+      "Everyday objects",
+      "15/15 with either hand."
+    ],
+    [
+      "Timing",
+      "Object recognition was slower with the left hand."
+    ]
+  ],
+  "kk": [
+    [
+      "Жазық пішіндер",
+      "Сол жақ 3/10; оң жақ 10/10."
+    ],
+    [
+      "Тұрмыстық заттар",
+      "Екі қолмен де 15/15."
+    ],
+    [
+      "Уақыт",
+      "Заттар сол қолмен баяуырақ танылды."
+    ]
+  ]
+}

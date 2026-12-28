@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "better-then-worse-ods",
+  "stageId": "vp-3-better-then-worse-ods-scan",
+  "media": "m03-better-then-worse-ods-r42",
+  "draw": "clinic-m3",
+  "published": false,
+  "credit": "Fitts, Vogel & Mateen. The Changing Face of Osmotic Demyelination Syndrome: A Retrospective, Observational Cohort Study · https://pubmed.ncbi.nlm.nih.gov/34484930/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Сначала лучше, затем хуже",
+    "en": "Better, then worse",
+    "kk": "Алдымен жақсарды, кейін нашарлады"
+  },
+  "intro": {
+    "ru": [
+      "Сначала лучше, затем хуже",
+      "На третий день после улучшения в стационаре 54-летней пациентке стало трудно говорить и глотать. В карте есть записи по дням."
+    ],
+    "en": [
+      "Better, then worse",
+      "On the third day after improving in hospital, a 54-year-old woman developed difficulty speaking and swallowing. Her chart contains daily records."
+    ],
+    "kk": [
+      "Алдымен жақсарды, кейін нашарлады",
+      "Ауруханада жағдайы жақсарғаннан кейін үшінші күні 54 жастағы пациентке сөйлеу мен жұтыну қиындады. Картада күнделікті жазбалар бар."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Первые сутки",
+      "Пациентка поступила спутанной и вялой."
+    ],
+    [
+      "Два периода",
+      "Ориентация улучшилась; затем появились нарушения речи и глотания."
+    ],
+    [
+      "Контрольная МРТ",
+      "Симметричный центральный очаг в мосту."
+    ]
+  ],
+  "en": [
+    [
+      "First day",
+      "She was initially confused and lethargic."
+    ],
+    [
+      "Two periods",
+      "Orientation improved; speech and swallowing later changed."
+    ],
+    [
+      "Follow-up MRI",
+      "A symmetric central pontine lesion."
+    ]
+  ],
+  "kk": [
+    [
+      "Алғашқы тәулік",
+      "Бастапқыда санасы шатасып, әлсіз болды."
+    ],
+    [
+      "Екі кезең",
+      "Бағдары қалпына келді; кейін сөйлеу мен жұтынуы бұзылды."
+    ],
+    [
+      "Қайталама МРТ",
+      "Көпір ортасындағы симметриялы ошақ."
+    ]
+  ]
+}

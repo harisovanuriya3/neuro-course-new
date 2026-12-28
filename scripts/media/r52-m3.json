@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "falls-and-swallowing-in-one-family",
+  "stageId": "vp-3-falls-and-swallowing-in-one-family-s4",
+  "media": "m03-falls-and-swallowing-in-one-family-r52",
+  "draw": "clinic-m3",
+  "published": true,
+  "credit": "Ogura et al. Familial Adult-Onset Alexander Disease with a Novel GFAP Mutation. · https://pmc.ncbi.nlm.nih.gov/articles/PMC6178730/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Падения и трудность глотания в семье",
+    "en": "Falls and swallowing difficulty in a family",
+    "kk": "Отбасындағы құлау және жұтыну қиындығы"
+  },
+  "intro": {
+    "ru": [
+      "Падения и трудность глотания в семье",
+      "38-летний мужчина стал чаще падать и испытывать трудности при глотании. У его матери также выявили прогрессирующее нарушение походки."
+    ],
+    "en": [
+      "Falls and swallowing difficulty in a family",
+      "A 38-year-old man was evaluated for increasing falls and swallowing difficulty. His mother had also developed progressive walking problems."
+    ],
+    "kk": [
+      "Отбасындағы құлау және жұтыну қиындығы",
+      "38 жастағы ер адам жиі құлап, жұтынуы қиындай бастады. Анасында да жүрістің үдемелі бұзылысы анықталған."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного случая. Клинические данные сведены; варианты ответа добавлены авторами.",
+    "en": "Teaching adaptation of a published case. Clinical findings are summarized; learner choices are editorial.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Клиникалық деректер ықшамдалған; жауап нұсқаларын авторлар қосқан."
+  },
+  "ru": [
+    [
+      "Нарастающие трудности",
+      "Жалобы на падения и дисфагию."
+    ],
+    [
+      "Другой член семьи",
+      "У матери также ухудшалась ходьба."
+    ],
+    [
+      "МРТ переходной зоны",
+      "Атрофия продолговатого мозга и верхних шейных сегментов."
+    ]
+  ],
+  "en": [
+    [
+      "Progressive difficulties",
+      "Falls and dysphagia are documented."
+    ],
+    [
+      "A relative",
+      "The mother also developed impaired walking."
+    ],
+    [
+      "MRI of the junction",
+      "Medullary and upper cervical atrophy."
+    ]
+  ],
+  "kk": [
+    [
+      "Үдемелі қиындықтар",
+      "Құлау мен дисфагия тіркелген."
+    ],
+    [
+      "Туыс адам",
+      "Анасының да жүрісі нашарлаған."
+    ],
+    [
+      "Өтпе аймақ МРТ",
+      "Сопақша ми мен жоғарғы мойын сегменттерінің атрофиясы."
+    ]
+  ]
+}

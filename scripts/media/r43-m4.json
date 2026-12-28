@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "vp42plus-m04-02",
+  "stageId": "vp-4-vp42plus-m04-02-compare",
+  "media": "m04-vp42plus-m04-02-r43",
+  "draw": "clinic-m4",
+  "published": false,
+  "credit": "Fournier et al. (2004), Electromyography guides toward subgroups of mutations in muscle channelopathies. DOI 10.1002/ana.20241 · https://pubmed.ncbi.nlm.nih.gov/15389891/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "После холода кисть не разжать",
+    "en": "A cold hand will not open",
+    "kk": "Суықта жұдырық жазылмайды"
+  },
+  "intro": {
+    "ru": [
+      "После холода кисть не разжать",
+      "У 24-летнего пациента с детства трудно быстро разжать кисть на холоде. Повторное сжатие обычно не облегчает скованность."
+    ],
+    "en": [
+      "A cold hand will not open",
+      "A fictional 24-year-old man has struggled to reopen his hand quickly in the cold since childhood. Repeated grip usually does not relieve stiffness."
+    ],
+    "kk": [
+      "Суықта жұдырық жазылмайды",
+      "Ойдан шығарылған 24 жастағы ер адам бала кезінен суықта жұдырығын тез жаза алмайды. Қайталап қысу сіресуді жеңілдетпейді."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Когда не открывается кисть",
+      "Сила первого сжатия сохранена; медленно наступает расслабление."
+    ],
+    [
+      "Электрическая активность",
+      "Игловая ЭМГ показывает типичные нарастающие и затухающие миотонические разряды."
+    ],
+    [
+      "Ответ после короткой нагрузки",
+      "Амплитуда суммарного мышечного ответа после повтора падает сильнее на холоде."
+    ]
+  ],
+  "en": [
+    [
+      "When the hand will not open",
+      "Initial grip is strong; relaxation is delayed."
+    ],
+    [
+      "Electrical activity",
+      "Needle EMG shows myotonic discharges that wax and wane."
+    ],
+    [
+      "Response after short exercise",
+      "Compound muscle response amplitude falls more after repeated effort in the cold."
+    ]
+  ],
+  "kk": [
+    [
+      "Жұдырық қашан жазылмайды",
+      "Алғашқы қысу күші сақталған; босаңсу кешігеді."
+    ],
+    [
+      "Электр белсенділігі",
+      "Ине ЭМГ-да күшейіп, кейін бәсеңдейтін миотониялық разрядтар бар."
+    ],
+    [
+      "Қысқа күш салудан кейінгі жауап",
+      "Суықта қайталағаннан кейін жинақталған бұлшықет жауабының амплитудасы көбірек түседі."
+    ]
+  ]
+}

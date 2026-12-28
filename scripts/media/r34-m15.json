@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "spontaneous-temperature-episodes-r34",
+  "stageId": "vp-15-spontaneous-temperature-episodes-r34-episode",
+  "media": "m15-spontaneous-temperature-episodes-r34",
+  "published": true,
+  "credit": "Attout, Amichi & Belkheir (2020). Spontaneous Periodic Hypothermia in the Elderly: A Rare or Under-Recognised Syndrome. https://doi.org/10.12890/2020_001874",
+  "excerptPanel": 1,
+  "draw": "r29-m15",
+  "name": {
+    "ru": "Температура в нескольких записях",
+    "en": "Temperature across several records",
+    "kk": "Бірнеше жазбадағы температура"
+  },
+  "intro": {
+    "ru": [
+      "Температура в нескольких записях",
+      "Сопоставьте измерения и признаки в разные периоды у одного человека."
+    ],
+    "en": [
+      "Temperature across several records",
+      "Compare measurements and signs across different periods in one person."
+    ],
+    "kk": [
+      "Бірнеше жазбадағы температура",
+      "Бір адамның әр кезеңдегі өлшемдері мен белгілерін салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Точка измерения",
+      "В отчёте температура названа периферической."
+    ],
+    [
+      "Диапазон",
+      "При поступлениях: 30–34 °C."
+    ],
+    [
+      "Сопутствующий признак",
+      "Отмечалась спутанность сознания."
+    ]
+  ],
+  "en": [
+    [
+      "Measurement site",
+      "The report labels it peripheral temperature."
+    ],
+    [
+      "Range",
+      "At admissions: 30–34 °C."
+    ],
+    [
+      "Associated sign",
+      "Confusion was also reported."
+    ]
+  ],
+  "kk": [
+    [
+      "Өлшеу орны",
+      "Есепте температура шеткі деп аталған."
+    ],
+    [
+      "Ауқым",
+      "Ауруханаға түскенде: 30–34 °C."
+    ],
+    [
+      "Қатарлас белгі",
+      "Сана шатасуы да байқалған."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "one-tone-different",
+  "stageId": "vp-2-one-tone-different-replicate",
+  "media": "m02-one-tone-different-r53",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Fischer et al. (2000), Mismatch negativity and N100 in comatose patients · https://pubmed.ncbi.nlm.nih.gov/10859413/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Один звук выбивается",
+    "en": "One sound differs",
+    "kk": "Бір дыбыс өзгеше"
+  },
+  "intro": {
+    "ru": [
+      "Один звук выбивается",
+      "После травмы вымышленный пациент не давал надёжных поведенческих ответов на звук."
+    ],
+    "en": [
+      "One sound differs",
+      "After injury, a fictional patient gave no reliable behavioral responses to sound."
+    ],
+    "kk": [
+      "Бір дыбыс өзгеше",
+      "Жарақаттан кейін ойдан шығарылған пациент дыбысқа сенімді мінездік жауап бермеді."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Ответ снаружи",
+      "В двух проверках не было воспроизводимого движения по просьбе; звук записывали отдельно."
+    ],
+    [
+      "Ответ на повторение",
+      "При частом стандартном тоне воспроизводится ранний слуховой компонент N100."
+    ],
+    [
+      "Проверка повторяемости",
+      "Отрицательное отклонение для редкого тона повторяется в двух независимо усреднённых сериях."
+    ]
+  ],
+  "en": [
+    [
+      "Observable response",
+      "Two examinations found no reproducible command-following movement; auditory activity was recorded separately."
+    ],
+    [
+      "Response to repetition",
+      "A repeatable N100 appears to the frequent standard tone."
+    ],
+    [
+      "Repeatability check",
+      "A rare-tone negative difference repeats in two independent averages."
+    ]
+  ],
+  "kk": [
+    [
+      "Сыртқы жауап",
+      "Екі тексеруде өтініш бойынша қайталанатын қимыл болмады; дыбыс жауабы бөлек жазылды."
+    ],
+    [
+      "Қайталауға жауап",
+      "Жиі стандарт үнге қайталанатын N100 компоненті тіркеледі."
+    ],
+    [
+      "Қайталануды тексеру",
+      "Сирек үннің теріс айырмасы тәуелсіз екі орташа жазбада қайталанады."
+    ]
+  ]
+}

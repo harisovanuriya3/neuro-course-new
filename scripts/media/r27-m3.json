@@ -1,0 +1,11 @@
+{
+ "moduleId":3,"caseId":"same-myelin-different-energy","stageId":"vp-3-same-myelin-different-energy-bypass","media":"m03-axon-energy-r27","published":false,
+ "credit":"Lee et al. (2012), Nature, doi:10.1038/nature11314 · https://pubmed.ncbi.nlm.nih.gov/22801498/",
+ "excerptPanel":3,
+ "name":{"ru":"Глиальная поддержка и ответ аксона","en":"Glial support and axon response","kk":"Глия қолдауы және аксон жауабы"},
+ "intro":{"ru":["Две записи аксона","Сравните ответы в одиночных и повторных пробах."],"en":["Two axon recordings","Compare responses in sparse and repeated trials."],"kk":["Аксонның екі жазбасы","Сирек және қайталама сынамалардағы жауаптарды салыстырыңыз."]},
+ "ru":[["Исходный контроль","Одинаковый миелин: индекс АТФ 100%, 10/10 дальних ответов в обеих моделях."],["Короткая серия","В A: АТФ 100%, ответы 10/10. В B: АТФ 70%, ответы 6/10."],["Цифровой контроль АТФ","В B при удержании АТФ на 100% получено 10/10 дальних ответов; миелин не меняли."]],
+ "en":[["Baseline control","Matched myelin: ATP index 100% and 10/10 distal responses in both models."],["Pulse train","A: ATP 100%, responses 10/10. B: ATP 70%, responses 6/10."],["Digital ATP control","Holding ATP at 100% restores 10/10 distal responses in B with myelin unchanged."]],
+ "kk":[["Бастапқы бақылау","Миелин бірдей: екі модельде АТФ индексі 100%, алыстағы жауап 10/10."],["Қысқа серия","A: АТФ 100%, жауап 10/10. B: АТФ 70%, жауап 6/10."],["АТФ-ты цифрлық бақылау","B-де АТФ 100%-да сақталса, алыстағы жауап 10/10; миелин өзгермеген."]],
+ "note":{"ru":"Значения АТФ и числа ответов вымышлены. Статья обосновывает только общий принцип метаболической поддержки.","en":"ATP values and response counts are fictional. The study supports only the general metabolic-support principle.","kk":"АТФ мәндері мен жауап саны ойдан шығарылған. Мақала метаболизмдік қолдаудың жалпы принципін ғана негіздейді."}
+}

@@ -1,0 +1,77 @@
+{
+  "moduleId": 18,
+  "caseId": "handwriting-output",
+  "expectedKind": "published-case",
+  "stageId": "vp-18-handwriting-output-copy",
+  "media": "m18-handwriting-output-r31",
+  "draw": "r29-m18",
+  "published": true,
+  "credit": "Billeri et al. Could pure agraphia be the only sign of stroke? (2021), patient 1",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Задания со словами",
+    "en": "Word tasks",
+    "kk": "Сөзбен орындалатын тапсырмалар"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В опубликованном случае сравнили несколько заданий со словами."
+    ],
+    "en": [
+      "Opening",
+      "The published case compares several tasks involving words."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған жағдайда сөзбен орындалатын бірнеше тапсырма салыстырылған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Письмо от руки",
+      "В первом случае рукописные буквы формировались медленно, с искажениями и незавершёнными элементами."
+    ],
+    [
+      "По буквам вслух",
+      "Способность произнести буквы слова по порядку была сохранена."
+    ],
+    [
+      "Копирование",
+      "Копирование также было нарушено; образец письма был доступен."
+    ]
+  ],
+  "en": [
+    [
+      "Handwriting",
+      "In case 1, handwriting was slow, with distorted and incomplete letters."
+    ],
+    [
+      "Oral spelling",
+      "Oral spelling was preserved."
+    ],
+    [
+      "Copying",
+      "Copying was impaired even with a written model available."
+    ]
+  ],
+  "kk": [
+    [
+      "Қолмен жазу",
+      "Бірінші жағдайда қолмен жазылған әріптер баяу, бұрмаланып әрі толық аяқталмай қалыптасты."
+    ],
+    [
+      "Дауыстап әріптеу",
+      "Сөзді әріп ретімен дауыстап айту сақталған."
+    ],
+    [
+      "Көшіру",
+      "Жазу үлгісі болғанымен, көшіру де бұзылған."
+    ]
+  ]
+}

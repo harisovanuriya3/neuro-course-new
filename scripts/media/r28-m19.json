@@ -1,0 +1,87 @@
+{
+  "moduleId": 19,
+  "caseId": "two-taps-hand-position-r28",
+  "stageId": "vp-19-two-taps-hand-position-r28-order",
+  "media": "m19-two-taps-hand-position-r28",
+  "published": false,
+  "credit": "Yamamoto & Kitazawa (2001) · doi:10.1038/89559",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Два коротких сигнала",
+    "en": "Two brief signals",
+    "kk": "Екі қысқа белгі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Виртуальный участник знакомится с двумя сериями тактильных сигналов."
+    ],
+    "en": [
+      "Opening scene",
+      "A virtual participant is introduced to two sets of touch signals."
+    ],
+    "kk": [
+      "Жағдайдың басы",
+      "Виртуалды қатысушы жанасу белгілерінің екі сериясымен танысады."
+    ]
+  },
+  "note": {
+    "ru": "Числа вымышлены; статья обосновывает принцип, а не числа модели.",
+    "en": "Numbers are fictional; the research supports the principle, not these model values.",
+    "kk": "Сандар ойдан шығарылған; зерттеу модель сандарын емес, қағиданы негіздейді."
+  },
+  "draw": "r28-m19",
+  "ru": [
+    [
+      "Два свойства ответа",
+      "Отдельно фиксируют, заметил ли участник касания и в каком порядке он их назвал."
+    ],
+    [
+      "Короткий интервал",
+      "Модель, 180 мс: порядок верен в 18 из 20 проб без перекрёста и в 6 из 20 с перекрёстом. Оба касания замечены каждый раз."
+    ],
+    [
+      "Длинный интервал",
+      "При 1200 мс руки всё ещё перекрещены, но верно определены 17 из 20 порядков. Условные числа не задают норму."
+    ]
+  ],
+  "en": [
+    [
+      "Two response features",
+      "The log distinguishes whether both touches were detected from which was reported first."
+    ],
+    [
+      "Short gap",
+      "Simulation at 180 ms: 18 of 20 correct uncrossed, 6 of 20 crossed. Both touches were always detected."
+    ],
+    [
+      "Long gap",
+      "At 1200 ms the hands remain crossed, but 17 of 20 orders are right. Fictional counts are not norms."
+    ]
+  ],
+  "kk": [
+    [
+      "Жауаптың екі сипаты",
+      "Журнал екі жанасудың байқалуын және қайсысы бірінші аталғанын ажыратады."
+    ],
+    [
+      "Қысқа аралық",
+      "Модельде 180 мс-та қол айқаспағанда 20-дан 18, айқасқанда 20-дан 6 дұрыс. Екі жанасу да әр жолы байқалды."
+    ],
+    [
+      "Ұзақ аралық",
+      "1200 мс-та қол әлі айқасқан, бірақ 20 реттің 17-сі дұрыс анықталды. Шартты сандар норма емес."
+    ]
+  ],
+  "gateRows": {
+    "ru": [
+      "Модель, 180 мс: порядок верен в 18 из 20 проб без перекрёста и в 6 из 20 с перекрёстом. Оба касания замечены каждый раз."
+    ],
+    "en": [
+      "Simulation at 180 ms: 18 of 20 correct uncrossed, 6 of 20 crossed. Both touches were always detected."
+    ],
+    "kk": [
+      "Модельде 180 мс-та қол айқаспағанда 20-дан 18, айқасқанда 20-дан 6 дұрыс. Екі жанасу да әр жолы байқалды."
+    ]
+  }
+}

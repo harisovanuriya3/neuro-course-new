@@ -1,0 +1,76 @@
+{
+  "moduleId": 8,
+  "caseId": "foot-drop-without-clonus",
+  "stageId": "vp-8-foot-drop-without-clonus-exam",
+  "media": "m08-foot-drop-without-clonus-r42",
+  "draw": "clinic-m8",
+  "published": true,
+  "credit": "Kim et al. Cerebral Infarction Presenting with Unilateral Isolated Foot Drop. · https://doi.org/10.3340/jkns.2014.56.3.254",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Стопа не поднимается",
+    "en": "The foot will not lift",
+    "kk": "Табан көтерілмейді"
+  },
+  "intro": {
+    "ru": [
+      "Стопа не поднимается",
+      "Мужчина обратился после недели затруднений при подъёме правой стопы."
+    ],
+    "en": [
+      "The foot will not lift",
+      "A man presents after a week of trouble lifting his right foot."
+    ],
+    "kk": [
+      "Табан көтерілмейді",
+      "Ер адам оң табанын көтере алмай жүргеніне бір апта болды."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Что ослабло",
+      "Слабость в правой передней большеберцовой мышце и разгибателе пальцев."
+    ],
+    [
+      "Травма и чувствительность",
+      "Травмы не было, чувствительность на тыле стопы сохранена."
+    ],
+    [
+      "Рефлексы",
+      "Не было знака Бабинского и клонуса; глубокие рефлексы нормальные."
+    ]
+  ],
+  "en": [
+    [
+      "What became weak",
+      "Weakness in right tibialis anterior and toe extensor."
+    ],
+    [
+      "Injury and sensation",
+      "There was no recent injury and dorsal foot sensation was intact."
+    ],
+    [
+      "Reflex findings",
+      "No Babinski sign or clonus; deep tendon reflexes were normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Не әлсіреді",
+      "Оң алдыңғы асықты жілік бұлшық еті мен бақай жазғышы әлсіз."
+    ],
+    [
+      "Жарақат және сезімталдық",
+      "Жуырдағы жарақат жоқ, табан үстінің сезімі сақталған."
+    ],
+    [
+      "Рефлекстер",
+      "Бабинский белгісі мен клонус жоқ; терең рефлекстер қалыпты."
+    ]
+  ]
+}

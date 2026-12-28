@@ -61,12 +61,12 @@ export function transition(test: BranchingTest, state: TestState, action: TestAc
   return state;
 }
 
-export function summarize(test: BranchingTest, state: TestState) {
+export function summarize(test: BranchingTest, state: TestState, historicalTotal?:number) {
   const mains = state.attempts.filter((attempt) => attempt.level === "main");
   const mastered = new Set(state.attempts.filter((attempt) => attempt.correct).map((attempt) => attempt.competency));
   const weak = [...new Set(state.attempts.filter((attempt) => !attempt.correct).map((attempt) => attempt.competency))];
   return {
-    total: test.mainIds.length,
+    total: historicalTotal??test.mainIds.length,
     mainAnswered: mains.length,
     firstCorrect: mains.filter((attempt) => attempt.correct).length,
     mastered: mastered.size,

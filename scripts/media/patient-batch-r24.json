@@ -1,0 +1,294 @@
+{
+  "m2": {
+    "media": "m02-erp-alignment-r24",
+    "draw": "erp-jitter",
+    "published": false,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Ouyang et al. (2011) · doi:10.1111/j.1469-8986.2011.01269.x",
+    "name": {
+      "ru": "Отдельные пробы и среднее",
+      "en": "Trials and their average",
+      "kk": "Жеке сынамалар мен орташа"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "На экране шесть условных записей. Сравните отдельные пробы и среднее."
+      ],
+      "en": [
+        "The opening scene",
+        "The display shows six simulated traces. Compare individual trials with their average."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Экранда алты шартты жазба бар. Жеке сынамалар мен орташа жазбаны салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Отдельные пробы",
+        "Шесть пиков по +6 мкВ: по два на отметках 90, 100 и 110 мс."
+      ],
+      [
+        "От начала стимула",
+        "Без перекрытия пиков среднее на каждой отметке +2 мкВ."
+      ],
+      [
+        "По меткам задержки",
+        "После выравнивания по независимым меткам модельный пик +6 мкВ."
+      ]
+    ],
+    "en": [
+      [
+        "Individual trials",
+        "Six +6 µV peaks: two each at 90, 100 and 110 ms."
+      ],
+      [
+        "Aligned to stimulus",
+        "Nonoverlapping peaks average to +2 µV at each time."
+      ],
+      [
+        "Aligned to latency markers",
+        "With independent markers, the aligned simulated peak is +6 µV."
+      ]
+    ],
+    "kk": [
+      [
+        "Жеке сынамалар",
+        "Алты шың +6 мкВ: 90, 100 және 110 мс-та екі-екіден."
+      ],
+      [
+        "Стимул басына туралау",
+        "Шыңдар қабаттаспаса, әр уақыттағы орташа +2 мкВ."
+      ],
+      [
+        "Кідіріс белгілеріне туралау",
+        "Тәуелсіз белгілермен тураланған модельдік шың +6 мкВ."
+      ]
+    ]
+  },
+  "m11": {
+    "media": "m11-walking-priority-r24",
+    "draw": "walking-priority",
+    "published": false,
+    "excerptPanel": 3,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Yogev-Seligmann et al. · PMCID PMC2816029",
+    "name": {
+      "ru": "Шаги и звуки",
+      "en": "Steps and sounds",
+      "kk": "Қадамдар мен дыбыстар"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "В учебной модели виртуальный участник идёт по ровной дорожке. В некоторых записях одновременно оценивается распознавание звуков."
+      ],
+      "en": [
+        "The opening scene",
+        "In a teaching simulation, a virtual participant walks on a level path. Some recordings also track sound identification."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Оқу моделінде виртуалды қатысушы тегіс жолмен жүреді. Кейбір жазбаларда дыбысты тану да қатар бағаланады."
+      ]
+    },
+    "ru": [
+      [
+        "Два измерения",
+        "В модели оценивают скорость ходьбы и точность распознавания звуков."
+      ],
+      [
+        "Приоритет ходьбы",
+        "Скорость 1,14 м/с, точность распознавания 70%."
+      ],
+      [
+        "Приоритет звуков",
+        "Скорость 0,96 м/с, точность распознавания 90%."
+      ]
+    ],
+    "en": [
+      [
+        "Two measures",
+        "The model tracks walking speed and sound identification accuracy."
+      ],
+      [
+        "Walking priority",
+        "Speed was 1.14 m/s and identification accuracy was 70%."
+      ],
+      [
+        "Sound priority",
+        "Speed was 0.96 m/s and identification accuracy was 90%."
+      ]
+    ],
+    "kk": [
+      [
+        "Екі өлшем",
+        "Модель жүру жылдамдығын және дыбысты тану дәлдігін бағалайды."
+      ],
+      [
+        "Жүруге басымдық",
+        "Жылдамдығы 1,14 м/с, тану дәлдігі 70%."
+      ],
+      [
+        "Дыбысқа басымдық",
+        "Жылдамдығы 0,96 м/с, тану дәлдігі 90%."
+      ]
+    ]
+  },
+  "m12": {
+    "media": "m12-gaze-and-muscle-r24",
+    "draw": "neck-gaze",
+    "published": true,
+    "excerptPanel": 2,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Boyd et al. (2013) · doi:10.7916/D8416VSJ",
+    "name": {
+      "ru": "Сигнал от мышц шеи",
+      "en": "A neck muscle recording",
+      "kk": "Мойын бұлшықетінің жазбасы"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Сопоставьте записи движений и мышечной активности из одного опубликованного наблюдения."
+      ],
+      "en": [
+        "The opening scene",
+        "Compare movement and muscle recordings from one published case."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Бір жарияланған жағдайдағы қозғалыс пен бұлшықет жазбаларын салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Поворот головы",
+        "При взгляде влево активность мышц шеи уменьшилась."
+      ],
+      [
+        "Глаза закрыты",
+        "При фактическом отведении глаз влево эффект сохранялся."
+      ],
+      [
+        "Воображение",
+        "Мысленное отведение глаз эффекта не дало."
+      ]
+    ],
+    "en": [
+      [
+        "Head turn",
+        "Leftward gaze reduced neck muscle activity."
+      ],
+      [
+        "Eyes closed",
+        "The effect persisted with actual leftward eye deviation."
+      ],
+      [
+        "Imagery",
+        "Imagined deviation did not reproduce the effect."
+      ]
+    ],
+    "kk": [
+      [
+        "Басты бұру",
+        "Солға қарағанда мойын бұлшықеттерінің белсенділігі азайды."
+      ],
+      [
+        "Көз жұмулы",
+        "Көзді шын мәнінде солға бұрғанда әсер сақталды."
+      ],
+      [
+        "Елестету",
+        "Көзді солға бұруды елестету әсер бермеді."
+      ]
+    ]
+  },
+  "m18": {
+    "media": "m18-reading-writing-r24",
+    "draw": "reading-actions",
+    "published": true,
+    "excerptPanel": 2,
+    "color": [
+      21,
+      105,
+      125
+    ],
+    "credit": "Carranza-Rentería & Swerdloff (2024), Case 1 · doi:10.7759/cureus.58309",
+    "name": {
+      "ru": "Задания на чтение",
+      "en": "Reading tasks",
+      "kk": "Оқу тапсырмалары"
+    },
+    "intro": {
+      "ru": [
+        "Начало случая",
+        "Взрослый обратился из-за новой трудности при чтении. Сопоставьте результаты нескольких проб."
+      ],
+      "en": [
+        "The opening scene",
+        "An adult reported a new difficulty with reading. Compare the results of several tasks."
+      ],
+      "kk": [
+        "Жағдайдың басталуы",
+        "Ересек адам оқуда жаңа қиындық болғанын айтты. Бірнеше сынақтың нәтижесін салыстырыңыз."
+      ]
+    },
+    "ru": [
+      [
+        "Отдельные буквы",
+        "Пациент читает буквы по одной."
+      ],
+      [
+        "Слова и фразы",
+        "Целое слово или фразу понять не удаётся."
+      ],
+      [
+        "Письмо",
+        "В описанном осмотре письмо сохранено."
+      ]
+    ],
+    "en": [
+      [
+        "Single letters",
+        "The patient can read letters one by one."
+      ],
+      [
+        "Words and phrases",
+        "The patient cannot make sense of whole words or phrases."
+      ],
+      [
+        "Writing",
+        "Writing was preserved on the reported examination."
+      ]
+    ],
+    "kk": [
+      [
+        "Жеке әріптер",
+        "Пациент әріптерді жеке оқи алады."
+      ],
+      [
+        "Сөздер мен сөз тіркестері",
+        "Пациент тұтас сөзді не сөз тіркесін түсінбейді."
+      ],
+      [
+        "Жазу",
+        "Сипатталған тексеруде жазу сақталған."
+      ]
+    ]
+  }
+}

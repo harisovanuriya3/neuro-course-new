@@ -1,0 +1,76 @@
+{
+  "moduleId": 24,
+  "caseId": "rem-coded-reply",
+  "stageId": "vp-24-rem-coded-reply-code",
+  "media": "m24-rem-coded-reply-r33",
+  "draw": "r29-m24",
+  "published": true,
+  "credit": "Konkoly et al. (2021), fig. 2 · doi:10.1016/j.cub.2021.01.026",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Сигнал в ночной записи",
+    "en": "A signal in the sleep recording",
+    "kk": "Түнгі жазбадағы белгі"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Рассмотрите одну опубликованную ночную запись. В ней сопоставлены несколько независимых каналов."
+    ],
+    "en": [
+      "The opening scene",
+      "Examine one published sleep recording with several independent recording channels."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Бірнеше тәуелсіз арнасы бар бір жарияланған ұйқы жазбасын қарастырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Метка стадии",
+      "В опубликованной записи стадия и движения глаз показаны на отдельных дорожках."
+    ],
+    [
+      "Сообщение и код",
+      "В REM участник ответил на «8 минус 6» двумя циклами движения глаз в согласованном коде."
+    ],
+    [
+      "Одна зарегистрированная попытка",
+      "Сопоставление стимула, стадии и кода поддерживает ограниченный обмен информацией в этом эпизоде, а не полный доступ к содержанию сна."
+    ]
+  ],
+  "en": [
+    [
+      "Stage evidence",
+      "Sleep stage and eye movements appear on separate tracks in the published record."
+    ],
+    [
+      "Prompt and code",
+      "During REM, the participant answered “8 minus 6” with two eye-movement cycles in the agreed code."
+    ],
+    [
+      "One recorded example",
+      "Aligning prompt, stage and code supports limited exchange in this episode, not complete access to dream content."
+    ]
+  ],
+  "kk": [
+    [
+      "Кезең белгісі",
+      "Жарияланған жазбада ұйқы кезеңі мен көз қимылы бөлек жолақтарда көрсетілген."
+    ],
+    [
+      "Сұрақ және код",
+      "REM кезінде қатысушы «8 азайту 6» сұрағына келісілген кодпен екі көз қимылы циклін берген."
+    ],
+    [
+      "Бір тіркелген мысал",
+      "Сұрақ, кезең және код сәйкестігі осы эпизодта шектеулі ақпарат алмасуды қолдайды, түстің толық мазмұнын ашпайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

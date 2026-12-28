@@ -1,0 +1,76 @@
+{
+  "moduleId": 14,
+  "caseId": "thalamic-memory-formats-r32",
+  "stageId": "vp-14-thalamic-memory-formats-r32-recall",
+  "media": "m14-thalamic-memory-formats-r32",
+  "published": true,
+  "credit": "Grulich et al. (2025). Unique amnestic syndrome after isolated left anterolateral thalamic stroke: a case report. https://doi.org/10.1186/s12883-025-04085-9",
+  "excerptPanel": 1,
+  "draw": "r29-m14",
+  "name": {
+    "ru": "Один список, две задачи",
+    "en": "One list, two tasks",
+    "kk": "Бір тізім, екі тапсырма"
+  },
+  "intro": {
+    "ru": [
+      "Один список, две задачи",
+      "Сопоставьте результаты нескольких заданий и снимок из одного наблюдения."
+    ],
+    "en": [
+      "One list, two tasks",
+      "Compare several task results and the imaging from one observation."
+    ],
+    "kk": [
+      "Бір тізім, екі тапсырма",
+      "Бір бақылаудағы бірнеше тапсырма нәтижесін және суретті салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Без подсказки",
+      "Через 10 минут вспомнено 1 из 10 слов."
+    ],
+    [
+      "При выборе",
+      "Узнаны 8 из 10 ранее предъявленных слов."
+    ],
+    [
+      "Новые слова",
+      "Все 10 новых слов определены как новые."
+    ]
+  ],
+  "en": [
+    [
+      "Without choices",
+      "After 10 minutes, 1 of 10 words was recalled."
+    ],
+    [
+      "With choices",
+      "8 of 10 studied words were recognized."
+    ],
+    [
+      "New words",
+      "All 10 foils were correctly identified as new."
+    ]
+  ],
+  "kk": [
+    [
+      "Нұсқаларсыз",
+      "10 минуттан кейін 10 сөздің 1-еуі еске түсті."
+    ],
+    [
+      "Нұсқалар берілгенде",
+      "Бұрын көрсетілген 10 сөздің 8-і танылды."
+    ],
+    [
+      "Жаңа сөздер",
+      "Бөгде 10 сөздің бәрі жаңа деп дұрыс белгіленді."
+    ]
+  ]
+}

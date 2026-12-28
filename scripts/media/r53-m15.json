@@ -1,0 +1,76 @@
+{
+  "moduleId": 15,
+  "caseId": "water-kept-after-surgery",
+  "stageId": "vp-15-water-kept-after-surgery-exam",
+  "media": "m15-water-kept-after-surgery-r53",
+  "draw": "clinic-m15",
+  "published": false,
+  "credit": "The management and outcome of hyponatraemia following transsphenoidal surgery: a retrospective observational study. · https://pubmed.ncbi.nlm.nih.gov/35079890/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Тошнота на седьмой день",
+    "en": "Nausea on day seven",
+    "kk": "Жетінші күнгі жүрек айну"
+  },
+  "intro": {
+    "ru": [
+      "Тошнота на седьмой день",
+      "Через неделю после операции в области гипофиза вымышленная пациентка жалуется на тошноту и заторможенность."
+    ],
+    "en": [
+      "Nausea on day seven",
+      "A week after pituitary-region surgery, a fictional patient reports nausea and slowed thinking."
+    ],
+    "kk": [
+      "Жетінші күнгі жүрек айну",
+      "Гипофиз аймағы операциясынан бір апта кейін ойдан шығарылған пациенттің жүрегі айнып, ойлауы баяулаған."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история. Не клиническая рекомендация.",
+    "en": "Teaching scenario. Not clinical advice.",
+    "kk": "Оқу жағдайы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Новое изменение",
+      "Ранние послеоперационные записи были спокойными; затем появились тошнота и замедленные ответы."
+    ],
+    [
+      "Срок и натрий",
+      "На седьмой день натрий снизился относительно предоперационного значения."
+    ],
+    [
+      "Парные пробы",
+      "Осмолярность плазмы снижена, моча неадекватно концентрирована."
+    ]
+  ],
+  "en": [
+    [
+      "New change",
+      "Early postoperative notes were uneventful; nausea and slowed responses then emerged."
+    ],
+    [
+      "Timing and sodium",
+      "On day seven sodium had fallen from its preoperative value."
+    ],
+    [
+      "Paired samples",
+      "Plasma osmolality is low, and urine remains inappropriately concentrated."
+    ]
+  ],
+  "kk": [
+    [
+      "Жаңа өзгеріс",
+      "Операциядан кейін алғашқы жазбалар қалыпты, кейін жүрек айну және баяу жауап пайда болды."
+    ],
+    [
+      "Уақыт және натрий",
+      "Жетінші күні натрий операцияға дейінгі деңгейден түскен."
+    ],
+    [
+      "Жұп сынамалар",
+      "Плазма осмолярлығы төмен, зәр орынсыз қою."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "same-wave-different-background",
+  "stageId": "vp-2-same-wave-different-background-ratio",
+  "media": "m02-same-wave-different-background-r31",
+  "draw": "r29-m2",
+  "published": false,
+  "credit": "Kappenman & Luck (2010). The effects of electrode impedance on data quality and statistical significance in ERP recordings · DOI 10.1111/j.1469-8986.2010.01009.x · https://pubmed.ncbi.nlm.nih.gov/20374541/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две версии одной записи",
+    "en": "Two versions of one recording",
+    "kk": "Бір жазбаның екі нұсқасы"
+  },
+  "intro": {
+    "ru": [
+      "Две версии одной записи",
+      "Сравните две условные записи одного сигнала и их контрольные интервалы."
+    ],
+    "en": [
+      "Two versions of one recording",
+      "Compare two simulated records of the same signal and their control intervals."
+    ],
+    "kk": [
+      "Бір жазбаның екі нұсқасы",
+      "Бір сигналдың екі шартты жазбасын және бақылау аралықтарын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Один сигнал",
+      "В обеих моделях задан пик +4 мкВ."
+    ],
+    [
+      "Два фона",
+      "Среднеквадратичный фон: 2 и 5 мкВ."
+    ],
+    [
+      "Различимость ответа",
+      "Отношение пик/фон: 2,0 и 0,8."
+    ]
+  ],
+  "en": [
+    [
+      "Same signal",
+      "Both models receive a +4 µV peak."
+    ],
+    [
+      "Two noise levels",
+      "Background RMS: 2 and 5 µV."
+    ],
+    [
+      "Response visibility",
+      "Peak-to-background ratio: 2.0 versus 0.8."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір сигнал",
+      "Екі модельде де +4 мкВ шың берілген."
+    ],
+    [
+      "Екі шу деңгейі",
+      "Фонның орташа квадраттық мәні: 2 және 5 мкВ."
+    ],
+    [
+      "Жауаптың ажыратылуы",
+      "Шың/фон қатынасы: 2,0 және 0,8."
+    ]
+  ],
+  "note": {
+    "ru": "Все показатели условные.",
+    "en": "All quantities are illustrative.",
+    "kk": "Барлық көрсеткіш шартты."
+  }
+}

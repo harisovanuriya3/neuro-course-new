@@ -1,0 +1,77 @@
+{
+  "moduleId": 23,
+  "caseId": "landmark-and-heading-r34",
+  "stageId": "vp-23-landmark-and-heading-r34-turn",
+  "media": "m23-landmark-and-heading-r34",
+  "draw": "r29-m23",
+  "expectedKind": "published-case",
+  "published": true,
+  "credit": "Chee & Ong (2019), BMJ Neurology Open e000009",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Знакомые ориентиры",
+    "en": "Familiar landmarks",
+    "kk": "Таныс бағдарлар"
+  },
+  "intro": {
+    "ru": [
+      "Знакомые ориентиры",
+      "Сопоставьте наблюдение в знакомом месте с отдельными заданиями опубликованного исследования."
+    ],
+    "en": [
+      "Familiar landmarks",
+      "Compare an observation in a familiar area with separate tasks in a published case."
+    ],
+    "kk": [
+      "Таныс бағдарлар",
+      "Таныс жердегі бақылауды жарияланған жағдайдағы бөлек тапсырмалармен салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Узнавание",
+      "Знакомые ориентиры распознавались."
+    ],
+    [
+      "Без поворота",
+      "Размещение карточек: 29 из 30."
+    ],
+    [
+      "С поворотом",
+      "При смене направления тела: 4 из 30."
+    ]
+  ],
+  "en": [
+    [
+      "Recognition",
+      "Familiar landmarks were recognized."
+    ],
+    [
+      "Without turning",
+      "Card placement: 29 of 30."
+    ],
+    [
+      "With turning",
+      "After changes in body direction: 4 of 30."
+    ]
+  ],
+  "kk": [
+    [
+      "Тану",
+      "Таныс бағдарлар танылған."
+    ],
+    [
+      "Бұрылмай",
+      "Карточка орналастыру: 30-дан 29."
+    ],
+    [
+      "Бұрылғанда",
+      "Дене бағыты өзгергенде: 30-дан 4."
+    ]
+  ],
+  "note": {
+    "ru": "Учебная схема опубликованных наблюдений.",
+    "en": "Teaching illustration of published findings.",
+    "kk": "Жарияланған бақылаулардың оқу сызбасы."
+  }
+}

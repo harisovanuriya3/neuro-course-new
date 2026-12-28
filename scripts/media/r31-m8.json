@@ -1,0 +1,76 @@
+{
+  "moduleId": 8,
+  "caseId": "shoulder-sensory-map-r31",
+  "stageId": "vp-08-shoulder-sensory-map-r31-modalities",
+  "media": "m08-shoulder-sensory-map-r31",
+  "draw": "r29-m8",
+  "published": true,
+  "credit": "Lamichhane et al. (2026) · doi:10.1002/ccr3.73790",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Плечо и карта чувствительности",
+    "en": "Shoulder and sensory map",
+    "kk": "Иық және сезім картасы"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сопоставьте жалобу и сенсорные записи."
+    ],
+    "en": [
+      "Opening",
+      "Compare the presenting complaint with sensory records."
+    ],
+    "kk": [
+      "Басталуы",
+      "Шағым мен сезімталдық жазбаларын салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Правое плечо",
+      "Движение ограничено, боль небольшая"
+    ],
+    [
+      "Обе стороны · C3–T1",
+      "Боль и температура снижены"
+    ],
+    [
+      "Вибрация и положение",
+      "Сохранены с обеих сторон"
+    ]
+  ],
+  "en": [
+    [
+      "Right shoulder",
+      "Restricted movement, little pain"
+    ],
+    [
+      "Both sides · C3–T1",
+      "Reduced pain and temperature sensation"
+    ],
+    [
+      "Vibration and position",
+      "Preserved bilaterally"
+    ]
+  ],
+  "kk": [
+    [
+      "Оң иық",
+      "Қимыл шектелген, ауырсыну аз"
+    ],
+    [
+      "Екі жақ · C3–T1",
+      "Ауырсыну мен температура сезімі төмен"
+    ],
+    [
+      "Діріл мен қалып сезімі",
+      "Екі жақта сақталған"
+    ]
+  ],
+  "note": {
+    "ru": "Публикация описывает один случай; рисунок схематический.",
+    "en": "Published single-case findings; schematic graphics.",
+    "kk": "Жарияланған бір жағдайдың дерегі; бейне сызбалық."
+  }
+}

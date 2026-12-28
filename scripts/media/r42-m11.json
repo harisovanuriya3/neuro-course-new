@@ -1,0 +1,76 @@
+{
+  "moduleId": 11,
+  "caseId": "first-step-floor-mark",
+  "stageId": "vp-11-first-step-floor-mark-s4",
+  "media": "m11-first-step-floor-mark-r42",
+  "draw": "clinic-m11",
+  "published": false,
+  "credit": "Jiang and Norman. Effects of visual and auditory cues on gait initiation in people with Parkinson's disease. · https://pubmed.ncbi.nlm.nih.gov/16502748/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Остановка у двери",
+    "en": "A pause at the door",
+    "kk": "Есік алдындағы кідіріс"
+  },
+  "intro": {
+    "ru": [
+      "Остановка у двери",
+      "У двери мужчина 68 лет иногда задерживается, но затем может пройти по коридору."
+    ],
+    "en": [
+      "A pause at the door",
+      "A man aged 68 sometimes stops at doorways but can continue along the corridor."
+    ],
+    "kk": [
+      "Есік алдындағы кідіріс",
+      "68 жастағы ер адам кейде есік алдында бөгеледі, бірақ кейін дәлізбен жүре алады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "У двери",
+      "После короткой остановки ходьба продолжается."
+    ],
+    [
+      "Осмотр",
+      "Сила обеих стоп сохранена."
+    ],
+    [
+      "Первые шаги",
+      "С видимой меткой первый шаг длиннее."
+    ]
+  ],
+  "en": [
+    [
+      "At the doorway",
+      "Walking resumes after a brief block."
+    ],
+    [
+      "Examination",
+      "Foot strength is preserved bilaterally."
+    ],
+    [
+      "Initial steps",
+      "The first step is longer with a visible marker."
+    ]
+  ],
+  "kk": [
+    [
+      "Есік алдында",
+      "Қысқа бөгелістен кейін жүріс жалғасады."
+    ],
+    [
+      "Тексеру",
+      "Екі табанның күші сақталған."
+    ],
+    [
+      "Алғашқы қадамдар",
+      "Көрінетін белгімен алғашқы қадам ұзағырақ."
+    ]
+  ]
+}

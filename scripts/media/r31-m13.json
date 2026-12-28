@@ -1,0 +1,76 @@
+{
+  "moduleId": 13,
+  "caseId": "eye-trace-position-r31",
+  "stageId": "vp-13-eye-trace-position-r31-rest",
+  "media": "m13-eye-trace-position-r31",
+  "published": true,
+  "credit": "Lee et al. (2023). Periodic Vertigo and Downbeat Nystagmus While Supine. https://doi.org/10.1002/acn3.51883",
+  "excerptPanel": 1,
+  "draw": "r29-m13",
+  "name": {
+    "ru": "Две записи глаз",
+    "en": "Two eye recordings",
+    "kk": "Көз қимылының екі жазбасы"
+  },
+  "intro": {
+    "ru": [
+      "Две записи глаз",
+      "Сопоставьте записи движений глаз одного человека в разных положениях."
+    ],
+    "en": [
+      "Two eye recordings",
+      "Compare one person’s eye movement records across positions."
+    ],
+    "kk": [
+      "Көз қимылының екі жазбасы",
+      "Бір адамның әр қалыптағы көз қимылы жазбаларын салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Положение",
+      "Человек уже лежит на спине."
+    ],
+    [
+      "Глазная запись",
+      "Нисходящие толчки повторялись."
+    ],
+    [
+      "Время",
+      "Эпизод ослабевал за 10–15 с."
+    ]
+  ],
+  "en": [
+    [
+      "Position",
+      "The person is already lying supine."
+    ],
+    [
+      "Eye recording",
+      "Downbeat nystagmus recurred."
+    ],
+    [
+      "Time",
+      "Each episode waned over 10–15 s."
+    ]
+  ],
+  "kk": [
+    [
+      "Қалып",
+      "Адам шалқасынан жатыр."
+    ],
+    [
+      "Көз қимылының жазбасы",
+      "Төмен соғатын нистагм қайталанды."
+    ],
+    [
+      "Уақыт",
+      "Әр эпизод 10–15 с ішінде бәсеңдеді."
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "signal-along-three-levels",
+  "stageId": "vp-2-signal-along-three-levels-repeat",
+  "media": "m02-signal-along-three-levels-r51",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Restuccia et al. (1992), Segmental dysfunction of the cervical cord revealed by abnormalities of the spinal N13 potential in cervical spondylotic myelopathy · https://pubmed.ncbi.nlm.nih.gov/1579229/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Три точки записи",
+    "en": "Three recording levels",
+    "kk": "Үш тіркеу деңгейі"
+  },
+  "intro": {
+    "ru": [
+      "Три точки записи",
+      "Вымышленный пациент, 64 года, после месяцев неловкости рук обследует чувствительные пути."
+    ],
+    "en": [
+      "Three recording levels",
+      "A fictional 64-year-old with months of hand clumsiness has sensory pathways assessed."
+    ],
+    "kk": [
+      "Үш тіркеу деңгейі",
+      "Ойдан шығарылған 64 жастағы пациент қол икемсіздігі бірнеше айға созылған соң сезім жолдарын тексертті."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Бытовая неловкость",
+      "Пациент медленнее застёгивает пуговицы и хуже чувствует положение пальцев."
+    ],
+    [
+      "Первый зарегистрированный ответ",
+      "После стимуляции срединного нерва периферический ответ у плеча повторяем и симметричен."
+    ],
+    [
+      "Повтор при стабильном контакте",
+      "После проверки контактов асимметрия N13 сохраняется; корковый N20 воспроизводится с обеих сторон."
+    ]
+  ],
+  "en": [
+    [
+      "Everyday clumsiness",
+      "Buttoning is slower, and finger position is less clear."
+    ],
+    [
+      "First recorded response",
+      "After median-nerve stimulation the peripheral response near the shoulder is repeatable and symmetric."
+    ],
+    [
+      "Repeat with stable contacts",
+      "After checking contacts, N13 asymmetry persists; cortical N20 repeats bilaterally."
+    ]
+  ],
+  "kk": [
+    [
+      "Күнделікті икемсіздік",
+      "Түйме баяу салынады, саусақ қалпы нашар сезіледі."
+    ],
+    [
+      "Алғашқы жазылған жауап",
+      "Ортаңғы жүйке қоздырылған соң иық маңындағы шеткі жауап қайталанады және симметриялы."
+    ],
+    [
+      "Тұрақты жанасумен қайталау",
+      "Электрод байланысын тексергенде N13 асимметриясы сақталады; қыртыстық N20 екі жақта қайталанады."
+    ]
+  ]
+}

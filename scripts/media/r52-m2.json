@@ -1,0 +1,76 @@
+{
+  "moduleId": 2,
+  "caseId": "sharp-print-late-response",
+  "stageId": "vp-2-sharp-print-late-response-repeat",
+  "media": "m02-sharp-print-late-response-r52",
+  "draw": "clinic-m2",
+  "published": false,
+  "credit": "Celesia et al. (1990), Optic neuritis: a prospective study · https://pubmed.ncbi.nlm.nih.gov/2345615/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Чёткие буквы, поздний ответ",
+    "en": "Clear print, late response",
+    "kk": "Анық әріп, кеш жауап"
+  },
+  "intro": {
+    "ru": [
+      "Чёткие буквы, поздний ответ",
+      "Вымышленная пациентка, 32 года, вновь читает мелкий текст после перенесённого неврита зрительного нерва."
+    ],
+    "en": [
+      "Clear print, late response",
+      "A fictional 32-year-old reads small print again after optic neuritis."
+    ],
+    "kk": [
+      "Анық әріп, кеш жауап",
+      "Ойдан шығарылған 32 жастағы пациент көру жүйкесі невритінен кейін ұсақ мәтінді қайта оқиды."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Что изменилось после эпизода?",
+      "При первом осмотре левым глазом видела хуже; теперь мелкий шрифт снова читается."
+    ],
+    [
+      "Одинаковая проверка глаз",
+      "Для каждого глаза использовали одну сменяющуюся шахматную решётку, одинаковый размер и контраст."
+    ],
+    [
+      "Повтор после улучшения",
+      "Острота слева почти восстановилась; задержка пика меньше исходной, но всё ещё больше справа."
+    ]
+  ],
+  "en": [
+    [
+      "What changed after the episode?",
+      "In the first exam left-eye vision was poorer; she can now read fine print again."
+    ],
+    [
+      "Matched eye testing",
+      "Each eye saw the same reversing checkerboard of matched size and contrast."
+    ],
+    [
+      "Repeat after improvement",
+      "Left acuity nearly recovers; peak delay shrinks but remains longer than the right side."
+    ]
+  ],
+  "kk": [
+    [
+      "Эпизодтан кейін не өзгерді?",
+      "Алғашқы тексеруде сол көз нашар көрді; қазір ұсақ мәтінді қайта оқиды."
+    ],
+    [
+      "Көздердің тең жағдайдағы сынағы",
+      "Әр көзге өлшемі мен контрасты бірдей ауысатын шахмат өрнегі берілді."
+    ],
+    [
+      "Жақсарғаннан кейін қайталау",
+      "Сол көз өткірлігі қалпына жуық; шың кідірісі азайды, бірақ оң жақтан ұзағырақ."
+    ]
+  ]
+}

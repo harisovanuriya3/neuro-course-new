@@ -1,0 +1,77 @@
+{
+  "moduleId": 16,
+  "caseId": "recent-event-tract",
+  "expectedKind": "published-case",
+  "stageId": "vp-16-recent-event-tract-scan",
+  "media": "m16-recent-event-tract-r34",
+  "draw": "r29-m16",
+  "published": true,
+  "credit": "Takano et al. Isolated Fornix Infarction with Damage to the Limbic System as a Cause of Persistent Amnesia (2018)",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Наблюдения в разные сроки",
+    "en": "Observations at different times",
+    "kk": "Әртүрлі уақыттағы бақылаулар"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "В опубликованном наблюдении сопоставлены память и результаты обследований в разные сроки."
+    ],
+    "en": [
+      "Opening",
+      "A published case compares memory and examinations at different times."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Жарияланған жағдайда жад пен әртүрлі мерзімдегі тексерулер салыстырылған."
+    ]
+  },
+  "note": {
+    "ru": "Учебный пересказ опубликованного случая. Оригинальные изображения, диалог и лечение не включены.",
+    "en": "Teaching adaptation of a published case. Original images, dialogue and treatment are omitted.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Түпнұсқа суреттер, диалог және емдеу берілмейді."
+  },
+  "ru": [
+    [
+      "Повторные вопросы",
+      "Пациент несколько раз спрашивал дату и события дня, хотя только что слышал ответы."
+    ],
+    [
+      "Недавние события",
+      "Пациент не помнил часть событий предыдущего дня, но вспоминал другие недавние события."
+    ],
+    [
+      "Первое изображение",
+      "Ранняя МРТ выявила небольшую область ограничения диффузии в обеих колоннах переднего свода."
+    ]
+  ],
+  "en": [
+    [
+      "Repeated questions",
+      "The patient repeatedly asked the date and what had happened that day despite just hearing the answers."
+    ],
+    [
+      "Recent events",
+      "The patient could not recall part of the previous day but remembered other recent events."
+    ],
+    [
+      "Initial imaging",
+      "Early MRI showed a small focus of restricted diffusion involving both columns of the anterior fornix."
+    ]
+  ],
+  "kk": [
+    [
+      "Қайталанған сұрақтар",
+      "Пациент жауапты жаңа ғана естісе де, күнді және сол күнгі оқиғаларды бірнеше рет сұрады."
+    ],
+    [
+      "Жуырдағы оқиғалар",
+      "Пациент алдыңғы күннің бір бөлігін есіне түсіре алмай, басқа жуырдағы оқиғаларды есіне алды."
+    ],
+    [
+      "Алғашқы бейнелеу",
+      "Ерте МРТ алдыңғы күмбездің екі бағанында диффузия шектеуінің шағын ошағын көрсетті."
+    ]
+  ]
+}

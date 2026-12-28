@@ -1,0 +1,76 @@
+{
+  "moduleId": 4,
+  "caseId": "warm-feet-burning-r39",
+  "stageId": "vp-04-warm-feet-burning-r39-exam",
+  "media": "m04-warm-feet-burning-r39",
+  "draw": "r29-m4",
+  "published": true,
+  "credit": "Segerdahl et al. (2012) · PMC3438450",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Жжение в стопах",
+    "en": "Burning feet",
+    "kk": "Табандағы күйдіру"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Взрослый с детства испытывает жгучую боль в стопах. Раньше она усиливалась в тепле и при ходьбе; со временем стала постоянной."
+    ],
+    "en": [
+      "Opening",
+      "An adult has had burning foot pain since childhood. It used to worsen with warmth and activity and later became persistent."
+    ],
+    "kk": [
+      "Басталуы",
+      "Ересек адамның табаны бала кезден күйдіріп ауырады. Бұрын жылыда және қозғалыста күшейген, кейін тұрақты болған."
+    ]
+  },
+  "note": {
+    "ru": "Оригинальная учебная схема по опубликованному наблюдению.",
+    "en": "Original teaching diagram based on the published case.",
+    "kk": "Жарияланған жағдай бойынша түпнұсқа оқу сызбасы."
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Жжение в стопах"
+    ],
+    [
+      "Анамнез",
+      "Тепло усиливало боль"
+    ],
+    [
+      "Осмотр",
+      "Покраснение пальцев и стоп"
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Burning feet"
+    ],
+    [
+      "History",
+      "Warmth worsened pain"
+    ],
+    [
+      "Examination",
+      "Red fingers and feet"
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Табанның күйдіруі"
+    ],
+    [
+      "Анамнез",
+      "Жылыда ауру күшейген"
+    ],
+    [
+      "Тексеру",
+      "Саусақтар мен табан қызарған"
+    ]
+  ]
+}

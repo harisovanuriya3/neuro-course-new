@@ -1,0 +1,77 @@
+{
+  "moduleId": 17,
+  "caseId": "social-rating-input",
+  "expectedKind": "simulation",
+  "stageId": "vp-17-social-rating-input-match",
+  "media": "m17-social-rating-input-r31",
+  "draw": "r29-m17",
+  "published": false,
+  "credit": "Adolphs, Tranel & Damasio (1998). The human amygdala in social judgment. PMID 9624002",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Два источника впечатления",
+    "en": "Two sources of an impression",
+    "kk": "Әсердің екі көзі"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Тренажёр сравнивает оценки условных персонажей по двум видам подсказок."
+    ],
+    "en": [
+      "Opening",
+      "The simulator compares ratings of fictional characters from two cue types."
+    ],
+    "kk": [
+      "Бастапқы көрініс",
+      "Симулятор ойдан шығарылған кейіпкерлерді екі түрлі белгі бойынша бағалауды салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Учебная симуляция. Все записи и числа вымышлены.",
+    "en": "Teaching simulation. All recordings and values are fictional.",
+    "kk": "Оқу симуляциясы. Барлық жазба мен сандар ойдан шығарылған."
+  },
+  "ru": [
+    [
+      "Первый способ",
+      "Для условных портретов модель A даёт более положительные оценки, чем модель B."
+    ],
+    [
+      "Второй способ",
+      "При словесных описаниях оценки моделей сходны."
+    ],
+    [
+      "Распознать изображение",
+      "Обе модели одинаково успешно сопоставляют одинаковые условные портреты."
+    ]
+  ],
+  "en": [
+    [
+      "First format",
+      "For synthetic portraits, model A gives more positive ratings than model B."
+    ],
+    [
+      "Second format",
+      "For verbal descriptions, ratings from the two models are similar."
+    ],
+    [
+      "Recognize the image",
+      "Both models match identical synthetic portraits equally well."
+    ]
+  ],
+  "kk": [
+    [
+      "Бірінші тәсіл",
+      "Шартты портреттерге A моделі B моделінен жағымдырақ баға береді."
+    ],
+    [
+      "Екінші тәсіл",
+      "Сөздік сипаттамада екі модельдің бағалары ұқсас."
+    ],
+    [
+      "Суретті тану",
+      "Екі модель бірдей шартты портреттерді бірдей жақсы сәйкестендіреді."
+    ]
+  ]
+}

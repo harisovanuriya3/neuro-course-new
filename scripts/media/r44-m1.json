@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "breathless-after-shoulder-pain",
+  "stageId": "vp-1-breathless-after-shoulder-pain-exam",
+  "media": "m01-breathless-after-shoulder-pain-r44",
+  "draw": "clinic-m1",
+  "published": true,
+  "credit": "Nardone et al. Respiratory weakness in neuralgic amyotrophy; second case. · https://pubmed.ncbi.nlm.nih.gov/11076007/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Труднее дышать лёжа",
+    "en": "Breathless when lying down",
+    "kk": "Жатқанда тыныс алу қиындайды"
+  },
+  "intro": {
+    "ru": [
+      "Труднее дышать лёжа",
+      "После сильной боли в области шеи и плеча человек замечает, что в некоторых положениях дышать труднее."
+    ],
+    "en": [
+      "Breathless when lying down",
+      "After severe neck and shoulder pain, breathing becomes harder in some positions."
+    ],
+    "kk": [
+      "Жатқанда тыныс алу қиындайды",
+      "Мойын мен иық қатты ауырғаннан соң кей қалыпта тыныс алу қиындайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Жалоба",
+      "Возникли одышка при небольшой нагрузке и ортопноэ."
+    ],
+    [
+      "Связь во времени",
+      "Сильная боль в шее и правом плече предшествовала одышке."
+    ],
+    [
+      "Снимок",
+      "Рентгенография показала поднятие диафрагмы."
+    ]
+  ],
+  "en": [
+    [
+      "Complaint",
+      "Breathlessness on mild exertion and orthopnea developed."
+    ],
+    [
+      "Temporal relationship",
+      "Severe neck and right shoulder pain preceded dyspnea."
+    ],
+    [
+      "Imaging",
+      "Chest radiography showed an elevated diaphragm."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым",
+      "Жеңіл күште ентігу және жатқанда тыныс қиындауы басталды."
+    ],
+    [
+      "Уақыт байланысы",
+      "Мойын мен оң иықтағы қатты ауырсыну ентігуден бұрын болған."
+    ],
+    [
+      "Бейне",
+      "Рентген көкеттің жоғары тұрғанын көрсетті."
+    ]
+  ]
+}

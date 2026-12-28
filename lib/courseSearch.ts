@@ -1,5 +1,5 @@
 import { modules, type Language } from "../content/course";
-import { sections } from "../content/sections";
+import { sections, type Section } from "../content/sections";
 import { getLesson } from "../content";
 
 export type SearchResult = { title: string; moduleTitle: string; href: string; excerpt: string };
@@ -15,6 +15,13 @@ function textOf(value: unknown): string {
   if (value && typeof value === "object") return Object.entries(value).filter(([key]) => !ignored.has(key)).map(([, item]) => textOf(item)).join(" ");
   return "";
 }
+// Assessments and gated reading are discoverable by module/section, never by an answer,
+// explanation or hint. If a new section is added, its body is private to the index by default.
+const searchableWholeLessons = new Set<Section>(["theory", "glossary", "objectives", "references"]);
+export function searchableLessonBody(section: Section, lesson: unknown) {
+  return searchableWholeLessons.has(section) ? textOf(lesson) : "";
+}
+
 function getIndex(language: Language) {
   const cached = indexes.get(language);
   if (cached) return cached;
@@ -28,7 +35,7 @@ function getIndex(language: Language) {
     add(moduleTitle, `/modules/${moduleId}?lang=${language}`, moduleTitle);
     for (const section of sections) {
       const lesson = getLesson(moduleId, section.slug, language);
-      add(section.title[language], `/modules/${moduleId}/${section.slug}?lang=${language}`, `${moduleTitle} ${section.description[language]} ${textOf(lesson)}`);
+      add(section.title[language], `/modules/${moduleId}/${section.slug}?lang=${language}`, `${moduleTitle} ${section.description[language]} ${searchableLessonBody(section.slug, lesson)}`);
     }
   });
   const labs: Record<Language, { eeg: string; sechenov: string; eegBody: string; sechenovBody: string }> = {

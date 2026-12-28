@@ -1,0 +1,76 @@
+{
+  "moduleId": 1,
+  "caseId": "mirror-finger-records",
+  "stageId": "vp-1-mirror-finger-records-exam",
+  "media": "m01-mirror-finger-records-r42",
+  "draw": "clinic-m1",
+  "published": true,
+  "credit": "Papadopoulou et al. Concurrent bilateral projection and activation of motor cortices in a patient with congenital mirror movements: a TMS study. · https://pubmed.ncbi.nlm.nih.gov/20655655/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Вторая кисть повторяет",
+    "en": "The second hand copies",
+    "kk": "Екінші қол қайталайды"
+  },
+  "intro": {
+    "ru": [
+      "Вторая кисть повторяет",
+      "При произвольном движении пальца одной руки другая кисть непроизвольно повторяет движение."
+    ],
+    "en": [
+      "The second hand copies",
+      "During voluntary movement of a finger on one hand, the other hand unintentionally copies it."
+    ],
+    "kk": [
+      "Екінші қол қайталайды",
+      "Бір қолдың саусағы ерікті қозғалғанда, екінші қол сол қимылды еріксіз қайталайды."
+    ]
+  },
+  "note": {
+    "ru": "Учебное изложение. Не клиническая рекомендация.",
+    "en": "Educational reconstruction. Not clinical advice.",
+    "kk": "Оқу талдауы. Клиникалық кеңес емес."
+  },
+  "ru": [
+    [
+      "Движение одной кистью",
+      "При произвольном сокращении мышцы большого пальца любой руки активировалась и противоположная одноимённая мышца."
+    ],
+    [
+      "Временной контекст",
+      "Авторы описывают врождённые зеркальные движения."
+    ],
+    [
+      "Сигнал от мышцы",
+      "При односторонней произвольной пробе ЭМГ зарегистрировала активацию обеих одноимённых мышц большого пальца."
+    ]
+  ],
+  "en": [
+    [
+      "One-hand movement",
+      "Voluntarily contracting either thumb muscle also activated its counterpart on the opposite side."
+    ],
+    [
+      "Time course",
+      "The authors describe congenital mirror movements."
+    ],
+    [
+      "Muscle recording",
+      "During a unilateral voluntary task, EMG registered activity in homologous thumb muscles on both sides."
+    ]
+  ],
+  "kk": [
+    [
+      "Бір қол қимылы",
+      "Бас бармақ бұлшық етін ерікті жиырғанда, қарсы қолдағы аттас бұлшық ет те белсенген."
+    ],
+    [
+      "Уақыттық дерек",
+      "Авторлар туа біткен айна қимылдарды сипаттайды."
+    ],
+    [
+      "Бұлшық ет жазбасы",
+      "Бір қолмен орындалған ерікті сынамада ЭМГ екі жақтағы аттас бас бармақ бұлшық еттерінің белсенділігін тіркеді."
+    ]
+  ]
+}

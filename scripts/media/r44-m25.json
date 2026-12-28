@@ -1,0 +1,76 @@
+{
+  "moduleId": 25,
+  "caseId": "vp42plus-m25-02",
+  "stageId": "vp-25-vp42plus-m25-02-compare",
+  "media": "m25-vp42plus-m25-02-r44",
+  "draw": "clinic-m25",
+  "published": false,
+  "credit": "Barros, Bittar and Danilov (2010), Effects of electrotactile vestibular substitution on rehabilitation of patients with bilateral vestibular loss. DOI 10.1016/j.neulet.2010.04.012 · https://pubmed.ncbi.nlm.nih.gov/20398733/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Неустойчивость при плохом освещении",
+    "en": "Unsteady when the lights are low",
+    "kk": "Жарық аз кезде тепе-теңдік бұзылады"
+  },
+  "intro": {
+    "ru": [
+      "Неустойчивость при плохом освещении",
+      "Шестидесятидвухлетняя женщина с двусторонней вестибулярной гипофункцией теряет уверенность на неровных дорожках в сумерках. Лаборатория сравнивает условия опоры и обратной связи."
+    ],
+    "en": [
+      "Unsteady when the lights are low",
+      "A fictional 62-year-old woman with bilateral vestibular hypofunction becomes unsteady on uneven ground at dusk. The laboratory compares support and feedback conditions."
+    ],
+    "kk": [
+      "Жарық аз кезде тепе-теңдік бұзылады",
+      "Екі жақты вестибулярлық гипофункциясы бар ойдан шығарылған 62 жастағы әйел ымыртта тегіс емес жолда теңселеді. Зертхана тірек пен кері байланыс жағдайларын салыстырады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленная история. Данные обследования созданы только для обучения.",
+    "en": "Fictional patient history. The examination findings are illustrative.",
+    "kk": "Ойдан шығарылған пациент оқиғасы. Тексеру нәтижелері тек оқу үшін құрастырылған."
+  },
+  "ru": [
+    [
+      "Жалоба зависит от обстановки",
+      "На ровном тротуаре днём она устойчивее, чем на рыхлой поверхности в сумерках."
+    ],
+    [
+      "Роль опоры",
+      "На податливой опоре колебания заметно больше, чем на твёрдой."
+    ],
+    [
+      "Информативная и случайная подсказки",
+      "Колебания меньше, если тактильная подсказка кодирует наклон; такой же несвязанный сигнал не помогает."
+    ]
+  ],
+  "en": [
+    [
+      "Symptoms depend on the setting",
+      "She is steadier on firm pavement in daylight than on uneven ground at dusk."
+    ],
+    [
+      "Role of the support surface",
+      "Sway is visibly greater on a compliant surface than on a firm one."
+    ],
+    [
+      "Informative and uninformative cues",
+      "Sway decreases when the tactile cue tracks tilt; a comparable unrelated cue does not help."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым жағдайға тәуелді",
+      "Күндіз қатты тротуарда ымырттағы тегіс емес жерге қарағанда тұрақтырақ."
+    ],
+    [
+      "Тірек бетінің рөлі",
+      "Жұмсақ тіректе теңселу қатты тіректен үлкен."
+    ],
+    [
+      "Ақпаратты және кездейсоқ белгілер",
+      "Тактильдік белгі еңкеюді көрсетсе теңселу азаяды; сондай байланыссыз белгі көмектеспейді."
+    ]
+  ]
+}

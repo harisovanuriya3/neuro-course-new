@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "field-loss-changes-sides",
+  "stageId": "vp-3-field-loss-changes-sides-s4",
+  "media": "m03-field-loss-changes-sides-r53",
+  "draw": "clinic-m3",
+  "published": true,
+  "credit": "Krysko & Sundaram. Recurrent Alternate-Sided Homonymous Hemianopia Due to Mitochondrial Encephalomyopathy with Lactic Acidosis and Stroke-Like Episodes (MELAS): A Case Report. · https://pmc.ncbi.nlm.nih.gov/articles/PMC5278788/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Граница поля зрения меняет сторону",
+    "en": "A visual field loss changes sides",
+    "kk": "Көру өрісі ақауы жағын өзгертеді"
+  },
+  "intro": {
+    "ru": [
+      "Граница поля зрения меняет сторону",
+      "У 16-летней пациентки обследовали приступы и головную боль. При осмотре выявили потерю части поля зрения, которой она сама не замечала."
+    ],
+    "en": [
+      "A visual field loss changes sides",
+      "A 16-year-old was assessed for seizures and headache. Examination identified a visual field loss she had not noticed."
+    ],
+    "kk": [
+      "Көру өрісі ақауы жағын өзгертеді",
+      "16 жастағы пациенттің ұстамалары мен бас ауруы зерттелді. Тексеруде өзі байқамаған көру өрісі кемістігі табылды."
+    ]
+  },
+  "note": {
+    "ru": "Учебная адаптация опубликованного случая. Клинические данные сведены; варианты ответа добавлены авторами.",
+    "en": "Teaching adaptation of a published case. Clinical findings are summarized; learner choices are editorial.",
+    "kk": "Жарияланған жағдайдың оқу бейімдемесі. Клиникалық деректер ықшамдалған; жауап нұсқаларын авторлар қосқан."
+  },
+  "ru": [
+    [
+      "Первые жалобы",
+      "Головная боль и миоклонические приступы."
+    ],
+    [
+      "Поле зрения",
+      "Сначала выпадение верхнего левого квадранта в обоих глазах."
+    ],
+    [
+      "Спектроскопия",
+      "В мозге лактат повышен, в сыворотке — нет."
+    ]
+  ],
+  "en": [
+    [
+      "Presenting symptoms",
+      "Headache and myoclonic seizures."
+    ],
+    [
+      "Visual field",
+      "Initial loss of the upper-left quadrant of both fields."
+    ],
+    [
+      "Spectroscopy",
+      "Cerebral lactate was elevated, serum lactate was not."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы шағымдар",
+      "Бас ауруы және миоклониялық ұстамалар."
+    ],
+    [
+      "Көру өрісі",
+      "Алғашында екі көздің сол жақ жоғарғы ширегі кеміген."
+    ],
+    [
+      "Спектроскопия",
+      "Мида лактат жоғары, сарысуда жоғары емес."
+    ]
+  ]
+}

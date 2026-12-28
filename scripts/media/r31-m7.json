@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "same-input-new-site-r31",
+  "stageId": "vp-07-same-input-new-site-r31-motion",
+  "media": "m07-same-input-new-site-r31",
+  "draw": "r29-m7",
+  "published": false,
+  "credit": "Human modular withdrawal reflex study (1999) · PMID 10514229",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Две точки входа",
+    "en": "Two input locations",
+    "kk": "Кірістің екі орны"
+  },
+  "intro": {
+    "ru": [
+      "Начало",
+      "Сравните мышечную запись и суставной датчик."
+    ],
+    "en": [
+      "Opening",
+      "Compare the muscle record and joint sensor."
+    ],
+    "kk": [
+      "Басталуы",
+      "Бұлшықет жазбасы мен буын датчигін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Вход A и B",
+      "Размер пакета одинаков"
+    ],
+    [
+      "Распределение активности",
+      "Подъём/опускание: A 0,80/0,20 · B 0,25/0,75"
+    ],
+    [
+      "Датчик сустава",
+      "A +6° · B −4°; плюс — подъём стопы"
+    ]
+  ],
+  "en": [
+    [
+      "Input A and B",
+      "Matched volley size"
+    ],
+    [
+      "Activity pattern",
+      "Lifting/lowering: A 0.80/0.20 · B 0.25/0.75"
+    ],
+    [
+      "Joint sensor",
+      "A +6° · B −4°; positive is upward motion"
+    ]
+  ],
+  "kk": [
+    [
+      "A және B кірісі",
+      "Шоқ шамасы бірдей"
+    ],
+    [
+      "Белсенділік үлгісі",
+      "Көтеру/түсіру: A 0,80/0,20 · B 0,25/0,75"
+    ],
+    [
+      "Буын датчигі",
+      "A +6° · B −4°; оң таңба — жоғары көтерілу"
+    ]
+  ],
+  "note": {
+    "ru": "Учебная симуляция: все значения вымышлены.",
+    "en": "Teaching simulation: all values are invented.",
+    "kk": "Оқу симуляциясы: барлық мән ойдан шығарылған."
+  }
+}

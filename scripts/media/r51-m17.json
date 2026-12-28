@@ -1,0 +1,76 @@
+{
+  "moduleId": 17,
+  "caseId": "face-beside-a-house",
+  "stageId": "vp-17-face-beside-a-house-fear",
+  "media": "m17-face-beside-a-house-r51",
+  "draw": "clinic-m17",
+  "published": true,
+  "credit": "Vuilleumier et al. (2002), Neural response to emotional faces with and without awareness · https://pubmed.ncbi.nlm.nih.gov/12208011/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Лицо рядом с домом",
+    "en": "A face beside a house",
+    "kk": "Үй қасындағы бет"
+  },
+  "intro": {
+    "ru": [
+      "Лицо рядом с домом",
+      "В опубликованном наблюдении после теменного поражения один из двух одновременно показанных объектов иногда не замечался."
+    ],
+    "en": [
+      "A face beside a house",
+      "In the published case, a patient with parietal injury sometimes missed one of two simultaneously shown objects."
+    ],
+    "kk": [
+      "Үй қасындағы бет",
+      "Жарияланған жағдайда төбе аймағы зақымданған пациент қатар көрсетілген екі нысанның бірін кейде байқамады."
+    ]
+  },
+  "note": {
+    "ru": "Краткий учебный разбор опубликованного наблюдения.",
+    "en": "A brief teaching adaptation of a published case.",
+    "kk": "Жарияланған жағдайдың қысқа оқу талдауы."
+  },
+  "ru": [
+    [
+      "Условие конкуренции",
+      "Слева показывали лицо, справа дом; при парном предъявлении лицо могло исчезнуть из отчёта."
+    ],
+    [
+      "Два типа выражений",
+      "В левом поле предъявляли нейтральное или испуганное лицо."
+    ],
+    [
+      "Ответ на испуганное лицо",
+      "Левая миндалина активировалась на испуганные лица и когда их замечали, и когда не замечали."
+    ]
+  ],
+  "en": [
+    [
+      "Competition condition",
+      "Left face and right house appeared together; the face could be omitted from the report."
+    ],
+    [
+      "Two expressions",
+      "A neutral or fearful face was presented in the left field."
+    ],
+    [
+      "Response to a fearful face",
+      "The left amygdala responded to fearful faces both when reported and when unreported."
+    ]
+  ],
+  "kk": [
+    [
+      "Бәсеке жағдайы",
+      "Солда бет, оңда үй қатар берілді; бет есепке енбей қалуы мүмкін."
+    ],
+    [
+      "Әлпеттің екі түрі",
+      "Сол өрісте бейтарап не қорыққан жүз көрсетілді."
+    ],
+    [
+      "Қорыққан жүзге жауап",
+      "Сол бадамша қорыққан жүз есепке түскенде де, түспегенде де жауап берді."
+    ]
+  ]
+}

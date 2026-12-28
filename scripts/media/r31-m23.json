@@ -1,0 +1,76 @@
+{
+  "moduleId": 23,
+  "caseId": "life-facts-and-episodes",
+  "stageId": "vp-23-life-facts-and-episodes-personal",
+  "media": "m23-life-facts-and-episodes-r31",
+  "draw": "r29-m23",
+  "published": true,
+  "credit": "Rosenbaum et al. (2005) · doi:10.1016/j.neuropsychologia.2004.10.007",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Факт биографии или воспоминание",
+    "en": "A life fact or a remembered event",
+    "kk": "Өмірбаян дерегі ме, әлде естелік пе?"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "В опубликованном исследовании человеку задавали разные вопросы о прошлом. Сопоставьте типы ответов."
+    ],
+    "en": [
+      "The opening scene",
+      "A published study asked one person different questions about the past. Compare the types of responses."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Жарияланған зерттеуде бір адамға өткені туралы әртүрлі сұрақ қойылды. Жауап түрлерін салыстырыңыз."
+    ]
+  },
+  "ru": [
+    [
+      "Два типа задания",
+      "Вопросы о фактах прошлого и об отдельных пережитых событиях оценивают разные ответы."
+    ],
+    [
+      "Личный факт и эпизод",
+      "В публикации описано сохранение части знаний о собственной жизни при выраженной потере эпизодических воспоминаний."
+    ],
+    [
+      "Граница вывода",
+      "Личное знание не требует воспроизведения конкретного пережитого момента. Один случай не определяет универсальную анатомическую схему памяти."
+    ]
+  ],
+  "en": [
+    [
+      "Two task types",
+      "Questions about facts and about specific experienced events evaluate different responses."
+    ],
+    [
+      "Personal fact and episode",
+      "The report describes some preserved knowledge of personal history alongside profound loss of episodic recollection."
+    ],
+    [
+      "Limit of inference",
+      "Personal knowledge need not entail recollection of a specific lived moment. One case does not establish a universal memory anatomy."
+    ]
+  ],
+  "kk": [
+    [
+      "Тапсырманың екі түрі",
+      "Деректер мен бастан кешкен нақты оқиғалар туралы сұрақтар әртүрлі жауапты бағалайды."
+    ],
+    [
+      "Жеке дерек және эпизод",
+      "Мақалада өткен өмір туралы кей білім сақталып, эпизодтық естеліктер айқын жоғалғаны сипатталған."
+    ],
+    [
+      "Қорытынды шегі",
+      "Өз өмірі туралы білім нақты бастан кешкен сәтті еске түсіруді міндетті етпейді. Бір жағдай жадтың әмбебап анатомиясын анықтамайды."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

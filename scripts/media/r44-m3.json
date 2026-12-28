@@ -1,0 +1,76 @@
+{
+  "moduleId": 3,
+  "caseId": "hiccups-with-a-medullary-lesion",
+  "stageId": "vp-3-hiccups-with-a-medullary-lesion-s4",
+  "media": "m03-hiccups-with-a-medullary-lesion-r44",
+  "draw": "clinic-m3",
+  "published": false,
+  "credit": "Shosha et al. Area postrema syndrome: Frequency, criteria, and severity in AQP4-IgG-positive NMOSD. · https://pubmed.ncbi.nlm.nih.gov/30258024/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Упорная икота и тошнота",
+    "en": "Persistent hiccups and nausea",
+    "kk": "Тоқтамайтын ықылық пен жүрек айнуы"
+  },
+  "intro": {
+    "ru": [
+      "Упорная икота и тошнота",
+      "У 31-летней женщины несколько дней сохраняются икота и рвота. Первичное обследование живота не выявило объяснения."
+    ],
+    "en": [
+      "Persistent hiccups and nausea",
+      "A 31-year-old has several days of hiccups and vomiting. The initial abdominal assessment has not explained them."
+    ],
+    "kk": [
+      "Тоқтамайтын ықылық пен жүрек айнуы",
+      "31 жастағы әйел бірнеше күн ықылықтап, құсады. Іш қуысының алғашқы тексеруі себеп таппады."
+    ]
+  },
+  "note": {
+    "ru": "Вымышленный клинический случай; данные условны, это не медицинский совет.",
+    "en": "Fictional clinical history; findings are illustrative, not medical advice.",
+    "kk": "Ойдан шығарылған клиникалық жағдай; деректер шартты, медициналық кеңес емес."
+  },
+  "ru": [
+    [
+      "Начальные жалобы",
+      "Икота и рвота сохраняются несколько дней."
+    ],
+    [
+      "Сопоставление",
+      "Первичного объяснения в брюшной полости не найдено."
+    ],
+    [
+      "МРТ",
+      "Очаг в дорсальной части продолговатого мозга."
+    ]
+  ],
+  "en": [
+    [
+      "Initial complaints",
+      "Hiccups and vomiting persist for days."
+    ],
+    [
+      "Comparison",
+      "No abdominal explanation is found at initial assessment."
+    ],
+    [
+      "MRI",
+      "A dorsal medullary lesion is seen."
+    ]
+  ],
+  "kk": [
+    [
+      "Бастапқы шағымдар",
+      "Ықылық пен құсу бірнеше күн сақталды."
+    ],
+    [
+      "Салыстыру",
+      "Алғашқы тексеруде іш қуысы себебі табылмаған."
+    ],
+    [
+      "МРТ",
+      "Сопақша мидың дорсалдық бөлігінде ошақ."
+    ]
+  ]
+}

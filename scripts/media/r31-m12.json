@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "task-dependent-gait-r31",
+  "stageId": "vp-12-task-dependent-gait-r31-contrast",
+  "media": "m12-task-dependent-gait-r31",
+  "published": true,
+  "credit": "Snijders & Bloem (2010). Cycling for Freezing of Gait. https://doi.org/10.1056/NEJMicm0810287",
+  "excerptPanel": 1,
+  "draw": "r29-m12",
+  "name": {
+    "ru": "Два способа двигаться",
+    "en": "Two ways of moving",
+    "kk": "Қозғалудың екі тәсілі"
+  },
+  "intro": {
+    "ru": [
+      "Два способа двигаться",
+      "Разберите записи двух двигательных задач одного человека."
+    ],
+    "en": [
+      "Two ways of moving",
+      "Compare records of two movement tasks in one person."
+    ],
+    "kk": [
+      "Қозғалудың екі тәсілі",
+      "Бір адамның екі қимыл тапсырмасы туралы жазбаны салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Ходьба",
+      "Начать шаги было трудно."
+    ],
+    [
+      "Велосипед",
+      "Способность ехать сохранялась."
+    ],
+    [
+      "Один человек",
+      "Результат зависел от задачи."
+    ]
+  ],
+  "en": [
+    [
+      "Walking",
+      "Starting steps was difficult."
+    ],
+    [
+      "Cycling",
+      "Riding was preserved."
+    ],
+    [
+      "Same person",
+      "Performance depended on the task."
+    ]
+  ],
+  "kk": [
+    [
+      "Жүру",
+      "Қадам бастау қиын болды."
+    ],
+    [
+      "Велосипед тебу",
+      "Велосипед тебу қабілеті сақталды."
+    ],
+    [
+      "Бір адам",
+      "Нәтиже тапсырмаға тәуелді болды."
+    ]
+  ]
+}

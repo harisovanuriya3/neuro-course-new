@@ -1,0 +1,76 @@
+{
+  "moduleId": 10,
+  "caseId": "vp42plus-m10-01",
+  "stageId": "vp-10-vp42plus-m10-01-compare",
+  "media": "m10-vp42plus-m10-01-r42",
+  "draw": "clinic-m10",
+  "published": true,
+  "credit": "Song et al. (2007), Pure sensory deficit at the T4 sensory level as an isolated manifestation of lateral medullary infarction. DOI 10.3988/jcn.2007.3.2.112 · https://pubmed.ncbi.nlm.nih.gov/19513303/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Граница ощущения на туловище",
+    "en": "A sensory boundary on the trunk",
+    "kk": "Тұлғадағы сезімталдық шекарасы"
+  },
+  "intro": {
+    "ru": [
+      "Граница ощущения на туловище",
+      "У 58-летнего мужчины внезапно появились необычные ощущения слева на туловище и ниже. Он смог указать верхнюю границу этой области."
+    ],
+    "en": [
+      "A sensory boundary on the trunk",
+      "A 58-year-old man suddenly developed unusual sensations on the left side of his trunk and below. He could identify where the area began."
+    ],
+    "kk": [
+      "Тұлғадағы сезімталдық шекарасы",
+      "58 жастағы ер адамның тұлғасының сол жағында және одан төмен кенет ерекше сезім пайда болды. Ол аймақтың жоғарғы шекарасын көрсете алды."
+    ]
+  },
+  "note": {
+    "ru": "Адаптация описанного случая: стадии и вопросы добавлены для обучения.",
+    "en": "Adapted from the published case; stages and questions are teaching additions.",
+    "kk": "Жарияланған жағдайға бейімделген; кезеңдер мен сұрақтар оқу үшін қосылған."
+  },
+  "ru": [
+    [
+      "Начало жалобы",
+      "Жалоба односторонняя, начинается на туловище и продолжается ниже."
+    ],
+    [
+      "Предварительная локализация",
+      "В описании T4 обозначает границу выпадения на коже."
+    ],
+    [
+      "Визуализация и проводящие пути",
+      "На МРТ справа в нижнем продолговатом мозге есть очаг; грудная МРТ и соматосенсорные вызванные потенциалы описаны как нормальные."
+    ]
+  ],
+  "en": [
+    [
+      "Onset of symptoms",
+      "The symptom is unilateral and extends down from the trunk."
+    ],
+    [
+      "Preliminary localization",
+      "In the report, T4 denotes the boundary of sensory loss on the skin."
+    ],
+    [
+      "Imaging and ascending pathways",
+      "MRI shows a right caudal medullary lesion; thoracic imaging and somatosensory evoked potentials were reported as normal."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағымның басталуы",
+      "Шағым біржақты, тұлғадан төменге таралады."
+    ],
+    [
+      "Алдын ала орналасуы",
+      "Мақаладағы T4 терідегі сезім тапшылығының шекарасын білдіреді."
+    ],
+    [
+      "Бейнелеу және өрлеме жолдар",
+      "МРТ сопақша мидың төменгі оң бөлігіндегі ошақты көрсетті; кеуде МРТ мен соматосенсорлық шақырылған потенциалдар қалыпты деп сипатталды."
+    ]
+  ]
+}

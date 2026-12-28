@@ -1,0 +1,76 @@
+{
+  "moduleId": 12,
+  "caseId": "handwriting-scale-speed-r35",
+  "stageId": "vp-12-handwriting-scale-speed-r35-size",
+  "media": "m12-handwriting-scale-speed-r35",
+  "published": true,
+  "credit": "Meenakshisundaram, Velmurugendran & Prabash (2013). Fast micrographia: An unusual but distinctive sign. https://doi.org/10.4103/0972-2327.112459",
+  "excerptPanel": 1,
+  "draw": "r29-m12",
+  "name": {
+    "ru": "Как менялась строка?",
+    "en": "How did the line change?",
+    "kk": "Жазу жолы қалай өзгерді?"
+  },
+  "intro": {
+    "ru": [
+      "Как менялась строка?",
+      "Сравните признаки письма с результатами других двигательных проб."
+    ],
+    "en": [
+      "How did the line change?",
+      "Compare handwriting findings with other movement observations."
+    ],
+    "kk": [
+      "Жазу жолы қалай өзгерді?",
+      "Жазу белгілерін басқа қимыл сынақтарының нәтижелерімен салыстырыңыз."
+    ]
+  },
+  "note": {
+    "ru": "Опубликованное наблюдение; личные данные, изображения и лечение не включены.",
+    "en": "Published observation; personal details, images and treatment omitted.",
+    "kk": "Жарияланған бақылау; жеке деректер, суреттер және ем берілмеген."
+  },
+  "ru": [
+    [
+      "Размер",
+      "Буквы были мелкими уже в начале."
+    ],
+    [
+      "Скорость",
+      "Письмо описано как быстрое."
+    ],
+    [
+      "По ходу строки",
+      "Буквы дальше не уменьшались."
+    ]
+  ],
+  "en": [
+    [
+      "Size",
+      "Letters were small from the start."
+    ],
+    [
+      "Speed",
+      "Writing was described as fast."
+    ],
+    [
+      "Across the line",
+      "Letters did not get progressively smaller."
+    ]
+  ],
+  "kk": [
+    [
+      "Өлшем",
+      "Әріптер басынан-ақ ұсақ болды."
+    ],
+    [
+      "Жылдамдық",
+      "Жазу жылдам деп сипатталды."
+    ],
+    [
+      "Жол бойымен",
+      "Әріптер әрі қарай біртіндеп кішіреймеген."
+    ]
+  ]
+}

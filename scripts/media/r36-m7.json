@@ -1,0 +1,76 @@
+{
+  "moduleId": 7,
+  "caseId": "knee-gives-way-r36",
+  "stageId": "vp-07-knee-gives-way-r36-reflex",
+  "media": "m07-knee-gives-way-r36",
+  "draw": "r29-m7",
+  "published": true,
+  "credit": "Desmarais & Descarreaux (2007) · PMC2077874",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Трудно подниматься по лестнице",
+    "en": "Difficulty on the stairs",
+    "kk": "Баспалдақпен көтерілу қиындығы"
+  },
+  "intro": {
+    "ru": [
+      "Жалоба",
+      "Боль и слабость на лестнице"
+    ],
+    "en": [
+      "Complaint",
+      "Pain and weakness on the stairs"
+    ],
+    "kk": [
+      "Шағым",
+      "Баспалдақтағы ауырсыну мен әлсіздік"
+    ]
+  },
+  "note": {
+    "ru": "Схема по опубликованному наблюдению, без исходных изображений.",
+    "en": "Diagram based on the published observation; no source images.",
+    "kk": "Жарияланған бақылау бойынша сызба; түпнұсқа сурет жоқ."
+  },
+  "ru": [
+    [
+      "Разгибание колена",
+      "Справа 4/5"
+    ],
+    [
+      "Коленный рефлекс",
+      "Слева +2"
+    ],
+    [
+      "Коленный рефлекс",
+      "Справа +1"
+    ]
+  ],
+  "en": [
+    [
+      "Knee extension",
+      "Right: 4/5"
+    ],
+    [
+      "Knee reflex",
+      "Left: +2"
+    ],
+    [
+      "Knee reflex",
+      "Right: +1"
+    ]
+  ],
+  "kk": [
+    [
+      "Тізені жазу",
+      "Оң жақ: 4/5"
+    ],
+    [
+      "Тізе рефлексі",
+      "Сол жақ: +2"
+    ],
+    [
+      "Тізе рефлексі",
+      "Оң жақ: +1"
+    ]
+  ]
+}

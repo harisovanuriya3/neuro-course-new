@@ -271,3 +271,6 @@
 .stageNav button b{min-width:0;font:inherit;font-weight:inherit;overflow-wrap:break-word}
 .stageNav button i{font-style:normal;font-size:.85rem;justify-self:end}
 .stageHelp{margin:-5px 0 14px;color:#60798a;font-size:.84rem}
+
+.stageTaskHeading { scroll-margin-top: 5.5rem; }
+.stageTaskHeading:focus-visible { outline: 2px solid #0a7190; outline-offset: 3px; border-radius: 4px; }

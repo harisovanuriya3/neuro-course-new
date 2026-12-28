@@ -1,0 +1,76 @@
+{
+  "moduleId": 22,
+  "caseId": "one-sided-heat-response",
+  "stageId": "vp-22-one-sided-heat-response-side",
+  "media": "m22-one-sided-heat-response-r39",
+  "draw": "r29-m22",
+  "published": true,
+  "credit": "Jung et al. (2015) · PMC4323587",
+  "excerptPanel": 2,
+  "name": {
+    "ru": "Две стороны лица",
+    "en": "Two sides of the face",
+    "kk": "Беттің екі жағы"
+  },
+  "intro": {
+    "ru": [
+      "Начало случая",
+      "Пациент сообщил, что при согревании или нагрузке одна сторона лица краснеет и потеет заметнее другой."
+    ],
+    "en": [
+      "The opening scene",
+      "The patient reported that warming or exertion made one side of the face flush and sweat more than the other."
+    ],
+    "kk": [
+      "Жағдайдың басталуы",
+      "Пациент жылынғанда не күш түскенде бетінің бір жағы көбірек қызарып, терлейтінін айтқан."
+    ]
+  },
+  "ru": [
+    [
+      "Реакция зависит от состояния",
+      "В покое асимметрии цвета и пота не описано."
+    ],
+    [
+      "Одна сторона заметнее",
+      "При нагрузке или согревании в истории отмечены покраснение и пот слева; авторы предположили недостаток правого симпатического ответа."
+    ],
+    [
+      "Сторона и причина",
+      "Заметная сторона не обязательно повреждённая; причина и уровень симпатического нарушения остаются предположениями."
+    ]
+  ],
+  "en": [
+    [
+      "A state-dependent response",
+      "No asymmetric color or sweating was recorded at rest."
+    ],
+    [
+      "One side is more visible",
+      "History described left flushing and sweat during warming or exertion; the authors suspected reduced sympathetic response on the right."
+    ],
+    [
+      "Side and cause",
+      "The more visible side is not necessarily the impaired side; cause and level of sympathetic dysfunction remain hypotheses."
+    ]
+  ],
+  "kk": [
+    [
+      "Күйге тәуелді жауап",
+      "Тыныштықта түс және терлеу асимметриясы сипатталмаған."
+    ],
+    [
+      "Бір жағы анығырақ",
+      "Жылыну не күш түскенде сол жақ қызарып, терлеген; авторлар оң жақ симпатикалық жауап әлсіз болуы мүмкін деп санаған."
+    ],
+    [
+      "Жағы және себебі",
+      "Айқын көрінген жақ міндетті түрде зақымдалған жақ емес; симпатикалық бұзылыстың себебі мен деңгейі болжам болып қалады."
+    ]
+  ],
+  "note": {
+    "ru": "Учебный разбор одного опубликованного наблюдения; идентифицирующие детали не приводятся. Варианты ответа — учебные, а не дополнительные результаты пациента.",
+    "en": "Teaching analysis of one published case; identifying details omitted. Choices are educational interpretations, not new findings for this individual.",
+    "kk": "Бір жарияланған жағдайдың оқу талдауы; сәйкестендіретін мәліметтер көрсетілмейді. Нұсқалар — оқу түсіндірулері, пациенттің жаңа деректері емес."
+  }
+}

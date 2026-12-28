@@ -1,0 +1,76 @@
+{
+  "moduleId": 6,
+  "caseId": "drifting-bright-edge",
+  "stageId": "vp-6-drifting-bright-edge-mapping",
+  "media": "m06-drifting-bright-edge-r44",
+  "draw": "clinic-m6",
+  "published": false,
+  "credit": "Hadjikhani et al., Mechanisms of migraine aura revealed by functional MRI in human visual cortex (2001) · https://pubmed.ncbi.nlm.nih.gov/11287655/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Движущаяся светлая кромка",
+    "en": "The drifting bright edge",
+    "kk": "Жылжыған жарық жиек"
+  },
+  "intro": {
+    "ru": [
+      "Движущаяся светлая кромка",
+      "У 29-летней женщины иногда возникает светлая кромка, которая постепенно смещается, затем исчезает. Она приносит несколько рисунков поля зрения и дневник."
+    ],
+    "en": [
+      "The drifting bright edge",
+      "A 29-year-old woman sometimes sees a bright edge that gradually shifts and disappears. She brings visual-field sketches and a diary."
+    ],
+    "kk": [
+      "Жылжыған жарық жиек",
+      "29 жастағы әйел кейде біртіндеп жылжып, кейін жоғалатын жарық жиекті көреді. Ол көру алаңының сызбаларын және күнделік әкелді."
+    ]
+  },
+  "note": {
+    "ru": "Учебная история и результаты вымышлены; источник объясняет физиологический принцип.",
+    "en": "The teaching history and results are fictional; the source supports the physiological principle.",
+    "kk": "Оқу тарихы мен нәтижелері ойдан шығарылған; дереккөз физиологиялық қағиданы түсіндіреді."
+  },
+  "ru": [
+    [
+      "Начало и развитие",
+      "Яркая кромка постепенно расширяется в течение минут, затем часть поля ненадолго темнеет."
+    ],
+    [
+      "Наброски поля зрения",
+      "В эпизоде кромка оставалась в правой половине поля при закрывании по очереди каждого глаза."
+    ],
+    [
+      "Сопоставление карты",
+      "В учебной исследовательской записи изменение BOLD перемещается от одного соседнего участка затылочной коры к другому в порядке субъективной карты."
+    ]
+  ],
+  "en": [
+    [
+      "Onset and evolution",
+      "A bright edge widens over minutes and part of the field then dims briefly."
+    ],
+    [
+      "Visual-field sketches",
+      "During an episode the edge remained in the right hemifield while either eye was covered in turn."
+    ],
+    [
+      "Mapping the sequence",
+      "In a teaching research record, BOLD change moves between adjacent occipital regions in the order of the perceptual map."
+    ]
+  ],
+  "kk": [
+    [
+      "Басталуы мен дамуы",
+      "Жарық жиек бірнеше минутта кеңейіп, кейін көру алаңының бір бөлігі қысқа уақыт көмескіленеді."
+    ],
+    [
+      "Көру алаңы сызбалары",
+      "Эпизодта әр көзді кезек жапқанда жиек көру алаңының оң жартысында қалған."
+    ],
+    [
+      "Картаны сәйкестендіру",
+      "Оқу зерттеу жазбасында BOLD өзгерісі субъектив карта ретімен шүйде қыртысының көрші бөліктеріне жылжиды."
+    ]
+  ]
+}

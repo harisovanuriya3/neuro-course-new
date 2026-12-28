@@ -1,0 +1,76 @@
+{
+  "moduleId": 21,
+  "caseId": "muffled-school-day",
+  "stageId": "vp-21-muffled-school-day-mechanics",
+  "media": "m21-muffled-school-day-r43",
+  "draw": "clinic-m21",
+  "published": false,
+  "credit": "Palmu et al. (2012), Tympanometry in discrimination of otoscopic diagnoses in young ambulatory children · https://pubmed.ncbi.nlm.nih.gov/22592519/",
+  "excerptPanel": 3,
+  "name": {
+    "ru": "Тихие слова в классе",
+    "en": "Quiet words in class",
+    "kk": "Сыныптағы бәсең сөз"
+  },
+  "intro": {
+    "ru": [
+      "Тихие слова в классе",
+      "Вымышленная школьница, 8 лет, хуже слышит слева после насморка."
+    ],
+    "en": [
+      "Quiet words in class",
+      "A fictional 8-year-old hears less well on the left after a cold."
+    ],
+    "kk": [
+      "Сыныптағы бәсең сөз",
+      "Ойдан шығарылған 8 жастағы оқушы суық тигеннен кейін сол жақтан нашар естиді."
+    ]
+  },
+  "note": {
+    "ru": "История вымышлена. Результаты приведены для учебного разбора.",
+    "en": "This fictional history and its findings are for teaching only.",
+    "kk": "Оқиға ойдан шығарылған. Нәтижелер оқу талдауына арналған."
+  },
+  "ru": [
+    [
+      "Сторона жалобы",
+      "Тихие слова хуже слышны слева. При большей громкости девочка повторяет их правильно."
+    ],
+    [
+      "Вид перепонки",
+      "За целой левой перепонкой видна жидкость, подвижность снижена."
+    ],
+    [
+      "Форма тимпанограммы",
+      "Слева кривая плоская, объём канала ожидаемый; справа есть пик."
+    ]
+  ],
+  "en": [
+    [
+      "Side of the complaint",
+      "Quiet words are harder to hear on the left. If louder, she repeats them correctly."
+    ],
+    [
+      "Eardrum appearance",
+      "Fluid is visible behind the intact left eardrum; mobility is reduced."
+    ],
+    [
+      "Tympanogram shape",
+      "Left trace is flat with expected canal volume; the right has a peak."
+    ]
+  ],
+  "kk": [
+    [
+      "Шағым жағы",
+      "Бәсең сөз сол құлаққа нашар естіледі. Қаттырақ айтса, дұрыс қайталайды."
+    ],
+    [
+      "Жарғақ көрінісі",
+      "Бүтін сол жарғақтың артында сұйықтық көрінеді, қозғалғыштығы аз."
+    ],
+    [
+      "Тимпанограмма пішіні",
+      "Сол жақ қисық жалпақ, өзек көлемі күтілгендей; оңда шың бар."
+    ]
+  ]
+}
